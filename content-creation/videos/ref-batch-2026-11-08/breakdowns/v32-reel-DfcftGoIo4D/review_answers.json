@@ -1,0 +1,1282 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.97",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.97-3.93",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "3.93-5.60",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "5.60-6.50",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "6.50-6.93",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "6.93-8.07",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Real event photo (Jensen Huang walking a Taipei crowd; Alice Huang full figure in a dress). Photographic texture + sensor noise present per tool evidence; my judgement, tool said cg_3d."
+   ],
+   "description": "Real event photo: Huang walking / Alice Huang full figure, B&W grade, caption + label overlays.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "8.07-9.23",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "9.23-9.93",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "9.93-11.30",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "11.30-11.90",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "11.90-12.77",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "12.77-14.83",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "live_action": 0.45
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Top-down memorandum document on a dark desk. Perfectly clean vignette lighting reads 3D-rendered, but a printed document photo cannot be ruled out from pixels alone."
+   ],
+   "description": "Top-down MEMORANDUM document on a dark desk, vignette lighting.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "14.83-15.83",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Same real event photo of Alice Huang as shots 4-6, held static with annotation labels (ALICE HUANG / NO RELATION / EXECUTIVE)."
+   ],
+   "description": "Static full-figure photo of Alice Huang with annotation labels.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "15.83-16.40",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Same real event photo of Alice Huang as shots 4-6, held static with annotation labels (ALICE HUANG / NO RELATION / EXECUTIVE)."
+   ],
+   "description": "Static full-figure photo of Alice Huang with annotation labels.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "16.40-17.70",
+   "label_probs": {
+    "live_action": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Same real event photo of Alice Huang as shots 4-6, held static with annotation labels (ALICE HUANG / NO RELATION / EXECUTIVE)."
+   ],
+   "description": "Static full-figure photo of Alice Huang with annotation labels.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "17.70-21.40",
+   "label_probs": {
+    "code_render": 0.75,
+    "cg_3d": 0.25
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Vector diagram (dotted globe / network map). Flat vector fills, no photographic texture."
+   ],
+   "description": "Vector diagram: dotted globe / network map on black or white.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "21.40-26.87",
+   "label_probs": {
+    "code_render": 0.75,
+    "cg_3d": 0.25
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Vector diagram (dotted globe / network map). Flat vector fills, no photographic texture."
+   ],
+   "description": "Vector diagram: dotted globe / network map on black or white.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "26.87-32.87",
+   "label_probs": {
+    "live_action": 0.6,
+    "cg_3d": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Huang on stage in leather jacket. Reads as a real keynote photo; dark grade makes pixels alone inconclusive."
+   ],
+   "description": "Huang on stage in his leather jacket, dark B&W grade.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "32.87-35.80",
+   "label_probs": {
+    "code_render": 0.6,
+    "cg_3d": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Dark transitional frame, mostly black with faint figure. Code/template treatment."
+   ],
+   "description": "Dark transitional frame with faint figure.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "35.80-40.10",
+   "label_probs": {
+    "code_render": 0.75,
+    "cg_3d": 0.25
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Vector diagram (dotted globe / network map). Flat vector fills, no photographic texture."
+   ],
+   "description": "Vector diagram: dotted globe / network map on black or white.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "40.10-44.67",
+   "label_probs": {
+    "code_render": 0.75,
+    "cg_3d": 0.25
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Vector diagram (dotted globe / network map). Flat vector fills, no photographic texture."
+   ],
+   "description": "Vector diagram: dotted globe / network map on black or white.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "44.67-45.20",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "45.20-47.50",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "47.50-48.57",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "48.57-49.13",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "49.13-49.87",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "49.87-52.47",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "52.47-52.93",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "52.93-53.40",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "53.40-54.13",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "3D-rendered dark server corridor, stacked boxes, light beams, giant $4.8BN text. One continuous push-in over-segmented by the tool into 9 shots; my judgement, tool said code_render."
+   ],
+   "description": "3D server corridor push-in, stacked boxes, giant $4.8BN text.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "54.13-61.43",
+   "label_probs": {
+    "code_render": 0.7,
+    "cg_3d": 0.3
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Long static transitional shot; judged from the storyboard grid only, not closely viewed."
+   ],
+   "description": "Long static transitional shot.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "61.43-62.13",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "US Capitol as a clean 3D model: perfect geometry, studio lighting, no photographic noise. My judgement, tool said cg_3d only 30-55% with live_action runner-up."
+   ],
+   "description": "US Capitol 3D model on black, closing beat.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "62.13-62.67",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "US Capitol as a clean 3D model: perfect geometry, studio lighting, no photographic noise. My judgement, tool said cg_3d only 30-55% with live_action runner-up."
+   ],
+   "description": "US Capitol 3D model on black, closing beat.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "62.67-63.17",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "US Capitol as a clean 3D model: perfect geometry, studio lighting, no photographic noise. My judgement, tool said cg_3d only 30-55% with live_action runner-up."
+   ],
+   "description": "US Capitol 3D model on black, closing beat.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "63.17-65.90",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "US Capitol as a clean 3D model: perfect geometry, studio lighting, no photographic noise. My judgement, tool said cg_3d only 30-55% with live_action runner-up."
+   ],
+   "description": "US Capitol 3D model on black, closing beat.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "no real camera work — photos + 3D push-ins + static holds",
+   "gear_guess": "n/a"
+  },
+  "lighting": {
+   "lighting_overall": "B&W, night / low-light, frontal key, cool, shallow depth of field in photos"
+  },
+  "grade": {
+   "grade_overall": "black and white, near-monochrome, normal contrast, overall cool"
+  },
+  "editing": {
+   "editing": "31 cuts/min (tool count inflated by over-segmentation of the corridor push-in and the static Alice shot); real pace ~1 cut per 2s; cuts on narration beats"
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 65.9s"
+  }
+ },
+ "cast": {
+  "style": "cinematic B&W documentary exposé: real photos + 3D renders + code text, no host on camera",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Narrator (male voice-over)",
+    "kind": "person",
+    "look": "voice only, never seen",
+    "role": "tells the Huang affair / spy-allegation story as a thriller",
+    "voice": "male, low, slow, documentary",
+    "shots": []
+   },
+   {
+    "id": "B",
+    "name": "Jensen Huang",
+    "kind": "person",
+    "look": "real event + keynote photos, B&W grade, leather jacket on stage",
+    "role": "the subject: NVIDIA CEO, memo admission, H200 lobbying",
+    "voice": "",
+    "shots": []
+   },
+   {
+    "id": "C",
+    "name": "Alice Huang",
+    "kind": "person",
+    "look": "real event photo, full figure in a light dress, FACE VISIBLE (not blurred)",
+    "role": "the alleged Chinese intelligence asset; ex-Megaspeed executive; NO RELATION label",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Taipei bar/event, night",
+    "when": "2026",
+    "look": "B&W event photos, crowd, low light",
+    "shots": []
+   },
+   {
+    "id": "S2",
+    "where": "Memo desk (top-down)",
+    "when": "—",
+    "look": "dark desk, vignette, MEMORANDUM pages + small photo",
+    "shots": []
+   },
+   {
+    "id": "S3",
+    "where": "Abstract black stage: globe, network, server corridor, Capitol",
+    "when": "—",
+    "look": "B&W, near-monochrome, 3D renders + vector diagrams, giant $4.8BN",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "MEMORANDUM document",
+    "note": "the evidence object: memo admission shown top-down as a physical document",
+    "shots": []
+   },
+   {
+    "name": "$4.8BN in a server corridor",
+    "note": "Megaspeed affiliates bought $4.8B of NVIDIA kit, still boxed",
+    "shots": []
+   },
+   {
+    "name": "US Capitol 3D model",
+    "note": "closing beat: House Republicans, deadline Wednesday 11 Nov",
+    "shots": []
+   },
+   {
+    "name": "Dotted globe + network diagram",
+    "note": "US agencies / Singapore / China links",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_098",
+    "kind": ""
+   },
+   {
+    "id": "text_099",
+    "kind": ""
+   },
+   {
+    "id": "text_101",
+    "kind": ""
+   },
+   {
+    "id": "text_102",
+    "kind": ""
+   },
+   {
+    "id": "text_103",
+    "kind": ""
+   },
+   {
+    "id": "text_104",
+    "kind": ""
+   },
+   {
+    "id": "text_105",
+    "kind": ""
+   },
+   {
+    "id": "text_106",
+    "kind": ""
+   },
+   {
+    "id": "text_107",
+    "kind": ""
+   },
+   {
+    "id": "text_108",
+    "kind": ""
+   },
+   {
+    "id": "text_109",
+    "kind": ""
+   },
+   {
+    "id": "text_110",
+    "kind": ""
+   },
+   {
+    "id": "text_111",
+    "kind": ""
+   },
+   {
+    "id": "text_112",
+    "kind": ""
+   },
+   {
+    "id": "text_113",
+    "kind": ""
+   },
+   {
+    "id": "text_114",
+    "kind": ""
+   },
+   {
+    "id": "text_115",
+    "kind": ""
+   },
+   {
+    "id": "text_116",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

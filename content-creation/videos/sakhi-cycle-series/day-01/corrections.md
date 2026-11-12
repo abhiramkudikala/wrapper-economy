@@ -1,0 +1,9 @@
+# Claim-verification corrections — Sakhi Day 1 script (2026-11-08)
+
+- Script says "your flow peaks" on Day 2; sources say bleeding is heaviest in the first **two** days, not Day 2 specifically — say "your flow is at its heaviest" instead. (NHS Inform: https://nhsinform.azurefd.net/healthy-living/womens-health/girls-and-young-women-puberty-to-around-25/periods-and-menstrual-health/periods-menstruation)
+- Script says "your first hormone shift begins" around Day 2; sources say the first FSH rise actually begins a median of **4 days before** your period starts, so by Day 2 it is already under way — say "your first hormone shift is already under way" instead. (PubMed: https://pubmed.ncbi.nlm.nih.gov/15471927/)
+- Script says average blood loss is 30–40 mL; the NHS's own page gives a **20–90 mL range** per period — 30–40 mL is the classic average (Hallberg 1966 / FIGO 2018) and sits inside that range, so the line is fine as written, but the caption should keep "about". (NHS: https://www.nhs.uk/content-widgets/health-a-to-z/periods/fertility-in-the-menstrual-cycle)
+- Bonus, not a correction: a defensible pressure figure exists for Beat 5 if the storyboard wants a gold chip — in severe cramps intrauterine pressure can exceed **400 mmHg** versus a normal resting baseline of about **20 mmHg** (Beckmann & Ling's Obstetrics and Gynecology). Optional; the beat can stay qualitative. (https://courses.ucsf.edu/pluginfile.php/1390084/mod_folder/intro/Beckmann%2032%20-%20Dysmenorrhea%20and%20Chronic%20Pelvic%20Pain.pdf)
+- Series-bible Day 1 row (not in the script): "50–90% of people who menstruate get cramps" checks out — BMJ 2006 review puts estimates at 45–95%. No change needed. (https://pmc.ncbi.nlm.nih.gov/articles/PMC1459624/)
+
+**Gate result:** no claim is contradicted or unverified. c1, c2, c3, c6 verified as written; c4 and c5 need the rewordings above before the script ships.

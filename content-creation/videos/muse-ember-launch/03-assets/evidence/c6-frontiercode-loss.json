@@ -1,0 +1,21 @@
+{
+  "id": "c6-frontiercode-loss",
+  "claim_id": "c6",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog (Artificial Analysis, Nov 9, 2026)",
+  "date": "Published 2026-11-09",
+  "highlight_text": "FrontierCode 2.0",
+  "bbox": [
+    176.60000610351562,
+    722.199951171875,
+    207.96664428710938,
+    15.7166748046875
+  ],
+  "clip": [
+    0,
+    422.199951171875,
+    1080,
+    700
+  ],
+  "label": "Benchmark table: FrontierCode 27.2 vs Haiku 34.9 (honest loss)"
+}

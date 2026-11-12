@@ -1,0 +1,370 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-DekGW1-tCoi.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-DekGW1-tCoi.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 3D render 95% + still image + pan/zoom 5%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: UI screenshot (4.4s); audio: voice + music 110.0BPM (stock library music) + 13 sound effects; packaging: 12 subtitle lines, styled text ×3, text labels ×30, 7 sound effects land on text / sticker pops</p>
+<ul>
+<li>18.567s · 720×1280 · 30.0fps · 9:16; 7 shots, 2.65s average; transitions: cut×6</li>
+<li>Confidence (duration-weighted) 84%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 7/7 shots by eye; merged into the verdict</li>
+<li>Remake: 6 3D render shots → 2 generation units, 2 Seedance 2.5 calls; still-image move / static frame 1 shot → rebuilt locally (see “Remake plan”)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.953;background:rgb(14,165,233)' title='3D render'>3D render 95%</div><div class='bar' style='flex:0.047;background:rgb(168,85,247)' title='still image + pan/zoom'>still image + pan/zoom 5%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<ul>
+<li>No cast extracted (needs the VLM whole-video pass, or an agent filling top-level <code>cast</code> in <code>review_answers.json</code>)</li>
+</ul>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>White void studio (virtual 3D space)</td><td>n/a</td><td>Bright white, soft shadows, blueprint grid lines, dictionary text blocks</td><td>#1, #2, #3, #4, #5, #6, #7</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>Wireframe glasses (3D model) (shots #1): Floats over the INVISIBLE title</li>
+<li>Corinthian column (3D model) (shots #2): Rises bottom-left against blueprint background</li>
+<li>Spiral notepad + 2 pens (3D models) (shots #3, #4): &#x27;if your script is Weak&#x27; written on it, red oval around Weak</li>
+<li>Magnifying glass + grey brick wall (3D models) (shots #5): Lens reveals &#x27;hides the Problem&#x27;</li>
+<li>Antique metal key (3D model) (shots #6): Stands vertical inside corner brackets under STRUCTURE</li>
+<li>SCRIPT framework book/guide cover (shots #7): White cover, dark-red title, inside dashed circle; CTA prop</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -15.6 dBFS, peak -0.5 dBFS; sound runs across cuts, laid in post as one bed (background changes 8.4dB at cuts vs 10.3dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; music: stock library music; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>62% of the duration; pitch about 397.3Hz (female-leaning); sung</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>Tempo: 110.0 BPM (or 55.0/219.9); key F major (confidence 0.782); 56% of the duration (4.0–18.0s); section changes at 4.0s, 12.0s; ending: ends_early</li>
+<li>Cuts vs beat: 17% of cuts land on a beat (chance: about 14%)</li>
+<li>Source: stock library music (existing_library 60%, ai_generated 20%, popular_song 20%)</li>
+<ul>
+<li>The music is a bed under the picture: in a regular video the bed usually comes from a stock library (prior)</li>
+<li>How to confirm: Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; &quot;original sound - @creator&quot; → uploaded by the creator (for music videos, usually an AI song)</li>
+<li>How to confirm: Run it through Shazam / ACRCloud or another song-ID service: a hit means an existing song</li>
+</ul>
+<li>Remake: The original track leans stock library music: search a library by BPM / mood / key for a similar track, or generate a royalty-free track in a similar style with AI</li>
+</ul>
+<p><b>Sound effects</b> (13)</p>
+<details><summary>all 13 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.58s</td><td>whoosh</td><td>text label &quot;iS&quot; appears</td><td>subtitle &quot;Your&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.06s</td><td>ding</td><td>text label &quot;H&quot; appears</td><td>text label &quot;H&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.01s</td><td>ding</td><td>text label &quot;content IADIOIDL&quot; appears</td><td>text label &quot;content IADIOIDL&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.12s</td><td>ding</td><td>text label &quot;footage to craft&quot; appears</td><td>subtitle &quot;X4&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>6.01s</td><td>whoosh</td><td>text label &quot;felbityalowingsy&quot; appears</td><td>text label &quot;felbityalowingsy&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>11.52s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>12.06s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>14.27s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>15.08s</td><td>pop</td><td>styled text &quot;Want my&quot; appears</td><td>styled text &quot;Want my&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.00s</td><td>pop</td><td>styled text &quot;structure&quot; appears</td><td>styled text &quot;structure&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>18.12s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>18.26s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>18.40s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Minimalist white 3D motion design, editorial/architectural - no people, no faces, no live footage. One hero 3D object per scene + giant condensed typography + small dictionary-definition text blocks.</li>
+<li>Framing: shot size medium close-up 52%, medium shot 48%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: moving camera (gimbal / handheld pan) 85%, fixed camera (tripod / mount / on the desk) 15%; typical move pan / track</li>
+<li>Lighting: high key (bright overall, almost no shadows). Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.1:1 (0.1 stops); soft light (wide lit-to-shadow ramp); colour temperature cool (daylight / cool-white LED); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: black and white; near monochrome, normal contrast, lifted blacks (greyish shadows), overall cool</li>
+<li>Editing: 19.4 cuts per minute, 2.65s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>moving camera (gimbal / handheld pan)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>No live camera: every shot is a virtual camera move inside a 3D scene - slow pan/track/dolly in all 7 shots, plus a punch-in zoom at 9.23s (shot 4, same scene as shot 3). No handheld shake; moves are smooth ease-in-out.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>3D render (Blender / Cinema 4D style) composited in an editor (After Effects style); no physical camera.</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (wide lit-to-shadow ramp)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>cool (daylight / cool-white LED)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>Bright high-key white void, soft frontal daylight, very soft drop shadows under objects, cool white. Near-monochrome; the only colour is the dark-red accent on punch words.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>black and white</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Near-monochrome white/grey/black with a single dark-red accent (#7d0206) for the punch words USELESS / OVEREDITING / STRUCTURE. Low saturation, normal contrast, lifted whites; clean editorial/architectural look.</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>12 subtitle lines (middle/top, up to 10 rows): grey text, grey outline, line height 4.5%; entrance: hard in×11, scale pop×1; keywords change colour as they are spoken</li>
+<li>styled text ×3 (large size, tilted, blue fill, multi-colour / gradient, pop-in entrance): &quot;出&quot;, &quot;Want my&quot;, &quot;structure&quot;</li>
+<li>text label ×30 (1 of them follow an object): &quot;iS&quot;, &quot;H&quot;, &quot;ntontotheccitn&quot;, &quot;tunaranaton&quot;, &quot;ROCEL&quot;, &quot;XZ&quot; …</li>
+<li>SFX hits on: text label in ×3, subtitle in ×2, styled text in ×2</li>
+<li>Placed by spoken line ×3 (with new wording they follow the line, not the old second): styled text &quot;出&quot; → 0.5s into &quot;content&quot;, styled text &quot;Want my&quot; → 0.0s into &quot;framework&quot;, styled text &quot;structure&quot; → 2.0s into &quot;framework&quot;</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (45 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.50–2.20s</td><td>subtitle · follows an object</td><td>Your</td><td>grey text, white outline, line height 4.9% (about 62px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>whoosh</td></tr><tr><td>0.50–1.80s</td><td>subtitle</td><td>content</td><td>grey text, grey outline, line height 6.9% (about 88px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.50–2.10s</td><td>text label · follows an object</td><td>iS</td><td>grey text, grey outline, line height 3.2% (about 41px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>H</td><td>blue text, black outline, keywords highlighted in orange, line height 15.2% (about 195px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>ntontotheccitngprocot</td><td>orange text, bold, line height 1.4% (about 18px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>tunaranaton</td><td>grey text, gradient, line height 1.2% (about 15px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.60s</td><td>text label</td><td>ROCEL</td><td>white text, line height 1.4% (about 18px)</td><td>pop</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>XZ</td><td>grey text, line height 1.3% (about 17px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>styled text</td><td>出</td><td>white text, line height 18.4% (about 236px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>DAI</td><td>white text, line height 0.9% (about 11px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.00–2.10s</td><td>text label</td><td>content ⏎ IADIOIDLE</td><td>grey text, grey outline, line height 10.9% (about 140px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>2.40–3.60s</td><td>subtitle · follows an object</td><td>VideoEditing-</td><td>grey text, line height 3.0% (about 38px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.40–3.10s</td><td>text label</td><td>Videoediting isthecreativeprocessof ⏎ se</td><td>grey text, line height 2.2% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>text label</td><td>MIQIDLE</td><td>brown text, gradient, keywords highlighted in red, line height 12.6% (about 161px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>text label</td><td>HDIDLL</td><td>grey text, grey outline, line height 11.9% (about 153px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.90–3.20s</td><td>text label</td><td>JOIDIE ⏎ DIDLL</td><td>grey text, gradient, keywords highlighted in red, line height 11.4% (about 146px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.90–3.20s</td><td>text label</td><td>visualnarrativesforaudiences</td><td>grey text, line height 1.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.00–3.60s</td><td>subtitle</td><td>X4</td><td>blue text, keywords highlighted in blue, line height 2.3% (about 29px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>3.00–3.60s</td><td>subtitle</td><td>not ag Editing</td><td>grey text, grey outline, line height 6.1% (about 78px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.00–3.10s</td><td>text label</td><td>footage to craftcoherent,engaging</td><td>white text, line height 2.3% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.40–3.60s</td><td>text label</td><td>QIDLE</td><td>brown text, keywords highlighted in red, line height 11.2% (about 144px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.40–3.60s</td><td>text label</td><td>OIDLE</td><td>black text, grey outline, keywords highlighted in red, line height 12.7% (about 162px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.40–4.00s</td><td>text label</td><td>selecting,arranging,andreiing ⏎ footage</td><td>grey text, keywords highlighted in grey, line height 2.2% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.50–3.60s</td><td>subtitle</td><td>problem</td><td>grey text, grey outline, line height 5.4% (about 69px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.50–3.60s</td><td>subtitle</td><td>Video editing is the creative process of</td><td>grey text, keywords highlighted in grey, line height 2.3% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–5.70s</td><td>text label</td><td>fe ⏎ bity,alowingsystemsto</td><td>grey text, gradient, line height 2.0% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–5.10s</td><td>text label</td><td>topreaure.gowth,andchange</td><td>white text, keywords highlighted in grey, line height 1.8% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–5.10s</td><td>text label</td><td>agopsdyersecontextsand</td><td>grey text, gradient, line height 1.6% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.90–6.20s</td><td>text label</td><td>felbityalowingsyetemsto ⏎ opeatecoherent</td><td>grey text, line height 1.8% (about 23px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>7.00–8.70s</td><td>subtitle · follows an object</td><td>jfyour script is</td><td>white text, grey outline, line height 5.6% (about 72px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>7.50–8.80s</td><td>subtitle</td><td>Weak</td><td>grey text, grey outline, line height 5.1% (about 65px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>10.90–11.10s</td><td>text label</td><td>lnidesthe</td><td>grey text, line height 4.4% (about 56px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.00–12.30s</td><td>text label</td><td>hides the ⏎ Problem</td><td>grey text, line height 5.3% (about 67px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>13.30–13.60s</td><td>text label</td><td>Structure- ⏎ Structureistheorganized ⏎ a</td><td>grey text, line height 1.4% (about 18px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.40–13.70s</td><td>subtitle</td><td>aggebogyandidea ⏎ ferbiyalowingaytemsto</td><td>grey text, line height 1.8% (about 24px)</td><td>hard in</td><td>—</td></tr><tr><td>13.40–13.70s</td><td>text label</td><td>topresre.gowth,andchange ⏎ acrossdiyerss</td><td>grey text, line height 1.5% (about 19px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.40–13.70s</td><td>text label</td><td>sreacfelsencs</td><td>grey text, gradient, line height 1.7% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.70–14.50s</td><td>subtitle</td><td>Structureistheorganized ⏎ arrangementofp</td><td>grey text, line height 1.5% (about 19px)</td><td>hard in</td><td>—</td></tr><tr><td>13.80–14.20s</td><td>text label</td><td>frameworkthatguideshow</td><td>grey text, line height 1.7% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.80–14.20s</td><td>text label</td><td>laggebiogyanddas,</td><td>grey text, line height 1.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.80–14.20s</td><td>text label</td><td>acrossdiyersecontexisand</td><td>grey text, line height 1.6% (about 21px)</td><td>hard out</td><td>—</td></tr><tr><td>15.00–18.20s</td><td>styled text</td><td>Want my</td><td>blue text, keywords highlighted in grey, line height 5.2% (about 67px)</td><td>hard in / fade out</td><td>pop</td></tr><tr><td>15.00–18.60s</td><td>text label</td><td>SCRIPT</td><td>brown text, line height 9.2% (about 118px)</td><td>hard in</td><td>—</td></tr><tr><td>15.00–18.60s</td><td>subtitle</td><td>framework</td><td>grey text, grey outline, line height 4.1% (about 53px)</td><td>hard in</td><td>—</td></tr><tr><td>17.00–18.60s</td><td>styled text</td><td>structure</td><td>grey text, keywords highlighted in grey, line height 4.5% (about 58px)</td><td>pop</td><td>pop</td></tr></tbody></table>
+</details>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>1.00s</td><td>styled text &quot;出&quot;</td><td>0.5s into &quot;content&quot;</td></tr><tr><td>15.00s</td><td>styled text &quot;Want my&quot;</td><td>0.0s into &quot;framework&quot;</td></tr><tr><td>17.00s</td><td>styled text &quot;structure&quot;</td><td>2.0s into &quot;framework&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>6 3D render shots → 2 generation units, 2 Seedance 2.5 calls; still-image move / static frame 1 shot → rebuilt locally</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 6 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 2 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, styled text on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1–#3</td><td>0.0–9.2s</td><td>9.2s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#5–#7</td><td>10.1–18.6s</td><td>8.5s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 5&#x27;s first frame (shots/shot_005_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #1, #2, #3 · 9.2s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 0.0–9.2s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; high key (bright overall, almost no shadows), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–4.1s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 2 (4.1–6.5s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 3 (6.5–9.2s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-4.1s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 2 (4.1-6.5s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 3 (6.5-9.2s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+</pre>
+</details>
+<p><b>G2 · 3D render · shots #5, #6, #7 · 8.5s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 10.1–18.6s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; high key (bright overall, almost no shadows), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–2.7s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 2 (2.7–4.7s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 3 (4.7–8.5s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-2.7s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 2 (2.7-4.7s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+Shot 3 (4.7-8.5s): Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps
+</pre>
+</details>
+<h3>Local rebuild</h3>
+<ul>
+<li>#4 still image + pan/zoom 0.9s: one image + the measured zoom / pan parameters, rendered straight from ffmpeg</li>
+</ul>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>2 shots, 4.4s (24%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #2 (00:04.133): UI screenshot, part of the frame x7% y53% w33% h22%</li>
+<li>Shot #6 (00:12.800): UI screenshot, part of the frame x11% y53% w29% h16%</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>4.13s</td><td>3D render 82%</td><td>rendered by the creator</td><td>subtitle, title, styled text</td><td>smooth move</td><td>White void, camera tracks right across a…</td><td>AI generation / 3D render · G1</td></tr><tr><td>2</td><td>00:04.133</td><td>2.37s</td><td>3D render 81%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle</td><td>smooth move</td><td>A Corinthian column (3D model) rises bot…</td><td>AI generation / 3D render · G1</td></tr><tr><td>3</td><td>00:06.500</td><td>2.73s</td><td>3D render 87%</td><td>rendered by the creator</td><td>text, subtitle</td><td>smooth move</td><td>Top-down 3D scene: a spiral notepad on a…</td><td>AI generation / 3D render · G1</td></tr><tr><td>4</td><td>00:09.233</td><td>0.87s</td><td>still image + pan/zoom 75%</td><td>rendered by the creator</td><td>subtitle, text</td><td>whole-frame zoom / pan</td><td>Same notepad scene as shot 3, punch-in: …</td><td>local ffmpeg move</td></tr><tr><td>5</td><td>00:10.100</td><td>2.70s</td><td>3D render 83%</td><td>rendered by the creator</td><td>subtitle</td><td>static</td><td>Dark-red condensed &#x27;OVEREDITING&#x27; spans t…</td><td>AI generation / 3D render · G2</td></tr><tr><td>6</td><td>00:12.800</td><td>2.03s</td><td>3D render 86%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, text</td><td>smooth move</td><td>Huge dark-red &#x27;STRUCTURE&#x27; with italic &#x27;S…</td><td>AI generation / 3D render · G2</td></tr><tr><td>7</td><td>00:14.833</td><td>3.73s</td><td>3D render 89%</td><td>rendered by the creator</td><td>text, styled text</td><td>smooth move</td><td>CTA: a white book/guide cover reading &#x27;S…</td><td>AI generation / 3D render · G2</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Nothing needs a second look</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:04.133 · 3D render + code / editor overlays (subtitles, title, styled text)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 70%, AI-generated video 11%, code / template render 9%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): content, comtnt, XZ, is, IS, iS</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 64% flat colour blocks, 95% of pixels use only 77 colours, 30% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.22) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Clean 3D render: glasses are a stable 3D model with consistent soft shadow, no deformation or flicker across frames</li>
+<li>[spideyyy-agent review] Giant &#x27;INVISIBLE&#x27; type is flat graphic type composited over the 3D scene, with a red strike line</li>
+<li>[spideyyy-agent review] No photographic noise; near-monochrome white/grey palette</li>
+<li>[spideyyy-agent review] Blueprint grid and axis labels are designed scene dressing, not a real screenshot</li>
+<li>Picture: White void, camera tracks right across a 3D scene: wireframe glasses float over giant condensed type &#x27;INVISIBLE&#x27; struck through with a red line; small serif text &#x27;Your content is&#x27; appears beside it; faint blueprint grid lines and axis labels (XZ, X4) float in the background; a small dictionary-style definition of &#x27;Video Editing&#x27; sits bottom-right. The hook beat.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): 出</li>
+<li>Text track (subtitle/bottom): visualnarrativesforaudiences / Visualnarrativesforaudiences</li>
+<li>Text track (text/middle): Your</li>
+<li>Text track (subtitle/middle): content / comtnt / XZ / rot ah Editing</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:04.133–00:06.500 · 3D render + code / editor overlays (subtitles); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 72%, AI-generated video 9%, code / template render 7%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): topreaure.gowth,andchange, agopsdyersecontextsand, operatecoherentiywhileadapting, Structu e, Structure, Structure-</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 15 text items (15 of them small type)</li>
+</ul>
+<li>Rendered texture: 39% flat colour blocks, 95% of pixels use only 60 colours, 27% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.31) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Column capital ornament stays geometrically identical across frames - a stable 3D model, not AI video (no morphing/flicker)</li>
+<li>[spideyyy-agent review] Soft consistent shadow under the capital; flat white void background</li>
+<li>[spideyyy-agent review] The &#x27;UI screenshot&#x27; the tool flagged is the typeset dictionary definition block - designed text in the scene, not a real screenshot</li>
+<li>[spideyyy-agent review] No photographic texture or noise anywhere</li>
+<li>Picture: A Corinthian column (3D model) rises bottom-left against a faint architectural blueprint background; bold type &#x27;Structure Problem&#x27; sits centre; a small dictionary definition block for &#x27;Structure&#x27; is typeset mid-frame. Camera pans right as the column grows.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): topreaure.gowth,andchange / agopsdyersecontextsand / operatecoherentiywhileadapting / topresure.growth.andchange</li>
+<li>Text track (subtitle/middle): It&#x27;sa / Probl / Problem / Problerm</li>
+<li>Text track (subtitle/middle): Structu e / Structure</li>
+<li>Text track (subtitle/middle): Structure- / Structureistheorganized / arrangementofpartswithina / wholesapinstabiity,funtn,</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x7% y53% w33% h22%)</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:06.500–00:09.233 · 3D render + code / editor overlays (text labels, subtitles)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 75%, code / template render 9%, AI-generated video 6%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): jfyour script is, Weak</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 51% flat colour blocks, 95% of pixels use only 75 colours, 52% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.37) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Notepad paper, spiral binding and pens are stable 3D models with physically consistent soft shadows</li>
+<li>[spideyyy-agent review] Text sits ON the notepad surface as in-scene text, with the red oval drawn over &#x27;Weak&#x27;</li>
+<li>[spideyyy-agent review] Geometry identical frame to frame; zero flicker or deformation</li>
+<li>[spideyyy-agent review] Clean high-key white, no photographic noise</li>
+<li>Picture: Top-down 3D scene: a spiral notepad on a white surface with two pens top and bottom; italic serif text &#x27;if your script is&#x27; writes onto the notepad, &#x27;Weak&#x27; appears with a hand-drawn red oval circled around it; &#x27;MOTION DESIGN&#x27; in grey condensed type fades in below.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): jfyour script is / Weak</li>
+<li>Text track (text/middle): Weak</li>
+<li>Text track (subtitle/middle): MOTION DESIGN / USEIESS</li>
+<li>Text track (text/middle): ifyourscriptis</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:09.233–00:10.100 · still image + pan/zoom (designed / rendered graphic) + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: still image + pan/zoom 75%, screen recording / screenshot 11%, AI-generated video 10%（fused_agent）</li>
+<li>Still source: graphic</li>
+<li>Material: rendered by the creator</li>
+<li>Whole frame moves as one rigid transform (97% inliers, 0.05px residual, no local motion) → pan/zoom on a still image: zoom -0.2%/s, pan 45px/s</li>
+<li>Rendered texture: 43% flat colour blocks, 95% of pixels use only 121 colours, 42% axis-aligned edges</li>
+<li>[spideyyy-agent review] Same notepad and pen models as shot 3, geometry identical - this is a punch-in on the same scene, not a new shot</li>
+<li>[spideyyy-agent review] Whole frame moves as one rigid zoom, which is why the tool read it as still+pan/zoom</li>
+<li>[spideyyy-agent review] &#x27;USELESS&#x27; is flat composited title type, dark red (#7d0206)</li>
+<li>Picture: Same notepad scene as shot 3, punch-in: &#x27;USELESS&#x27; in huge dark-red condensed capitals slams in below the notepad. Only 0.87 s - a zoom/punch transition beat on the same 3D scene, not a new scene.</li>
+<li>Text track (subtitle/middle): ifyour script is / OVEREDITING</li>
+<li>Text track (text/middle): Weak</li>
+<li>Text track (text/middle): USELESS</li>
+<li>Remake: Still-image move: one image + the measured zoom / pan parameters, reproduced exactly with local ffmpeg</li>
+</ul>
+</details>
+<details><summary>#5 00:10.100–00:12.800 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 73%, AI-generated video 10%, code / template render 8%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 61% flat colour blocks, 95% of pixels use only 120 colours, 42% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.52) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Magnifying glass is a stable 3D model - rim, handle and lens distortion stay consistent across frames</li>
+<li>[spideyyy-agent review] Brick wall is a flat designed texture, not a photograph</li>
+<li>[spideyyy-agent review] The lens reveal (&#x27;hides the Problem&#x27; visible only inside the glass) is a composited mask effect</li>
+<li>[spideyyy-agent review] No flicker, deformation or photographic noise</li>
+<li>Picture: Dark-red condensed &#x27;OVEREDITING&#x27; spans the top; a 3D magnifying glass slides across a grey brick wall; inside the lens, small text &#x27;hides the Problem&#x27; is revealed. A small definition paragraph sits top-centre.</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): OVEREDITING / OEEITING</li>
+<li>Text track (subtitle/middle): lnidesthe / Problem / hides the</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:12.800–00:14.833 · 3D render + code / editor overlays (subtitles, text labels); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 73%, code / template render 10%, AI-generated video 6%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): STRUCTURE</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 13 text items (13 of them small type)</li>
+</ul>
+<li>Rendered texture: 69% flat colour blocks, 95% of pixels use only 63 colours, 42% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.38) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Key is a stable 3D model - teeth, bow and shaft geometry identical across frames, consistent drop shadow</li>
+<li>[spideyyy-agent review] Corner brackets are flat graphic marks; &#x27;STRUCTURE&#x27; is composited title type</li>
+<li>[spideyyy-agent review] The tool-flagged &#x27;screenshot&#x27; is the typeset definition text block, not a real UI screenshot</li>
+<li>[spideyyy-agent review] No photographic noise; white void background</li>
+<li>Picture: Huge dark-red &#x27;STRUCTURE&#x27; with italic &#x27;Solves it&#x27; beneath; an antique metal key (3D model) stands vertically right of centre inside corner-bracket marks; a dictionary definition of &#x27;Structure&#x27; is typeset as a small text block on the left.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): STRUCTURE</li>
+<li>Text track (subtitle/middle): Siructure / Structure- / Structureistheorganized / anangementofparts withina</li>
+<li>Text track (subtitle/middle): Solves it / Sohvesit</li>
+<li>Text track (subtitle/middle): frameworkthatguideshow / eemetsreate,nractandendure / overtime.Fourdinarchitecture, / aggebogyandidea</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x11% y53% w29% h16%)</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:14.833–00:18.567 · 3D render + code / editor overlays (text labels, styled text)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 71%, code / template render 15%, AI-generated video 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 16.37s</li>
+<li>Rendered texture: 61% flat colour blocks, 95% of pixels use only 40 colours, 37% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.54) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Book cover is a clean 3D/card render with soft shadow, stable geometry</li>
+<li>[spideyyy-agent review] Dashed circle and pill button are flat vector-style graphics composited over the scene</li>
+<li>[spideyyy-agent review] &#x27;Want my&#x27; and &#x27;&quot;structure&quot;&#x27; are styled overlay text with pop-in entrances</li>
+<li>[spideyyy-agent review] No faces, no photographic material, no flicker</li>
+<li>Picture: CTA: a white book/guide cover reading &#x27;SCRIPT framework&#x27; in dark red sits inside a dashed circle; &#x27;Want my&#x27; above it; a pill-shaped button reading &#x27;&quot;structure&quot;&#x27; pops in below. Slow zoom out to end.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): structure</li>
+<li>Text track (text/middle): SCRIPT</li>
+<li>Text track (text/middle): framework</li>
+<li>Text track (title/top): Want my</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical</li>
+<li>Video prompt: Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>AVC Coding</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

@@ -1,0 +1,21 @@
+name: local_platform_writing_engines
+title: Local platform writing engines
+description: Recovered local skill; review its instructions before reuse.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - load_evidence:skill_inventory:local_platform_writing_engines:4f78ccbf4213bee4bcce866e14928ea22b2334823ea0788e8a3785086389a4a0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the 21-day window references local_platform_writing_engines; per-platform draft quality (LinkedIn humanizer pass, thread shapes) shows no regression versus the pre-merge baseline.
+    window_days: 21
+  rationale: Retirement of local_platform_writing_engines, superseded by the merged local_content_writing above under the same finding. Its formula craft (F-codes, humanizer pass, X thread shapes) is preserved in the merged skill; the IG carousel architecture was dropped per the standing rule that Muse never drafts IG content; the recovered note stays on disk for history.
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce

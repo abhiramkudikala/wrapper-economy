@@ -1,0 +1,41 @@
+{
+  "schema": "brand-identity/brief@1",
+  "brand": "Testbrand",
+  "tagline": "AI, explained from underneath",
+  "site": null,
+  "languages": [
+    "en"
+  ],
+  "doc_lang": "en",
+  "numbers": false,
+  "components": {
+    "logo": "new",
+    "type": "new",
+    "palette": "new"
+  },
+  "sources": {},
+  "sets": 2,
+  "sector": "ai education",
+  "audience": "indian students",
+  "attributes": [
+    "curious",
+    "blunt",
+    "fast"
+  ],
+  "competitors": [
+    "veritasium",
+    "3blue1brown"
+  ],
+  "axes": [],
+  "copy": {
+    "sentence": {
+      "en": "The models, the chips, the money."
+    },
+    "nav": [
+      "Videos",
+      "About",
+      "Contact"
+    ],
+    "cta": "Watch the latest"
+  }
+}

@@ -1,0 +1,22 @@
+/* Midterms x AI race — design tokens (v20 speedy_devv + v30 Tenbō Labs) */
+:root {
+  --bg-black: #0A0908;
+  --bg-white: #FFFFFF;
+  --ink: #0A0908;
+  --text: #F5F5F2;
+  --accent: #FFD400;
+  --muted: #9AA0A6;
+  /* Country code — fixed meanings, never change mid-video */
+  --usa: #2563EB;
+  --singapore: #F59E0B;
+  --china: #E8442A;
+  --hub-grey: #9AA0A6;
+  /* Type */
+  --font-narration: "Inter", sans-serif; /* ExtraBold 800, 54-67px */
+  --font-data: "JetBrains Mono", monospace; /* Bold, numbers 96-154px */
+  --font-hero: "Anton", "Archivo Black", sans-serif; /* 192-230px, uppercase */
+  --font-connective: "Playfair Display", serif; /* italic, 38-58px */
+}
+/* Safe zones: top 220px, bottom 380px, left 60px, right 120px.
+   Caption band: top, y 240-420, fixed for the whole video.
+   Active word: selection box with corner dots (v20) — one treatment only. */

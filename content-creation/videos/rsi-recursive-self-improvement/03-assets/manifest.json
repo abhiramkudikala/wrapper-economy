@@ -1,0 +1,106 @@
+{
+ "audio": [
+  {
+   "duration_s": 71.16,
+   "file": "03-assets/audio/vo_full.wav",
+   "id": "vo_full",
+   "note": "Re-rendered after the lineup beat was added; see words.json for timings",
+   "role": "USED — placeholder VO (Kokoro af_heart); Abhiram voices finals himself"
+  },
+  {
+   "file": "03-assets/audio/words.json",
+   "id": "words",
+   "role": "USED — word timings for sync (whisper small, beam 5)"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "D1 — Krypton is a checkpoint, not a released model. This card presents it as a model, so it is NOT in the video.",
+   "file": "03-assets/evidence/a01-gemini-4-krypton-title.jpg",
+   "id": "a01",
+   "license": "Unknown — X-sourced art, do not reuse",
+   "role": "UNUSED — record only",
+   "size": "1320x662",
+   "source": "X-sourced image sent by Abhiram (upload, 2026-11-09)",
+   "what": "Gemini 4 Krypton title card (neural mesh) sent by Abhiram"
+  },
+  {
+   "claim": "C7, C10 — verified as Google's own table; the video uses the official CDN image a03",
+   "file": "03-assets/evidence/a02-gemini-4-benchmark-table.jpg",
+   "id": "a02",
+   "license": "Google's own published table (fair-use commentary)",
+   "role": "Kept as-received — NOT used in video (a03 official used instead)",
+   "size": "1372x1147",
+   "source": "X-sourced screenshot of Google's table, sent by Abhiram",
+   "what": "17-row Gemini 4 benchmark table screenshot sent by Abhiram"
+  },
+  {
+   "claim": "C7, C10 — Carbon 59 / Opus 5.5 58; rivals win rows (Astra FrontierSWE 2 65.5%, Opus OSWorld-2.1 87.2%)",
+   "file": "03-assets/evidence/a03-gemini-4-carbon-official-table.png",
+   "id": "a03-table",
+   "license": "Google's own published table (fair-use commentary)",
+   "role": "USED — evidence card, honest-catch beat (S12)",
+   "size": "1200x1009",
+   "source": "Google official blog CDN (storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon__evals-table.width-1200.format-webp.webp)",
+   "what": "Official Gemini 4 Carbon benchmark table (17 rows)"
+  },
+  {
+   "claim": "C6 — official Carbon art, replaces the unverified Krypton card",
+   "file": "03-assets/evidence/a04-gemini-4-carbon-header-art.png",
+   "id": "a04-header",
+   "license": "Google's own published art (fair-use commentary)",
+   "role": "USED — hook visual (S01) + stage backdrop",
+   "size": "1200x675",
+   "source": "Google official blog CDN (storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_carbon_102726_header.width-1200.format-webp.webp)",
+   "what": "Official Gemini 4 Carbon key art: faceted iridescent crystal with floating 4s"
+  },
+  {
+   "claim": "C21 — Carbon successor T1; Hydrogen Flash tier X-report; Krypton checkpoint X-report with his hedge",
+   "file": "03-assets/evidence/a03-google-lineup.jpg",
+   "id": "a03-lineup",
+   "license": "Unknown — X-sourced image, shown as the report itself",
+   "role": "USED — evidence card, lineup beat (S10)",
+   "size": "1080x387",
+   "source": "X-sourced image sent by Abhiram (2026-11-09 ~11:14 IST)",
+   "what": "Lineup image sent by Abhiram: 'Google has best line-up ready — Gemini 4 Carbon (Argon successor) — Gemini 4 Hydrogen (new Flash tier) — Gemini 4 new Krypton checkpoint (let's see what it is)'"
+  }
+ ],
+ "images": [
+  {
+   "claim": "C16 (vision) — the phone the future model runs on. Modern (2023) iPhone 15 Pro, edge-to-edge, Dynamic Island; tight portrait crop of one front-facing phone + dark grade in the build.",
+   "credit": "Wikimedia Commons — File:Apple iPhone 15 Pro.jpg (artist field 'IPHONE 15')",
+   "file": "03-assets/images/a06-smartphone-new.jpg",
+   "id": "a06-smartphone",
+   "license": "CC-BY-SA-4.0",
+   "role": "USED — payoff hero (S14–S15): real modern phone photo (fix c, fetched at build time via fetch-image.sh, Commons first)",
+   "size": "1920x1440 (source); hero crop a06-smartphone-hero.jpg 560x1250",
+   "source": "Wikimedia Commons — https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Apple_iPhone_15_Pro.jpg/1920px-Apple_iPhone_15_Pro.jpg",
+   "what": "Four Apple iPhone 15 Pro phones (2023) on a white surface — real photo"
+  },
+  {
+   "claim": "C16 (vision) — superseded by a06 (2016 Pixel XL, dated bezel).",
+   "credit": "Maurizio Pesce from Milan, Italia (Wikimedia Commons)",
+   "file": "03-assets/images/a05-smartphone.jpg",
+   "id": "a05-smartphone",
+   "license": "CC-BY-SA-4.0",
+   "role": "SUPERSEDED by a06 — NOT used in the video",
+   "size": "1920x2744",
+   "source": "Wikimedia Commons — https://upload.wikimedia.org/wikipedia/commons/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+   "what": "Google Pixel XL showing Google Assistant — real photo, portrait, dark stone background"
+  }
+ ],
+ "note": "Credits live ONLY here and in the publish pack — never on video frames. a01 is UNUSED (presents Krypton as a released model). a02 is kept as-received; the video uses the official a03 table instead. a05 SUPERSEDED by a06 (fix c, 2026-11-09 build).",
+ "project": "rsi-recursive-self-improvement",
+ "rejected": [
+  {
+   "id": "a05-candidate-1",
+   "reason": "Drawn illustration, not a real photo — fails the hero-object rule",
+   "what": "'Beware of smartphone zombies' cartoon (Commons, CC0)"
+  },
+  {
+   "id": "a05-candidate-2",
+   "reason": "Real photo but visibly dated (physical BlackBerry keyboard, 2012 UIs) — wrong for a video about the future",
+   "what": "2012 photo of four phones (Samsung/BlackBerry/Nokia/iPhone 4) on a MacBook Air"
+  }
+ ]
+}

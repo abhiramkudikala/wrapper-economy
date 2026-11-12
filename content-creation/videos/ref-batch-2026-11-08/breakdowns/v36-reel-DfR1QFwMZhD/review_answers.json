@@ -1,0 +1,382 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-2.57",
+   "label_probs": {
+    "cg_3d": 0.6,
+    "code_render": 0.4
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Isometric glass-layer stack (Card vault, Idempotency keys, Radar, Ledger, Redis, DocDB/MongoDB) has 3D perspective, depth and shading — a rendered device, not flat vector",
+    "Kinetic title 'Let's design Stripe.' + Stripe logo on a black stage; no real footage"
+   ],
+   "description": "Hook: 'Let's design Stripe.' over a 3D glass-layer stack of Stripe's internals, then 'Stripe moves money'. The stack is the video's thesis object.",
+   "embedded_assets": [
+    "Stripe logo",
+    "3D layer-stack device"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "2.57-14.27",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Earth globe (photo-textured 3D sphere), Visa card (3D render with chip/hologram), server rack (3D render) and phone are rendered objects composited on a white code stage with the pipeline nav and kinetic captions",
+    "No real camera footage; the globe is a photo texture on a 3D sphere (to confirm)"
+   ],
+   "description": "Scale beat: the globe, a Visa card, a server rack and a phone — 'so it can never ... or go ... through the systems it built for each.' Host: hand-up stop, hand on chin, open palm.",
+   "embedded_assets": [
+    "Earth globe (photo texture on 3D sphere)",
+    "Visa card 3D render",
+    "Server rack 3D render",
+    "Stripe logo"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "14.27-16.27",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; phone checkout (Fernhollow Coffee, $20.00) and card-number form are flat recreations with uniform type; host holds a drawn credit-card prop",
+    "Kinetic captions 'First, the card.' / 'The card box on your checkout.' with selection-boxed keywords"
+   ],
+   "description": "Node 1 (CARD): 'First, the card.' — the $20 Fernhollow Coffee checkout and the card form (1234 1234 1234 1234, then the real-looking 4242 4242 4242 4242). Host holds a credit-card prop.",
+   "embedded_assets": [
+    "Phone checkout card recreation",
+    "Card form recreation",
+    "Credit-card prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "16.27-20.30",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; checkout iframe card and DevTools Elements panel (<form id='payment-form'>, <iframe src='https://js.stripe.com/v3/...'>) are flat recreations with mono type — no real browser chrome",
+    "POST /orders JSON card; host holds the credit-card prop throughout"
+   ],
+   "description": "Node 1 continued: the card box 'is an iframe served by Stripe, so the number never' leaves — then 'It goes' POST /orders. Host holds the card prop.",
+   "embedded_assets": [
+    "Checkout iframe card recreation",
+    "DevTools Elements panel recreation",
+    "POST /orders JSON card"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "20.30-33.07",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Server-room interior (racks in a vault-like room with perspective and lighting) is a 3D render; the card-number flow, vault diagram (website / API / server) and PaymentMethod JSON are code overlays on the same black stage",
+    "Host poses: pointing up, hand on chin, pointing, arms crossed"
+   ],
+   "description": "Node 2 (CLOCK/vault): 'It goes straight ... Every number ... and everything ... can read your card number.' — the card number flows into the Card Data Vault (PCI), shown as a 3D server room. The security beat of the video.",
+   "embedded_assets": [
+    "3D server-room render",
+    "Card Data Vault diagram",
+    "PaymentMethod JSON card"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "33.07-44.80",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; phone checkout, api.stripe.com idempotency-key card and the giant key 'KG5LxwFBepaKHyUD' are flat vector; the stage flips to black in the last frame (pattern interrupt inside the shot)",
+    "Host: arms crossed, peace sign, hands up, wiping sweat"
+   ],
+   "description": "Node 3: 'Next, both ... Stripe saves the [idempotency key] ... instead of a second charge.' The giant key KG5LxwFBepaKHyUD is the whole scene. Host wipes sweat at the flip to black.",
+   "embedded_assets": [
+    "Idempotency-key card recreation",
+    "Phone checkout card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "44.80-58.70",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; Radar neural-network pyramid diagram, '92%' stat and store list (Tallgrass Books $14.00, Northpoint Pharmacy $8.40, Ridgeway Cinema $24.00) are flat vector; '1 charges' counter top-right of the nav",
+    "Host: scratching head, hand on chin, pointing, thumbs-up"
+   ],
+   "description": "Node 4 (FRAUD): 'Radar, a deep neural network, ... And since 92% ... at other stores.' Fraud detection as a dot-pyramid diagram + a 92% score + three example stores.",
+   "embedded_assets": [
+    "Radar neural-network diagram",
+    "Store list card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "58.70-70.10",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; $20.00 pill, Ledger double-entry cards (charge_creation, -$7.29 + $7.29 = $0.00) and '5,000,000,000 events a day' are flat vector; host holds a gold balance-scale prop",
+    "Kinetic captions 'Stripe's own ... and 20 dollars into another ... across five billion events a day.'"
+   ],
+   "description": "Node 5 (MONEY/Ledger): 'Then, the money itself. Every ...' — the $20 splits into two Ledger entries that cancel to $0.00; five billion events a day. Host holds a gold balance-scale prop.",
+   "embedded_assets": [
+    "Ledger double-entry cards recreation",
+    "Gold balance-scale prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "70.10-118.10",
+   "label_probs": {
+    "cg_3d": 0.45,
+    "code_render": 0.55
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; webhook POST card with Stripe-Signature and the DocDB server racks (shard_0..shard_3, red glow, 3D perspective) mix rendered racks with flat code overlays; Redis counters ('creating charges 43', 'listing charges 103')",
+    "This is ONE 48-second shot — the longest in the set — the diagram moves inside it instead of cutting"
+   ],
+   "description": "Node 6 (WEBHOOKS/DocDB): 'Then, ... with your secret, ... built on ... before anyone's checkout does.' A signed webhook event, DocDB sharded storage, Redis counters. The video's longest hold — 48s in one shot.",
+   "embedded_assets": [
+    "DocDB 3D server-rack render",
+    "Webhook POST card recreation",
+    "Redis counter cards"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "118.10-127.87",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; recap panel (Card vault / Idempotency key / Radar / Ledger / Stripe-Signature / DocDB) is the same flat vector system as shots 4-8; '152,000' counter top-right of the nav",
+    "Kinetic captions 'So ... a ... a signed event ... that splits itself under load.'"
+   ],
+   "description": "Recap beat: 'So ... a signed event that splits itself under load.' The whole system reassembles as one panel. Host: hand on chin, peace sign, waving, arms crossed.",
+   "embedded_assets": [
+    "System recap panel"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "127.87-144.47",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; terminal window (stripe pay, @superprane 20.00 usd, 'status: confirmation_required', '> yes') and the phone + CLI commands are flat recreations with mono type",
+    "Host: typing hands, thumbs-up, both thumbs up — the agent/CLI beat"
+   ],
+   "description": "The agent beat: 'And ... one command in the terminal ... once you say yes. ... and Stripe is building the rails.' A CLI 'stripe pay' flow — the video's forward-looking close before the CTA.",
+   "embedded_assets": [
+    "Terminal window recreation (stripe pay CLI)",
+    "Phone checkout card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "144.47-148.70",
+   "label_probs": {
+    "code_render": 0.6,
+    "screen_capture": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "White code stage + host as before, but the first frame embeds a real Instagram phone screenshot (@speedy_devv, 287 posts, 184K followers, bio 'I edit all my videos using my own tool') — real app UI pixels; share sheet and DM-with-card-form are flat recreations",
+    "Follower count here (184K, Nov 3 reel) vs 199K on the live profile (Nov 10) — the reel predates the profile read"
+   ],
+   "description": "CTA: 'Follow and share — building their own checkout.' Real Instagram profile screenshot in a phone frame, share sheet, then a DM where someone sends a card form ('Amara', 'Pay now', 'Sent'). Host pointing, waving.",
+   "embedded_assets": [
+    "Real Instagram profile screenshot (@speedy_devv) in phone frame",
+    "Share-sheet card recreation",
+    "DM card-form recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera — fully code-rendered stage with 3D-rendered hero objects composited in; fixed 9:16 composition with nav top, diagram middle, host bottom.",
+   "gear_guess": "None — built in code (getkeyframes.com per creator bio/captions)."
+  },
+  "lighting": {
+   "lighting_overall": "No lighting — flat vector; the 3D objects (layer stack, globe, card, server rooms) have baked-in studio lighting."
+  },
+  "grade": {
+   "grade_overall": "Natural/flat: white stage, black stage, purple Stripe accent #635BFF-ish, blue selection boxes, red host shirt; 3D hero objects carry their own soft studio shading; no film grade."
+  },
+  "editing": {
+   "editing": "12 shots in 148.7s, 4.4 cuts/min, 12.39s average shot — even longer holds than v35; shot 9 runs 48s in a single take with the diagram moving inside it. Transitions are hard cuts on narration boundaries; stage flips white<->black are the pattern interrupts. No camera movement (fixed code stage); the host pose changes per beat instead. The nav (6 nodes + live charges counter) is the continuity device."
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 148.70s."
+  }
+ },
+ "cast": {
+  "style": "Code-rendered flat-vector explainer on clean solid stages (white/black flip per beat); one persistent 2D cartoon host bottom-frame; persistent 6-node pipeline nav (CARD → CLOCK → FRAUD → MONEY → WEBHOOKS → PAYOUT) with a live 'charges' counter on the right; kinetic type with selection-box keyword highlights; giant numbers and one $20 purchase carried through the whole video; 3D-rendered hero objects (layer stack, globe, card, server rooms) composited onto the code stage.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Host",
+    "kind": "2D cartoon character (code-drawn)",
+    "look": "Young man, brown hair, green mirrored visor sunglasses, red t-shirt; ~14 poses: thumbs-up, pointing up, arms crossed, hand-up stop, waving, hand on chest, hand on chin (thinking), both thumbs up, scratching head, wiping sweat, typing hands, holding credit-card prop, holding gold balance-scale prop, open palm",
+    "role": "Presenter/reactor — stands bottom-frame in nearly every shot, reacts to each number and diagram; voice-over only",
+    "voice": "Male voice-over, calm teacher pace (TTS per audio forensics)",
+    "shots": [
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_007",
+     "shot_008",
+     "shot_009",
+     "shot_010",
+     "shot_011",
+     "shot_012"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "White solid stage",
+    "when": "shots 2, 6, 8, 10, 12",
+    "set": "Clean white stage, black kinetic type, purple Stripe accent, selection-box keywords (light blue box on white); persistent 6-node nav top with charges counter; host bottom-frame"
+   },
+   {
+    "id": "S2",
+    "where": "Black solid stage",
+    "when": "shots 1, 3, 4, 5, 7, 9, 11",
+    "set": "Clean black stage, white kinetic type, purple accent, dark server-rack diagrams and 3D renders; same nav + host; stage flips white-black are the pattern interrupts"
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": true,
+    "what": "Animated sticker/GIF, persistent layer 44.9–70.0s (per tool: packaging timeline) — to confirm by eye what it depicts"
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": true,
+    "what": "Animated sticker/GIF, persistent layer 58.8–118.0s (per tool: packaging timeline) — to confirm by eye what it depicts"
+   }
+  ],
+  "missed": [
+   "Credit-card prop in the host's hand (shots 3–4) and gold balance-scale prop (shot 8) — drawn props, not stickers",
+   "Real Instagram profile screenshot embedded in a phone frame (shot 12)"
+  ]
+ }
+}

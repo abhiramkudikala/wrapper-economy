@@ -1,0 +1,34 @@
+{
+  "c1": {
+    "status": "ok",
+    "url": "https://www.forbesafrica.com/billionaires/2026/11/06/what-democrats-midterms-wins-could-mean-for-elon-musk-and-his-net-worth",
+    "matched": "richest man on Earth"
+  },
+  "c2": {
+    "status": "ok",
+    "url": "https://tech-insider.org/ca/tsmc-2nm-wafer-price-2026/",
+    "matched": "already full into 2028"
+  },
+  "c3": {
+    "status": "ok",
+    "url": "https://www.vlsi.kr/en/tesla-terafab-schedule-2027-test-chip-2028-production-en/",
+    "matched": "no external customers",
+    "note": "re-captured with taller clip so the full sentence is visible"
+  },
+  "c4": {
+    "status": "ok",
+    "url": "https://austinio.com/terafab-grimes-county.php",
+    "matched": "at least 2.5 miles long"
+  },
+  "c5": {
+    "status": "ok",
+    "url": "https://www.realtytoday.com/articles/115183/20261012/spacex-sues-seal-records-county-filings-reveal-119-billion-terafab-buildout.htm",
+    "matched": "more than $119 billion"
+  },
+  "c7": {
+    "status": "ok",
+    "url": "https://www.taiwannews.com.tw/news/6219379",
+    "matched": "reach 100,000 wafers",
+    "note": "fallback source \u2014 BINUS page timed out on capture; Taiwan News states the same 100k figure"
+  }
+}

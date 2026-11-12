@@ -1,0 +1,947 @@
+[
+ {
+  "word": "What",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "if",
+  "start": 0.12,
+  "end": 0.22
+ },
+ {
+  "word": "the",
+  "start": 0.22,
+  "end": 0.34
+ },
+ {
+  "word": "AI",
+  "start": 0.34,
+  "end": 0.62
+ },
+ {
+  "word": "race",
+  "start": 0.62,
+  "end": 0.98
+ },
+ {
+  "word": "starts",
+  "start": 0.98,
+  "end": 1.18
+ },
+ {
+  "word": "making",
+  "start": 1.18,
+  "end": 1.44
+ },
+ {
+  "word": "your",
+  "start": 1.44,
+  "end": 1.64
+ },
+ {
+  "word": "next",
+  "start": 1.64,
+  "end": 1.84
+ },
+ {
+  "word": "car",
+  "start": 1.84,
+  "end": 2.14
+ },
+ {
+  "word": "more",
+  "start": 2.14,
+  "end": 2.36
+ },
+ {
+  "word": "expensive",
+  "start": 2.36,
+  "end": 2.9
+ },
+ {
+  "word": "or",
+  "start": 2.9,
+  "end": 3.6
+ },
+ {
+  "word": "harder",
+  "start": 3.6,
+  "end": 3.98
+ },
+ {
+  "word": "to",
+  "start": 3.98,
+  "end": 4.14
+ },
+ {
+  "word": "manufacture?",
+  "start": 4.14,
+  "end": 4.52
+ },
+ {
+  "word": "This",
+  "start": 5.36,
+  "end": 5.56
+ },
+ {
+  "word": "week,",
+  "start": 5.56,
+  "end": 5.82
+ },
+ {
+  "word": "two",
+  "start": 6.08,
+  "end": 6.22
+ },
+ {
+  "word": "chip",
+  "start": 6.22,
+  "end": 6.46
+ },
+ {
+  "word": "bosses",
+  "start": 6.46,
+  "end": 6.82
+ },
+ {
+  "word": "set",
+  "start": 6.82,
+  "end": 7.08
+ },
+ {
+  "word": "it",
+  "start": 7.08,
+  "end": 7.18
+ },
+ {
+  "word": "out",
+  "start": 7.18,
+  "end": 7.3
+ },
+ {
+  "word": "loud.",
+  "start": 7.3,
+  "end": 7.6
+ },
+ {
+  "word": "The",
+  "start": 8.16,
+  "end": 8.28
+ },
+ {
+  "word": "AI",
+  "start": 8.28,
+  "end": 8.58
+ },
+ {
+  "word": "boom",
+  "start": 8.58,
+  "end": 8.88
+ },
+ {
+  "word": "is",
+  "start": 8.88,
+  "end": 9.1
+ },
+ {
+  "word": "squeezing",
+  "start": 9.1,
+  "end": 9.4
+ },
+ {
+  "word": "the",
+  "start": 9.4,
+  "end": 9.66
+ },
+ {
+  "word": "chips",
+  "start": 9.66,
+  "end": 9.86
+ },
+ {
+  "word": "your",
+  "start": 9.86,
+  "end": 10.02
+ },
+ {
+  "word": "car",
+  "start": 10.02,
+  "end": 10.28
+ },
+ {
+  "word": "runs",
+  "start": 10.28,
+  "end": 10.56
+ },
+ {
+  "word": "on.",
+  "start": 10.56,
+  "end": 10.78
+ },
+ {
+  "word": "Nixperia",
+  "start": 11.4,
+  "end": 11.96
+ },
+ {
+  "word": "makes",
+  "start": 11.96,
+  "end": 12.18
+ },
+ {
+  "word": "the",
+  "start": 12.18,
+  "end": 12.38
+ },
+ {
+  "word": "cheap,",
+  "start": 12.38,
+  "end": 12.68
+ },
+ {
+  "word": "high",
+  "start": 12.98,
+  "end": 13.14
+ },
+ {
+  "word": "-volume",
+  "start": 13.14,
+  "end": 13.56
+ },
+ {
+  "word": "chips",
+  "start": 13.56,
+  "end": 13.82
+ },
+ {
+  "word": "cars",
+  "start": 13.82,
+  "end": 14.18
+ },
+ {
+  "word": "run",
+  "start": 14.18,
+  "end": 14.44
+ },
+ {
+  "word": "on.",
+  "start": 14.44,
+  "end": 14.64
+ },
+ {
+  "word": "Its",
+  "start": 15.24,
+  "end": 15.38
+ },
+ {
+  "word": "interim",
+  "start": 15.38,
+  "end": 15.68
+ },
+ {
+  "word": "boss,",
+  "start": 15.68,
+  "end": 16.04
+ },
+ {
+  "word": "Stefan",
+  "start": 16.5,
+  "end": 16.7
+ },
+ {
+  "word": "Tilger,",
+  "start": 16.7,
+  "end": 17.14
+ },
+ {
+  "word": "says",
+  "start": 17.62,
+  "end": 17.76
+ },
+ {
+  "word": "the",
+  "start": 17.76,
+  "end": 17.94
+ },
+ {
+  "word": "company",
+  "start": 17.94,
+  "end": 18.26
+ },
+ {
+  "word": "is",
+  "start": 18.26,
+  "end": 18.52
+ },
+ {
+  "word": "totally",
+  "start": 18.52,
+  "end": 18.94
+ },
+ {
+  "word": "oversubscribed.",
+  "start": 18.94,
+  "end": 19.88
+ },
+ {
+  "word": "Suppliers",
+  "start": 20.4,
+  "end": 20.88
+ },
+ {
+  "word": "are",
+  "start": 20.88,
+  "end": 21.2
+ },
+ {
+  "word": "diverting",
+  "start": 21.2,
+  "end": 21.66
+ },
+ {
+  "word": "capacity",
+  "start": 21.66,
+  "end": 22.22
+ },
+ {
+  "word": "to",
+  "start": 22.22,
+  "end": 22.58
+ },
+ {
+  "word": "AI",
+  "start": 22.58,
+  "end": 22.98
+ },
+ {
+  "word": "data",
+  "start": 22.98,
+  "end": 23.26
+ },
+ {
+  "word": "centers.",
+  "start": 23.26,
+  "end": 23.62
+ },
+ {
+  "word": "A",
+  "start": 24.2,
+  "end": 24.32
+ },
+ {
+  "word": "day",
+  "start": 24.32,
+  "end": 24.42
+ },
+ {
+  "word": "earlier,",
+  "start": 24.42,
+  "end": 24.76
+ },
+ {
+  "word": "SD",
+  "start": 25.06,
+  "end": 25.32
+ },
+ {
+  "word": "Microelectronics",
+  "start": 25.32,
+  "end": 26.36
+ },
+ {
+  "word": "warned",
+  "start": 26.36,
+  "end": 26.66
+ },
+ {
+  "word": "the",
+  "start": 26.66,
+  "end": 26.84
+ },
+ {
+  "word": "same",
+  "start": 26.84,
+  "end": 27.08
+ },
+ {
+  "word": "thing.",
+  "start": 27.08,
+  "end": 27.3
+ },
+ {
+  "word": "Its",
+  "start": 27.72,
+  "end": 28.04
+ },
+ {
+  "word": "CEO,",
+  "start": 28.04,
+  "end": 28.52
+ },
+ {
+  "word": "Jean",
+  "start": 28.96,
+  "end": 29.08
+ },
+ {
+  "word": "-Marc",
+  "start": 29.08,
+  "end": 29.4
+ },
+ {
+  "word": "Cherry,",
+  "start": 29.4,
+  "end": 29.6
+ },
+ {
+  "word": "says",
+  "start": 29.96,
+  "end": 30.06
+ },
+ {
+  "word": "foundries",
+  "start": 30.06,
+  "end": 30.62
+ },
+ {
+  "word": "and",
+  "start": 30.62,
+  "end": 30.76
+ },
+ {
+  "word": "packaging",
+  "start": 30.76,
+  "end": 31.08
+ },
+ {
+  "word": "firms",
+  "start": 31.08,
+  "end": 31.54
+ },
+ {
+  "word": "are",
+  "start": 31.54,
+  "end": 31.72
+ },
+ {
+  "word": "shifting",
+  "start": 31.72,
+  "end": 32.06
+ },
+ {
+  "word": "resources",
+  "start": 32.06,
+  "end": 32.6
+ },
+ {
+  "word": "away",
+  "start": 32.6,
+  "end": 32.9
+ },
+ {
+  "word": "from",
+  "start": 32.9,
+  "end": 33.16
+ },
+ {
+  "word": "car",
+  "start": 33.16,
+  "end": 33.48
+ },
+ {
+  "word": "and",
+  "start": 33.48,
+  "end": 33.74
+ },
+ {
+  "word": "industrial",
+  "start": 33.74,
+  "end": 34.16
+ },
+ {
+  "word": "chips.",
+  "start": 34.16,
+  "end": 34.56
+ },
+ {
+  "word": "We",
+  "start": 35.12,
+  "end": 35.26
+ },
+ {
+  "word": "see",
+  "start": 35.26,
+  "end": 35.42
+ },
+ {
+  "word": "many",
+  "start": 35.42,
+  "end": 35.58
+ },
+ {
+  "word": "bottlenecks.",
+  "start": 35.58,
+  "end": 36.26
+ },
+ {
+  "word": "Here's",
+  "start": 36.68,
+  "end": 36.96
+ },
+ {
+  "word": "the",
+  "start": 36.96,
+  "end": 37.08
+ },
+ {
+  "word": "twist.",
+  "start": 37.08,
+  "end": 37.34
+ },
+ {
+  "word": "AI",
+  "start": 38.02,
+  "end": 38.26
+ },
+ {
+  "word": "chips",
+  "start": 38.26,
+  "end": 38.64
+ },
+ {
+  "word": "and",
+  "start": 38.64,
+  "end": 38.88
+ },
+ {
+  "word": "car",
+  "start": 38.88,
+  "end": 39.12
+ },
+ {
+  "word": "chips",
+  "start": 39.12,
+  "end": 39.42
+ },
+ {
+  "word": "are",
+  "start": 39.42,
+  "end": 39.6
+ },
+ {
+  "word": "not",
+  "start": 39.6,
+  "end": 39.74
+ },
+ {
+  "word": "the",
+  "start": 39.74,
+  "end": 39.9
+ },
+ {
+  "word": "same",
+  "start": 39.9,
+  "end": 40.14
+ },
+ {
+  "word": "chip.",
+  "start": 40.14,
+  "end": 40.42
+ },
+ {
+  "word": "Cars",
+  "start": 40.98,
+  "end": 41.28
+ },
+ {
+  "word": "run",
+  "start": 41.28,
+  "end": 41.62
+ },
+ {
+  "word": "on",
+  "start": 41.62,
+  "end": 41.76
+ },
+ {
+  "word": "mature",
+  "start": 41.76,
+  "end": 42.06
+ },
+ {
+  "word": "parts,",
+  "start": 42.06,
+  "end": 42.44
+ },
+ {
+  "word": "diodes,",
+  "start": 42.78,
+  "end": 43.18
+ },
+ {
+  "word": "transistors,",
+  "start": 43.54,
+  "end": 44.1
+ },
+ {
+  "word": "basic",
+  "start": 44.4,
+  "end": 44.66
+ },
+ {
+  "word": "components.",
+  "start": 44.66,
+  "end": 45.18
+ },
+ {
+  "word": "The",
+  "start": 45.92,
+  "end": 46.02
+ },
+ {
+  "word": "squeeze",
+  "start": 46.02,
+  "end": 46.28
+ },
+ {
+  "word": "is",
+  "start": 46.28,
+  "end": 46.66
+ },
+ {
+  "word": "on",
+  "start": 46.66,
+  "end": 46.84
+ },
+ {
+  "word": "the",
+  "start": 46.84,
+  "end": 46.94
+ },
+ {
+  "word": "factories.",
+  "start": 46.94,
+  "end": 47.3
+ },
+ {
+  "word": "Lines",
+  "start": 47.96,
+  "end": 48.26
+ },
+ {
+  "word": "that",
+  "start": 48.26,
+  "end": 48.5
+ },
+ {
+  "word": "used",
+  "start": 48.5,
+  "end": 48.7
+ },
+ {
+  "word": "to",
+  "start": 48.7,
+  "end": 48.88
+ },
+ {
+  "word": "build",
+  "start": 48.88,
+  "end": 49.02
+ },
+ {
+  "word": "car",
+  "start": 49.02,
+  "end": 49.34
+ },
+ {
+  "word": "chips",
+  "start": 49.34,
+  "end": 49.64
+ },
+ {
+  "word": "now",
+  "start": 49.64,
+  "end": 49.92
+ },
+ {
+  "word": "chase",
+  "start": 49.92,
+  "end": 50.28
+ },
+ {
+  "word": "higher",
+  "start": 50.28,
+  "end": 50.62
+ },
+ {
+  "word": "-margin",
+  "start": 50.62,
+  "end": 51.06
+ },
+ {
+  "word": "AI",
+  "start": 51.06,
+  "end": 51.42
+ },
+ {
+  "word": "work",
+  "start": 51.42,
+  "end": 51.9
+ },
+ {
+  "word": "and",
+  "start": 51.9,
+  "end": 52.46
+ },
+ {
+  "word": "investment",
+  "start": 52.46,
+  "end": 52.94
+ },
+ {
+  "word": "in",
+  "start": 52.94,
+  "end": 53.16
+ },
+ {
+  "word": "that",
+  "start": 53.16,
+  "end": 53.28
+ },
+ {
+  "word": "mature",
+  "start": 53.28,
+  "end": 53.6
+ },
+ {
+  "word": "tech",
+  "start": 53.6,
+  "end": 53.92
+ },
+ {
+  "word": "lagged",
+  "start": 53.92,
+  "end": 54.48
+ },
+ {
+  "word": "for",
+  "start": 54.48,
+  "end": 54.6
+ },
+ {
+  "word": "years.",
+  "start": 54.6,
+  "end": 54.94
+ },
+ {
+  "word": "So",
+  "start": 55.37,
+  "end": 55.66
+ },
+ {
+  "word": "the",
+  "start": 55.66,
+  "end": 55.78
+ },
+ {
+  "word": "car",
+  "start": 55.78,
+  "end": 56.02
+ },
+ {
+  "word": "industry",
+  "start": 56.02,
+  "end": 56.4
+ },
+ {
+  "word": "is",
+  "start": 56.4,
+  "end": 56.7
+ },
+ {
+  "word": "suffering",
+  "start": 56.7,
+  "end": 57.04
+ },
+ {
+  "word": "quite",
+  "start": 57.04,
+  "end": 57.36
+ },
+ {
+  "word": "heavily",
+  "start": 57.36,
+  "end": 57.76
+ },
+ {
+  "word": "right",
+  "start": 57.76,
+  "end": 58.08
+ },
+ {
+  "word": "now.",
+  "start": 58.08,
+  "end": 58.34
+ },
+ {
+  "word": "Not",
+  "start": 58.9,
+  "end": 59.04
+ },
+ {
+  "word": "a",
+  "start": 59.04,
+  "end": 59.18
+ },
+ {
+  "word": "full",
+  "start": 59.18,
+  "end": 59.38
+ },
+ {
+  "word": "shortage.",
+  "start": 59.38,
+  "end": 59.76
+ },
+ {
+  "word": "No",
+  "start": 60.36,
+  "end": 60.5
+ },
+ {
+  "word": "proven",
+  "start": 60.5,
+  "end": 60.84
+ },
+ {
+  "word": "price",
+  "start": 60.84,
+  "end": 61.24
+ },
+ {
+  "word": "rise",
+  "start": 61.24,
+  "end": 61.58
+ },
+ {
+  "word": "yet,",
+  "start": 61.58,
+  "end": 61.92
+ },
+ {
+  "word": "but",
+  "start": 62.3,
+  "end": 62.5
+ },
+ {
+  "word": "a",
+  "start": 62.5,
+  "end": 62.6
+ },
+ {
+  "word": "warning",
+  "start": 62.6,
+  "end": 62.88
+ },
+ {
+  "word": "from",
+  "start": 62.88,
+  "end": 63.4
+ },
+ {
+  "word": "the",
+  "start": 63.4,
+  "end": 63.54
+ },
+ {
+  "word": "people",
+  "start": 63.54,
+  "end": 63.78
+ },
+ {
+  "word": "who",
+  "start": 63.78,
+  "end": 63.98
+ },
+ {
+  "word": "make",
+  "start": 63.98,
+  "end": 64.16
+ },
+ {
+  "word": "the",
+  "start": 64.16,
+  "end": 64.3
+ },
+ {
+  "word": "chips.",
+  "start": 64.3,
+  "end": 64.6
+ },
+ {
+  "word": "The",
+  "start": 65.12,
+  "end": 65.24
+ },
+ {
+  "word": "AI",
+  "start": 65.24,
+  "end": 65.6
+ },
+ {
+  "word": "race",
+  "start": 65.6,
+  "end": 66.0
+ },
+ {
+  "word": "isn't",
+  "start": 66.0,
+  "end": 66.34
+ },
+ {
+  "word": "just",
+  "start": 66.34,
+  "end": 66.48
+ },
+ {
+  "word": "about",
+  "start": 66.48,
+  "end": 66.76
+ },
+ {
+  "word": "data",
+  "start": 66.76,
+  "end": 67.04
+ },
+ {
+  "word": "centers",
+  "start": 67.04,
+  "end": 67.5
+ },
+ {
+  "word": "anymore.",
+  "start": 67.5,
+  "end": 67.76
+ },
+ {
+  "word": "It's",
+  "start": 68.42,
+  "end": 68.68
+ },
+ {
+  "word": "reaching",
+  "start": 68.68,
+  "end": 68.96
+ },
+ {
+  "word": "your",
+  "start": 68.96,
+  "end": 69.14
+ },
+ {
+  "word": "driveway.",
+  "start": 69.14,
+  "end": 69.52
+ }
+]

@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1350px; }
+body { background:#0B0D10; color:#F5F5F2; font-family:'Inter',sans-serif; overflow:hidden; }
+.slide { width:1080px; height:1350px; position:relative; background:#0B0D10; }
+.media { width:1080px; height:780px; overflow:hidden; position:relative; }
+.media img { width:100%; height:100%; object-fit:cover; }
+.media.placeholder { background:#0B0D10; display:flex; align-items:center; justify-content:center; }
+.ph-box { width:840px; border:3px dashed #FFD400; border-radius:24px; padding:64px 48px; text-align:center; background:#16181D; }
+.ph-title { font-family:'Anton','Archivo Black',sans-serif; font-size:64px; line-height:1.04; letter-spacing:2px; color:#F5F5F2; text-transform:uppercase; }
+.ph-meta { margin-top:28px; font-weight:800; font-size:36px; line-height:1.35; color:#FFD400; }
+.ph-note { margin-top:28px; font-weight:700; font-size:32px; line-height:1.35; color:#9AA0A6; }
+.cat { position:absolute; top:36px; left:36px; z-index:5; background:#FFD400;
+  color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:3px;
+  padding:10px 22px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
+.swipe { position:absolute; top:36px; right:36px; background:#FFD400;
+  color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:3px;
+  padding:10px 22px; border-radius:999px; text-transform:uppercase; }
+.lower { height:570px; padding:40px 120px 0 120px; position:relative; background:#0B0D10; }
+.lower.dark { background:#0B0D10; color:#F5F5F2; }
+.label { display:flex; align-items:center; gap:24px; font-weight:800; font-size:32px; letter-spacing:6px; color:#FFD400;
+  text-transform:uppercase; }
+.dark .label { color:#FFD400; }
+.pill { display:inline-block; color:#FFD400; border:2px solid #FFD400; background:rgba(255,212,0,0.08);
+  border-radius:999px; padding:6px 18px; font-size:32px; letter-spacing:3px; font-weight:800; text-transform:uppercase; white-space:nowrap; }
+.dark .pill { color:#FFD400; border-color:#FFD400; background:rgba(255,212,0,0.12); }
+.hero { font-family:'Anton','Archivo Black',sans-serif; text-transform:uppercase;
+  line-height:1.0; font-weight:400; margin-top:28px; color:#F5F5F2; }
+.dark .hero { color:#F5F5F2; }
+.accent { color:#FFD400; }
+.dark .accent { color:#FFD400; }
+.rule { width:90px; height:8px; background:#FFD400; border-radius:4px; margin-top:28px; }
+.dark .rule { background:#FFD400; }
+.line { font-weight:800; font-size:36px; line-height:1.35; color:#F5F5F2; margin-top:28px; }
+.dark .line { color:#F5F5F2; }
+.line .y { color:#FFD400; }
+.dark .line .y { color:#FFD400; }
+.line .t { color:#0B0D10; background:#FFD400; padding:2px 10px; border-radius:8px; }
+.line .dim { color:#9AA0A6; }
+.dark .line .dim { color:#9AA0A6; }
+.list .line { font-size:32px; line-height:1.35; margin-top:20px; }
+.tight { padding-top:32px; }
+.tight .hero { margin-top:12px; }
+.tight .rule { margin-top:20px; }
+.tight .line { margin-top:20px; }
+.tight .ba { margin-top:16px; }
+.tight .ba-box { padding:18px 24px; }
+.tight .ba-text { margin-top:8px; }
+.tight .proof { margin-top:16px; padding:16px 24px; }
+.ba { display:flex; gap:36px; margin-top:24px; position:relative; }
+.ba-box { flex:1; border-radius:20px; padding:24px 26px; }
+.ba-before { background:#1A1D22; border:3px solid #3A3F46; }
+.ba-after { background:#FFD400; }
+.ba-tag { display:flex; align-items:center; gap:14px; font-weight:800; font-size:32px; letter-spacing:4px; text-transform:uppercase; }
+.ba-before .ba-tag { color:#9AA0A6; }
+.ba-after .ba-tag { color:#0B0D10; }
+.ba-ico { display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; font-size:34px; font-weight:800; flex:none; }
+.ba-before .ba-ico { background:#3A3F46; color:#F5F5F2; }
+.ba-after .ba-ico { background:#0B0D10; color:#FFD400; }
+.ba-text { font-weight:800; font-size:32px; line-height:1.35; color:#F5F5F2; margin-top:14px; }
+.ba-after .ba-text { color:#0B0D10; }
+.ba-arrow { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:64px; height:64px; border-radius:50%; background:#FFD400; color:#0B0D10; display:flex; align-items:center; justify-content:center; font-size:36px; font-weight:800; border:4px solid #0B0D10; z-index:2; }
+.proof { margin-top:24px; background:#16181D; border-left:12px solid #FFD400; border-top:2px solid #3A3F46; border-right:2px solid #3A3F46; border-bottom:2px solid #3A3F46; border-radius:16px; padding:22px 26px; font-weight:800; font-size:32px; line-height:1.35; color:#F5F5F2; }
+.proof .ev { color:#FFD400; }
+.foot { position:absolute; bottom:32px; left:120px; right:120px; display:flex;
+  justify-content:space-between; align-items:center; font-weight:700; font-size:32px; color:#9AA0A6; }
+.dark .foot { color:#9AA0A6; }
+.foot-left { display:flex; align-items:center; gap:20px; }
+.save { background:#FFD400; color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:2px;
+  padding:4px 18px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
+.progress { position:absolute; bottom:0; left:0; width:1080px; height:12px; background:rgba(255,212,0,0.25); }
+.progress .fill { height:12px; background:#FFD400; }
+</style></head>
+<body><div class="slide">
+<div class="media" style="background:#93D5F5;"><div class="cat">FAST UPDATE</div><img src="file:///home/hatch/workspace/content-creation/carousels/gemini-4-hydrogen-2026-11-12/media/search-apt.png" style="object-fit:contain; object-position:center;"><div class="swipe">Swipe &rarr;</div></div>
+<div class="lower list">
+<div class="label"><span>Recap</span><span class="pill">Screenshot this</span></div>
+<div class="line" style="margin-top:20px"><span class="y">HYDROGEN</span> Fast model for coding and agents. <span class="t">Live.</span></div><div class="line" style="margin-top:20px"><span class="y">51 VS 50</span> Beats Argon on the Index. <span class="t">54 at xhigh.</span></div><div class="line" style="margin-top:20px"><span class="y">2.5X FASTER</span> Terminal-Bench 57% vs 18.2%.</div><div class="line" style="margin-top:20px"><span class="y">$1.50 / $7.50</span> Per million tokens. 1M context.</div><div class="line" style="margin-top:20px"><span class="dim">Orchestrator switches Carbon and Hydrogen. Live now.</span></div>
+<div class="foot"><span class="foot-left"><span class="save">Save this</span><span>05 / 06</span></span><span>@thewrapper.economy</span></div>
+</div><div class="progress"><div class="fill" style="width:83%"></div></div></div></body></html>

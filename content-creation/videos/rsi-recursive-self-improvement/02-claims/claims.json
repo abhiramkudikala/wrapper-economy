@@ -1,0 +1,146 @@
+# RSI — Recursive Self-Improvement — Verified Claims
+
+Provenance tiers: **T1 = official/primary source** (lab blog, press release, SEC filing, published paper).
+**T2 = reputable reported** (independent aggregator, reputable outlet, multiple corroborating sources).
+**T3 = vendor-reported** (the vendor's own numbers about its own product — labelled as such in the script).
+**X = X-sourced report** — never presented as established fact. Anything X-only is DROPPED unless a T1/T2 source confirms it.
+
+Every number in the script maps to a claim id below. No invented facts.
+
+## C1 — What RSI is (definition + origin)
+- RSI = Recursive Self-Improvement: an AI system that improves its own capacity to improve itself, compounding toward an intelligence explosion.
+- First formally articulated by British mathematician **I. J. Good, 1965**, "Speculations Concerning the First Ultraintelligent Machine" (Advances in Computers, Vol 6, pp 31–88): "Let an ultraintelligent machine be defined as a machine that can far surpass all the intellectual activities of any man however clever. Since the design of machines is one of these intellectual activities, an ultraintelligent machine could design even better machines; there would then unquestionably be an 'intelligence explosion,' and the intelligence of man would be left far behind."
+- Good's caveat: "provided that the machine is docile enough to tell us how to keep it under control."
+- Vernor Vinge named it the Singularity (1993); Kurzweil pinned 2045.
+- Tier: **T1** (published paper; quote widely reproduced verbatim).
+
+## C2 — The smallest working loop: AlphaEvolve
+- Google DeepMind **AlphaEvolve**, announced **May 14, 2025**: an evolutionary coding agent powered by Gemini models, paired with automated evaluators.
+- It improved a matrix-multiplication kernel in Gemini's own training stack by **23% faster**, cutting Gemini's training time by **~1%**.
+- A Borg data-centre scheduler heuristic it found recovers on average **0.7% of Google's worldwide compute**.
+- It found a way to multiply two 4×4 complex-valued matrices with **48 scalar multiplications**, beating Strassen's 1969 method (49).
+- Script framing: "the model improved the machine that makes the model" — the smallest working version of the RSI loop, not full RSI.
+- Tier: **T1** (DeepMind announcement + white paper, May 2025).
+
+## C3 — Anthropic: Claude builds Claude
+- Anthropic Institute essay **"When AI Builds Itself"** (Marina Favaro & Jack Clark, **June 2026**): as of **May 2026, more than 80% of the code merged** into Anthropic's own codebase was authored by Claude (up from low single digits before Feb 2025).
+- Typical engineer merged **~8× as much code per day in Q2 2026 as in 2024**. The essay's own caveat: lines of code is a poor measure and the multiple almost certainly overstates the real productivity gain.
+- The essay's own line: **"We are not there yet, and recursive self-improvement is not inevitable."**
+- April 2026 demo: Claude agents ran an open-ended AI-safety research project and recovered **97%** of the measured weak-to-strong gap (vs ~23% for human participants in a week). Caveat: humans still chose the problem and wrote the scoring rubric; result didn't transfer cleanly to production-scale models.
+- Tier: **T1** (Anthropic's own published essay) with the honesty flag that it is **one lab's account of its own internal data, not independently audited**.
+
+## C4 — The capability clock: METR task horizon
+- METR tracks the length of task a model can complete on its own at 50% reliability. The horizon is **doubling roughly every 4 months** (up from every ~7 months).
+- Claude Opus 3, Mar 2024: **~4 minutes**. Claude Sonnet 3.7, ~Mar 2025: **~1.5 hours**. Claude Opus 4.6, ~Mar 2026: **~12 hours**. Claude Mythos Preview (2026): **≥16 hours**.
+- Anthropic's projection: tasks that take a skilled person **days** come into range in 2026; **week-long tasks in 2027**.
+- Tier: **T1/T2** (METR measurements, cited in the Anthropic essay and independent coverage).
+
+## C5 — Anthropic's own S-1/A: RSI threshold near
+- Anthropic's amended IPO prospectus **S-1/A, filed with the SEC Nov 2, 2026**: based on internal estimates about **future** models, AI-assisted AI research could soon **double the rate of progress** — the early stage of recursive self-improvement.
+- **No current model has been designated as crossing that line.** The filing says Anthropic does not expect to safely let Claude design and build successive frontier models yet.
+- The Responsible Scaling Policy (v3.4, effective July 8, 2026) defines an AI R&D capability threshold as doubling the rate of progress in aggregate AI capabilities.
+- Tier: **T2** (SEC EDGAR filing, via secondary coverage — aighten.com).
+
+## C6 — Gemini 4 Carbon: the announcement (OFFICIAL)
+- **Google official blog, Oct 28, 2026**, by Koray Kavukcuoglu (SVP Google DeepMind, Chief AI Architect): "Gemini 4 Carbon, our strongest model with state-of-the-art cybersecurity and long horizon capabilities."
+- "Building on Gemini 4 Argon, which was launched two weeks ago" — Argon GA **Oct 13, 2026**.
+- Google's own RSI-adjacent line: **"Our researchers and models are working hand in hand to advance capabilities faster, while strengthening our safeguards in tandem."**
+- Carbon is built for sustained agentic workflows; Google says internal teams have seen it run **for days** to persist through dead ends on multi-step engineering tasks.
+- Tier: **T1** (official Google blog — https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/).
+
+## C7 — Carbon's headline numbers (Google's own, labelled as such)
+- **Artificial Analysis Intelligence Index v5.0: Carbon #1 at 59** (Google's blog; Opus 5.5 at 58 per Google's table).
+- **SEC-bench Pro 88.2%** (finding vulnerabilities), **ExploitGym 54.8%** (exploitation), **CWE-bench 71.0%** (patching) — all Google-reported.
+- WebDev Arena **#4, 1768 Elo (+89 points)**.
+- Nuance (recorded, not in script): Artificial Analysis's own comparison page lists a Carbon (High) variant at 60 vs Claude Opus 5.5 (Max) at 59 — variant snapshots differ; the script uses the table's 59 vs 58 as "Google's table shows".
+- Tier: **T3** (vendor-reported; AA Index is a third-party aggregator, T2). Script says "number one on the benchmark" and the honest-catch beat says "those scores are Google's own".
+
+## C8 — Carbon is Fairwind-only (the #1 model you cannot use)
+- Rollout (official blog, verbatim substance): "Starting this week, we will make Carbon available to a subset of cyber defenders and will gradually phase access to additional trusted partners through our Fairwind Program." Developers, businesses and consumers get it "as soon as possible" — **no date**.
+- Google is "actively engaged in the U.S. government's voluntary process for pre-release model testing."
+- No public API model ID; not in the Gemini app, Google AI Studio, or public Gemini API (as of early Nov 2026).
+- Price (announced, applies when access opens): **$2/$10 per 1M tokens introductory, then $4/$20**; cached input 95% off.
+- Tier: **T1** (official Google blog).
+
+## C9 — The guardrails gap (Google's own admission)
+- Carbon's external cybersecurity benchmarks were **"evaluated without guardrails"** — Google's own words in the official blog post.
+- No Carbon-specific model card or safety report published at launch; the announcement's Safety and Security report link points to the **Argon** report (217 pages, does not mention Carbon).
+- No parameter count, training compute figure, or context-window spec disclosed for Carbon.
+- Tier: **T1** (official Google blog).
+
+## C10 — The benchmark honesty gaps (vendor table vs source papers)
+- **SWE-sweep 9.6%** is Google's vendor-run number; the SWE-sweep source paper measured the best model at **4.7%** — unexplained gap.
+- **SEC-bench Pro 88.2%** vs the benchmark's own paper measuring frontier agents **below 40%** — unexplained gap, no technical report.
+- Rivals still win rows in Google's own table: **GPT-6 Astra leads FrontierSWE 2 at 65.5%**; **Claude Opus 5.5 leads OSWorld-2.1 at 87.2%**.
+- Tier: **T3** (vendor table) vs **T2** (source papers). Script carries this as the honest-catch beat.
+
+## C11 — Germany model #1: Aleph Alpha Kolibri (OFFICIAL)
+- **Aleph Alpha official blog, Oct 3, 2026** (German Unity Day) + press release Oct 5, 2026: Kolibri released, available since Oct 3.
+- **78.1B total parameters (MoE), ~3.46B active per token**, Apache 2.0 open weights on Hugging Face, German + English, **1M-token context**, trained on 768 NVIDIA B200s in Germany + Finland, 20T tokens.
+- Built for sovereign / mission-critical use in public administration and industry; EU AI Act / GDPR-built.
+- Tier: **T1** (official Aleph Alpha blog + press release — aleph-alpha.com).
+
+## C12 — Germany model #2: Black Forest Labs FLUX 3 Image Klein (OFFICIAL)
+- **BFL press release via GlobeNewswire, Oct 15, 2026** (Freiburg, Germany): FLUX 3 Image Klein, **5.6B-parameter open-weights image model** (text-to-image + editing + multi-reference), runs on consumer GPUs and laptops; **INT8 build runs on 8GB VRAM**; FLUX Kommunity License.
+- Second open-weights release from the FLUX 3 family (after FLUX 3 Action for robotics, September 2026).
+- Tier: **T1** (official BFL press release).
+
+## C13 — China: open source to bring AGI sooner
+- **DeepSeek V4-Pro** reached general availability **Aug 13, 2026**; V4.1 Flash Oct 17, 2026; weights on Hugging Face under **MIT licence**.
+- At the World Internet Conference, Wuzhen, **Nov 3, 2026**, DeepSeek research engineer Gao Xi: **"We chose open source to accelerate the arrival of AGI."** ("If AGI arrives in ten years, I hope to bring it to one. If it arrives in one year, I hope it arrives tomorrow.")
+- Alibaba chairman Joe Tsai at Wuzhen: Qwen family has open-sourced **470+ models, 4B+ downloads, 330,000+ derivatives** — Alibaba's own claim, no independent count.
+- Qwen3.8-Max launched Aug 3, 2026 (2.4T total, ~95B active); Qwen 4 in training (announced Sept 22, 2026).
+- Tier: **T2** (reputable reporting of Wuzhen statements; Qwen counts are Alibaba's claim).
+
+## C14 — The flurry: verified dates (corrects "20 days")
+- Kolibri **Oct 3** → FLUX 3 Image Klein **Oct 15** → Carbon **Oct 28** = **25 days** for the three releases.
+- Argon GA **Oct 13** → Carbon **Oct 28** = **15 days** ("two weeks ago" — Google's own words).
+- Tier: **T1** (official announcement dates).
+
+## C15 — Google "stuck" narrative (the mockery was real)
+- Gemini 3.5 Pro **never shipped** (Financial Times: missed three deadlines).
+- Rivals shipped while Google waited: GPT-6 early Sept 2026; Claude Opus 5.5 Sept 22, 2026; Kimi K3.1 Pro Oct 24, 2026.
+- Gemini 4 pre-training announced Jul 21, 2026; Kavukcuoglu Sept 23–24, 2026 said launch "much earlier" than end of 2026, early post-training output "as soon as possible".
+- Tier: **T2** (FT + reputable reporting). Script frames as narrative ("Google was mocked for being stuck"), not as a lab fact.
+
+## C16 — His hook vision (HYPOTHETICAL, not a claim)
+- Abhiram's vision: "What if a model that can outperform 5.5 can run locally on your newer device with 1 billion parameters or 4GB VRAM — that is the future we are going to head into in the next two years if we achieve RSI."
+- This is a **hypothetical / vision**, not a present fact. No 1B-parameter model beating Opus 5.5 exists today. The script frames it with "what if" throughout and the payoff beat says "if we achieve RSI".
+- Directional anchor (real, not in script unless needed): Kolibri proves the efficiency direction — 78B total, only ~3.5B awake per token; FLUX 3 Klein runs on 8GB consumer VRAM. Small-and-capable is the real trend; 1B/4GB beating Opus 5.5 is the vision.
+- Tier: **HIS VISION** (not a verifiable claim — labelled as such).
+
+## C17 — Paper #1: ReST (Google DeepMind, 2023)
+- **"Reinforced Self-Training (ReST) for Language Modeling"**, Caglar Gulcehre et al., Google DeepMind + Google Research, arXiv:2308.08998, **Aug 22, 2023**.
+- Method: two loops — Grow (the model generates samples from its own policy) and Improve (rank/filter with a reward model, retrain the policy on its own best outputs). A model training itself on its own best answers.
+- Focus: machine translation; substantially improved translation quality per automated metrics and human evaluation.
+- Tier: **T1** (arXiv paper, Google DeepMind authors).
+
+## C18 — Paper #2: AlphaEvolve (Google DeepMind, 2025)
+- **"AlphaEvolve: A coding agent for scientific and algorithmic discovery"**, Alexander Novikov et al., Google DeepMind, arXiv:2506.13131, submitted **June 16, 2025**; announced **May 14, 2025**.
+- Results (same as C2): Gemini training kernel 23% faster (~1% training time cut); Borg heuristic recovers 0.7% of Google's worldwide compute; 4×4 complex matrix multiply in 48 vs Strassen's 49.
+- Tier: **T1** (arXiv paper + DeepMind announcement).
+
+## C19 — Paper #3: Memory Beyond Recall (Tencent Hunyuan, 2026)
+- **"Memory Beyond Recall: A Dual-Process Cognitive Memory System for Self-Evolving LLM Agents"**, Tianxiang Fei et al., Tencent Hunyuan, arXiv:2606.09483, **accepted at EMNLP 2026**.
+- Proposes a dual-process (System 1 + System 2) cognitive memory architecture for self-evolving LLM agents — an 8-layer memory hierarchy (raw dialogues, atomic facts, summaries, schemas, prospective intentions) with conflict reconciliation and cross-domain schema induction. Memory that lets an agent evolve itself across sessions.
+- Part of Tencent's Hy-Memory research family (open model Hy-Memory-30B-A3B on Hugging Face; CMB coding-memory benchmark submitted to ICLR 2027).
+- Tier: **T1** (arXiv paper, peer-reviewed venue EMNLP 2026, confirmed via Tencent's own Hy-Memory GitHub repo).
+
+## C20 — Supporting context: Tencent Hyra (system, not a paper)
+- **Hyra 2.0**, Tencent Hunyuan research agent, **Nov 1, 2026**: builds reusable scientific tools (protein models, quantum codes, verified proofs) that feed into training Tencent's next Hunyuan foundation model — a recursive self-improvement loop, in Tencent's own framing. All results vendor-reported, no independent replication published.
+- Hyra 1.0 (July 21, 2026) settled an open problem in additive combinatorics (optimal exponent linking sumsets and difference sets, open 50+ years); result became an arXiv preprint by Haowei Lin and Shanda Li, **July 29, 2026**.
+- Hy4 preview (Aug 28, 2026): Tencent says Hy4 "took part in its own development" and optimized its own inference stack for a 31.8% throughput gain, which Tencent calls "an early-stage recursive self-improvement loop" — Tencent's claim alone, no independent check.
+- Tier: **T3** (vendor claims). NOT in the script's voice; background only.
+
+## C21 — The Google lineup (lineup image = the report)
+- Abhiram's image (03-assets/evidence/a03-google-lineup.jpg, 1080×387): "Google has best line-up ready — Gemini 4 Carbon (Argon successor) — Gemini 4 Hydrogen (new Flash tier) — Gemini 4 new Krypton checkpoint (let's see what it is)".
+- **Carbon as Argon successor: T1** — official Google blog: "Building on Gemini 4 Argon" (C6).
+- **Hydrogen as the new Flash tier: X-REPORT, not officially announced.** Leaks only: Oct 27, 2026 X post (Pankaj Kumar) "Gemini 4 Flash leaks: codenamed Hydrogen... in internal testing"; Nov 4 X post (@chetaslua) "five new Hydrogen checkpoints... 300–500 tokens/sec"; testers report Hydrogen in blind Arena matchups under the `gemini-3.8-flash` label. Google's API model list carries only gemini-4-argon; no Hydrogen model ID, price, or release date. Note: Hydrogen DOES appear as a column in Google's own Carbon benchmark table (AA Index 49) — a Google-published reference, not an announcement. The lineup image is shown on screen as the evidence card for this beat — the image IS the report.
+- **Krypton as a new checkpoint, nature unknown: X-REPORT (the lineup image).** Per Abhiram's own hedge: "let's see what it is". Presented in the script EXACTLY that way — a new checkpoint, unknown what it is, never as a confirmed or released model. This resolves the earlier Krypton question: it is a checkpoint, not a launch.
+- Tier: **mixed — T1 (Carbon) / X-REPORT (Hydrogen, Krypton)**. The beat shows the lineup image as its evidence card; provenance lives here and in the publish pack.
+
+## DROPPED — do not use
+- **D1 "Gemini 4 Krypton" as a released model — RESOLVED, not dropped outright.** No official source for a released model by that name (searched 2026-11-09). Per Abhiram's lineup image (2026-11-09): Krypton is a **new checkpoint, nature unknown** ("let's see what it is") — a checkpoint, not a launch. The script presents it exactly that way (C21). The a01 Krypton title-card image is still NOT used in the video (it presents Krypton as a model, not a checkpoint); the lineup image a03-google-lineup.jpg IS used as the lineup beat's evidence card.
+- **D2 "20-day span" as a number.** Corrected to verified dates (C14): 25-day flurry, 15 days Argon→Carbon.
+- **D3 Any claim that Carbon is publicly available, or that its benchmarks are independently reproduced.** Both false as of Nov 9, 2026 (C8, C9, C10).
+- **D4 STaR attributed to Google/DeepMind.** "STaR: Bootstrapping Reasoning With Reasoning" (Zelikman et al., 2022) is **Stanford**, not Google. Not used in the video. (Self-training lineage, correctly attributed, if ever needed.)

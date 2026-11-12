@@ -1,0 +1,752 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "world's",
+  "start": 0.1,
+  "end": 0.5
+ },
+ {
+  "word": "most",
+  "start": 0.5,
+  "end": 0.62
+ },
+ {
+  "word": "valuable",
+  "start": 0.62,
+  "end": 1.16
+ },
+ {
+  "word": "chip",
+  "start": 1.16,
+  "end": 1.52
+ },
+ {
+  "word": "maker",
+  "start": 1.52,
+  "end": 1.8
+ },
+ {
+  "word": "lost",
+  "start": 1.8,
+  "end": 2.18
+ },
+ {
+  "word": "a",
+  "start": 2.18,
+  "end": 2.32
+ },
+ {
+  "word": "fifth",
+  "start": 2.32,
+  "end": 2.54
+ },
+ {
+  "word": "of",
+  "start": 2.54,
+  "end": 2.68
+ },
+ {
+  "word": "its",
+  "start": 2.68,
+  "end": 2.82
+ },
+ {
+  "word": "value",
+  "start": 2.82,
+  "end": 3.14
+ },
+ {
+  "word": "in",
+  "start": 3.14,
+  "end": 3.32
+ },
+ {
+  "word": "a",
+  "start": 3.32,
+  "end": 3.42
+ },
+ {
+  "word": "month.",
+  "start": 3.42,
+  "end": 3.64
+ },
+ {
+  "word": "The",
+  "start": 4.2,
+  "end": 4.28
+ },
+ {
+  "word": "chips",
+  "start": 4.28,
+  "end": 4.52
+ },
+ {
+  "word": "didn't",
+  "start": 4.52,
+  "end": 4.84
+ },
+ {
+  "word": "break,",
+  "start": 4.84,
+  "end": 5.04
+ },
+ {
+  "word": "something",
+  "start": 5.42,
+  "end": 5.72
+ },
+ {
+  "word": "else",
+  "start": 5.72,
+  "end": 6.02
+ },
+ {
+  "word": "did.",
+  "start": 6.02,
+  "end": 6.3
+ },
+ {
+  "word": "In",
+  "start": 6.86,
+  "end": 6.9
+ },
+ {
+  "word": "one",
+  "start": 6.9,
+  "end": 7.1
+ },
+ {
+  "word": "month,",
+  "start": 7.1,
+  "end": 7.42
+ },
+ {
+  "word": "Nvidia",
+  "start": 7.6,
+  "end": 7.82
+ },
+ {
+  "word": "fell",
+  "start": 7.82,
+  "end": 8.18
+ },
+ {
+  "word": "from",
+  "start": 8.18,
+  "end": 8.4
+ },
+ {
+  "word": "$229",
+  "start": 8.4,
+  "end": 9.38
+ },
+ {
+  "word": "to",
+  "start": 9.38,
+  "end": 9.96
+ },
+ {
+  "word": "$177,",
+  "start": 9.96,
+  "end": 11.14
+ },
+ {
+  "word": "down",
+  "start": 11.44,
+  "end": 11.8
+ },
+ {
+  "word": "22",
+  "start": 11.8,
+  "end": 12.22
+ },
+ {
+  "word": ".6%,",
+  "start": 12.22,
+  "end": 13.82
+ },
+ {
+  "word": "hit",
+  "start": 13.82,
+  "end": 14.1
+ },
+ {
+  "word": "one,",
+  "start": 14.1,
+  "end": 14.42
+ },
+ {
+  "word": "November",
+  "start": 14.78,
+  "end": 14.96
+ },
+ {
+  "word": "5th.",
+  "start": 14.96,
+  "end": 15.8
+ },
+ {
+  "word": "The",
+  "start": 16.08,
+  "end": 16.14
+ },
+ {
+  "word": "whole",
+  "start": 16.14,
+  "end": 16.36
+ },
+ {
+  "word": "AI",
+  "start": 16.36,
+  "end": 16.7
+ },
+ {
+  "word": "trade",
+  "start": 16.7,
+  "end": 17.16
+ },
+ {
+  "word": "sold",
+  "start": 17.16,
+  "end": 17.44
+ },
+ {
+  "word": "off.",
+  "start": 17.44,
+  "end": 17.78
+ },
+ {
+  "word": "Nvidia",
+  "start": 18.28,
+  "end": 18.56
+ },
+ {
+  "word": "fell",
+  "start": 18.56,
+  "end": 18.9
+ },
+ {
+  "word": "9",
+  "start": 18.9,
+  "end": 19.26
+ },
+ {
+  "word": ".3",
+  "start": 19.26,
+  "end": 19.92
+ },
+ {
+  "word": "%",
+  "start": 19.92,
+  "end": 20.26
+ },
+ {
+  "word": "in",
+  "start": 20.26,
+  "end": 20.52
+ },
+ {
+  "word": "a",
+  "start": 20.52,
+  "end": 20.64
+ },
+ {
+  "word": "single",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "word": "day.",
+  "start": 20.8,
+  "end": 21.12
+ },
+ {
+  "word": "Hit",
+  "start": 21.5,
+  "end": 21.7
+ },
+ {
+  "word": "two,",
+  "start": 21.7,
+  "end": 22.02
+ },
+ {
+  "word": "the",
+  "start": 22.18,
+  "end": 22.26
+ },
+ {
+  "word": "midterms.",
+  "start": 22.26,
+  "end": 22.84
+ },
+ {
+  "word": "A",
+  "start": 23.38,
+  "end": 23.52
+ },
+ {
+  "word": "Democrat",
+  "start": 23.52,
+  "end": 23.82
+ },
+ {
+  "word": "sweep",
+  "start": 23.82,
+  "end": 24.22
+ },
+ {
+  "word": "made",
+  "start": 24.22,
+  "end": 24.54
+ },
+ {
+  "word": "investors",
+  "start": 24.54,
+  "end": 25.02
+ },
+ {
+  "word": "fear",
+  "start": 25.02,
+  "end": 25.38
+ },
+ {
+  "word": "a",
+  "start": 25.38,
+  "end": 25.56
+ },
+ {
+  "word": "slowdown",
+  "start": 25.56,
+  "end": 26.0
+ },
+ {
+  "word": "in",
+  "start": 26.0,
+  "end": 26.22
+ },
+ {
+  "word": "the",
+  "start": 26.22,
+  "end": 26.34
+ },
+ {
+  "word": "data",
+  "start": 26.34,
+  "end": 26.52
+ },
+ {
+  "word": "center",
+  "start": 26.52,
+  "end": 26.82
+ },
+ {
+  "word": "build",
+  "start": 26.82,
+  "end": 27.06
+ },
+ {
+  "word": "out.",
+  "start": 27.06,
+  "end": 27.3
+ },
+ {
+  "word": "Hit",
+  "start": 27.72,
+  "end": 28.02
+ },
+ {
+  "word": "three,",
+  "start": 28.02,
+  "end": 28.44
+ },
+ {
+  "word": "November",
+  "start": 28.7,
+  "end": 28.84
+ },
+ {
+  "word": "9th,",
+  "start": 28.84,
+  "end": 29.56
+ },
+ {
+  "word": "and",
+  "start": 29.58,
+  "end": 29.84
+ },
+ {
+  "word": "this",
+  "start": 29.84,
+  "end": 30.04
+ },
+ {
+  "word": "one",
+  "start": 30.04,
+  "end": 30.28
+ },
+ {
+  "word": "was",
+  "start": 30.28,
+  "end": 30.46
+ },
+ {
+  "word": "Nvidia",
+  "start": 30.46,
+  "end": 30.9
+ },
+ {
+  "word": "only.",
+  "start": 30.9,
+  "end": 31.4
+ },
+ {
+  "word": "The",
+  "start": 32.12,
+  "end": 32.16
+ },
+ {
+  "word": "board",
+  "start": 32.16,
+  "end": 32.34
+ },
+ {
+  "word": "opened",
+  "start": 32.34,
+  "end": 32.74
+ },
+ {
+  "word": "an",
+  "start": 32.74,
+  "end": 32.94
+ },
+ {
+  "word": "independent",
+  "start": 32.94,
+  "end": 33.44
+ },
+ {
+  "word": "probe",
+  "start": 33.44,
+  "end": 33.86
+ },
+ {
+  "word": "into",
+  "start": 33.86,
+  "end": 34.1
+ },
+ {
+  "word": "the",
+  "start": 34.1,
+  "end": 34.26
+ },
+ {
+  "word": "alleged",
+  "start": 34.26,
+  "end": 34.64
+ },
+ {
+  "word": "targeting",
+  "start": 34.64,
+  "end": 35.14
+ },
+ {
+  "word": "of",
+  "start": 35.14,
+  "end": 35.4
+ },
+ {
+  "word": "its",
+  "start": 35.4,
+  "end": 35.54
+ },
+ {
+  "word": "CEO.",
+  "start": 35.54,
+  "end": 35.94
+ },
+ {
+  "word": "Alleged,",
+  "start": 36.64,
+  "end": 37.24
+ },
+ {
+  "word": "not",
+  "start": 37.38,
+  "end": 37.58
+ },
+ {
+  "word": "proven.",
+  "start": 37.58,
+  "end": 37.96
+ },
+ {
+  "word": "The",
+  "start": 38.48,
+  "end": 38.6
+ },
+ {
+  "word": "board",
+  "start": 38.6,
+  "end": 38.8
+ },
+ {
+  "word": "says",
+  "start": 38.8,
+  "end": 39.04
+ },
+ {
+  "word": "no",
+  "start": 39.04,
+  "end": 39.3
+ },
+ {
+  "word": "sign",
+  "start": 39.3,
+  "end": 39.64
+ },
+ {
+  "word": "secrets",
+  "start": 39.64,
+  "end": 40.02
+ },
+ {
+  "word": "were",
+  "start": 40.02,
+  "end": 40.24
+ },
+ {
+  "word": "compromised.",
+  "start": 40.24,
+  "end": 40.76
+ },
+ {
+  "word": "Huang",
+  "start": 41.52,
+  "end": 41.74
+ },
+ {
+  "word": "stays",
+  "start": 41.74,
+  "end": 42.12
+ },
+ {
+  "word": "CEO.",
+  "start": 42.12,
+  "end": 42.64
+ },
+ {
+  "word": "Online,",
+  "start": 43.22,
+  "end": 43.58
+ },
+ {
+  "word": "the",
+  "start": 43.88,
+  "end": 43.96
+ },
+ {
+  "word": "joke",
+  "start": 43.96,
+  "end": 44.22
+ },
+ {
+  "word": "writes",
+  "start": 44.22,
+  "end": 44.48
+ },
+ {
+  "word": "itself.",
+  "start": 44.48,
+  "end": 44.92
+ },
+ {
+  "word": "12",
+  "start": 45.52,
+  "end": 45.72
+ },
+ {
+  "word": "%",
+  "start": 45.72,
+  "end": 46.1
+ },
+ {
+  "word": "election,",
+  "start": 46.1,
+  "end": 46.5
+ },
+ {
+  "word": "10",
+  "start": 46.96,
+  "end": 47.14
+ },
+ {
+  "word": "%",
+  "start": 47.14,
+  "end": 47.5
+ },
+ {
+  "word": "erection.",
+  "start": 47.5,
+  "end": 47.98
+ },
+ {
+  "word": "It's",
+  "start": 48.4,
+  "end": 48.58
+ },
+ {
+  "word": "a",
+  "start": 48.58,
+  "end": 48.64
+ },
+ {
+  "word": "parody",
+  "start": 48.64,
+  "end": 48.94
+ },
+ {
+  "word": "joke,",
+  "start": 48.94,
+  "end": 49.4
+ },
+ {
+  "word": "not",
+  "start": 49.6,
+  "end": 49.72
+ },
+ {
+  "word": "a",
+  "start": 49.72,
+  "end": 49.9
+ },
+ {
+  "word": "real",
+  "start": 49.9,
+  "end": 50.14
+ },
+ {
+  "word": "split.",
+  "start": 50.14,
+  "end": 50.44
+ },
+ {
+  "word": "But",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "word": "here's",
+  "start": 51.12,
+  "end": 51.38
+ },
+ {
+  "word": "the",
+  "start": 51.38,
+  "end": 51.48
+ },
+ {
+  "word": "twist.",
+  "start": 51.48,
+  "end": 51.76
+ },
+ {
+  "word": "The",
+  "start": 52.42,
+  "end": 52.52
+ },
+ {
+  "word": "business",
+  "start": 52.52,
+  "end": 52.86
+ },
+ {
+  "word": "didn't",
+  "start": 52.86,
+  "end": 53.34
+ },
+ {
+  "word": "break.",
+  "start": 53.34,
+  "end": 53.52
+ },
+ {
+  "word": "Revenue,",
+  "start": 54.08,
+  "end": 54.44
+ },
+ {
+  "word": "96",
+  "start": 54.54,
+  "end": 55.1
+ },
+ {
+  "word": ".2",
+  "start": 55.1,
+  "end": 55.78
+ },
+ {
+  "word": "billion",
+  "start": 55.78,
+  "end": 56.08
+ },
+ {
+  "word": "dollars,",
+  "start": 56.08,
+  "end": 56.62
+ },
+ {
+  "word": "up",
+  "start": 56.8,
+  "end": 56.96
+ },
+ {
+  "word": "106%.",
+  "start": 56.96,
+  "end": 58.46
+ },
+ {
+  "word": "Earnings",
+  "start": 58.46,
+  "end": 59.42
+ },
+ {
+  "word": "on",
+  "start": 59.42,
+  "end": 59.54
+ },
+ {
+  "word": "November",
+  "start": 59.54,
+  "end": 59.82
+ },
+ {
+  "word": "17th",
+  "start": 59.82,
+  "end": 60.88
+ },
+ {
+  "word": "decide",
+  "start": 60.88,
+  "end": 61.02
+ },
+ {
+  "word": "what",
+  "start": 61.02,
+  "end": 61.38
+ },
+ {
+  "word": "happens",
+  "start": 61.38,
+  "end": 61.76
+ },
+ {
+  "word": "next.",
+  "start": 61.76,
+  "end": 62.1
+ }
+]

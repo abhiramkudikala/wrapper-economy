@@ -1,0 +1,192 @@
+{
+ "caption_grammar": "speedy_devv: active word = bold white keyword inside a thin blue corner-dotted selection box (#2E6BFF outline + 4 corner dots, dark-blue fill); NO yellow flood (upload-77)",
+ "project": "nvidia-whats-wrong",
+ "shots": [
+  {
+   "beat": "HOOK",
+   "caption_mode": "word-highlight",
+   "end": 6.78,
+   "motion": [
+    "word-pop",
+    "line-draw",
+    "push-in"
+   ],
+   "on_screen": [
+    "hook line 1 (at 0.00, word 'The')",
+    "falling chart draws (0.00-6.78, no labels)",
+    "hook line 2 (at 4.18, word 'The')"
+   ],
+   "shot": "S01",
+   "start": 0.0,
+   "state": "locked",
+   "transition_in": "cold open",
+   "visual": {
+    "asset": "code diagram \u2014 falling line chart, no numbers",
+    "framing": "hero text + chart draw",
+    "type": "diagram"
+   },
+   "vo": "The world's most valuable chipmaker lost a fifth of its value in a month. The chips didn't break. Something else did."
+  },
+  {
+   "beat": "BEAT 2 \u2014 THE CHART",
+   "caption_mode": "word-highlight",
+   "end": 13.92,
+   "motion": [
+    "word-pop",
+    "count-up",
+    "push-in"
+   ],
+   "on_screen": [
+    "NVIDIA reveal (at 7.62, word 'Nvidia')",
+    "$229 label (at 8.40, word '$229')",
+    "$177 label (at 9.96, word '$177')",
+    "-22.6% count-up LANDS (at 12.24, word '.6')"
+   ],
+   "shot": "S02",
+   "start": 6.78,
+   "state": "locked",
+   "transition_in": "slide",
+   "visual": {
+    "asset": "code diagram \u2014 same falling chart, now labelled",
+    "framing": "reveal title + labelled chart + big number",
+    "type": "diagram"
+   },
+   "vo": "In one month, Nvidia fell from two hundred twenty-nine dollars to a hundred seventy-seven. Down twenty-two point six percent."
+  },
+  {
+   "beat": "BEAT 3 \u2014 HIT 1",
+   "caption_mode": "word-highlight",
+   "end": 21.52,
+   "motion": [
+    "card pop",
+    "bars grow",
+    "push-in"
+   ],
+   "on_screen": [
+    "NOV 5 tag (at 13.92, word 'Hit')",
+    "H100 photo (at 13.92, shot start)",
+    "NVDA -9.3% bar label (at 18.90, word '9')",
+    "SMH -11.2% bar label (at 19.90, word 'percent')",
+    "IN A SINGLE DAY chip (at 20.32, word 'in')"
+   ],
+   "shot": "S03",
+   "start": 13.92,
+   "state": "locked",
+   "transition_in": "whip",
+   "visual": {
+    "asset": "a01-h100-gpu.png",
+    "framing": "GPU photo + two-bar comparison",
+    "type": "image"
+   },
+   "vo": "Hit one, November fifth. The whole AI trade sold off. Nvidia fell nine point three percent in a single day."
+  },
+  {
+   "beat": "BEAT 4 \u2014 HIT 2",
+   "caption_mode": "word-highlight",
+   "end": 27.73,
+   "motion": [
+    "card pop",
+    "push-in"
+   ],
+   "on_screen": [
+    "HIT 2 tag (at 21.52, word 'Hit')",
+    "data-centre photo (at 21.52, shot start)",
+    "DEMOCRAT SWEEP card (at 23.52, word 'Democrat')",
+    "SLOWDOWN chip (at 25.56, word 'slowdown')"
+   ],
+   "shot": "S04",
+   "start": 21.52,
+   "state": "locked",
+   "transition_in": "black-cut",
+   "visual": {
+    "asset": "a02-datacenter.jpg",
+    "framing": "black stage, photo + paper card + chip",
+    "type": "image"
+   },
+   "vo": "Hit two, the midterms. A Democrat sweep made investors fear a slowdown in the data centre buildout."
+  },
+  {
+   "beat": "BEAT 5 \u2014 HIT 3",
+   "caption_mode": "word-highlight",
+   "end": 43.24,
+   "motion": [
+    "card pop",
+    "stamp",
+    "push-in"
+   ],
+   "on_screen": [
+    "HIT 3 tag (at 27.73, word 'Hit')",
+    "NVIDIA HQ photo (at 27.73, shot start)",
+    "NVIDIA ONLY chip (at 30.46, word 'Nvidia')",
+    "PROBE card (at 32.14, word 'board')",
+    "ALLEGED \u2014 NOT PROVEN stamp (at 36.62, word 'Alleged,')",
+    "NO SIGN SECRETS COMPROMISED chip (at 39.04, word 'no')",
+    "HUANG STAYS CEO chip (at 41.54, word 'Huang')"
+   ],
+   "shot": "S05",
+   "start": 27.73,
+   "state": "locked",
+   "transition_in": "fade",
+   "visual": {
+    "asset": "a03-nvidia-hq.jpg",
+    "framing": "HQ photo banner + stacked evidence cards, slow push-in (FIX loop 1: HQ photo at shot start kills the tag-only freeze/black windows; ALLEGED TARGETING chip dropped \u2014 the stamp carries the allegation)",
+    "type": "image"
+   },
+   "vo": "Hit three, November ninth \u2014 and this one was Nvidia only. The board opened an independent probe into the alleged targeting of its CEO. Alleged, not proven. The board says no sign secrets were compromised. Huang stays CEO."
+  },
+  {
+   "beat": "BEAT 6 \u2014 THE JOKE",
+   "caption_mode": "word-highlight",
+   "end": 50.88,
+   "motion": [
+    "pop",
+    "push-in"
+   ],
+   "on_screen": [
+    "PARODY JOKE \u2014 NOT REAL label (at 43.24, shot start)",
+    "THE JOKE WRITES ITSELF chip (at 43.96, word 'joke')",
+    "12% ELECTION (at 45.50, word '12')",
+    "10% ERECTION (at 46.94, word '10')",
+    "NOT A REAL SPLIT chip (at 48.64, word 'parody')"
+   ],
+   "shot": "S06",
+   "start": 43.24,
+   "state": "locked",
+   "transition_in": "punch",
+   "visual": {
+    "asset": "code diagram \u2014 parody card, labelled throughout",
+    "framing": "label + two big lines + chip",
+    "type": "diagram"
+   },
+   "vo": "Online, the joke writes itself. Twelve percent election, ten percent erection. It's a parody joke, not a real split."
+  },
+  {
+   "beat": "BEAT 7 \u2014 THE TWIST",
+   "caption_mode": "word-highlight",
+   "end": 62.3,
+   "motion": [
+    "word-pop",
+    "count-up",
+    "push-in"
+   ],
+   "on_screen": [
+    "TWIST line (at 50.88, word 'But')",
+    "Q2 REVENUE tag (at 53.52, word 'Revenue')",
+    "$96.2B count-up LANDS (at 55.12, word '.2'), counting from shot start 50.88",
+    "+106% chip (at 56.96, word '106')",
+    "EARNINGS NOV 17 tag (at 58.90, word 'Earnings')",
+    "DECIDE WHAT HAPPENS NEXT closer (at 61.02, word 'decide')"
+   ],
+   "shot": "S07",
+   "start": 50.88,
+   "state": "locked",
+   "transition_in": "slide",
+   "visual": {
+    "asset": "code diagram",
+    "framing": "twist line + big number + chip + tags + closer",
+    "type": "diagram"
+   },
+   "vo": "But here's the twist. The business didn't break. Revenue ninety-six point two billion dollars, up a hundred and six percent. Earnings on November seventeenth decide what happens next."
+  }
+ ]
+}

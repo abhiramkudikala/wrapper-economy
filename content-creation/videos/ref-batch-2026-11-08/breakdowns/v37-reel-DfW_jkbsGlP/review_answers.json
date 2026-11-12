@@ -1,0 +1,366 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-10.40",
+   "label_probs": {
+    "cg_3d": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Nintendo Switch console is a 3D render (clean studio shading, floating game card); Mario Kart gameplay pixels play on its screen — real game footage embedded inside the rendered device",
+    "Community avatar cloud (dozens of circular profile photos) and Nintendo logos are composited on a black code stage; kinetic captions 'Nintendo', 'So the community', 'Mario Kart,', 'like any other app.' with selection-boxed keywords",
+    "No host in the first frames — the Switch is the hook's hero, not the presenter"
+   ],
+   "description": "Hook: 'Nintendo — So the community — Mario Kart, — like any other app.' A 3D Switch with Mario Kart on screen, a cloud of community avatars, a floating game card. The community, not the company, is the subject.",
+   "embedded_assets": [
+    "Mario Kart gameplay footage (on the Switch screen)",
+    "Nintendo Switch 3D render",
+    "Community avatar photos"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "10.40-12.97",
+   "label_probs": {
+    "code_render": 0.6,
+    "cg_3d": 0.4
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; iPhone is a 3D render with Zelda gameplay footage on its screen; giant black '?' is flat vector type",
+    "Host poses: scratching head, shrugging, pointing up — the question beat is acted by the host's body"
+   ],
+   "description": "The question beat: 'But how is that even possible on — An' — the iPhone running Zelda, a giant '?', a floating Switch game card. The whole video's question in one shot (2.6s).",
+   "embedded_assets": [
+    "Zelda gameplay footage (on the iPhone screen)",
+    "iPhone 3D render"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "12.97-36.43",
+   "label_probs": {
+    "code_render": 0.6,
+    "screen_capture": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "White code stage; the iPhone teardown photos (logic board, NVIDIA chip, arm label, 'svc #0x21' code tags) are real hardware photos composited onto the stage — iFixit-style teardown imagery",
+    "Switch with 'NINTENDO SWITCH' red screen and a code card (main=0x185c, svc #0x21) are flat recreations; host: pointing, arms crossed, thumbs-up"
+   ],
+   "description": "The explainer, part 1 (23.5s, longest explanatory hold): 'An emulator — create — made by — directly on your iPhone's chip.' Teardown photos prove the claim: the Switch's chip, the iPhone's chip, the same svc calls.",
+   "embedded_assets": [
+    "iPhone teardown photos (real hardware photos)",
+    "Switch screen recreation",
+    "Code card recreation (svc #0x21)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "36.43-50.37",
+   "label_probs": {
+    "cg_3d": 0.5,
+    "code_render": 0.5
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; red Joy-Con is a 3D render, the phone shows Zelda gameplay footage, the code card (int Helper_MultiplyHighS32) and the '22,946 shaders - Tears of the Kingdom' stat card are flat recreations",
+    "iPhone teardown photo continues from shot 3; host: thumbs-up, hands together, hand on chin, facepalm/wiping sweat"
+   ],
+   "description": "The explainer, part 2: 'the controller: ... of tiny ... none of it.' The Joy-Con, the shader count (22,946), the MultiplyHighS32 helper — how the emulator translates the Switch's work. Host facepalms at the difficulty.",
+   "embedded_assets": [
+    "Joy-Con 3D render",
+    "Zelda gameplay footage (on phone screen)",
+    "iPhone teardown photo",
+    "Code card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "50.37-52.33",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; the phone with the GitHub repo card (seedds / nxnative) is a flat recreation; the star count ANIMATES 0 → 9.2k → 10.5k across the four frames — a live counter, not a screenshot",
+    "Host: both index fingers up in every frame — the 'this is the one' pose"
+   ],
+   "description": "The project reveal (2s bridge): 'nxnative — nxnative fixes all — before' — the GitHub star count ticks up live from 0 to 10.5k. The proof number IS the scene.",
+   "embedded_assets": [
+    "GitHub repo card recreation (seedds/nxnative, animated star count)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "52.33-64.33",
+   "label_probs": {
+    "code_render": 0.8,
+    "screen_capture": 0.2
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; terminal window (nxnative - zsh, host_gate, hle_audio.c), MacBook with the green 'M' grid ('16,266 of 16,268 Mario - nxnative docs') and iPhone with cable are flat recreations",
+    "Kinetic captions 'before you / with its / Apple's / iPhone' — the build-it-yourself beat"
+   ],
+   "description": "The build beat: 'before you — with its — Apple's — iPhone' — terminal commands, the 16,266-docs grid, the iPhone on a cable. The video teaches that you build it yourself.",
+   "embedded_assets": [
+    "Terminal window recreation",
+    "MacBook docs-grid recreation",
+    "iPhone-on-cable recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "64.33-74.27",
+   "label_probs": {
+    "code_render": 0.6,
+    "cg_3d": 0.4
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; iPhone with Zelda gameplay footage (touch controls visible), the 60/30 fps comparison cards and the game-cover mosaic counting 113 → 115 are flat/code compositions with embedded game footage",
+    "Host: pointing, FLEXING (both arms up — new pose), hand on chin, hands on cheeks (shock)"
+   ],
+   "description": "The proof beat: 'iPhone app. — runs it at 30, — of 115' — Zelda at 60 fps every vsync / 30 fps every 2nd vsync on Switch, and a mosaic of 115 game covers counting up. Host flexes, then holds his cheeks in shock.",
+   "embedded_assets": [
+    "Zelda gameplay footage (on iPhone screen)",
+    "Game-cover mosaic (115 covers)",
+    "60/30 fps comparison cards"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "74.27-79.47",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White stage that DARKENS to grey in the last frame — a tonal shift for the bad news; the '115' mosaic, the Acknowledgements card (Ryujinx MIT, Yuzu) and the GitHub 404 cards (github.com/yuzu-emu/yuzu, 404, 'This is not the web page you are looking for') are flat recreations",
+    "Host: hands on cheeks, hand on chin, peace sign, hand over mouth"
+   ],
+   "description": "The twist: 'of 115 games. — comes from — the two — Nintendo shut down.' The 115-game mosaic, the Ryujinx/Yuzu credits, then the GitHub 404s — Nintendo killed the emulators this project builds on. The stage itself goes grey.",
+   "embedded_assets": [
+    "Game-cover mosaic with '115'",
+    "Acknowledgements card recreation",
+    "GitHub 404 cards recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "79.47-91.77",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; MacNativeGames repo card (ly05010419, Star 6.7k), README with the highlighted line 'an AI assistant is my one-click build option', the install-zelda script and the 'Tears of the Kingdom.ipa' + '00,000' counter are flat recreations",
+    "Host: open palm, pointing, waving, DRINKING FROM A MUG (new prop)"
+   ],
+   "description": "The workaround: 'A — on an iPhone — is the installer: — for you.' A one-click installer repo, an AI assistant as the build option, the .ipa file. Host drinks from a mug — the casual beat after the bad news.",
+   "embedded_assets": [
+    "MacNativeGames repo card recreation",
+    "README card recreation",
+    "Install script card recreation",
+    "Coffee mug prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "91.77-111.53",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White stage darkening to grey; the GitHub star counter TICKS live (10,531 → 10,535 → 10,540) across the frames; the Zelda Breath of the Wild store page, iPhone 15, 'Nothing from any game is in this repository' README and 'shader split 60 min' / AltStore cards are flat recreations",
+    "Host: pointing, peace sign, pointing, hand-up stop"
+   ],
+   "description": "The legitimacy beat (19.8s): 'And — and a free — an iPhone 15 — from the App Store.' The star counter ticks live while the video stresses: free, your own iPhone 15, from the App Store, nothing from any game in the repo. The legal cover, told as a counter.",
+   "embedded_assets": [
+    "GitHub star counter (live ticking)",
+    "Zelda store-page recreation",
+    "README card recreation",
+    "AltStore card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "111.53-122.87",
+   "label_probs": {
+    "code_render": 0.6,
+    "screen_capture": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Black code stage + host as before, but the last frames embed a REAL Instagram DM screenshot (@speedy_devv, 'Replied to your comment SWITCH', 'Here you go', seedds/nxnative 10.5k, ly05010419/MacNativeGames 6.7k) — real app UI pixels",
+    "Switch + phone, Mario Kart gameplay on the phone, share sheet with avatars (mei.lin, daniel.zafar, lucas_r, sofia.m) are code compositions"
+   ],
+   "description": "The CTA, shown not just spoken: 'from your own Switch, ... Mario Kart rival. ... GitHub pages.' The final frame is the DM thread itself — 'Replied to your comment SWITCH, Here you go' with both repo links. The comment-to-DM mechanic is demonstrated on screen as social proof. Host: shrug, holding keys, holding a game disc, thumbs-up.",
+   "embedded_assets": [
+    "Real Instagram DM screenshot (@speedy_devv, 'SWITCH' reply)",
+    "Mario Kart gameplay footage (on phone screen)",
+    "Share-sheet recreation",
+    "Keys prop + game-disc prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera — fully code-rendered stage with 3D-rendered devices, real game footage on device screens, and real teardown photos composited in; fixed 9:16 composition with diagram middle, host bottom.",
+   "gear_guess": "None — built in code (getkeyframes.com per creator bio/captions)."
+  },
+  "lighting": {
+   "lighting_overall": "No lighting — flat vector; the 3D devices have baked-in studio shading; game footage and teardown photos have their own light."
+  },
+  "grade": {
+   "grade_overall": "Natural/flat: white stage, black stage, grey bad-news stage, blue selection boxes, red host shirt; game footage and teardown photos carry their own colour; no film grade."
+  },
+  "editing": {
+   "editing": "11 shots in 122.9s, 4.9 cuts/min, 11.17s average shot; long holds with motion inside the diagrams (counters ticking, mosaic counting, star counts animating). Transitions are hard cuts on narration boundaries; stage flips white<->black plus the grey bad-news shift are the pattern interrupts. No persistent nav — continuity comes from the live counters and the recurring $0→10.5k star count. No camera movement (fixed code stage); the host pose changes per beat instead."
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 122.87s."
+  }
+ },
+ "cast": {
+  "style": "Code-rendered flat-vector explainer on clean solid stages (white/black flip per beat, grey for the bad-news beat); one persistent 2D cartoon host bottom-frame; NO persistent nav this time — instead live counters (GitHub stars ticking, 115-game mosaic counting) carry continuity; kinetic type with selection-box keyword highlights; real game footage and real teardown photos embedded inside 3D-rendered devices.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Host",
+    "kind": "2D cartoon character (code-drawn)",
+    "look": "Young man, brown hair, green mirrored visor sunglasses, red t-shirt; ~16 poses: thumbs-up, pointing up, arms crossed, hand-up stop, waving, hand on chest, hand on chin (thinking), peace sign, both index fingers up, scratching head, shrugging, flexing (both arms up), hands on cheeks (shock), hand over mouth, facepalm/wiping sweat, drinking from a mug, holding keys, holding a game disc, open palm",
+    "role": "Presenter/reactor — stands bottom-frame in nearly every shot (absent from the hook's first frames — the Switch is the hero there), reacts to each number and twist; voice-over only",
+    "voice": "Male voice-over, calm teacher pace (TTS per audio forensics)",
+    "shots": [
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_007",
+     "shot_008",
+     "shot_009",
+     "shot_010",
+     "shot_011"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "White solid stage",
+    "when": "shots 2, 3, 5, 6, 7, 8, 10",
+    "set": "Clean white stage, black kinetic type, selection-box keywords (light blue box on white); game footage and teardown photos embedded in device renders; host bottom-frame"
+   },
+   {
+    "id": "S2",
+    "where": "Black solid stage",
+    "when": "shots 1, 4, 9, 11",
+    "set": "Clean black stage, white kinetic type, dark device renders; same host; stage flips white-black are the pattern interrupts"
+   },
+   {
+    "id": "S3",
+    "where": "Grey stage (bad-news beat)",
+    "when": "shot 8 (last frame), shot 10 (last frames)",
+    "set": "The white stage darkens to grey exactly on 'Nintendo shut down' and the App Store legitimacy beat — a tonal shift, not a new stage"
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": true,
+    "what": "Animated sticker/GIF, persistent layer 74.4–91.7s (per tool: packaging timeline) — to confirm by eye what it depicts"
+   }
+  ],
+  "missed": [
+   "Coffee mug prop in the host's hand (shot 9), keys prop + game-disc prop (shot 11) — drawn props, not stickers",
+   "Real Instagram DM screenshot embedded in the final frames (shot 11) — the comment-to-DM proof",
+   "Real teardown photos (shots 3–4) and real game footage on device screens (shots 1, 2, 4, 7, 11)"
+  ]
+ }
+}

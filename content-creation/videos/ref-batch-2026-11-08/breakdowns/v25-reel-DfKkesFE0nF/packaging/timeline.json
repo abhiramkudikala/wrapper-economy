@@ -1,0 +1,233 @@
+{
+ "video": "reel-DfKkesFE0nF.mp4",
+ "duration": 83.73,
+ "play_res": [
+  1080,
+  1920
+ ],
+ "caption_system": {
+  "placement": "top-center",
+  "first_line_top_pct": 17.0,
+  "font_size_px_at_1080": 80,
+  "cap_height_pct": 2.9,
+  "line_height_px_at_1080": 66,
+  "max_lines": 2,
+  "base": "grey",
+  "active_word": "white bold",
+  "keyword": "lime bold + underline",
+  "background": "none",
+  "style": "karaoke word-by-word"
+ },
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 2.38,
+   "text": "What's the actual difference between Claude Duet,"
+  },
+  {
+   "t0": 2.92,
+   "t1": 3.7,
+   "text": "ChatGPT's dots,"
+  },
+  {
+   "t0": 4.08,
+   "t1": 5.4,
+   "text": "Grok Bot, and Meta's Muse?"
+  },
+  {
+   "t0": 5.78,
+   "t1": 7.52,
+   "text": "Under the hood, they're built the same way."
+  },
+  {
+   "t0": 7.66,
+   "t1": 10.08,
+   "text": "Each one is a chat model like the one you already use,"
+  },
+  {
+   "t0": 10.22,
+   "t1": 11.9,
+   "text": "with its own computer and an alarm clock."
+  },
+  {
+   "t0": 12.1,
+   "t1": 13.98,
+   "text": "The real difference is what wakes it up."
+  },
+  {
+   "t0": 14.34,
+   "t1": 16.92,
+   "text": "Imagine you wake up and Claude Duet has already messaged you."
+  },
+  {
+   "t0": 17.16,
+   "t1": 19.48,
+   "text": "Three things need you today, and the replies are drafted."
+  },
+  {
+   "t0": 19.78,
+   "t1": 21.68,
+   "text": "It did that on its own computer in the cloud,"
+  },
+  {
+   "t0": 21.88,
+   "t1": 23.0,
+   "text": "so your phone could stay off,"
+  },
+  {
+   "t0": 23.1,
+   "t1": 24.48,
+   "text": "but it wasn't awake all night."
+  },
+  {
+   "t0": 24.68,
+   "t1": 26.6,
+   "text": "The model only runs when something wakes it."
+  },
+  {
+   "t0": 26.78,
+   "t1": 27.74,
+   "text": "That's called a trigger."
+  },
+  {
+   "t0": 27.74,
+   "t1": 29.94,
+   "text": "A clock, like every weekday at nine,"
+  },
+  {
+   "t0": 30.12,
+   "t1": 32.1,
+   "text": "or an event, like a new message in Slack."
+  },
+  {
+   "t0": 32.38,
+   "t1": 34.88,
+   "text": "It wakes, reads what changed in your inbox and calendar,"
+  },
+  {
+   "t0": 35.14,
+   "t1": 36.26,
+   "text": "and asks one question."
+  },
+  {
+   "t0": 36.44,
+   "t1": 37.32,
+   "text": "Does this need you?"
+  },
+  {
+   "t0": 37.44,
+   "t1": 39.44,
+   "text": "If not, it goes back to sleep without a word."
+  },
+  {
+   "t0": 39.7,
+   "t1": 41.4,
+   "text": "If it does, it drafts the work,"
+  },
+  {
+   "t0": 41.56,
+   "t1": 43.78,
+   "text": "and before it sends, pays, or deletes anything,"
+  },
+  {
+   "t0": 43.98,
+   "t1": 45.86,
+   "text": "it shows you exactly what it's about to do."
+  },
+  {
+   "t0": 46.06,
+   "t1": 47.74,
+   "text": "But every check uses up your plan."
+  },
+  {
+   "t0": 47.92,
+   "t1": 49.96,
+   "text": "That's why Duet only checks every few hours,"
+  },
+  {
+   "t0": 50.16,
+   "t1": 52.62,
+   "text": "so something urgent can land right after a check and wait."
+  },
+  {
+   "t0": 53.0,
+   "t1": 54.24,
+   "text": "So here's what wakes each one."
+  },
+  {
+   "t0": 54.42,
+   "t1": 55.58,
+   "text": "Duet runs on the clock."
+  },
+  {
+   "t0": 55.58,
+   "t1": 58.72,
+   "text": "Dots also wakes on events and can set its own next alarm."
+  },
+  {
+   "t0": 59.0,
+   "t1": 60.96,
+   "text": "Grok Bot lets you run up to about 50 bots"
+  },
+  {
+   "t0": 60.96,
+   "t1": 62.04,
+   "text": "that can wake each other up,"
+  },
+  {
+   "t0": 62.2,
+   "t1": 63.74,
+   "text": "and Muse lives in WhatsApp too,"
+  },
+  {
+   "t0": 63.84,
+   "t1": 65.1,
+   "text": "and wakes when your calendar changes."
+  },
+  {
+   "t0": 65.54,
+   "t1": 66.58,
+   "text": "Muse is free to start."
+  },
+  {
+   "t0": 66.88,
+   "t1": 69.88,
+   "text": "Duet comes with Claude's $20 plan by waitlist in the US."
+  },
+  {
+   "t0": 70.2,
+   "t1": 71.96,
+   "text": "Grok Bot with X's $30 Premium,"
+  },
+  {
+   "t0": 72.28,
+   "t1": 74.5,
+   "text": "and dots with ChatGPT Pro from $100."
+  },
+  {
+   "t0": 74.96,
+   "t1": 76.42,
+   "text": "So what's the actual difference?"
+  },
+  {
+   "t0": 76.66,
+   "t1": 77.34,
+   "text": "Not the AI."
+  },
+  {
+   "t0": 77.56,
+   "t1": 78.7,
+   "text": "It's what wakes it up."
+  },
+  {
+   "t0": 79.0,
+   "t1": 80.92,
+   "text": "Send this to the friends, still trying to pick one,"
+  },
+  {
+   "t0": 81.08,
+   "t1": 83.62,
+   "text": "and follow if you want AI to finally make sense."
+  }
+ ]
+}

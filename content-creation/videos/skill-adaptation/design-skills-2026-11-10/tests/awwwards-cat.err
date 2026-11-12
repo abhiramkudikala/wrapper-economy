@@ -1,0 +1,7 @@
+awwwards-mcp: live capture/analyze/motion tools need Playwright - run:  npm install -g awwwards-mcp playwright ffmpeg-static && npm exec --global -- playwright install chromium  (use the installed awwwards-mcp, not npx; restart your agent afterward)
+  last error: browserType.launch: Executable doesn't exist at /home/hatch/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run
+awwwards-mcp: optional - bundle de-obfuscation/unpack mode needs webcrack - run:  npm install -g webcrack  (restart your agent afterward; bundle fetch/grep works without it)
+

@@ -1,0 +1,14 @@
+duration 137.0s  peak 0.909  rms 0.1402
+1s RMS min/max/median: 0.0342 0.2051 0.1369
+RMS per 10s block: [0.144, 0.129, 0.139, 0.134, 0.129, 0.135, 0.139, 0.135, 0.144, 0.131, 0.144, 0.128, 0.142]
+silent (<-45dBFS) fraction of 100ms windows: 0.066
+BPM candidates (lag peak -> bpm, acf value):
+  64.6 BPM  acf=-2.5
+  143.6 BPM  acf=-3.7
+  76.0 BPM  acf=-5.6
+  95.7 BPM  acf=-7.9
+strong onsets (>0.25, >=120ms apart): 341
+first 30 onset times (s): [0.09, 0.3, 0.6, 0.88, 1.11, 1.32, 1.76, 2.11, 2.58, 3.23, 3.39, 3.53, 4.6, 4.71, 4.83, 4.95, 5.6, 5.9, 6.11, 6.32, 6.69, 7.2, 7.34, 8.15, 9.22, 9.43, 9.64, 9.87, 10.45, 10.7]
+onsets per 10s block: [28, 28, 22, 26, 24, 24, 25, 22, 20, 23, 28, 27, 29, 15]
+mean spectral centroid: 1633 Hz
+energy share: bass<300Hz 0.28  voice 300-3400 0.54  high>3400 0.17

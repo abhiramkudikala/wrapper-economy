@@ -1,0 +1,22 @@
+name: local_brand_profile
+title: Local brand profile
+description: Load or build The Wrapper Economy's brand profile — the durable record of who the brand is, who it serves, how it sounds, and what it will and won't say. Use FIRST, before any other social skill, when brand context isn't already loaded; to set up, review, or update the brand.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: retired
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_brand_profile:57200135ac75fea6db40c3325990736105c74aee1c1973ec3f807b546ac9a7c3
+  - run_brief:learned_skills_consolidation:15_active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window references local_brand_profile; brand setup work proceeds through local_content_strategy with no regression.
+    window_days: 21
+  rationale: Retirement of local_brand_profile, superseded by the merged local_content_strategy under the same finding. Its five-decision brand method is preserved as the first section of the merged skill.
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

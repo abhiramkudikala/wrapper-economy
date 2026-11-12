@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Breakdown — v12: How Is This Candy Still ₹1?</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.55}
+h1{font-size:26px}h2{font-size:20px;border-bottom:2px solid #eee;padding-bottom:4px;margin-top:32px}
+h3{font-size:16px}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f5f5f5}blockquote{background:#fff8e1;border-left:4px solid #f5b301;padding:12px 16px;margin:16px 0}
+.star{background:#fff3cd;border:1px solid #f0c040;border-radius:8px;padding:14px 18px}
+code{background:#f2f2f2;padding:1px 5px;border-radius:4px}
+.warn{background:#fdecea;border:1px solid #e0a0a0;border-radius:8px;padding:12px 16px}
+img{max-width:100%}li{margin-bottom:4px}
+</style></head><body>
+<h1>Breakdown — v12: “How Is This Candy Still ₹1?” (reel-Dd1bjwMPiQH)</h1>
+<p><b>Source:</b> <code>content-creation/references/reel-Dd1bjwMPiQH.mp4</code> — Instagram reel, 85.0 s, 720×1280, 30 fps, posted 28/09/2026, <b>72,141 likes, 164 comments</b>. Account: <b>Indian Finance Academy</b>.</p>
+<p><b>What it is:</b> A 2D illustrated shrinkflation explainer set in a kirana shop — why a ₹1 candy can stay ₹1 for 25 years while everything else gets expensive.</p>
+
+<div class="star"><h2 style="border:0;margin-top:0">⭐ SINGLE BIGGEST STRENGTH: STORYTELLING</h2>
+<p>The video turns a dry economics concept into a tight three-act causal chain with a hidden third option as the twist — and it <i>proves</i> every step with a concrete visual instead of asserting it:</p>
+<ul>
+<li><b>0–5 s — paradox hook:</b> “Ever wondered why a candy that cost ₹1 when you were a child can still cost ₹1?” over a June 2001 calendar and the same candy jars.</li>
+<li><b>17–22 s — the math makes the dilemma real:</b> a balance scale tips as the narration works out that a 10% cost rise makes the “mathematically correct new price ₹1.10”.</li>
+<li><b>32–35 s — the trap closes:</b> sugar, milk and wrapper each get a “+10%” weight dropped on them; the choice is forced: keep ₹1 or double to ₹2.</li>
+<li><b>52–55 s — the twist:</b> “So <i>instead of doubling</i> the candy, manufacturers start <i>squeezing</i> the candy inward” — a press machine crushes the candy while the jar keeps its ₹1 sticker. The word “shrinkflation” only arrives <i>after</i> the viewer has seen the mechanism.</li>
+<li><b>61–64 s — the proof:</b> a biscuit pack’s readout flips <b>100 g → 75 g</b> under a huge teal <b>SHRINKFLATION</b> title; then the chocolate factory shows the filling gauge dropping <b>4.8 g → 4.4 g</b>.</li>
+<li><b>78–81 s — the payoff:</b> “All in the pursuit of preserving the magical price tag of 1 Rupee” — back in the same shop from the opening shot.</li>
+</ul>
+<p>The signature device is the <b>countdown</b>: at 10 s a giant stopwatch promises “70 SECONDS”, then shrinks to a small stopwatch HUD ticking 70 → 1 for the rest of the video. The promise is made, shown, and kept on screen.</p></div>
+
+<h2>Method — manual fallback</h2>
+<div class="warn"><p><b>rea-video did NOT complete.</b> Attempt 1 (previous worker) left only an empty <code>shots/</code> folder. Attempt 2 was killed by a 1500 s timeout with zero output. Attempt 3 detected <b>9 shots</b> then stalled in shot-forensics for 35+ minutes: 12 sibling rea-video runs at once on a 4-core / 7.7 GB machine (load average 50–75). It is still running in the background in case it finishes later — nothing in this report depends on it.</p>
+<p><b>Done instead:</b> 85 frames at 1 fps, all viewed; full caption track read off the frames (the captions <i>are</i> the narration); audio forensics with a numpy script on <code>stems/original.wav</code>. Whisper-small died silently under the same CPU starvation, but <b>Whisper-tiny completed late and confirmed the caption-derived script almost word for word</b> (full transcript with word timings in <code>transcript.txt</code>). One correction it forced: “while almost <b>everything else</b> has become more expensive?” and “instead of doubling <b>the price of</b> the candy”. Whisper mishears “ten-paise” as “10%” and “₹1.10” as “one rupee 10%” — the on-screen captions are authoritative for those.</p></div>
+
+<h2>Verdict — 2D vector illustration animation (code/template render), 100%</h2>
+<table><tr><th>Label</th><th>Share</th><th>Confidence</th></tr>
+<tr><td>2D illustration / code-template render</td><td>100% (85.0 s)</td><td><b>0.85</b></td></tr>
+<tr><td>Live action / 3D / AI video / still+pan</td><td>0%</td><td>—</td></tr></table>
+<p><b>Evidence it is drawn, not filmed and not AI video:</b> geometry perfectly stable across 85 s — the same jars, the same shopkeeper hand with the red-yellow kalava thread, the same calendar reappear with zero drift; hands anatomically consistent in every frame; all on-screen text renders perfectly; no flicker or deformation. <b>Exact authoring tool — to confirm:</b> most likely After Effects + Illustrator assets (judgement, not fact).</p>
+
+<h2>Structure / arc (seconds)</h2>
+<table><tr><th>Time</th><th>Beat</th><th>What happens on screen</th></tr>
+<tr><td>0–5</td><td>Hook</td><td>Candy jars; June 2001 calendar; ₹1 coin and candy on the counter. “Ever wondered why a candy that cost ₹1 when you were a child can still cost ₹1?”</td></tr>
+<tr><td>5–10</td><td>Stakes</td><td>June 2026; ₹1 coin stacks grow; chai, milk. “…while almost [everything has] become more expensive?”</td></tr>
+<tr><td>10–12.5</td><td>Promise</td><td>Giant stopwatch: “70 SECONDS”. “We’ll answer that in just 70 seconds.”</td></tr>
+<tr><td>12.5–29.5</td><td>Math</td><td>Balance scale: cost +10% → correct price ₹1.10; ten-paise change problem. Countdown HUD appears top-left ~14 s.</td></tr>
+<tr><td>29.5–41</td><td>Dilemma</td><td>Factory conveyor; stickers ₹1 → ₹1.10 → ₹2; sugar, milk, wrapper each +10%. Keep ₹1 or double to ₹2.</td></tr>
+<tr><td>41–49.5</td><td>One coin, one candy</td><td>₹2 jar vs ₹1 jar; one coin on the counter. “One coin, one candy, no calculation.”</td></tr>
+<tr><td>49.5–59.5</td><td>Turn</td><td>Press machine squeezes the candy inward; jar keeps its ₹1 sticker. “This is a form of shrinkflation…”</td></tr>
+<tr><td>59.5–75</td><td>Evidence</td><td>Biscuit 100 g → 75 g under SHRINKFLATION title. Chocolate factory: filling 4.8 g → 4.4 g; recipe cheaper; wrapper lighter.</td></tr>
+<tr><td>75–85</td><td>Payoff + end card</td><td>Boxes on conveyor; return to the shop; candy picked up for ₹1. “All in the pursuit of preserving the magical price tag of 1 Rupee.” Indian Finance Academy logo ~82–85 s.</td></tr>
+</table>
+
+<h2>Full script (reconstructed from the on-screen captions)</h2>
+<blockquote>Ever wondered why a candy that cost ₹1 when you were a child can still cost ₹1 today, while almost everything else has become more expensive? We’ll answer that in just 70 seconds. Let’s say that making the candy becomes 10% more expensive, the mathematically correct new price is ₹1.10. But ₹1.10 is a terrible retail price: it needs ten-paise change that is barely used. The next practical sticker price is ₹2. So a 10% rise in cost can force the company to choose between keeping the price at ₹1... or doubling it to ₹2. But doubling the price can kill the very reason the candy sells so easily: one coin, one candy, no calculation. So instead of doubling the price of the candy, manufacturers start squeezing the candy inward. This is a form of shrinkflation, where instead of increasing the price, the company reduces how much product you receive for that price. The recipe gets cheaper. The filling gets thinner. A fraction of a gram disappears. The wrapper gets lighter. Production and transport get tightened wherever possible. All in the pursuit of preserving the magical price tag of 1 Rupee.</blockquote>
+<p>~200 words over 0–80.2 s ≈ <b>150 wpm</b> (narration ends 80.2 s; end card 80–85 s is silent). Word-level timings in <code>transcript.txt</code>.</p>
+
+<h2>Typography</h2>
+<ul>
+<li><b>Captions:</b> bold white sans (rounded geometric, Poppins/Montserrat-Bold look), centred bottom (~90% height). Cap-height ≈ 30 px on 1280 ≈ <b>2.3% of frame height</b>; line ≈ 3.1%. One line, max ~30 chars. <b>One keyword per line highlighted yellow</b> — keyword emphasis, not karaoke tracking. No pill, no outline, slight shadow. Hard-in with the phrase, up 1–3 s.</li>
+<li><b>In-picture graphic text:</b> “SHRINKFLATION” teal caps ≈ 60 px (<b>4.7%</b>); “70 SECONDS” stopwatch numerals ≈ 90 px (<b>7%</b>); pink starburst stickers ₹1 / ₹1.10 / ₹2 ≈ 50 px (<b>3.9%</b>); green 7-segment readouts “100 g” / “75 g” / “4.8 g” / “4.4 g”; “SUGAR” / “MILK” / “CHOCOLATE” labels; calendars 2001/2026; “BISCUITS” pack; “SCAN &amp; PAY” QR standee.</li>
+<li><b>Watermark:</b> “INDIAN FINANCE ACADEMY” small caps grey, top-right, ≈ 1.2% height, 0–85 s. End card: shield logo (₹ + hands) on dark, ~82–85 s.</li>
+</ul>
+
+<h2>Captions system</h2>
+<p>Phrase-by-phrase (2–6 words per line), not single words and not karaoke. Each line = one spoken phrase; the yellow keyword is the memory hook for that phrase. Max ~30 chars/line, never wraps to two rows.</p>
+
+<h2>Cut pacing</h2>
+<p><b>Hard cuts: 9 shots in 85 s = 6.4 cuts/min, average shot 9.4 s</b> (count is rea-video’s own detection; boundaries are agent estimates, ±1 s). <b>But the real pace is faster:</b> inside each shot the camera never stops — pans, push-ins, dollies run continuously, and a new visual beat lands every ~1–2 s (coin stack grows, scale tips, sticker pops, gauge drops, readout flips). Transitions are hard cuts between scenes; within scenes everything is continuous camera movement. Cuts land on narration beats, not music beats.</p>
+
+<h2>Audio / voice / music / SFX</h2>
+<ul>
+<li><b>Voice:</b> English narration throughout, ~150 wpm. Voice character (gender/accent/pitch) — <b>to confirm</b> (not verified by listening).</li>
+<li><b>Music:</b> one continuous low bed, <b>no section changes</b> — RMS flat 0.128–0.158 across every 10 s block. <b>BPM ≈ 82.5 (estimate, to confirm)</b> — numpy onset-envelope autocorrelation peak; a 165–176 double-time cluster also scores. <b>Key: unresolved — to confirm</b> (chroma flat, voice-led mix; weak F-minor fit r = 0.44, do not use).</li>
+<li><b>SFX:</b> dedicated count <b>could not be isolated — to confirm</b>. The mixed track has <b>72 strong spectral-flux transients</b>, but that includes speech plosives and music beats — it is <i>not</i> an SFX count. Expected hits on visual pops: coin-stack growth ~7–9 s; stopwatch pop ~10 s; scale tilt ~15–17 s; sticker pops ~30–32 s and ~42 s; press squeeze ~54 s; 100 g → 75 g flip ~62 s; gauge drop ~69 s; end-card sting ~82 s.</li>
+<li><b>Loudness (mixed track):</b> RMS 0.137, peak 0.856.</li>
+</ul>
+
+<h2>Colour grade</h2>
+<p>Warm vs cool by location: the <b>shop is warm</b> (tungsten glow, amber-brown counter, orange-red candy) and the <b>factory is cool dark blue-grey</b>. Data accents: <b>teal/green</b> for proof numbers (“SHRINKFLATION”, “100 g”, “4.8 g”) and <b>pink/magenta</b> for prices (₹1 / ₹1.10 / ₹2 starbursts). Dark backgrounds; flat saturated illustration palette.</p>
+
+<h2>B-roll / assets</h2>
+<p>No real photos, no stock footage, no real-brand logos — everything is drawn in one consistent vector style. Only generic artefacts drawn in: a “SCAN &amp; PAY” QR standee and a “MILK” packet. To remake it, every visual is a buildable illustration.</p>
+
+<h2>Build rules (for our own videos)</h2>
+<ol>
+<li>Structure first: paradox question → stakes → time promise with a visible clock → worked math the viewer can check → forced dilemma with two bad options → hidden third option as the twist → numerical proof → one-line payoff on the opening image.</li>
+<li>Make the promise visible: if you say “in 70 seconds”, put a ticking countdown HUD on screen for the whole video.</li>
+<li>One keyword yellow per caption line (bold white sans, ~2.3% cap-height, bottom-centre, max ~30 chars, 1–3 s per line).</li>
+<li>Every abstract claim gets a concrete number on screen: 10% → ₹1.10 → ₹2; 100 g → 75 g; 4.8 g → 4.4 g.</li>
+<li>One huge in-picture title per video (“SHRINKFLATION”, teal, ~4.7%) at the exact second the concept is named — never before.</li>
+<li>Cut slow, move constantly: ~6 cuts/min is fine if the camera moves continuously and a visual beat lands every 1–2 s.</li>
+<li>Two-location colour logic: warm shop vs cool factory; one accent for prices, one for proof numbers.</li>
+<li>End where you started: same shop, same jars, same ₹1 coin.</li>
+</ol>
+
+<h2>Uncertainty</h2>
+<ul>
+<li>Exact authoring tool (After Effects vs another 2D tool) — to confirm.</li>
+<li>Music BPM (~82.5 estimate) and key (unresolved) — to confirm.</li>
+<li>Dedicated SFX count — not isolable from the mixed track.</li>
+<li>Voice character — not verified by listening.</li>
+<li>Caption timings ±1 s and shot boundaries ±1 s (1 fps sampling; rea-video never returned its boundaries; Whisper segment timings are precise).</li>
+<li>Whisper transcription: tiny model completed with word timings (<code>transcript.txt</code>); the small-model attempt died silently under machine load. Whisper mishears “ten-paise” as “10%” — captions are authoritative.</li>
+</ul>
+
+<h2>Files in this folder</h2>
+<ul>
+<li><code>report.md</code> / <code>report.html</code> — this report.</li>
+<li><code>breakdown.json</code> — structured breakdown (rea-video schema, flagged manual fallback).</li>
+<li><code>transcript.txt</code> — Whisper-tiny transcription with word timings (en, prob 1.0).</li>
+<li><code>storyboard.jpg</code> — 18 key frames, 0 s → 85 s (6×3 grid).</li>
+<li><code>shots/</code> — <code>shot_001.jpg</code>…<code>shot_009.jpg</code> + <code>sheet_0.jpg</code>…<code>sheet_5.jpg</code> (all 85 1 fps frames).</li>
+<li><code>stems/original.wav</code> — full original audio (44.1 kHz stereo). No vocals/music separation (<code>--no-stems</code>).</li>
+<li><code>packaging/timeline.json</code> — 50 caption lines + 9 scenes + persistent layers. <code>packaging/overlays.ass</code> — caption track as subtitles.</li>
+<li><code>decompose.log</code> — the stalled rea-video run’s log.</li>
+</ul>
+</body></html>

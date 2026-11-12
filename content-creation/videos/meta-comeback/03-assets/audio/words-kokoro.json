@@ -1,0 +1,932 @@
+[
+ {
+  "word": "Everyone",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "thought",
+  "start": 0.3,
+  "end": 0.62
+ },
+ {
+  "word": "Meta",
+  "start": 0.62,
+  "end": 0.98
+ },
+ {
+  "word": "had",
+  "start": 0.98,
+  "end": 1.14
+ },
+ {
+  "word": "fallen",
+  "start": 1.14,
+  "end": 1.46
+ },
+ {
+  "word": "behind",
+  "start": 1.46,
+  "end": 1.9
+ },
+ {
+  "word": "in",
+  "start": 1.9,
+  "end": 2.2
+ },
+ {
+  "word": "AI.",
+  "start": 2.2,
+  "end": 2.44
+ },
+ {
+  "word": "Then",
+  "start": 3.12,
+  "end": 3.34
+ },
+ {
+  "word": "it",
+  "start": 3.34,
+  "end": 3.5
+ },
+ {
+  "word": "started",
+  "start": 3.5,
+  "end": 3.76
+ },
+ {
+  "word": "playing",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "word": "a",
+  "start": 4.08,
+  "end": 4.3
+ },
+ {
+  "word": "different",
+  "start": 4.3,
+  "end": 4.46
+ },
+ {
+  "word": "game.",
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "Its",
+  "start": 5.44,
+  "end": 5.56
+ },
+ {
+  "word": "last",
+  "start": 5.56,
+  "end": 5.84
+ },
+ {
+  "word": "open",
+  "start": 5.84,
+  "end": 6.24
+ },
+ {
+  "word": "model,",
+  "start": 6.24,
+  "end": 6.62
+ },
+ {
+  "word": "Lama",
+  "start": 6.92,
+  "end": 7.08
+ },
+ {
+  "word": "4,",
+  "start": 7.08,
+  "end": 7.4
+ },
+ {
+  "word": "landed",
+  "start": 7.72,
+  "end": 8.06
+ },
+ {
+  "word": "in",
+  "start": 8.06,
+  "end": 8.3
+ },
+ {
+  "word": "April",
+  "start": 8.3,
+  "end": 8.56
+ },
+ {
+  "word": "2025.",
+  "start": 8.56,
+  "end": 9.38
+ },
+ {
+  "word": "And",
+  "start": 10.2,
+  "end": 10.46
+ },
+ {
+  "word": "the",
+  "start": 10.46,
+  "end": 10.56
+ },
+ {
+  "word": "frontier",
+  "start": 10.56,
+  "end": 10.9
+ },
+ {
+  "word": "moved",
+  "start": 10.9,
+  "end": 11.32
+ },
+ {
+  "word": "on",
+  "start": 11.32,
+  "end": 11.54
+ },
+ {
+  "word": "without",
+  "start": 11.54,
+  "end": 11.78
+ },
+ {
+  "word": "it.",
+  "start": 11.78,
+  "end": 12.1
+ },
+ {
+  "word": "But",
+  "start": 12.52,
+  "end": 12.68
+ },
+ {
+  "word": "Meta",
+  "start": 12.68,
+  "end": 13.0
+ },
+ {
+  "word": "already",
+  "start": 13.0,
+  "end": 13.32
+ },
+ {
+  "word": "owned",
+  "start": 13.32,
+  "end": 13.64
+ },
+ {
+  "word": "something",
+  "start": 13.64,
+  "end": 13.9
+ },
+ {
+  "word": "its",
+  "start": 13.9,
+  "end": 14.14
+ },
+ {
+  "word": "rivals",
+  "start": 14.14,
+  "end": 14.42
+ },
+ {
+  "word": "didn't.",
+  "start": 14.42,
+  "end": 14.92
+ },
+ {
+  "word": "3",
+  "start": 15.52,
+  "end": 15.74
+ },
+ {
+  "word": ".64",
+  "start": 15.74,
+  "end": 16.4
+ },
+ {
+  "word": "billion",
+  "start": 16.4,
+  "end": 17.0
+ },
+ {
+  "word": "people",
+  "start": 17.0,
+  "end": 17.42
+ },
+ {
+  "word": "every",
+  "start": 17.42,
+  "end": 17.86
+ },
+ {
+  "word": "day.",
+  "start": 17.86,
+  "end": 18.2
+ },
+ {
+  "word": "And",
+  "start": 18.56,
+  "end": 18.78
+ },
+ {
+  "word": "the",
+  "start": 18.78,
+  "end": 18.88
+ },
+ {
+  "word": "ads",
+  "start": 18.88,
+  "end": 19.2
+ },
+ {
+  "word": "that",
+  "start": 19.2,
+  "end": 19.42
+ },
+ {
+  "word": "pay",
+  "start": 19.42,
+  "end": 19.66
+ },
+ {
+  "word": "for",
+  "start": 19.66,
+  "end": 19.82
+ },
+ {
+  "word": "everything,",
+  "start": 19.82,
+  "end": 20.26
+ },
+ {
+  "word": "it",
+  "start": 20.76,
+  "end": 20.94
+ },
+ {
+  "word": "rebuilt.",
+  "start": 20.94,
+  "end": 21.16
+ },
+ {
+  "word": "A",
+  "start": 21.76,
+  "end": 21.9
+ },
+ {
+  "word": "new",
+  "start": 21.9,
+  "end": 22.06
+ },
+ {
+  "word": "lab,",
+  "start": 22.06,
+  "end": 22.32
+ },
+ {
+  "word": "a",
+  "start": 22.84,
+  "end": 22.94
+ },
+ {
+  "word": "new",
+  "start": 22.94,
+  "end": 23.08
+ },
+ {
+  "word": "frontier",
+  "start": 23.08,
+  "end": 23.42
+ },
+ {
+  "word": "model,",
+  "start": 23.42,
+  "end": 23.84
+ },
+ {
+  "word": "Muse",
+  "start": 24.08,
+  "end": 24.24
+ },
+ {
+  "word": "Wonder,",
+  "start": 24.24,
+  "end": 24.52
+ },
+ {
+  "word": "and",
+  "start": 24.88,
+  "end": 25.04
+ },
+ {
+  "word": "a",
+  "start": 25.04,
+  "end": 25.12
+ },
+ {
+  "word": "gigawatt",
+  "start": 25.12,
+  "end": 25.48
+ },
+ {
+  "word": "scale",
+  "start": 25.48,
+  "end": 25.76
+ },
+ {
+  "word": "data",
+  "start": 25.76,
+  "end": 26.02
+ },
+ {
+  "word": "center",
+  "start": 26.02,
+  "end": 26.4
+ },
+ {
+  "word": "in",
+  "start": 26.4,
+  "end": 26.64
+ },
+ {
+  "word": "Ohio.",
+  "start": 26.64,
+  "end": 27.02
+ },
+ {
+  "word": "Revenue,",
+  "start": 27.7,
+  "end": 28.14
+ },
+ {
+  "word": "64",
+  "start": 28.36,
+  "end": 28.92
+ },
+ {
+  "word": ".6",
+  "start": 28.92,
+  "end": 29.6
+ },
+ {
+  "word": "billion",
+  "start": 29.6,
+  "end": 29.92
+ },
+ {
+  "word": "dollars,",
+  "start": 29.92,
+  "end": 30.42
+ },
+ {
+  "word": "up",
+  "start": 30.7,
+  "end": 30.86
+ },
+ {
+  "word": "26%.",
+  "start": 30.86,
+  "end": 32.02
+ },
+ {
+  "word": "Ad",
+  "start": 32.02,
+  "end": 32.6
+ },
+ {
+  "word": "prices",
+  "start": 32.6,
+  "end": 32.96
+ },
+ {
+  "word": "up",
+  "start": 32.96,
+  "end": 33.18
+ },
+ {
+  "word": "14%.",
+  "start": 33.18,
+  "end": 34.14
+ },
+ {
+  "word": "The",
+  "start": 34.14,
+  "end": 34.54
+ },
+ {
+  "word": "ads",
+  "start": 34.54,
+  "end": 34.82
+ },
+ {
+  "word": "are",
+  "start": 34.82,
+  "end": 34.94
+ },
+ {
+  "word": "paying",
+  "start": 34.94,
+  "end": 35.26
+ },
+ {
+  "word": "for",
+  "start": 35.26,
+  "end": 35.5
+ },
+ {
+  "word": "the",
+  "start": 35.5,
+  "end": 35.62
+ },
+ {
+  "word": "AI,",
+  "start": 35.62,
+  "end": 35.88
+ },
+ {
+  "word": "but",
+  "start": 36.46,
+  "end": 36.6
+ },
+ {
+  "word": "the",
+  "start": 36.6,
+  "end": 36.72
+ },
+ {
+  "word": "bill",
+  "start": 36.72,
+  "end": 36.94
+ },
+ {
+  "word": "is",
+  "start": 36.94,
+  "end": 37.14
+ },
+ {
+  "word": "brutal.",
+  "start": 37.14,
+  "end": 37.46
+ },
+ {
+  "word": "34",
+  "start": 38.04,
+  "end": 38.46
+ },
+ {
+  "word": ".9",
+  "start": 38.46,
+  "end": 39.2
+ },
+ {
+  "word": "billion",
+  "start": 39.2,
+  "end": 39.54
+ },
+ {
+  "word": "dollars",
+  "start": 39.54,
+  "end": 40.02
+ },
+ {
+  "word": "of",
+  "start": 40.02,
+  "end": 40.2
+ },
+ {
+  "word": "spending",
+  "start": 40.2,
+  "end": 40.52
+ },
+ {
+  "word": "in",
+  "start": 40.52,
+  "end": 40.74
+ },
+ {
+  "word": "one",
+  "start": 40.74,
+  "end": 40.9
+ },
+ {
+  "word": "quarter,",
+  "start": 40.9,
+  "end": 41.26
+ },
+ {
+  "word": "more",
+  "start": 41.78,
+  "end": 41.96
+ },
+ {
+  "word": "than",
+  "start": 41.96,
+  "end": 42.12
+ },
+ {
+  "word": "the",
+  "start": 42.12,
+  "end": 42.22
+ },
+ {
+  "word": "cash",
+  "start": 42.22,
+  "end": 42.54
+ },
+ {
+  "word": "the",
+  "start": 42.54,
+  "end": 42.74
+ },
+ {
+  "word": "business",
+  "start": 42.74,
+  "end": 43.02
+ },
+ {
+  "word": "brought",
+  "start": 43.02,
+  "end": 43.34
+ },
+ {
+  "word": "in.",
+  "start": 43.34,
+  "end": 43.56
+ },
+ {
+  "word": "Free",
+  "start": 44.12,
+  "end": 44.34
+ },
+ {
+  "word": "cash",
+  "start": 44.34,
+  "end": 44.66
+ },
+ {
+  "word": "flow",
+  "start": 44.66,
+  "end": 44.94
+ },
+ {
+  "word": "went",
+  "start": 44.94,
+  "end": 45.18
+ },
+ {
+  "word": "negative",
+  "start": 45.18,
+  "end": 45.56
+ },
+ {
+  "word": "and",
+  "start": 45.56,
+  "end": 46.18
+ },
+ {
+  "word": "costs",
+  "start": 46.18,
+  "end": 46.56
+ },
+ {
+  "word": "jumped",
+  "start": 46.56,
+  "end": 46.94
+ },
+ {
+  "word": "68%.",
+  "start": 46.94,
+  "end": 47.86
+ },
+ {
+  "word": "But",
+  "start": 48.29,
+  "end": 48.6
+ },
+ {
+  "word": "nearly",
+  "start": 48.6,
+  "end": 48.84
+ },
+ {
+  "word": "10",
+  "start": 48.84,
+  "end": 49.18
+ },
+ {
+  "word": "billion",
+  "start": 49.18,
+  "end": 49.46
+ },
+ {
+  "word": "of",
+  "start": 49.46,
+  "end": 49.66
+ },
+ {
+  "word": "that",
+  "start": 49.66,
+  "end": 49.84
+ },
+ {
+  "word": "was",
+  "start": 49.84,
+  "end": 50.06
+ },
+ {
+  "word": "a",
+  "start": 50.06,
+  "end": 50.18
+ },
+ {
+  "word": "one",
+  "start": 50.18,
+  "end": 50.38
+ },
+ {
+  "word": "-off",
+  "start": 50.38,
+  "end": 50.58
+ },
+ {
+  "word": "legal",
+  "start": 50.58,
+  "end": 50.84
+ },
+ {
+  "word": "charge.",
+  "start": 50.84,
+  "end": 51.34
+ },
+ {
+  "word": "Without",
+  "start": 51.92,
+  "end": 52.22
+ },
+ {
+  "word": "it,",
+  "start": 52.22,
+  "end": 52.46
+ },
+ {
+  "word": "operating",
+  "start": 52.74,
+  "end": 53.04
+ },
+ {
+  "word": "profit",
+  "start": 53.04,
+  "end": 53.48
+ },
+ {
+  "word": "actually",
+  "start": 53.48,
+  "end": 54.04
+ },
+ {
+  "word": "rose.",
+  "start": 54.04,
+  "end": 54.44
+ },
+ {
+  "word": "So",
+  "start": 54.84,
+  "end": 55.1
+ },
+ {
+  "word": "is",
+  "start": 55.1,
+  "end": 55.24
+ },
+ {
+  "word": "this",
+  "start": 55.24,
+  "end": 55.38
+ },
+ {
+  "word": "a",
+  "start": 55.38,
+  "end": 55.48
+ },
+ {
+  "word": "comeback?",
+  "start": 55.48,
+  "end": 55.78
+ },
+ {
+  "word": "Or",
+  "start": 56.24,
+  "end": 56.38
+ },
+ {
+  "word": "just",
+  "start": 56.38,
+  "end": 56.64
+ },
+ {
+  "word": "the",
+  "start": 56.64,
+  "end": 56.78
+ },
+ {
+  "word": "richest",
+  "start": 56.78,
+  "end": 57.0
+ },
+ {
+  "word": "player",
+  "start": 57.0,
+  "end": 57.46
+ },
+ {
+  "word": "buying",
+  "start": 57.46,
+  "end": 57.78
+ },
+ {
+  "word": "its",
+  "start": 57.78,
+  "end": 57.96
+ },
+ {
+  "word": "way",
+  "start": 57.96,
+  "end": 58.12
+ },
+ {
+  "word": "back",
+  "start": 58.12,
+  "end": 58.38
+ },
+ {
+  "word": "in?",
+  "start": 58.38,
+  "end": 58.58
+ },
+ {
+  "word": "The",
+  "start": 58.96,
+  "end": 59.08
+ },
+ {
+  "word": "answer",
+  "start": 59.08,
+  "end": 59.42
+ },
+ {
+  "word": "depends",
+  "start": 59.42,
+  "end": 59.74
+ },
+ {
+  "word": "on",
+  "start": 59.74,
+  "end": 60.0
+ },
+ {
+  "word": "one",
+  "start": 60.0,
+  "end": 60.18
+ },
+ {
+  "word": "thing,",
+  "start": 60.18,
+  "end": 60.42
+ },
+ {
+  "word": "whether",
+  "start": 60.9,
+  "end": 60.98
+ },
+ {
+  "word": "all",
+  "start": 60.98,
+  "end": 61.3
+ },
+ {
+  "word": "this",
+  "start": 61.3,
+  "end": 61.46
+ },
+ {
+  "word": "spending",
+  "start": 61.46,
+  "end": 61.8
+ },
+ {
+  "word": "turns",
+  "start": 61.8,
+  "end": 62.12
+ },
+ {
+  "word": "into",
+  "start": 62.12,
+  "end": 62.38
+ },
+ {
+  "word": "products",
+  "start": 62.38,
+  "end": 62.68
+ },
+ {
+  "word": "people",
+  "start": 62.68,
+  "end": 63.06
+ },
+ {
+  "word": "pay",
+  "start": 63.06,
+  "end": 63.38
+ },
+ {
+  "word": "for.",
+  "start": 63.38,
+  "end": 63.64
+ },
+ {
+  "word": "Meta",
+  "start": 64.26,
+  "end": 64.62
+ },
+ {
+  "word": "isn't",
+  "start": 64.62,
+  "end": 64.9
+ },
+ {
+  "word": "trying",
+  "start": 64.9,
+  "end": 65.1
+ },
+ {
+  "word": "to",
+  "start": 65.1,
+  "end": 65.24
+ },
+ {
+  "word": "win",
+  "start": 65.24,
+  "end": 65.4
+ },
+ {
+  "word": "the",
+  "start": 65.4,
+  "end": 65.52
+ },
+ {
+  "word": "model",
+  "start": 65.52,
+  "end": 65.78
+ },
+ {
+  "word": "race.",
+  "start": 65.78,
+  "end": 66.1
+ },
+ {
+  "word": "It's",
+  "start": 66.66,
+  "end": 66.8
+ },
+ {
+  "word": "trying",
+  "start": 66.8,
+  "end": 67.02
+ },
+ {
+  "word": "to",
+  "start": 67.02,
+  "end": 67.16
+ },
+ {
+  "word": "own",
+  "start": 67.16,
+  "end": 67.44
+ },
+ {
+  "word": "where",
+  "start": 67.44,
+  "end": 67.7
+ },
+ {
+  "word": "AI",
+  "start": 67.7,
+  "end": 68.0
+ },
+ {
+  "word": "gets",
+  "start": 68.0,
+  "end": 68.42
+ },
+ {
+  "word": "used.",
+  "start": 68.42,
+  "end": 68.76
+ }
+]

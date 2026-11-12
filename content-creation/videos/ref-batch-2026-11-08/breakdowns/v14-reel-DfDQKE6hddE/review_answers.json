@@ -1,0 +1,175 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-52.40",
+   "label_probs": {
+    "code_render": 0.97,
+    "cg_3d": 0.02,
+    "ai_video": 0.01,
+    "live_action": 0.0,
+    "still_motion": 0.0
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Single continuous 52.4s scene, zero cuts: one glowing yellow hand-drawn-style circle on a flat near-black background (#0F0F0F), drawn in real time by a thin white wireframe pencil (0-6s) and later a wireframe compass (6-12s).",
+    "All geometry is vector-clean: perfect stroke, uniform glow, dotted halftone texture on the circle and on the teal cylinder (9-12s, 'COPIES 1,000,000' counter). No camera noise, no lens artifacts, no motion blur, no shadows, no texture variation that live footage would have.",
+    "The 'flaws' of the human circle (wobble at bottom, gap at top-left, uneven stroke) are deliberate, repeatable vector wobble - the same wobble shape recurs identically in later shots (15s, 27s, 30s, 36s, 42s), which a real hand drawing would never reproduce exactly.",
+    "A thin yellow waveform/heartbeat line appears under the circle from ~13s (annotating 'hand shook' / 'thinking about something else'); it is a clean vector line with a dashed teal baseline - pure motion-graphics, not footage.",
+    "Colour palette is exactly two hues on black: glowing yellow (#E8CF20-ish) for the human circle + highlights, teal/cyan for the computer/copies elements. 94% of pixels are dark (tool: dark_ratio 0.9395). No photographic content anywhere.",
+    "Text is part of the render: small caps labels HUMAN (yellow, under circle), COMPUTER (teal), COPIES 1,000,000 (teal, counter animates), pill CTAs 'COMMENT EVOLVE' and 'GROW WITHOUT PERFECT' at the end. OCR misreads: 'NVWNH' is HUMAN seen mid-flip, 'COPIES 693,088' is a mid-count frame of the 1,000,000 counter, 'TDT'/'TEOT' are garbled CTA frames.",
+    "No faces, no hands, no real objects, no environment. Camera fully static (tool: pan 0.19 px/s, zoom 0.0003/s); all motion is the drawing stroke itself and small label pops."
+   ],
+   "description": "One unbroken 52.4s code-rendered motion-graphics scene on black: a glowing yellow imperfect circle is drawn by a wireframe pencil, labelled HUMAN; a wireframe compass then draws a perfect teal circle labelled COMPUTER and stacks it into a dotted cylinder counting up to COPIES 1,000,000; the human circle returns with a waveform line underneath while the voice explains each flaw (shook hand, wandering mind, rushed ending); a radiating diagram (centre dot + 3 spokes) marks 'someone was actually there'; side-by-side human (yellow) vs machine (teal) circles for 'it can't copy why you made it'; final pencil draws fresh circles over the pill CTA 'COMMENT EVOLVE' then 'GROW WITHOUT PERFECT'. Bottom captions throughout, white with the key word in glowing yellow.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "Static locked-off frame, 9:16, single centred composition; no camera movement at all - all motion is drawn elements",
+   "gear_guess": "No camera - code/motion-graphics render (After Effects / HTML-canvas style)"
+  },
+  "lighting": {
+   "lighting_overall": "No real lighting; flat black background with a synthetic glow around the yellow/teal strokes (bloom effect)"
+  },
+  "grade": {
+   "grade_overall": "Near-black background (~#0F0F0F, 94% dark pixels), high contrast, low saturation except the two accent hues: glowing yellow for human, teal/cyan for computer. Warm overall cast from the yellow."
+  },
+  "editing": {
+   "editing": "Zero cuts in 52.4s - one continuous scene. Pacing comes from the drawing animation, label pops and caption changes, not cuts. Scene beats: human draw 0-6s, computer draw 6-12s, copies cylinder 9-12s, flaw annotations 13-24s, 'not even you' redraw 24-28s, value flip 28-36s, 'someone was actually there' diagram 33-36s, copy-vs-why side-by-side 36-40s, payoff + CTA 40-52.4s."
+  },
+  "format": {
+   "format": "720x1280 9:16, 30fps, h264, 52.4s, Instagram reel"
+  }
+ },
+ "cast": {
+  "style": "Minimalist neon-on-black motion graphics; no people on screen; the 'characters' are the two circles (imperfect yellow human circle vs perfect teal machine circle)",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Human circle",
+    "kind": "drawn element",
+    "look": "Glowing yellow imperfect hand-drawn circle: wobbly bottom edge, small gap top-left, uneven stroke",
+    "role": "The protagonist - the flawed, unrepeatable, human-made thing",
+    "voice": "Male voice-over narrates about it",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Computer circle",
+    "kind": "drawn element",
+    "look": "Perfect teal circle, geometrically exact, drawn by a wireframe compass",
+    "role": "The antagonist - perfect, repeatable, replaceable",
+    "voice": "",
+    "shots": [
+     "shot_001"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Black void, no environment",
+    "when": "0-52.4s, continuous",
+    "look": "Neon yellow + teal line art on black, dotted halftone texture, thin waveform line under the circle",
+    "shots": [
+     "shot_001"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Wireframe pencil",
+    "note": "Thin white line-art pencil that draws the human circle (0-6s, returns 47-52s)",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Wireframe compass",
+    "note": "Thin teal line-art compass that draws the perfect computer circle (6-12s)",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Copies cylinder",
+    "note": "Dotted teal cylinder stacking the circle, with a counter running up to 1,000,000 (9-12s)",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Waveform line",
+    "note": "Yellow heartbeat/waveform line with dashed teal baseline under the circle, visualising the hand shake / wandering mind (13s onward)",
+    "shots": [
+     "shot_001"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": true,
+    "what": "No sticker/GIF overlays; the 'sticker' events the tool flagged are the in-scene labels (HUMAN / COMPUTER / COPIES counter) and the two pill CTAs, which are part of the render, not pasted overlays"
+   }
+  ],
+  "text": [
+   {
+    "id": "text_003",
+    "kind": "in-scene label, small caps, yellow, part of the picture"
+   },
+   {
+    "id": "text_004",
+    "kind": "OCR misread of HUMAN mid-animation - not a real text element"
+   },
+   {
+    "id": "text_006",
+    "kind": "in-scene label, small caps, yellow, part of the picture"
+   },
+   {
+    "id": "text_010",
+    "kind": "in-scene label, small caps, teal, part of the picture"
+   },
+   {
+    "id": "text_013",
+    "kind": "in-scene label, teal counter (mid-count frame of COPIES 1,000,000), part of the picture"
+   },
+   {
+    "id": "text_016",
+    "kind": "in-scene label, teal counter, part of the picture"
+   },
+   {
+    "id": "text_046",
+    "kind": "OCR garble of a CTA frame - not a real text element"
+   },
+   {
+    "id": "text_048",
+    "kind": "OCR garble of a CTA frame - not a real text element"
+   },
+   {
+    "id": "text_052",
+    "kind": "pill CTA button 'COMMENT EVOLVE', yellow outline, part of the picture"
+   },
+   {
+    "id": "text_055",
+    "kind": "pill CTA button 'GROW WITHOUT PERFECT', white/yellow, part of the picture"
+   }
+  ],
+  "missed": [
+   "Counter label reads COPIES 1,000,000 at rest (tool OCR caught a mid-count frame as 693,088)",
+   "Final CTA sequence: 'COMMENT EVOLVE' pill at ~47.5-49.4s, then 'GROW WITHOUT PERFECT' pill at ~49.5-51.9s while the pencil draws fresh circles"
+  ]
+ }
+}

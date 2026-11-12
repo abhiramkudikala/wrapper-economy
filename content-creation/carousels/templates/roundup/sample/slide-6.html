@@ -1,0 +1,69 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1350px; }
+body { background:#0B0D10; color:#F5F5F2; font-family:'Inter',sans-serif; overflow:hidden; }
+body.dark { background:#0B0D10; color:#F5F5F2; }
+.slide { width:1080px; height:1350px; position:relative; padding:120px 120px 130px 120px; display:flex; flex-direction:column; }
+.slide.items { padding-top:96px; }
+.toprow { display:flex; align-items:center; gap:20px; }
+.catpill { display:inline-block; background:#FFD400; color:#0B0D10; font-weight:800; font-size:26px; letter-spacing:4px; padding:12px 24px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
+.weeklabel { font-weight:800; font-size:28px; letter-spacing:3px; line-height:1.35; color:#9AA0A6; text-transform:uppercase; }
+.dark .weeklabel { color:#9AA0A6; }
+.hero { font-family:'Anton','Archivo Black',sans-serif; text-transform:uppercase; line-height:1.02; font-weight:400; }
+.accent { color:#FFD400; }
+.body { font-weight:800; font-size:40px; line-height:1.35; color:#F5F5F2; }
+.dark .body { color:#F5F5F2; }
+.body-muted { font-weight:800; font-size:36px; line-height:1.35; color:#9AA0A6; }
+.dark .body-muted { color:#9AA0A6; }
+.tagrow { font-weight:700; font-size:28px; letter-spacing:2px; color:#9AA0A6; text-transform:uppercase; line-height:1.5; }
+.dark .tagrow { color:#9AA0A6; }
+.foot { position:absolute; bottom:52px; left:120px; right:120px; display:flex; justify-content:space-between; font-weight:700; font-size:26px; color:#9AA0A6; }
+.dark .foot { color:#9AA0A6; }
+.swipe { position:absolute; bottom:104px; left:120px; font-weight:800; font-size:30px; letter-spacing:5px; color:#FFD400; text-transform:uppercase; }
+.dark .swipe { color:#FFD400; }
+.swipe.right { left:auto; right:120px; }
+.savemarker { position:absolute; bottom:104px; left:120px; font-weight:800; font-size:26px; letter-spacing:4px; color:#FFD400; text-transform:uppercase; }
+.pill { display:inline-block; background:#FFD400; color:#0B0D10; font-weight:800; font-size:28px; letter-spacing:3px; padding:10px 22px; border-radius:999px; text-transform:uppercase; }
+.pill-outline { display:inline-block; background:transparent; color:#FFD400; border:3px solid #FFD400; font-weight:800; font-size:28px; letter-spacing:3px; padding:10px 22px; border-radius:999px; text-transform:uppercase; }
+.imgband { display:block; width:840px; height:330px; object-fit:cover; border-radius:24px; border:2px solid #3A3F46; }
+.rule { width:90px; height:8px; background:#FFD400; border-radius:4px; }
+.rule-dim { width:90px; height:8px; background:#3A3F46; border-radius:4px; }
+.dark .rule { background:#FFD400; }
+.numrow { display:flex; justify-content:space-between; align-items:flex-end; }
+.num { font-family:'Anton','Archivo Black',sans-serif; font-size:104px; line-height:1; color:#FFD400; }
+.stat { display:flex; align-items:center; gap:14px; }
+.stat-num { font-family:'Anton','Archivo Black',sans-serif; font-size:76px; line-height:1; color:#FFD400; white-space:nowrap; }
+.stat-note { font-weight:800; font-size:28px; line-height:1.3; color:#F5F5F2; border-left:6px solid #FFD400; padding-left:12px; max-width:400px; }
+.srccard { background:#16181D; border:2px solid #3A3F46; border-left:10px solid #FFD400; border-radius:16px; padding:14px 22px; }
+.src-label { font-weight:800; font-size:26px; letter-spacing:4px; line-height:1.3; color:#FFD400; text-transform:uppercase; }
+.src-value { font-weight:800; font-size:30px; line-height:1.3; color:#F5F5F2; margin-top:2px; }
+.ph { width:840px; height:330px; background:#16181D; border:3px dashed #FFD400; border-radius:24px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:28px 36px; }
+.ph-kicker { font-weight:800; font-size:28px; letter-spacing:5px; color:#FFD400; text-transform:uppercase; }
+.ph-main { font-family:'Anton','Archivo Black',sans-serif; font-size:52px; line-height:1.04; color:#F5F5F2; text-transform:uppercase; margin-top:16px; }
+.ph-note { font-weight:700; font-size:32px; line-height:1.35; color:#9AA0A6; margin-top:16px; }
+.progress { position:absolute; bottom:0; left:0; width:1080px; height:12px; background:rgba(255,212,0,0.25); }
+.progress-fill { height:12px; background:#FFD400; }
+</style></head>
+<body><div class="slide items">
+<div class="toprow"><span class="catpill">AI this week</span><span class="weeklabel">Week of 10 Nov 2026</span></div>
+<div style="height:22px"></div>
+<div class="numrow"><div class="num">05</div></div>
+<div style="height:16px"></div>
+<div class="hero" style="font-size:78px;">Muse moves to your wrist</div>
+<div style="height:22px"></div>
+<div class="rule"></div>
+<div style="height:22px"></div>
+<div class="body" style="font-size:34px;">Meta put its Muse agent on Apple Watch and Wear OS, with voice, text, and dictation. AI is moving off your phone and onto your wrist.</div>
+<div style="height:22px"></div>
+
+<div class="ph">
+<div class="ph-kicker">Official image slot</div>
+<div class="ph-main">Official image here</div>
+<div class="ph-note">840 x 330 px, about 16:6. Official announcement graphic, product screenshot, or launch image.</div>
+</div>
+<div style="height:22px"></div>
+<div class="srccard"><div class="src-label">Source</div><div class="src-value">TechCrunch, 10 Nov 2026</div></div>
+<div class="swipe">Swipe &rarr;</div>
+<div class="foot"><span>06 / 08</span><span>@thewrapper.economy</span></div>
+<div class="progress"><div class="progress-fill" style="width:75%"></div></div>
+</div></body></html>

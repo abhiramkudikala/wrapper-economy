@@ -1,0 +1,551 @@
+{
+ "aspects": {
+  "camera": {
+   "gear_guess": "Editor/template-based (mobile editor or After Effects template); 3D assets (books, hourglasses, quill) likely stock 3D models or AI images",
+   "setups": "No real camera work: 9 template scenes composited in an editor (CapCut/Alight Motion style); the only photographic element is the lake photo card in shot 8, treated with a page-turn warp"
+  },
+  "editing": {
+   "editing": "Kinetic-typography template: one phrase per stage, words type/scale in one at a time, hero word enlarged; hard cuts between stages (9 shots, 23.2s); a fast number counter (shot 5) and a red X cross-out (shot 6) are the two VFX beats; page-turn warp on the photo card (shot 8); ~2.6s average shot, ~23 cuts/min"
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30fps, H.264; faceless; no presenter, no captions track — the kinetic text IS the narration"
+  },
+  "grade": {
+   "grade_overall": "Cool throughout: dark blue + grey gradients, black stages, white/black/blue text with occasional yellow and red accents; vignette on every stage; the photo card is blue-graded to match"
+  },
+  "lighting": {
+   "lighting_overall": "No real lighting: flat radial gradients (grey and dark blue) with vignette; the photo card has natural dusk light"
+  }
+ },
+ "by": "spideyyy-agent",
+ "cast": {
+  "characters": [
+   {
+    "id": "A",
+    "kind": "other",
+    "look": "No face or body; the narration exists only as on-screen kinetic text",
+    "name": "narrator (voice/text only)",
+    "role": "Delivers the poem about why books beat other sources of knowledge",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "voice": "Male voice-over, calm slow poetic delivery, word-timed to the on-screen text; human vs TTS undecidable from audio alone (to confirm)"
+   }
+  ],
+  "props": [
+   {
+    "name": "stack of old books on blue pillar",
+    "note": "3D-render-style asset",
+    "shots": [
+     3
+    ]
+   },
+   {
+    "name": "open book + feather quill",
+    "note": "3D assets",
+    "shots": [
+     4,
+     6
+    ]
+   },
+   {
+    "name": "wooden hourglasses (x3)",
+    "note": "3D models, rotating",
+    "shots": [
+     5
+    ]
+   },
+   {
+    "name": "lined paper sheet with curled corner",
+    "note": "graphic asset",
+    "shots": [
+     7
+    ]
+   },
+   {
+    "name": "open book by lake at dusk (photo)",
+    "note": "real-looking photo, page-turn warp",
+    "shots": [
+     8
+    ]
+   },
+   {
+    "name": "lightbulb card",
+    "note": "flat vector, blue rounded square",
+    "shots": [
+     3
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "look": "Light grey radial gradient with dark vignette, blue question marks / black text",
+    "shots": [
+     1,
+     3,
+     6
+    ],
+    "when": "throughout",
+    "where": "grey gradient stage"
+   },
+   {
+    "id": "S2",
+    "look": "Deep blue radial gradient, white/blue text, pill and paper-card elements",
+    "shots": [
+     2,
+     4,
+     7
+    ],
+    "when": "throughout",
+    "where": "dark blue gradient stage"
+   },
+   {
+    "id": "S3",
+    "look": "Pure black, huge white type, green-outline counter, floating hourglasses",
+    "shots": [
+     5,
+     9
+    ],
+    "when": "8.7-9.6s and 18.5-23.2s",
+    "where": "black stage"
+   },
+   {
+    "id": "S4",
+    "look": "Open book by a lake at dusk, palm silhouettes, blue twilight",
+    "shots": [
+     8
+    ],
+    "when": "15.9-18.5s",
+    "where": "lake at dusk (photo card)"
+   }
+  ],
+  "style": "Poetic kinetic-typography reel: dark blue/grey gradient stages, mixed fonts (bold sans + script), 3D book/hourglass props, one real dusk photo, cool grade, vignette throughout"
+ },
+ "packaging": {
+  "missed": [],
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "label"
+   },
+   {
+    "id": "text_002",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_003",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_004",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_005",
+    "kind": "title"
+   },
+   {
+    "id": "text_006",
+    "kind": "title"
+   },
+   {
+    "id": "text_007",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_008",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_009",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_010",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_012",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_013",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_014",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_015",
+    "kind": "title"
+   },
+   {
+    "id": "text_016",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_017",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_018",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_019",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_020",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_021",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_022",
+    "kind": "counter"
+   },
+   {
+    "id": "text_023",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_024",
+    "kind": "counter"
+   },
+   {
+    "id": "text_025",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_026",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_027",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_028",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_029",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_030",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_031",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_032",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_033",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_034",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_035",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_036",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_037",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_038",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_039",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_040",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_041",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_042",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_043",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_044",
+    "kind": "huazi"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "ai_edits": [],
+   "description": "Opening hook: blue question-mark glyphs float and scale up over a grey radial gradient while the words 'you ever thinks' type on, 'thinks' emphasized large in blue. Slow push-in.",
+   "embedded_assets": [],
+   "evidence": [
+    "Flat grey radial-gradient background, no photographic texture or material detail",
+    "Blue '?' glyphs are clean vector shapes that scale/zoom smoothly with soft blur; no deformation, no texture boil, geometry identical across frames",
+    "Kinetic text 'you ever thinks' types on word by word; the whole scene is vector motion graphics, not a generated video"
+   ],
+   "id": "shot_001",
+   "image_source": "graphic",
+   "label_probs": {
+    "ai_video": 0.15,
+    "cg_3d": 0.15,
+    "code_render": 0.6,
+    "still_motion": 0.1
+   },
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "0.00-0.87"
+  },
+  {
+   "ai_edits": [],
+   "description": "Dark blue gradient stage; a rounded pill types out 'why should be ?' in white. Slow zoom-in on the pill.",
+   "embedded_assets": [],
+   "evidence": [
+    "Flat dark-blue radial gradient, only 13 colours in 95% of pixels, no material texture",
+    "Rounded pill with 'why should be ?' typing in letter by letter; whole frame zooms as one rigid transform",
+    "No photographic content at all"
+   ],
+   "id": "shot_002",
+   "image_source": "graphic",
+   "label_probs": {
+    "code_render": 0.65,
+    "still_motion": 0.35
+   },
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "0.87-1.53"
+  },
+  {
+   "ai_edits": [],
+   "description": "'Read book' in bold black over a stack of old books riding up on a tall blue pillar; then 'instead of other source of knowledge' with a flat blue lightbulb card and the word 'knowledge' in script. Pillar rises, text types on.",
+   "embedded_assets": [
+    {
+     "is_real_material": false,
+     "kind": "ai_image",
+     "note": "stack of old books on blue pillar — clean 3D-render look, geometry stable; could be a 3D model or AI image, to confirm"
+    }
+   ],
+   "evidence": [
+    "Grey gradient background with kinetic text throughout; lightbulb card is flat vector (blue rounded square, white line-art bulb)",
+    "Stack of old books on a rising blue pillar: clean stable geometry, consistent wood/paper shading, no deformation or flicker across frames — reads as a 3D-rendered asset, not AI video",
+    "Book asset is composited into a template scene, it is not the whole picture"
+   ],
+   "id": "shot_003",
+   "image_source": "graphic",
+   "label_probs": {
+    "ai_video": 0.2,
+    "cg_3d": 0.3,
+    "code_render": 0.5
+   },
+   "replication": {
+    "image_prompt": "一摞旧书放在高高的蓝色柱子上，灰色渐变背景，极简动效模板风格",
+    "video_prompt": "蓝色柱子带着一摞旧书从下往上升起，文字逐字打出",
+    "video_prompt_en": "A tall blue pillar rises carrying a stack of old books, kinetic text types on over a grey gradient background"
+   },
+   "time": "1.53-4.20"
+  },
+  {
+   "ai_edits": [],
+   "description": "'cuz a resonable factor' (factor huge), then 'is a writing of A BOOK' with a 3D open book and feather quill floating in; the scene crossfades into the hourglass counter. Slow push-in throughout.",
+   "embedded_assets": [
+    {
+     "is_real_material": false,
+     "kind": "ai_image",
+     "note": "open book + feather quill 3D assets; hourglass 3D models entering at end"
+    }
+   ],
+   "evidence": [
+    "Flat blue gradient background, kinetic text 'cuz a resonable factor' with 'factor' huge in white",
+    "Open book with feather quill: stable geometry, consistent page texture and shading, no flicker or deformation — 3D-rendered asset composited into the template",
+    "Hourglass 3D models enter at the end with the counter; background never changes except the text and assets"
+   ],
+   "id": "shot_004",
+   "image_source": "graphic",
+   "label_probs": {
+    "ai_video": 0.1,
+    "cg_3d": 0.35,
+    "code_render": 0.55
+   },
+   "replication": {
+    "image_prompt": "深蓝色渐变背景，一本打开的旧书和一根羽毛笔悬浮，极简动效模板",
+    "video_prompt": "文字逐字打出，打开的书和羽毛笔缓慢漂浮，镜头缓慢推近",
+    "video_prompt_en": "Kinetic text types on over a deep blue gradient; an open book and feather quill float slowly, slow push-in"
+   },
+   "time": "4.20-8.73"
+  },
+  {
+   "ai_edits": [],
+   "description": "Black stage: 'thousand hours' in huge white type over a fast-ticking green-outline counter (2009→2863), three wooden hourglasses floating and slowly rotating at the corners.",
+   "embedded_assets": [
+    {
+     "is_real_material": false,
+     "kind": "ai_image",
+     "note": "three wooden hourglass 3D models, rotating slowly"
+    }
+   ],
+   "evidence": [
+    "Black background, huge white 'thousand hours' with a green-outline counter ticking up fast (2009→2863 in under a second)",
+    "Three hourglass 3D models at the corners rotate and drift independently; wood frames and glass bulbs keep consistent geometry and shading, no deformation — real 3D render, not AI video",
+    "Counter is code-driven text, the hourglasses are the 3D layer"
+   ],
+   "id": "shot_005",
+   "image_source": "graphic",
+   "label_probs": {
+    "ai_video": 0.1,
+    "cg_3d": 0.55,
+    "code_render": 0.35
+   },
+   "replication": {
+    "image_prompt": "黑色背景，巨大的白色文字 thousand hours，下方绿色描边数字快速滚动，三个木质沙漏在角落漂浮",
+    "video_prompt": "数字快速滚动递增，三个沙漏缓慢旋转漂浮",
+    "video_prompt_en": "Black background, huge white 'thousand hours' over a fast-rolling green-outline counter, three wooden hourglasses drifting and rotating at the corners"
+   },
+   "time": "8.73-9.57"
+  },
+  {
+   "ai_edits": [],
+   "description": "'of experience', 'of writer may not', then a giant red X slashes across 'another source' while a blue bar highlights it; ends with the open-book asset sliding in for 'even the books'.",
+   "embedded_assets": [
+    {
+     "is_real_material": false,
+     "kind": "ai_image",
+     "note": "open book 3D asset entering at end of shot"
+    }
+   ],
+   "evidence": [
+    "Flat grey gradient background, zero photographic texture; the whole scene is vector text and shapes",
+    "A giant red X is drawn across 'another source' — pure vector line animation, the classic template 'cross-out' beat",
+    "Kinetic text 'of experience / of writer may not / another source' types on; open-book 3D asset slides in at the very end",
+    "Tool said ai_video 54% but there is no photographic content, no deformation, no texture boil anywhere in the shot — I disagree with the tool here"
+   ],
+   "id": "shot_006",
+   "image_source": "graphic",
+   "label_probs": {
+    "ai_video": 0.05,
+    "cg_3d": 0.15,
+    "code_render": 0.75,
+    "still_motion": 0.05
+   },
+   "replication": {
+    "image_prompt": "灰色渐变背景，黑色动效文字，一个巨大的红色大叉划过 another source",
+    "video_prompt": "文字逐字打出，一道红色大叉斜划过屏幕，蓝色高亮条扫过",
+    "video_prompt_en": "Grey gradient background, kinetic black text, a giant red X slashes across 'another source', blue highlight bar sweeps through"
+   },
+   "time": "9.57-13.90"
+  },
+  {
+   "ai_edits": [],
+   "description": "A white lined paper sheet with a curled corner zooms in on a blue radial background while 'aren't just paper with written letter' types on, 'paper' in blue script.",
+   "embedded_assets": [],
+   "evidence": [
+    "Blue radial background; a white lined paper sheet with red margin line and curled bottom-right corner scales up as one rigid piece — no independent internal motion",
+    "Text 'aren't just paper with written letter' types onto the sheet; 'paper' emphasized in blue script",
+    "Paper looks like a rendered graphic asset (flat illustration / 3D paper), not a photograph"
+   ],
+   "id": "shot_007",
+   "image_source": "graphic",
+   "label_probs": {
+    "cg_3d": 0.2,
+    "code_render": 0.3,
+    "still_motion": 0.5
+   },
+   "replication": {
+    "image_prompt": "深蓝色放射渐变背景，一张带红线和卷角的白纸居中",
+    "video_prompt": "白纸从小放大，文字逐字打在纸上",
+    "video_prompt_en": "White lined paper sheet with curled corner zooms in on a blue radial gradient, text types onto the paper"
+   },
+   "time": "13.90-15.90"
+  },
+  {
+   "ai_edits": [],
+   "description": "Emotional peak: a photo card of an open book by a lake at dusk with palm silhouettes, the page turning over, while 'it's companion of your journey of life' builds in mixed fonts — 'journey' in script, 'of life' large. Framed on black.",
+   "embedded_assets": [
+    {
+     "is_real_material": true,
+     "kind": "photo",
+     "note": "open book by a lake at dusk with palm trees — looks like a real (possibly stock) photo; AI vs stock undecidable from pixels, to confirm"
+    }
+   ],
+   "evidence": [
+    "The card shows a real-looking photograph: an open book held by a lake at dusk, palm-tree silhouettes, natural blue dusk light, photographic grain — not a flat graphic",
+    "Lake and palm trees stay completely frozen while only the book page curls/turns — a page-turn warp on a still photo, not a moving camera or generated video",
+    "Whether the photo itself is stock or AI-generated is undecidable from pixels alone (recompression); it reads as a real photo — to confirm"
+   ],
+   "id": "shot_008",
+   "image_source": "photo",
+   "label_probs": {
+    "ai_video": 0.15,
+    "cg_3d": 0.15,
+    "live_action": 0.15,
+    "still_motion": 0.55
+   },
+   "replication": {
+    "image_prompt": "黄昏湖边，一只手拿着打开的书，棕榈树剪影，蓝色暮色，照片质感",
+    "video_prompt": "书页缓缓翻过，湖面和棕榈树静止",
+    "video_prompt_en": "At dusk by a lake, a hand holds an open book, palm tree silhouettes, blue twilight, photographic look; the page slowly turns while the lake stays still"
+   },
+   "time": "15.90-18.50"
+  },
+  {
+   "ai_edits": [],
+   "description": "Black end card: 'it's kind of emotions' fades in small in white and holds, then fades to black. Quiet close.",
+   "embedded_assets": [],
+   "evidence": [
+    "Pure black frame, single white line 'it's kind of emotions' fading in; 96% of adjacent frames are exact duplicates",
+    "No texture, no objects, no camera movement — template end card"
+   ],
+   "id": "shot_009",
+   "image_source": "graphic",
+   "label_probs": {
+    "code_render": 0.9,
+    "static_hold": 0.1
+   },
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "18.50-23.20"
+  }
+ ]
+}

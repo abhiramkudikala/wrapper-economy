@@ -1,0 +1,12 @@
+{
+ "video": {"width": 1080, "height": 1920, "fps": 30, "format": "9:16"},
+ "fonts": {"hero": "Anton", "caption": "Inter 800", "mono": "JetBrains Mono 700"},
+ "colors": {"bg": "#0B0D10", "bgAlt": "#FFFFFF", "text": "#F5F5F2", "textDark": "#0B0D10", "accent": "#FFD400", "accentBlue": "#4DA3FF", "good": "#3DDC97", "bad": "#FF4D4D", "muted": "#9AA0A6"},
+ "captions": {"font": "Inter 800", "size": 76, "maxLines": 2, "positionY": [1250, 1450], "activeWord": "bold + thin corner-dotted selection outline (speedy_devv grammar), NEVER yellow flood box"},
+ "watermark": {"text": "@thewrapper.economy", "font": "Inter 700", "size": 30, "opacity": 0.6, "position": "bottom-right, right 40px, y 1470-1530", "color": "#FFFFFF"},
+ "backgrounds": "static solid only — #0B0D10 dark / #FFFFFF white per beat. NO shader, pixelfx backdrop, animated gradient, particles.",
+ "transitions": ["cut", "whip-slide 0.2s", "zoom-punch", "mask-wipe"], "rule": "vary — never the same twice in a row",
+ "camera": "slow push-in/drift on the photo/diagram layer in every shot; never a parked camera",
+ "loudness": "-14 LUFS, true peak under -1 dBTP",
+ "banned": ["The Wrapper Economy name in video", "source/credit text on any frame", "yellow flood caption box", "animated backgrounds", "same transition twice in a row", "parked camera", "code-drawn vector as hero object", "orbital data centre shown as existing"]
+}

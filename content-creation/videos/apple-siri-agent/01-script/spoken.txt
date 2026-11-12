@@ -1,0 +1,6 @@
+Apple's new CEO just gave Siri's boss one order: stop fixing Siri. Build an agent.
+For fifteen years, Siri waited to be asked. A question in, an answer out. Siri AI finally shipped this fall, after years of delays. But it still can't carry a long job on its own. Meanwhile, OpenAI's Dots, Meta's Muse, and Grok learned to track a goal — and work through the steps alone.
+So John Ternus — the hardware chief who took over from Tim Cook in September — pressed software chief Craig Federighi behind closed doors. Accelerate. Move beyond mere Siri improvements.
+The money is already moving. Apple spent 45.8 billion dollars on research last year — up 32 percent. And Gurman believes Siri could work more like an agent as early as next year.
+The catch: Federighi is the skeptic in the room — worried about privacy, security, and what agents do to jobs. And Mike Rockwell, the man running Siri's engineering, may walk away next year.
+Siri spent fifteen years answering. Now Apple has to teach it to finish the job.

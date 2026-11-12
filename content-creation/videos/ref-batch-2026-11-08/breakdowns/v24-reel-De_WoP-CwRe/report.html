@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>v24 — reel-De_WoP-CwRe — @Hex Creatives: "IN GOD WE TRUST" (manual breakdown)</title>
+<style>
+body{font-family:Georgia,serif;max-width:860px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.55;background:#faf9f6}
+h1{font-size:26px;border-bottom:3px solid #111;padding-bottom:10px}
+h2{font-size:20px;margin-top:32px;border-left:6px solid #ffe600;padding-left:10px}
+h2.red{border-left-color:#d92323}
+code{background:#eee;padding:1px 5px;border-radius:3px;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#111;color:#fff}
+.kicker{background:#ffe600;display:inline-block;padding:2px 8px;font-weight:bold}
+.warn{background:#fff3cd;border:1px solid #e6c200;padding:10px 14px}
+.mono{font-family:ui-monospace,monospace;font-size:13px}
+ul li{margin-bottom:4px}
+</style></head><body>
+<h1>v24 — reel-De_WoP-CwRe — @Hex Creatives: "IN GOD WE TRUST" (manual breakdown)</h1>
+<p>59.6 s · 1080×1920 (9:16) · <b>12 fps</b> · VP9 + AAC · 5.2 MB · 1,382 likes, 18 comments<br>
+Source: Instagram reel <span class="mono">https://www.instagram.com/reel/De_WoP-CwRe/</span><br>
+Method: <b>MANUAL fallback</b> — rea-video failed twice on this file (see Tool failure). 60 1-fps frames, Whisper-tiny transcript + word timings, numpy/scipy audio forensics, OpenCV cut detection, full-res caption-box measurement.</p>
+
+<h2>Single biggest strength: <span class="kicker">CAPTIONS</span></h2>
+<p>The caption system does the storytelling work, not just transcription:</p>
+<ol>
+<li><b>Semantic colour code</b> — YELLOW for faith / America / key phrases vs RED for the Soviet threat. t=21–23 s "Soviet Union" / "a superpower" in white-on-red, answered at t=23–24 s by "that tore down churches" in black-on-yellow.</li>
+<li><b>Keyword enlargement</b> — the payoff word of each beat set ~2× larger in yellow: CHRISTIAN (17–18 s), 1954 (37–38 s), GOD (44–46 s), PREACHER (40–41 s).</li>
+<li><b>Animated highlighter</b> — t=51–53 s a yellow highlighter sweeps across the real 1950s newspaper headline "IN GOD WE TRUST", turning a document into the climax.</li>
+<li><b>Word-timed sync</b> — every caption phrase lands exactly on its spoken word (Whisper timings match to &lt;0.3 s). Nothing appears before the voice says it.</li>
+</ol>
+
+<h2>What it is</h2>
+<p>A 60-second narrated history explainer answering one question: <b>why is "IN GOD WE TRUST" printed on the US dollar?</b> One male narrator, no on-camera talent, no filmed footage at all — still photographs with 2D motion, layered over paper/grid backgrounds, with italic-serif captions doing the heavy lifting.</p>
+
+<h2>Structure / arc</h2>
+<table><tr><th>Time</th><th>Beat</th><th>On screen</th></tr>
+<tr><td>0–5</td><td>Hook on the object</td><td>Trump holding cash stacks; giant $1 bill slides/flips across. "This is the American dollar. Printed right on it are four words…"</td></tr>
+<tr><td>5–15</td><td>Original state</td><td>Grid-paper collage (Capitol + dollar + 1704 newspaper); Jefferson; E Pluribus Unum coin on yellow block; Ellis Island immigrants; Congress. "…they weren't there… out of many, one."</td></tr>
+<tr><td>15–18</td><td>Pivot question</td><td>Dark rosary / glowing cross. "So why did a currency suddenly turn Christian?" — CHRISTIAN enlarged in yellow.</td></tr>
+<tr><td>18–28</td><td>Antagonist</td><td>Soviet parade, generals (RED highlights), church steeple, Soviet classroom. "A superpower that tore down churches… taught its children there was no God."</td></tr>
+<tr><td>28–36</td><td>Contrast at home</td><td>Crowd + church interior as tilted card; Eisenhower portrait and 1953 baptism photo. "Americans were filling churches in record numbers…"</td></tr>
+<tr><td>36–46</td><td>The anecdote</td><td>Clock towers, "One Sunday in 1954"; preacher at the pulpit. "The Pledge of Allegiance was missing one thing… and that thing was God."</td></tr>
+<tr><td>46–54</td><td>Resolution</td><td>Eisenhower waving, signing; newspaper clipping, highlighter sweeping across "IN GOD WE TRUST". "Signed a law making it the official national motto."</td></tr>
+<tr><td>54–59.6</td><td>Payoff on the object</td><td>"In 1957" date stamp over Bank of America + church + dollar collage; printing press. "…every bill since."</td></tr>
+</table>
+<p>Full narration (161 words, ~2.7 words/s) with word timings: <code>whisper-transcript-tiny.txt</code>.</p>
+
+<h2>Typography</h2>
+<ul>
+<li>Face: one italic serif throughout (Times / Playfair-style; exact font not identifiable from pixels — to confirm).</li>
+<li>Body captions: cap height ≈ <b>3% of frame height</b>. Yellow highlight boxes measured 72–88 px tall at 1920 px = <b>3.75–4.58%</b> (box incl. padding). Box width 27–55% of frame width, centred, y-centre ≈ 49–50% height.</li>
+<li>Enlarged keywords ≈ <b>6–8%</b> of frame height; date stamps 1954 / 1957 ≈ <b>7–8%</b>.</li>
+<li>Placement: centred mid-frame by default; left-aligned stacked build for the pivot question; mixed-size composition for the payoff ("and that thing was GOD").</li>
+<li>Newspaper headlines are the documents themselves (real 1900s–1950s print). The yellow sweep (t=51–53 s) is a motion-graphics overlay.</li>
+</ul>
+
+<h2>Captions (system)</h2>
+<p>Phrase-by-phrase, <b>2–4 words per line</b>, hard pop-in timed to the voice word. One phrase per ~1.5–2 s. Treatments: (1) white italic on dark backgrounds; (2) black italic on solid yellow box for key phrases; (3) black italic unboxed on light backgrounds; (4) white italic on solid red box — antagonist only ("of the world sat the", "Soviet Union", "a superpower", t=20–23 s). Full timeline: <code>packaging/caption-timeline.json</code>.</p>
+
+<h2>B-roll / visuals</h2>
+<p><b>Real archival photos</b> (public domain — source the real files, do not AI-generate): Trump + cash stacks; $1 bill macro; Capitol + 1704 newspaper; Jefferson + 1865 playbill; Morgan dollar; Ellis Island immigrants; Congress; Soviet parade + generals; church steeple/exterior; Soviet classroom; crowd + church interior; Eisenhower portrait / waving / signing / baptism (1953); Big Ben + clock towers; Bank of America building; printing press.</p>
+<p><b>Staged / possibly AI-or-stock (to confirm):</b> preacher-at-the-pulpit shots (t=38–45 s) and rosary/glowing-cross image (t=15–18 s) look modern and studio-clean next to the archival photos. Undecidable from pixels after Instagram VP9 recompression — judgement, not verdict.</p>
+<p><b>Motion-graphics layers</b> (rebuild in HTML/CSS): white grid-paper background; coin on yellow block; church in circle mask; church interior as tilted card; yellow/red highlight boxes; animated highlighter sweep. No code-rendered cards, no 3D, no generated video frames.</p>
+
+<h2>Cut pacing</h2>
+<ul>
+<li><b>20 transitions in 59.6 s ≈ 20 cuts/min, average shot ≈ 3.0 s.</b> (rea-video detected 29 shots, avg 2.1 s — it splits collage layer changes and the bill flip at t=0.9 s.)</li>
+<li>Hard-cut times (s): 0.92, 5.17, 12.08, 13.33, 15.00, 19.50, 23.17, 27.75, 31.17, 33.17, 36.25, 38.25, 44.50, 47.17, 50.17, 53.92, 57.67. Method: OpenCV frame-diff at native 12 fps (median diff 4.67; hard cuts are isolated spikes &gt;45).</li>
+<li>Transitions: mostly hard cuts; <b>one dissolve</b> (~0.33 s, t=7.5 s); <b>one wipe</b> (t=24.67 s, biggest frame diff in the video, 160.0); one animated highlighter sweep (t=51–53 s).</li>
+<li>Cuts land on <b>narration phrase boundaries</b> (within ~0.3 s of a new caption phrase), not on a music beat — there is no beat to cut on.</li>
+</ul>
+
+<h2>Audio / voice</h2>
+<p>One male narrator, American accent, calm documentary tone, continuous 0–59.4 s. Transcript + word timings: <code>whisper-transcript-tiny.txt</code> (Whisper tiny, int8, lang prob 1.0; matches the on-screen captions phrase for phrase). Energy profile flat throughout (RMS 0.07–0.26 per 0.5 s; dips are speech pauses). No silent gaps, no section change.</p>
+
+<h2>Music</h2>
+<p>Slow ambient / cinematic underscore under the whole video (dark pad, median spectral centroid 1148 Hz). <b>BPM: none detectable</b> — spectral-flux autocorrelation peaks at only r=0.057 (62.5 BPM candidate, not significant). Report as <b>beatless/ambient, not a BPM track</b>. Key: weak lean to C♯ minor (r=0.31, chroma nearly flat, speech dominates) — <b>to confirm</b>.</p>
+
+<h2>SFX</h2>
+<p>None countable from the mono mix: 67 strong onsets (~1.1/s) are dominated by speech onsets and caption changes. No percussive hits, no whoosh separable in the waveform. The dissolve (7.5 s) and wipe (24.7 s) would normally carry a soft whoosh — <b>to confirm with stems</b> (stems skipped: <code>--no-stems</code>).</p>
+
+<h2>Colour grade</h2>
+<p>Desaturated / near-black-and-white throughout. Colour kept only where it matters: the green $1 bill in the hook (0–5 s), the yellow highlight boxes, the red threat boxes, warm sepia on the church/classroom shots (24–28 s). Heavy vignette + soft blur on collage backgrounds for caption legibility. Cold grey paper grade, yellow/red as the only saturated accents.</p>
+
+<h2>The 12 fps question</h2>
+<p>12 fps = 12 distinct image positions per second. Slow Ken Burns zooms advance in visible 83 ms steps — a faint judder on high-contrast edges, clearest on the 25–28 s classroom push-in and the 48–50 s Eisenhower wave. The 24.67 s wipe crosses the frame in 2–3 frames, so it reads as a hard slide rather than a smooth wipe. Caption pops are unaffected (they change on word boundaries anyway). Filmed motion would judder badly at 12 fps, but this video has <b>no filmed motion</b> — it is all stills — so 12 fps reads as an intentional vintage / slideshow texture, not a defect.</p>
+<p><b>Intentional or artifact? Undecidable from the file alone.</b> Hypotheses: (a) deliberate 12 fps export (CapCut allows custom fps) for the vintage feel + tiny 5.2 MB file; (b) Instagram VP9 re-encode. The stills-based construction makes (a) plausible. To confirm: the creator's export settings.</p>
+
+<h2>Verdict: stills + motion-graphics collage (NOT AI video, NOT 3D, NOT live-action footage)</h2>
+<p>Every "shot" is a still photograph with 2D Ken Burns push-in/pull-out, layered over paper/grid backgrounds with cutout stickers and an animated highlighter. No filmed motion, no generated video frames. Confidence: <b>high</b> that it is stills-based motion graphics; <b>medium</b> on the provenance of the 2 staged-looking shots.</p>
+<div class="warn"><b>Tool disagreement (stated plainly):</b> rea-video's partial run labelled shot_001 (Trump + animated bill) <code>ai_video(46%)</code> and shot_002 <code>ai_video(39%)</code>. I disagree: both are a still press photo with a 2D bill layer sliding over it — the "motion" is a transform, not generated video. The tool's low confidence (39–46%) is consistent with a still+overlay being misread as AI video. My judgement, not the tool's verdict.</div>
+
+<h2>Build rules for the remake</h2>
+<ol>
+<li>Canvas 1080×1920, stills only + 2D transforms. 12 fps export is acceptable for a stills collage; 24/30 fps for filmed motion.</li>
+<li>Caption face: italic serif. Body ≈ 3% of frame height; keywords ≈ 6–8%; date stamps ≈ 7–8%. Centred mid-frame (~50%). Phrase-by-phrase, 2–4 words/line, hard pop-in timed to the voice word — never before it.</li>
+<li>Highlight code: black italic on solid yellow for key phrases; white italic on solid red for the antagonist; white italic unboxed for plain narration; black italic unboxed on light backgrounds.</li>
+<li>Cut pace: ~20 cuts/min, avg shot ~3.0 s; cuts on narration phrase boundaries. Hard cuts by default; one dissolve and one wipe per video, max.</li>
+<li>Motion: slow Ken Burns push-in on every still (2–5% scale over the shot); layered collages drifting at different rates; sticker inserts (colour block, circle mask, tilted card).</li>
+<li>Grade: desaturate to near-B&W; colour only on the hero object and yellow/red accents; vignette + blurred backgrounds.</li>
+<li>Audio: one calm male narrator (~2.7 words/s), beatless dark ambient pad; no SFX except (to confirm) a soft whoosh on the wipe/dissolve.</li>
+<li>Story shape (60 s): hook on the object → original state → pivot question with enlarged keyword → antagonist → contrast at home → human anecdote with date stamp → resolution + document evidence → payoff on the object.</li>
+<li>B-roll: source real archival photos (Library of Congress / National Archives / Wikimedia). Do not AI-generate the historical images.</li>
+</ol>
+
+<h2>Uncertainty</h2>
+<ul>
+<li>AI vs stock for the preacher/pulpit shots (~38–45 s) and rosary image (~15–18 s) — to confirm with a reverse image search.</li>
+<li>Music BPM/key — no detectable beat; key lean C♯ minor is low-confidence (r=0.31).</li>
+<li>SFX count — not separable from the mono mix without stems.</li>
+<li>12 fps intentional vs platform re-encode — needs the creator's export settings.</li>
+<li>Exact caption font — italic serif identified visually only.</li>
+</ul>
+
+<h2 class="red">Tool failure (rea-video did NOT run cleanly — manual fallback)</h2>
+<ol>
+<li><b>Attempt 1</b> — <code>decompose --no-stems --workers 1</code> crashed in shot detection: <code>ValueError: zero-size array</code> in <code>rea_video/shots.py</code> <code>detect_shots</code> (empty slice when two boundaries are 1 frame apart at 12 fps). Fixed with a one-line empty-slice guard in <code>~/workspace/tools/rea-video/rea_video/shots.py</code>.</li>
+<li><b>Attempt 2</b> — after the fix, 29 shots detected, but the packaging OCR pass stalled ~15 min under CPU contention (RapidOCR per frame on continuously-moving collage frames). Killed, restarted with <code>--no-ocr</code>; packaging (stickers only) + shot forensics ran, but the process was <b>OOM-killed (exit 137)</b> at shot_002 of 29 with ~9 sibling rea-video runs on the 7.7 GB machine. Partial output survived: 29 shots, shot_001 <code>ai_video(46%)</code>, shot_002 <code>ai_video(39%)</code>, 1 sticker crop.</li>
+<li>Whisper-small also OOM-killed (exit 137); Whisper-tiny completed cleanly (exit 0, lang prob 1.0) and was cross-checked against the on-screen captions.</li>
+<li><b>Retry (not attempted here, to avoid OOM-killing sibling batch runs):</b> when the machine is quiet, <code>rea-video decompose &lt;video&gt; -o &lt;OUT&gt; --lang en --no-stems --workers 1</code> — the <code>shots.py</code> guard is now in place.</li>
+</ol>
+
+<h2>Files in this folder</h2>
+<ul>
+<li><code>report.md</code> / <code>report.html</code> — this report</li>
+<li><code>breakdown.json</code> — structured manual breakdown (mirrors the tool's schema)</li>
+<li><code>storyboard.jpg</code> — 6×10 grid of the 60 1-fps frames</li>
+<li><code>shots/</code> — f_001.jpg…f_060.jpg (1-fps manual frames, 540×960) + shot_001/shot_002 tool sheets</li>
+<li><code>stems/</code> — original.wav only (16 kHz mono; --no-stems)</li>
+<li><code>packaging/caption-timeline.json</code> — caption phrases + highlight treatment per second</li>
+<li><code>whisper-transcript-tiny.txt</code> — full narration + word timings</li>
+<li><code>audio-forensics.txt</code> — BPM/key/onset analysis</li>
+<li><code>cut-analysis.txt</code> — frame-diff cut detection + highlight-box measurements</li>
+<li><code>decompose.log</code> — rea-video failure log</li>
+</ul>
+</body></html>

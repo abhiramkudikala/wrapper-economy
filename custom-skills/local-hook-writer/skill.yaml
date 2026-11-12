@@ -1,0 +1,21 @@
+name: local_hook_writer
+title: Local hook writer
+description: Recovered local skill; review its instructions before reuse.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - load_evidence:skill_inventory:local_hook_writer:781a40a681dc28e9876124521e1a70c071df85f9d52a0332695b0e0bc657de23
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the 21-day window references local_hook_writer; hook quality in drafts shows no regression versus the pre-merge baseline.
+    window_days: 21
+  rationale: Retirement of local_hook_writer, superseded by the merged local_viral_hooks above under the same finding. Its mechanism workflow (gap, promise, format cutoffs, generate-and-score) is preserved in the merged skill; the recovered note stays on disk for history.
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce

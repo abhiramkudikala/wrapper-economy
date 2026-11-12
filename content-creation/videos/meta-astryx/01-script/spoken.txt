@@ -1,0 +1,12 @@
+For eight years, Meta built Facebook, Instagram and Threads on one secret system.
+Now it's giving the whole thing away — and it built it for AI agents first.
+It's called Astryx. A hundred and eighty accessible components, on React nineteen, styled with StyleX.
+The same kit that powers thirteen thousand apps inside Meta.
+Seven themes. Dark mode built in. No build plugin. No styling library to adopt.
+But here's the twist. Astryx ships with a CLI — and an MCP server.
+An agent doesn't read the docs and guess. It asks the CLI — and gets a machine-readable manifest.
+Commands, props, flags — in JSON. No hallucinated props. No broken buttons.
+Developers noticed. Seventeen thousand stars on GitHub — and counting.
+Every design system after this one gets judged by one question.
+Can an agent use it? Meta just answered first.
+Meta didn't open-source a UI kit. It handed agents the keys to the interface.

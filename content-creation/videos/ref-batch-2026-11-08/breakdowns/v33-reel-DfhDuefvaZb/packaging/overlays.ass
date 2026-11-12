@@ -1,0 +1,336 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,58,&H00040200,&H0000FFFF,&H00FCFCFC,&H00FCFCFC,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_2,Sans,60,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,36,&H00C4CAF1,&H0000FFFF,&H001D23B0,&H001D23B0,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_4,Sans,68,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,31,&H00242728,&H0000FFFF,&H000B0E1B,&H000B0E1B,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_6,Sans,36,&H00408076,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_7,Sans,66,&H0048C4F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_8,Sans,63,&H001BCD92,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,120,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_10,Sans,36,&H002B2C2B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_11,Sans,74,&H0013CD8F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: label_12,Sans,68,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_13,Sans,47,&H00151413,&H0000FFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,1,3,8,0,5,0,0,0,1
+Style: label_14,Sans,37,&H00A493D9,&H0000FFFF,&H00161712,&H00161712,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_15,Sans,48,&H00492F7F,&H0000FFFF,&H00AAA9A8,&H00AAA9A8,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_16,Sans,66,&H0045C4F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,103,&H000AB675,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,81,&H00F7FAF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_19,Sans,56,&H00020200,&H0000FFFF,&H00FDFDFB,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_20,Sans,47,&H003C534A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_21,Sans,28,&H001B1919,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,32,&H00242728,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_23,Sans,27,&H00282A2A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,25,&H00272929,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,28,&H001B1919,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,26,&H00E9E7E6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,27,&H00000209,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,28,&H00050708,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_29,Sans,27,&H0005060D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,27,&H00B6B7B4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_31,Sans,28,&H00E0DFDE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_32,Sans,44,&H00108351,&H0000FFFF,&H00F8F8F8,&H00F8F8F8,0,0,0,0,100,100,0,0,3,8,0,5,0,0,0,1
+Style: subtitle_33,Sans,29,&H00D4D5D4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_34,Sans,31,&H00A9AAA8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,30,&H00262829,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_36,Sans,30,&H00E6E4E3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_37,Sans,25,&H00272929,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,28,&H00E9E7E6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_39,Sans,37,&H00F2F4F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_40,Sans,24,&H00878889,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_41,Sans,36,&H00F6F9F7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,30,&H001D1D1D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_43,Sans,30,&H001C1B1A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,40,&H001CAF79,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_45,Sans,40,&H00E3E3E3,&H0000FFFF,&H004F4F4F,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_46,Sans,39,&H00DCE2E4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_47,Sans,41,&H00DFE3E5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_48,Sans,41,&H00E7E5E4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_49,Sans,38,&H00D9D9D9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_50,Sans,36,&H001C1B1A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_51,Sans,40,&H00DEDEDE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_52,Sans,40,&H00B0B0B0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_53,Sans,34,&H00D6D6D6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,40,&H00E4E4E4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,39,&H00D7E6ED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_56,Sans,52,&H003A697C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_57,Sans,44,&H00E3E3E3,&H0000FFFF,&H005B5B5B,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_58,Sans,39,&H00E8E6E5,&H0000FFFF,&H003F3D3C,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_59,Sans,38,&H00E8E6E5,&H0000FFFF,&H00646261,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_60,Sans,40,&H00DCDCDC,&H0000FFFF,&H00595959,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_61,Sans,41,&H00DCDCDC,&H0000FFFF,&H005C5C5C,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_62,Sans,41,&H00DEE9EF,&H0000FFFF,&H00618FA1,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_63,Sans,46,&H00E8E6E5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_64,Sans,44,&H00D9D9D9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_65,Sans,63,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_66,Sans,71,&H004BC2F2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_67,Sans,34,&H0058BBE0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_68,Sans,31,&H00F7F7F7,&H0000FFFF,&H000C0D10,&H000C0D10,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_69,Sans,56,&H00F6F6F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_70,Sans,74,&H006E6D71,&H0000FFFF,&H00474448,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: subtitle_71,Sans,33,&H00242728,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_72,Sans,60,&H00F7F6F9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_73,Sans,67,&H00191815,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: subtitle_74,Sans,82,&H00677376,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-9,1,0,0,5,0,0,0,1
+Style: subtitle_75,Sans,31,&H00151413,&H0000FFFF,&H001F2025,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: huazi_76,Sans,27,&H0069C1E2,&H0000FFFF,&H0069C3E4,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_77,Sans,33,&H00C6C0B9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_78,Sans,61,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_79,Sans,95,&H00F7FAF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_80,Sans,28,&H006F7C80,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-11,1,0,0,5,0,0,0,1
+Style: label_81,Sans,73,&H0045C4F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_82,Sans,69,&H0075716E,&H0000FFFF,&H0046423F,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: subtitle_83,Sans,36,&H0017173B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_84,Sans,33,&H00262B33,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_85,Sans,71,&H00FEFBF9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_86,Sans,99,&H00FCFCFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_87,Sans,116,&H000AD18F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_88,Sans,30,&H00F5F7F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_89,Sans,33,&H00F8F8F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_90,Sans,31,&H00060F19,&H0000FFFF,&H0039C6FD,&H0039C6FD,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_91,Sans,56,&H00E4CFC0,&H0000FFFF,&H00B08770,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_92,Sans,70,&H00FAFAFD,&H0000FFFF,&H000A061E,&H000A061E,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: subtitle_93,Sans,76,&H00F7FAF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_94,Sans,77,&H00FAF9F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_95,Sans,58,&H0019CC91,&H0000FFFF,&H000A061E,&H000A061E,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_96,Sans,65,&H00F9F9FB,&H0000FFFF,&H000A0421,&H000A0421,0,0,0,0,100,100,0,-2,3,8,0,5,0,0,0,1
+Style: label_97,Sans,56,&H0015CE90,&H0000FFFF,&H000A0421,&H000A0421,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_98,Sans,33,&H001B1919,&H0000FFFF,&H001C24B2,&H001C24B2,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_99,Sans,68,&H00F9F9F9,&H0000FFFF,&H000A0421,&H000A0421,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_100,Sans,76,&H0040C4F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_101,Sans,65,&H009296A3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_102,Sans,60,&H00F8FAFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_103,Sans,84,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_104,Sans,113,&H00777FAB,&H0000FFFF,&H00455382,&H00000000,0,0,0,0,100,100,0,-4,1,3,0,5,0,0,0,1
+Style: label_105,Sans,65,&H00FAFAFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_106,Sans,63,&H001ACE90,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_107,Sans,39,&H00ECEFFA,&H0000FFFF,&H001E24AA,&H001E24AA,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_108,Sans,63,&H0017CF91,&H0000FFFF,&H001E1B1A,&H001E1B1A,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_109,Sans,45,&H000D0B0A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_110,Sans,40,&H001B1916,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_111,Sans,43,&H00FDFCFB,&H0000FFFF,&H001E1B1A,&H001E1B1A,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_112,Sans,47,&H000D0B0A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_113,Sans,43,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_114,Sans,44,&H00181714,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_115,Sans,49,&H00131411,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_116,Sans,60,&H00FEFBF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_117,Sans,76,&H00F7FAF6,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_118,Sans,74,&H0044C5F7,&H0000FFFF,&H00665F5A,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_119,Sans,72,&H0017CC8E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_120,Sans,56,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_121,Sans,37,&H001D1C1B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_122,Sans,62,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: subtitle_123,Sans,71,&H00FEFBF9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_124,Sans,31,&H0096908A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_125,Sans,56,&H00FDFCFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_126,Sans,101,&H004C4AF9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_127,Sans,88,&H00020200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_128,Sans,85,&H00F4F9F6,&H0000FFFF,&H00424FDB,&H00000000,0,0,0,0,100,100,0,-3,1,1,0,5,0,0,0,1
+Style: subtitle_129,Sans,41,&H00021202,&H0000FFFF,&H0002D28E,&H0002D28E,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_130,Sans,30,&H00282828,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_131,Sans,80,&H003FC3F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_132,Sans,36,&H004323DD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_133,Sans,37,&H00FFF9ED,&H0000FFFF,&H0087341D,&H0087341D,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_134,Sans,80,&H00111111,&H0000FFFF,&H00FFFEFD,&H00000000,0,0,0,0,100,100,0,6,1,3,0,5,0,0,0,1
+Style: subtitle_135,Sans,58,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_136,Sans,68,&H0015CE90,&H0000FFFF,&H00130A04,&H00130A04,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_137,Sans,65,&H00FBF9F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_138,Sans,37,&H00113727,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_139,Sans,68,&H001CCB90,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_140,Sans,56,&H00FAF6F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_141,Sans,57,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_142,Sans,67,&H0040C6F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_143,Sans,31,&H00EDF0FB,&H0000FFFF,&H001B1C95,&H001B1C95,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_144,Sans,61,&H00FEFBF9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_145,Sans,65,&H00FEFBF9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_146,Sans,70,&H0041C5F7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: subtitle_147,Sans,123,&H0043C6FA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_148,Sans,77,&H00716E6C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_149,Sans,31,&H001D1C1B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_150,Sans,56,&H00070706,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_151,Sans,78,&H00999999,&H0000FFFF,&H005F5F5F,&H00000000,0,0,0,0,100,100,0,-4,1,1,0,5,0,0,0,1
+Style: label_152,Sans,60,&H00F8FAFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_153,Sans,70,&H00F6F8F9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_154,Sans,71,&H00727170,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_155,Sans,59,&H00F9F9F9,&H0000FFFF,&H0009070D,&H0009070D,0,0,0,0,100,100,0,1,3,8,0,5,0,0,0,1
+Style: label_156,Sans,66,&H00DFE0E4,&H0000FFFF,&H00090A10,&H00090A10,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: huazi_157,Sans,67,&H0048C2F4,&H0000FFFF,&H00181C2B,&H00181C2B,0,0,0,0,100,100,0,1,3,8,0,5,0,0,0,1
+Style: label_158,Sans,59,&H00F4F5F9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_159,Sans,69,&H004AC4EF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_160,Sans,65,&H003DC4F6,&H0000FFFF,&H001A1F2D,&H001A1F2D,0,0,0,0,100,100,0,1,3,8,0,5,0,0,0,1
+Style: subtitle_161,Sans,78,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_162,Sans,60,&H00F7FAF6,&H0000FFFF,&H00FAFAFD,&H00FAFAFD,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_163,Sans,68,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.20,subtitle_1,,0,0,0,,{\pos(597,290)}NVIDIA.
+Dialogue: 1,0:00:00.00,0:00:00.10,label_2,,0,0,0,,{\pos(542,1442)}A womanUS
+Dialogue: 0,0:00:00.40,0:00:03.20,subtitle_3,,0,0,0,,{\pos(538,453)}u.s. intelligence memo
+Dialogue: 1,0:00:00.50,0:00:00.60,label_4,,0,0,0,,{\pos(543,1446)}intelligence
+Dialogue: 0,0:00:01.00,0:00:02.80,subtitle_5,,0,0,0,,{\pos(276,645)\fad(200,200)}SUSPECTEDCHINESE SPY?
+Dialogue: 0,0:00:01.70,0:00:02.70,subtitle_6,,0,0,0,,{\pos(767,766)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}JENSEN HUANG· CEO
+Dialogue: 1,0:00:01.80,0:00:02.80,label_7,,0,0,0,,{\pos(544,1444)}Chinese spy just
+Dialogue: 1,0:00:02.90,0:00:03.30,label_8,,0,0,0,,{\pos(547,1442)}seduced Jensen
+Dialogue: 0,0:00:03.50,0:00:03.60,subtitle_9,,0,0,0,,{\pos(542,1212)}Jensen Huang
+Dialogue: 1,0:00:03.50,0:00:03.60,label_10,,0,0,0,,{\pos(539,1298)}FOUNDER & CEO· NVIDIA
+Dialogue: 1,0:00:03.50,0:00:03.60,label_11,,0,0,0,,{\pos(539,1446)}Huang
+Dialogue: 1,0:00:04.00,0:00:04.10,label_12,,0,0,0,,{\pos(541,1441)}who has a
+Dialogue: 0,0:00:04.40,0:00:05.30,subtitle_13,,0,0,0,,{\pos(336,1293)}married since 1985
+Dialogue: 1,0:00:04.50,0:00:05.20,label_14,,0,0,0,,{\pos(443,516)}LORI HUANG · HIS WIFE
+Dialogue: 1,0:00:04.50,0:00:05.30,label_15,,0,0,0,,{\pos(716,1292)}+2kids
+Dialogue: 1,0:00:04.50,0:00:04.60,label_16,,0,0,0,,{\pos(542,1440)}wife and kids
+Dialogue: 0,0:00:05.50,0:00:08.50,subtitle_17,,0,0,0,,{\pos(131,936)\fad(200,200)}#2
+Dialogue: 0,0:00:05.80,0:00:08.50,subtitle_18,,0,0,0,,{\pos(352,403)}who's on top?
+Dialogue: 0,0:00:06.50,0:00:08.60,subtitle_19,,0,0,0,,{\pos(633,960)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}NVIDIA.
+Dialogue: 0,0:00:08.50,0:00:08.60,subtitle_20,,0,0,0,,{\pos(853,728)}S5
+Dialogue: 0,0:00:08.50,0:00:09.10,subtitle_21,,0,0,0,,{\pos(547,1030)}forwhatI did andthehurt I caused,andIacceptthecriticism
+Dialogue: 0,0:00:08.60,0:00:09.10,subtitle_22,,0,0,0,,{\pos(377,662)}Subject:Amessagetoourcompany
+Dialogue: 0,0:00:08.60,0:00:09.10,subtitle_23,,0,0,0,,{\pos(418,736)}I owemyfamilyand all ofyou an apology.
+Dialogue: 0,0:00:08.60,0:00:09.10,subtitle_24,,0,0,0,,{\pos(544,848)}children.There is no excuse for what I did.I am deeply sorry.
+Dialogue: 0,0:00:08.60,0:00:09.10,subtitle_25,,0,0,0,,{\pos(268,1067)}thatcomeswithit.
+Dialogue: 0,0:00:09.00,0:00:11.10,subtitle_26,,0,0,0,,{\pos(562,1617)}Regarding thenational security concerns raised in newsreports,\NNVIDIA'sBoardof Directorshasinitiated anindependent\Ninvestigation.Isupporttheinvestigationandwillcooperate\Nfully.Ilove ourcountry and our company,and I amcommitted\NtoprotectingNVIDIA andsupportingAmerica'snational\Nsecurity.Iamproud andgratefultobeanAmerican.
+Dialogue: 0,0:00:09.00,0:00:09.10,subtitle_27,,0,0,0,,{\pos(532,1693)}investigation.Isupporttheinvestigationandwillcooperate
+Dialogue: 0,0:00:09.00,0:00:09.10,subtitle_28,,0,0,0,,{\pos(554,1767)}fully.1loveourcountryandourcompany,andIamcommitted\NtoprotectingNvIDIAandsupportingAmerica'snational\Nsecurity.Iamproudandgrateful tobeanAmerican.
+Dialogue: 0,0:00:09.00,0:00:09.10,subtitle_29,,0,0,0,,{\pos(543,1879)}Myfamilybearsnoresponsibilityformychoices.Ido.Please
+Dialogue: 0,0:00:09.00,0:00:10.60,subtitle_30,,0,0,0,,{\pos(552,1010)\fad(200,200)}To my wife and family:I love you.I know an apology cannot
+Dialogue: 0,0:00:09.30,0:00:12.10,subtitle_31,,0,0,0,,{\pos(543,1824)}Myfamilybearsnoresponsibilityformychoices.I do.Please
+Dialogue: 0,0:00:09.40,0:00:09.90,subtitle_32,,0,0,0,,{\pos(245,343)}he admitted it
+Dialogue: 0,0:00:09.40,0:00:12.10,subtitle_33,,0,0,0,,{\pos(267,1866)}givethemprivacy.
+Dialogue: 0,0:00:09.50,0:00:12.40,subtitle_34,,0,0,0,,{\pos(376,502)}Subject:Amessagetoourcompany
+Dialogue: 0,0:00:09.50,0:00:12.10,subtitle_35,,0,0,0,,{\pos(544,686)}Iwasunfaithfultomywife.Myactionshurtherandour
+Dialogue: 0,0:00:09.50,0:00:10.60,subtitle_36,,0,0,0,,{\pos(562,1355)}serveyouandbeworthyofyourtrust.Ihavefallenshortofthat
+Dialogue: 0,0:00:10.50,0:00:12.10,subtitle_37,,0,0,0,,{\pos(544,707)\fad(200,200)}children. There is no excuse for what I did.I am deeply sorry.
+Dialogue: 0,0:00:10.50,0:00:10.70,subtitle_38,,0,0,0,,{\pos(539,1259)}shareholdersaroundtheworld:youdeservebetterfromme.
+Dialogue: 0,0:00:10.50,0:00:11.60,subtitle_39,,0,0,0,,{\pos(319,324)}from:jensen huang\Nto: every nvidia employee\Nsent:sunday，8nov2026
+Dialogue: 0,0:00:11.00,0:00:12.30,subtitle_40,,0,0,0,,{\pos(88,326)\fad(200,200)}to
+Dialogue: 0,0:00:11.00,0:00:12.30,subtitle_41,,0,0,0,,{\pos(371,383)}sunday. nov 2026
+Dialogue: 0,0:00:11.20,0:00:12.40,subtitle_42,,0,0,0,,{\pos(535,1035)}Tomywifeandfamily:1loveyou.I know an apologycannot
+Dialogue: 0,0:00:11.30,0:00:12.40,subtitle_43,,0,0,0,,{\pos(538,1240)\fad(200,200)}Tomycolleagues atNVIDIA,including thoseIhaveworked\Nalongsidefor decades,and toourboard,partners,and\Nshareholdersaroundtheworld:youdeservebetterfromme.
+Dialogue: 0,0:00:12.00,0:00:12.10,subtitle_44,,0,0,0,,{\pos(359,327)}every nvidia eaptoyee
+Dialogue: 0,0:00:12.50,0:00:14.90,subtitle_45,,0,0,0,,{\pos(658,752)}I owe my family and all of you an apolog
+Dialogue: 0,0:00:12.50,0:00:15.60,subtitle_46,,0,0,0,,{\pos(565,928)}children.ThereisnoexcuseforwhatI did.Iamdeeplysorr
+Dialogue: 0,0:00:12.50,0:00:16.60,subtitle_47,,0,0,0,,{\pos(343,1313)}thatcomeswithit.
+Dialogue: 0,0:00:12.50,0:00:14.80,subtitle_48,,0,0,0,,{\pos(660,1597)}undo what I have done. I hope our famil\Novertime,Icanearnbackyourtrust.
+Dialogue: 0,0:00:12.80,0:00:14.80,subtitle_49,,0,0,0,,{\pos(662,1897)}shareholdersaroundtheworld:youdes
+Dialogue: 0,0:00:15.00,0:00:17.10,subtitle_50,,0,0,0,,{\pos(377,1514)}over time, I can earn back your trust.
+Dialogue: 0,0:00:15.00,0:00:17.10,subtitle_51,,0,0,0,,{\pos(565,1607)}Tomycolleagues atNVIDIA,includingthoseIhaveworked
+Dialogue: 0,0:00:15.00,0:00:17.10,subtitle_52,,0,0,0,,{\pos(547,1726)}alongsidefordecades,andtoourboard,partners,and\Nshareholdersaroundtheworld:youdeservebetterfromm
+Dialogue: 0,0:00:15.00,0:00:17.10,subtitle_53,,0,0,0,,{\pos(565,1863)}LeadingNVIDIA istheprivilegeofmylife.Myresponsibility\Nserveyou and beworthy of your trust.I havefallen short of
+Dialogue: 0,0:00:15.50,0:00:17.20,subtitle_54,,0,0,0,,{\pos(564,1206)}forwhatIdidandthehurtIcaused,andIacceptthecritici
+Dialogue: 0,0:00:16.00,0:00:17.10,subtitle_55,,0,0,0,,{\pos(106,905)}children.
+Dialogue: 0,0:00:17.00,0:00:18.60,subtitle_56,,0,0,0,,{\pos(541,926)}ThereisnoexcuseforwhatI did.Iamdeeply
+Dialogue: 0,0:00:17.00,0:00:18.70,subtitle_57,,0,0,0,,{\pos(190,1291)}thatcomeswithit.
+Dialogue: 0,0:00:17.30,0:00:18.70,subtitle_58,,0,0,0,,{\pos(542,1502)}undo what I have done. I hope our family will heal ar
+Dialogue: 0,0:00:17.30,0:00:18.50,subtitle_59,,0,0,0,,{\pos(383,1565)}over time, I can earn back your trust.
+Dialogue: 0,0:00:17.30,0:00:18.70,subtitle_60,,0,0,0,,{\pos(540,1703)}To my colleagues at NVIDIA, including those I have w
+Dialogue: 0,0:00:17.40,0:00:18.50,subtitle_61,,0,0,0,,{\pos(540,1835)}shareholdersaroundtheworld:youdeservebetterfi
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_62,,0,0,0,,{\pos(541,887)}wasunfaithful to my wite.My actionshurt her 
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_63,,0,0,0,,{\pos(542,1595)}Tomy wife and family:1 loveyou.Iknowan apol\NundowhatI havedone.I hopeourfamilywill he\Nowertime,I canearmbackyourtrust.
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_64,,0,0,0,,{\pos(541,1848)}Tomy colleaguesatNVIDlA,including thoseI hay\Nalongside for decades,and to ourboard,partners
+Dialogue: 1,0:00:18.90,0:00:19.30,label_65,,0,0,0,,{\pos(541,1442)}The woman is
+Dialogue: 1,0:00:19.40,0:00:19.70,label_66,,0,0,0,,{\pos(546,1445)}Alice Huang
+Dialogue: 0,0:00:19.50,0:00:21.40,subtitle_67,,0,0,0,,{\pos(766,478)}ALICE HUANG
+Dialogue: 1,0:00:20.00,0:00:21.40,label_68,,0,0,0,,{\pos(776,569)}AKA HUANG LE
+Dialogue: 1,0:00:20.00,0:00:20.10,label_69,,0,0,0,,{\pos(540,1441)}who isn't related
+Dialogue: 1,0:00:20.20,0:00:20.70,label_70,,0,0,0,,{\pos(539,1445)}to him
+Dialogue: 0,0:00:20.50,0:00:21.40,subtitle_71,,0,0,0,,{\pos(865,659)}NO RELATION TO JENSEN
+Dialogue: 1,0:00:20.70,0:00:21.10,label_72,,0,0,0,,{\pos(541,1443)}and she was
+Dialogue: 0,0:00:21.50,0:00:23.60,subtitle_73,,0,0,0,,{\pos(651,727)}MEGASPEED
+Dialogue: 0,0:00:21.50,0:00:23.10,subtitle_74,,0,0,0,,{\pos(671,1000)}MEGASPEED
+Dialogue: 0,0:00:21.50,0:00:23.60,subtitle_75,,0,0,0,,{\pos(307,1283)}SHE WAS AN EXECUTIVE
+Dialogue: 1,0:00:21.50,0:00:23.60,huazi_76,,0,0,0,,{\pos(413,1282)}EXECUTIVE
+Dialogue: 1,0:00:21.50,0:00:23.60,label_77,,0,0,0,,{\pos(562,1283)}HERE
+Dialogue: 1,0:00:21.50,0:00:21.60,label_78,,0,0,0,,{\pos(542,1442)}an executive at
+Dialogue: 0,0:00:22.00,0:00:23.10,subtitle_79,,0,0,0,,{\pos(353,356)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}megaspeed
+Dialogue: 1,0:00:22.00,0:00:22.30,label_80,,0,0,0,,{\pos(670,1031)}HATIONAL FYE LTO
+Dialogue: 1,0:00:22.00,0:00:22.10,label_81,,0,0,0,,{\pos(540,1444)}Megaspeed
+Dialogue: 1,0:00:22.20,0:00:22.80,label_82,,0,0,0,,{\pos(538,1451)}a Singapore
+Dialogue: 0,0:00:22.50,0:00:22.60,subtitle_83,,0,0,0,,{\pos(110,427)}SI
+Dialogue: 0,0:00:22.80,0:00:23.50,subtitle_84,,0,0,0,,{\pos(358,425)}SINGAP0RE.1.35°N 103.82°E
+Dialogue: 1,0:00:23.00,0:00:23.90,label_85,,0,0,0,,{\pos(543,1445)}company that buys
+Dialogue: 0,0:00:23.50,0:00:25.80,subtitle_86,,0,0,0,,{\pos(542,318)\fad(200,200)}billions in
+Dialogue: 0,0:00:23.50,0:00:25.90,subtitle_87,,0,0,0,,{\pos(541,449)}nvidia chips
+Dialogue: 0,0:00:25.90,0:00:27.50,subtitle_88,,0,0,0,,{\pos(870,466)}CHINA
+Dialogue: 0,0:00:25.90,0:00:28.50,subtitle_89,,0,0,0,,{\pos(210,1247)}SINGAPORE
+Dialogue: 0,0:00:26.00,0:00:28.50,subtitle_90,,0,0,0,,{\pos(540,862)}ACCUSED·MEGASPEEDDENIESIT
+Dialogue: 1,0:00:28.50,0:00:28.60,label_91,,0,0,0,,{\pos(241,310)}america
+Dialogue: 1,0:00:28.50,0:00:29.40,label_92,,0,0,0,,{\pos(542,1444)}So America spent
+Dialogue: 0,0:00:28.70,0:00:31.70,subtitle_93,,0,0,0,,{\pos(526,305)}america spent billions
+Dialogue: 1,0:00:28.70,0:00:31.70,label_94,,0,0,0,,{\pos(343,398)\fad(200,200)}on chip bans
+Dialogue: 1,0:00:29.40,0:00:30.40,label_95,,0,0,0,,{\pos(542,1445)}billions trying to
+Dialogue: 1,0:00:30.40,0:00:31.00,label_96,,0,0,0,,{\pos(392,1446)}keep
+Dialogue: 1,0:00:30.40,0:00:31.00,label_97,,0,0,0,,{\pos(614,1442)}NVIDIA'S
+Dialogue: 0,0:00:30.50,0:00:31.70,subtitle_98,,0,0,0,,{\pos(542,1043)}EXPORTBAN
+Dialogue: 1,0:00:31.00,0:00:31.10,label_99,,0,0,0,,{\pos(542,1445)}chips away from
+Dialogue: 1,0:00:31.10,0:00:31.70,label_100,,0,0,0,,{\pos(542,1442)}China
+Dialogue: 1,0:00:31.70,0:00:32.10,label_101,,0,0,0,,{\pos(538,1445)}and it might
+Dialogue: 1,0:00:32.40,0:00:33.80,label_102,,0,0,0,,{\pos(539,1442)}the oldest trick
+Dialogue: 0,0:00:33.40,0:00:34.30,subtitle_103,,0,0,0,,{\pos(542,1168)}the oldest trick\Nin the book
+Dialogue: 1,0:00:33.40,0:00:33.90,label_104,,0,0,0,,{\pos(435,1228)}in the
+Dialogue: 1,0:00:33.90,0:00:34.30,label_105,,0,0,0,,{\pos(540,1441)}in the book
+Dialogue: 1,0:00:34.40,0:00:35.30,label_106,,0,0,0,,{\pos(540,1442)}Now NVIDIA's board
+Dialogue: 0,0:00:35.00,0:00:37.10,subtitle_107,,0,0,0,,{\pos(541,308)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}NVIDIA BOARD·INDEPENDENT PROBE
+Dialogue: 1,0:00:35.40,0:00:35.70,label_108,,0,0,0,,{\pos(571,1445)}investigating
+Dialogue: 1,0:00:35.40,0:00:35.70,label_109,,0,0,0,,{\pos(541,1517)}China's Top Spy Agency Recruited Woman
+Dialogue: 1,0:00:35.50,0:00:35.60,label_110,,0,0,0,,{\pos(496,1383)}CheNaudlorkC
+Dialogue: 1,0:00:35.50,0:00:35.60,label_111,,0,0,0,,{\pos(327,1442)}is
+Dialogue: 1,0:00:35.50,0:00:35.60,label_112,,0,0,0,,{\pos(401,1573)}Who Targeted Jensen Huang
+Dialogue: 0,0:00:35.90,0:00:37.10,subtitle_113,,0,0,0,,{\pos(543,1083)}Che New llork Cimes
+Dialogue: 1,0:00:35.90,0:00:37.10,label_114,,0,0,0,,{\pos(540,1222)}China's Top Spy Agency Recruited Woman
+Dialogue: 1,0:00:36.00,0:00:37.10,label_115,,0,0,0,,{\pos(401,1283)}WhoTargeted Jensen Huang
+Dialogue: 0,0:00:36.00,0:00:37.00,subtitle_116,,0,0,0,,{\pos(540,1442)}its own CEo
+Dialogue: 0,0:00:37.00,0:00:39.20,subtitle_117,,0,0,0,,{\pos(548,368)}congress
+Dialogue: 1,0:00:37.00,0:00:39.20,label_118,,0,0,0,,{\pos(550,473)}wantsahswers
+Dialogue: 0,0:00:37.00,0:00:37.80,subtitle_119,,0,0,0,,{\pos(539,1444)}Congress wants him
+Dialogue: 1,0:00:37.90,0:00:38.50,label_120,,0,0,0,,{\pos(540,1442)}in a closed-door
+Dialogue: 0,0:00:38.00,0:00:39.20,subtitle_121,,0,0,0,,{\pos(539,1187)}CLOSED-DOOR BRIEFING
+Dialogue: 0,0:00:38.50,0:00:38.80,subtitle_122,,0,0,0,,{\pos(539,1444)\fad(200,200)}briefing
+Dialogue: 0,0:00:39.00,0:00:41.30,subtitle_123,,0,0,0,,{\pos(239,431)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}NVDA
+Dialogue: 0,0:00:39.00,0:00:41.30,subtitle_124,,0,0,0,,{\pos(267,506)}OVERNIGHT TRADING
+Dialogue: 1,0:00:39.00,0:00:39.10,label_125,,0,0,0,,{\pos(542,1442)}and the stock
+Dialogue: 0,0:00:40.00,0:00:40.10,subtitle_126,,0,0,0,,{\pos(782,454)}2.2%
+Dialogue: 0,0:00:41.40,0:00:44.10,subtitle_127,,0,0,0,,{\pos(646,1037)}NVIDIA
+Dialogue: 0,0:00:42.50,0:00:46.40,subtitle_128,,0,0,0,,{\pos(892,805)\fad(200,200)}Google
+Dialogue: 0,0:00:42.70,0:00:43.90,subtitle_129,,0,0,0,,{\pos(185,1268)}HOLDING
+Dialogue: 0,0:00:43.00,0:00:46.40,subtitle_130,,0,0,0,,{\pos(471,610)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}amazon
+Dialogue: 0,0:00:44.50,0:00:46.10,subtitle_131,,0,0,0,,{\pos(539,344)}rests on one marriage
+Dialogue: 0,0:00:44.50,0:00:45.60,subtitle_132,,0,0,0,,{\pos(541,494)}T
+Dialogue: 0,0:00:46.80,0:00:48.50,subtitle_133,,0,0,0,,{\pos(539,287)}PRESIDENTTRUMP
+Dialogue: 0,0:00:47.00,0:00:48.50,subtitle_134,,0,0,0,,{\pos(199,1180)}guy."
+Dialogue: 0,0:00:47.30,0:00:48.50,subtitle_135,,0,0,0,,{\pos(515,1135)}"I think he's an honorable
+Dialogue: 1,0:00:47.40,0:00:47.90,label_136,,0,0,0,,{\pos(544,1441)}him an honorable
+Dialogue: 1,0:00:47.90,0:00:48.50,label_137,,0,0,0,,{\pos(539,1454)}guy
+Dialogue: 0,0:00:48.50,0:00:50.30,subtitle_138,,0,0,0,,{\pos(537,286)}NVIDIA'SBOARD
+Dialogue: 1,0:00:48.50,0:00:48.60,label_139,,0,0,0,,{\pos(541,1444)}the board says
+Dialogue: 1,0:00:48.60,0:00:49.90,label_140,,0,0,0,,{\pos(544,1445)}no secrets were
+Dialogue: 0,0:00:49.00,0:00:50.30,subtitle_141,,0,0,0,,{\pos(559,1145)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}no secrets leaked
+Dialogue: 1,0:00:49.90,0:00:50.30,label_142,,0,0,0,,{\pos(541,1442)}leaked
+Dialogue: 0,0:00:50.40,0:00:52.60,subtitle_143,,0,0,0,,{\pos(539,286)}CHINA'SGOVERNMENT
+Dialogue: 1,0:00:50.40,0:00:50.80,label_144,,0,0,0,,{\pos(545,1442)\fad(200,200)}China is calling
+Dialogue: 1,0:00:51.00,0:00:51.30,label_145,,0,0,0,,{\pos(538,1444)}the whole story
+Dialogue: 1,0:00:51.20,0:00:51.60,label_146,,0,0,0,,{\pos(541,1445)\fad(200,200)}groundless
+Dialogue: 0,0:00:51.50,0:00:52.60,subtitle_147,,0,0,0,,{\pos(569,1139)}groundless'
+Dialogue: 1,0:00:51.70,0:00:52.20,label_148,,0,0,0,,{\pos(484,1445)}and so
+Dialogue: 0,0:00:52.50,0:00:53.80,subtitle_149,,0,0,0,,{\pos(219,1133)}CASE STATUS
+Dialogue: 0,0:00:52.50,0:00:53.80,subtitle_150,,0,0,0,,{\pos(303,1200)}CHARGES:
+Dialogue: 1,0:00:53.40,0:00:53.70,label_151,,0,0,0,,{\pos(326,1447)}So
+Dialogue: 1,0:00:53.80,0:00:54.40,label_152,,0,0,0,,{\pos(544,1442)}So whether this
+Dialogue: 1,0:00:54.40,0:00:54.90,label_153,,0,0,0,,{\pos(544,1447)}ends up being
+Dialogue: 0,0:00:55.00,0:00:58.30,subtitle_154,,0,0,0,,{\pos(538,462)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}national security problem?
+Dialogue: 1,0:00:55.00,0:00:55.10,label_155,,0,0,0,,{\pos(540,1441)}a real national
+Dialogue: 1,0:00:55.20,0:00:56.50,label_156,,0,0,0,,{\pos(534,1444)}security problem
+Dialogue: 1,0:00:56.50,0:00:58.30,huazi_157,,0,0,0,,{\pos(538,1206)}or a very expensive affair?
+Dialogue: 1,0:00:56.50,0:00:56.80,label_158,,0,0,0,,{\pos(542,1445)}or just a
+Dialogue: 1,0:00:57.00,0:00:57.10,label_159,,0,0,0,,{\pos(540,1447)}very expensive
+Dialogue: 1,0:00:57.50,0:00:58.30,label_160,,0,0,0,,{\pos(541,1442)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}affair
+Dialogue: 0,0:00:58.50,0:01:00.50,subtitle_161,,0,0,0,,{\pos(541,382)}the whole ai world
+Dialogue: 0,0:01:00.50,0:01:01.30,subtitle_162,,0,0,0,,{\pos(597,290)}NVIDIA.
+Dialogue: 1,0:01:00.50,0:01:01.30,label_163,,0,0,0,,{\pos(549,1444)}All because

@@ -1,0 +1,351 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "name": "HOOK",
+   "range": "0.00-5.14"
+  },
+  {
+   "id": 2,
+   "name": "PROBLEM",
+   "range": "5.14-23.68"
+  },
+  {
+   "id": 3,
+   "name": "TURN",
+   "range": "23.68-35.74"
+  },
+  {
+   "id": 4,
+   "name": "PROOF",
+   "range": "35.74-47.94"
+  },
+  {
+   "id": 5,
+   "name": "FRICTION",
+   "range": "47.94-59.92"
+  },
+  {
+   "id": 6,
+   "name": "CLOSER",
+   "range": "59.92-64.80"
+  }
+ ],
+ "duration_s": 64.8,
+ "format": "9:16 1080x1920 30fps",
+ "project": "apple-siri-agent",
+ "shots": [
+  {
+   "beat": 1,
+   "components": [
+    "PhotoCard a06-iphone",
+    "HeroWord",
+    "Captions"
+   ],
+   "end": 5.14,
+   "id": "S01",
+   "on_screen": [
+    "STOP FIXING SIRI. (at 3.06, word 'stop')",
+    "BUILD AN AGENT. (at 4.50, word 'build')"
+   ],
+   "proof": "c1 \u2014 the order itself is the hook. Visual: real iPhone photo (a06), Apple logo badge in the photo corner.",
+   "start": 0.0,
+   "transition_in": "cold open",
+   "transition_out": "cut",
+   "voice": "Apple's new CEO just gave Siri's boss one order: stop fixing Siri. Build an agent."
+  },
+  {
+   "beat": 2,
+   "components": [
+    "HeroNumber",
+    "LoopDiagram",
+    "Captions"
+   ],
+   "end": 8.42,
+   "id": "S02",
+   "on_screen": [
+    "15 YEARS (count-up at 5.88, word '15')",
+    "WAITS TO BE ASKED (at 6.94, word 'waited')"
+   ],
+   "proof": "c3 \u2014 Siri launched Oct 2011, 15 years. Visual: single question bubble, waiting.",
+   "start": 5.14,
+   "transition_in": "cut",
+   "transition_out": "whip-slide",
+   "voice": "For fifteen years, Siri waited to be asked."
+  },
+  {
+   "beat": 2,
+   "components": [
+    "LoopDiagram",
+    "Captions"
+   ],
+   "end": 10.48,
+   "id": "S03",
+   "on_screen": [
+    "A QUESTION IN (at 8.56, word 'question')",
+    "AN ANSWER OUT (at 9.36, word 'answer')"
+   ],
+   "proof": "c3 \u2014 question-in, answer-out loop, one step at a time.",
+   "start": 8.42,
+   "transition_in": "whip-slide",
+   "transition_out": "cut",
+   "voice": "A question in, an answer out."
+  },
+  {
+   "beat": 2,
+   "components": [
+    "PhotoCard a06-iphone",
+    "ProgressBar",
+    "RectStamp",
+    "Captions"
+   ],
+   "end": 17.14,
+   "id": "S04",
+   "on_screen": [
+    "SHIPPED THIS FALL (at 11.72, word 'shipped')",
+    "STILL CAN'T (red stamp at 14.36, word \"can't\")"
+   ],
+   "proof": "c4 \u2014 Siri AI shipped this fall (iOS 27, Sept 14, 2026); still cannot carry lengthy agentic tasks in the background.",
+   "start": 10.48,
+   "transition_in": "cut",
+   "transition_out": "slide-up",
+   "voice": "Siri AI finally shipped this fall, after years of delays. But it still can't carry a long job on its own."
+  },
+  {
+   "beat": 2,
+   "components": [
+    "WordChip",
+    "GoalChecklist",
+    "Captions"
+   ],
+   "end": 23.68,
+   "id": "S05",
+   "on_screen": [
+    "DOTS chip (at 18.82, word 'dots')",
+    "MUSE chip (at 19.82, word 'muse')",
+    "GROK chip (at 20.36, word 'Grok')",
+    "TRACK A GOAL (at 21.42, word 'goal')",
+    "steps tick (at 22.60, word 'steps')"
+   ],
+   "proof": "c5 \u2014 Gurman cites Dots, Muse, Grok as goal-tracking agents. Visual: the agent goal checklist \u2014 the concept's proper visual, steps ticking themselves.",
+   "start": 17.14,
+   "transition_in": "slide-up",
+   "transition_out": "cut",
+   "voice": "Meanwhile, OpenAI's Dots, Meta's Muse, and Grok learned to track a goal \u2014 and work through the steps alone."
+  },
+  {
+   "beat": 3,
+   "components": [
+    "PhotoCard a01-ternus",
+    "MonoTag",
+    "Captions"
+   ],
+   "end": 27.7,
+   "id": "S06",
+   "on_screen": [
+    "JOHN TERNUS name card (at 24.14, word 'John')",
+    "CEO SINCE SEPT 1, 2026 pill (at 27.26, word 'September')"
+   ],
+   "proof": "c6/c7 \u2014 Ternus, ex-hardware chief, CEO since Sept 1, 2026. Real press photo (a01).",
+   "start": 23.68,
+   "transition_in": "cut",
+   "transition_out": "zoom-punch",
+   "voice": "So John Ternus \u2014 the hardware chief who took over from Tim Cook in September \u2014"
+  },
+  {
+   "beat": 3,
+   "components": [
+    "PhotoCard a01-ternus",
+    "NameCard",
+    "DeskArrow",
+    "RectStamp",
+    "Captions"
+   ],
+   "end": 32.04,
+   "id": "S07",
+   "on_screen": [
+    "PRESSED stamp (at 27.70, word 'pressed')",
+    "FEDERIGHI name card (at 29.62, word 'Federighi')"
+   ],
+   "proof": "c1 \u2014 closed-door meeting, Ternus pressed Federighi. Visual: top-down desk, Ternus real photo + Federighi PAPER NAME CARD (the Commons 'Federighi' photo was a wide stage shot with no face \u2014 cut in lab loop round 1, never shown as him); red arrow draws Ternus to Federighi.",
+   "start": 27.7,
+   "transition_in": "zoom-punch",
+   "transition_out": "cut",
+   "voice": "pressed software chief Craig Federighi behind closed doors."
+  },
+  {
+   "beat": 3,
+   "components": [
+    "PaperCard",
+    "MarkerSweep",
+    "Captions"
+   ],
+   "end": 35.74,
+   "id": "S08",
+   "on_screen": [
+    "ACCELERATE. hero stamp (at 32.04, word 'Accelerate')",
+    "MOVE BEYOND MERE SIRI IMPROVEMENTS sweep (33.08-34.94, words 'move' to 'improvements')"
+   ],
+   "proof": "c1 \u2014 'accelerate' + 'move quickly beyond merely making necessary improvements to Siri' (Gurman's words, rebuilt as our card).",
+   "start": 32.04,
+   "transition_in": "cut",
+   "transition_out": "stage-flip",
+   "voice": "Accelerate. Move beyond mere Siri improvements."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "StageFlip",
+    "Captions"
+   ],
+   "end": 38.34,
+   "id": "S09",
+   "on_screen": [
+    "THE MONEY IS ALREADY MOVING (at 35.74, word 'The')"
+   ],
+   "proof": "Bridge to the proof beat. Stage flips dark to paper (v20 act change).",
+   "start": 35.74,
+   "transition_in": "stage-flip",
+   "transition_out": "cut",
+   "voice": "The money is already moving."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "BigNumber",
+    "RndBars",
+    "Captions"
+   ],
+   "end": 43.02,
+   "id": "S10",
+   "on_screen": [
+    "$45.8B count-up (at 38.34, word '$45')",
+    "+32% punch (at 41.96, word '32%')"
+   ],
+   "proof": "c8 \u2014 Apple FY2026 R&D $45.765B, up 32% (10-K, filed Nov 3, 2026). Visual: FY2025 vs FY2026 bars draw the +32% as a picture; count-up $45.8B + red +32% punch.",
+   "start": 38.34,
+   "transition_in": "cut",
+   "transition_out": "dissolve",
+   "voice": "Apple spent 45.8 billion dollars on research last year \u2014 up 32 percent."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "GoalChecklist",
+    "MonoTag",
+    "Captions"
+   ],
+   "end": 47.94,
+   "id": "S11",
+   "on_screen": [
+    "AS EARLY AS NEXT YEAR (at 46.80, word 'next')",
+    "REPORTEDLY pill (at 46.80, word 'next')"
+   ],
+   "proof": "c2 \u2014 Gurman believes Siri could work more like an agent as early as next year. The checklist from S05 returns and ticks itself \u2014 the payoff visual.",
+   "start": 43.02,
+   "transition_in": "dissolve",
+   "transition_out": "black-cut",
+   "voice": "And Gurman believes Siri could work more like an agent as early as next year."
+  },
+  {
+   "beat": 5,
+   "components": [
+    "HeroWord",
+    "Captions"
+   ],
+   "end": 51.72,
+   "id": "S12",
+   "on_screen": [
+    "THE CATCH: (at 47.94, word 'The')",
+    "THE SKEPTIC (at 49.86, word 'skeptic')"
+   ],
+   "proof": "c9 \u2014 Federighi seen as an AI skeptic. PATTERN INTERRUPT: full black flip, red hero word, type-only (no photo \u2014 the only Federighi photo found was unusable).",
+   "start": 47.94,
+   "transition_in": "black-cut",
+   "transition_out": "cut",
+   "voice": "The catch: Federighi is the skeptic in the room \u2014"
+  },
+  {
+   "beat": 5,
+   "components": [
+    "WordChip",
+    "Captions"
+   ],
+   "end": 55.16,
+   "id": "S13",
+   "on_screen": [
+    "PRIVACY chip (at 51.72, word 'privacy')",
+    "SECURITY chip (at 52.64, word 'security')",
+    "JOBS chip (at 54.28, word 'jobs')"
+   ],
+   "proof": "c9 \u2014 the concerns named: privacy, security, societal and employment implications.",
+   "start": 51.72,
+   "transition_in": "cut",
+   "transition_out": "slide",
+   "voice": "worried about privacy, security, and what agents do to jobs."
+  },
+  {
+   "beat": 5,
+   "components": [
+    "PhotoCard a03-rockwell",
+    "MonoTag",
+    "Captions"
+   ],
+   "end": 59.92,
+   "id": "S14",
+   "on_screen": [
+    "MIKE ROCKWELL card (at 55.66, word 'Mike')",
+    "MAY WALK AWAY NEXT YEAR (at 58.22, word 'may')"
+   ],
+   "proof": "c10 \u2014 Rockwell may step down next year. Card dims to grey on 'may'.",
+   "start": 55.16,
+   "transition_in": "slide",
+   "transition_out": "cut",
+   "voice": "And Mike Rockwell, the man running Siri's engineering, may walk away next year."
+  },
+  {
+   "beat": 6,
+   "components": [
+    "LoopDiagram",
+    "GoalChecklist",
+    "Captions"
+   ],
+   "end": 62.46,
+   "id": "S15",
+   "on_screen": [
+    "15 YEARS ANSWERING (at 60.24, word 'spent')"
+   ],
+   "proof": "c2/c3 \u2014 split screen: the old wait-loop vs the agent checklist. The contrast is the argument.",
+   "start": 59.92,
+   "transition_in": "cut",
+   "transition_out": "zoom-punch",
+   "voice": "Siri spent fifteen years answering."
+  },
+  {
+   "beat": 6,
+   "components": [
+    "HeroWord",
+    "GoalChecklist",
+    "Captions"
+   ],
+   "end": 64.8,
+   "id": "S16",
+   "on_screen": [
+    "FINISH THE JOB. (at 63.92, word 'finish')",
+    "all checklist ticks green (at 63.92, word 'finish')"
+   ],
+   "proof": "c2 \u2014 closer echoes the hook visual (S01 iPhone + Siri logo). Every step ticked, no human in the loop.",
+   "start": 62.46,
+   "transition_in": "zoom-punch",
+   "transition_out": "end",
+   "voice": "Now Apple has to teach it to finish the job."
+  }
+ ],
+ "stage": "locked",
+ "vo": {
+  "duration_s": 64.8,
+  "last_word_end": 64.58,
+  "transcript_ratio_note": "whisper small beam 5: 175/180 heard; diffs are normalisations only (Ternus->Ternes, Gurman->German, Grok->Grock, numerals)",
+  "words": 180
+ }
+}

@@ -1,0 +1,5173 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 0.6,
+      "text": "三六食府",
+      "bbox": [
+        0.8417,
+        0.2648,
+        0.125,
+        0.1938
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#a6a6a6",
+        "weight": 0.013
+      },
+      "style_zh": "grey text, line height 19.0% (about 365px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 0.6,
+      "text": "探预的制",
+      "bbox": [
+        0.9431,
+        0.5023,
+        0.0444,
+        0.0743
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#a5a5a5",
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.021
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 6.8% (about 131px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 0.1,
+      "text": "this is",
+      "bbox": [
+        0.4417,
+        0.7188,
+        0.1194,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#222425",
+        "multicolor": true,
+        "highlight_name": "grey"
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 2.3% (about 45px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.5,
+      "t1": 1.2,
+      "text": "Jensen Huang",
+      "bbox": [
+        0.3722,
+        0.7172,
+        0.2597,
+        0.0281
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#030303",
+        "weight": 0.079
+      },
+      "style_zh": "black text, line height 2.7% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 1.5,
+      "t1": 3.6,
+      "text": "JENSEN HUANG/CEONVIDIA",
+      "bbox": [
+        0.6597,
+        0.3508,
+        0.1862,
+        0.0429
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#101010",
+        "fill_name": "black",
+        "weight": 0.033
+      },
+      "style_zh": "black text, line height 1.6% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 1.5,
+      "t1": 1.8,
+      "text": "the head",
+      "bbox": [
+        0.4153,
+        0.7188,
+        0.1653,
+        0.0234
+      ],
+      "style": {
+        "fill": "#9fa3a4",
+        "fill_name": "grey",
+        "weight": 0.085
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.0,
+      "t1": 2.8,
+      "text": "ofNvidia",
+      "bbox": [
+        0.4167,
+        0.7172,
+        0.1653,
+        0.0258
+      ],
+      "style": {
+        "fill": "#bcbcbc",
+        "fill_name": "grey",
+        "weight": 0.078
+      },
+      "style_zh": "grey text, line height 2.5% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.0,
+      "t1": 7.7,
+      "text": "TAIPEI",
+      "bbox": [
+        0.0583,
+        0.1273,
+        0.0931,
+        0.0211
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#000302",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.0,
+      "t1": 4.0,
+      "text": "Taipei bar",
+      "bbox": [
+        0.4069,
+        0.7172,
+        0.1861,
+        0.0281
+      ],
+      "style": {
+        "fill": "#020202",
+        "fill_name": "black",
+        "stroke": "#a3a3a3",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.019,
+        "weight": 0.072
+      },
+      "style_zh": "black text, grey outline, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 4.0,
+      "t1": 5.1,
+      "text": "woman",
+      "bbox": [
+        0.3639,
+        0.718,
+        0.275,
+        0.0258
+      ],
+      "style": {
+        "fill": "#3b3d3c",
+        "fill_name": "grey",
+        "weight": 0.038
+      },
+      "style_zh": "grey text, line height 2.5% (about 48px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 4.8,
+      "t1": 6.1,
+      "text": "一六食府",
+      "bbox": [
+        0.7125,
+        0.2062,
+        0.1514,
+        0.2523
+      ],
+      "style": {
+        "fill": "#0d0d0d",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#797c7d",
+        "highlight_name": "grey",
+        "weight": 0.006
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 24.8% (about 477px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 5.0,
+      "t1": 7.1,
+      "text": "US INTELLIGENCE",
+      "bbox": [
+        0.1819,
+        0.3258,
+        0.1806,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0f0f0f",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.112,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.5,
+      "t1": 5.6,
+      "text": "believes was",
+      "bbox": [
+        0.3833,
+        0.7195,
+        0.2347,
+        0.0227
+      ],
+      "style": {
+        "fill": "#737272",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 2.3% (about 44px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 6.5,
+      "t1": 6.6,
+      "text": "食",
+      "bbox": [
+        0.7542,
+        0.2531,
+        0.0875,
+        0.1352
+      ],
+      "style": {
+        "fill": "#0e0e0e",
+        "fill_name": "black",
+        "weight": 0.015
+      },
+      "style_zh": "black text, line height 13.5% (about 260px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 6.5,
+      "t1": 7.1,
+      "text": "SUSPECTED CHINESE SPY",
+      "bbox": [
+        0.0694,
+        0.3406,
+        0.2903,
+        0.018
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#1a1a1a",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 6.2,
+      "t1": 6.8,
+      "text": "a Chinese",
+      "bbox": [
+        0.4069,
+        0.7164,
+        0.1861,
+        0.0273
+      ],
+      "style": {
+        "fill": "#6d6d6d",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#d0d0d0",
+        "highlight_name": "white",
+        "weight": 0.089
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 6.9,
+      "t1": 7.7,
+      "text": "一六食产",
+      "bbox": [
+        0.7333,
+        0.2023,
+        0.1417,
+        0.2312
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#141414",
+        "weight": 0.009
+      },
+      "style_zh": "black text, line height 23.1% (about 444px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 6.9,
+      "t1": 7.5,
+      "text": "spy",
+      "bbox": [
+        0.4639,
+        0.7219,
+        0.075,
+        0.0227
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#737373",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.066
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.9,
+      "t1": 8.4,
+      "text": "aUs",
+      "bbox": [
+        0.45,
+        0.7164,
+        0.1,
+        0.0281
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#191b1a",
+        "weight": 0.076
+      },
+      "style_zh": "black text, line height 2.8% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 8.5,
+      "t1": 9.0,
+      "text": "memo says",
+      "bbox": [
+        0.3958,
+        0.7219,
+        0.2083,
+        0.0227
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#171818",
+        "weight": 0.094
+      },
+      "style_zh": "black text, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "the pair",
+      "bbox": [
+        0.4208,
+        0.7164,
+        0.1556,
+        0.0305
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#141616",
+        "weight": 0.049
+      },
+      "style_zh": "black text, line height 3.0% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 9.5,
+      "t1": 10.4,
+      "text": "aromantic",
+      "bbox": [
+        0.3986,
+        0.7203,
+        0.2028,
+        0.0219
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#434343",
+        "weight": 0.102
+      },
+      "style_zh": "grey text, line height 2.2% (about 42px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 10.4,
+      "t1": 11.3,
+      "text": "relationship",
+      "bbox": [
+        0.3889,
+        0.7156,
+        0.2236,
+        0.0281
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#646666",
+        "weight": 0.096
+      },
+      "style_zh": "grey text, line height 2.7% (about 51px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 11.4,
+      "t1": 12.8,
+      "text": "MEMORANDUM",
+      "bbox": [
+        0.2431,
+        0.3734,
+        0.3555,
+        0.0634
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#dadddc",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.025,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 5.9% (about 114px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_026",
+        "text": "theFT",
+        "rel": "during",
+        "dt": 0.0,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 11.4,
+      "t1": 11.8,
+      "text": "theFT",
+      "bbox": [
+        0.4361,
+        0.7188,
+        0.1264,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#6c6d6b",
+        "weight": 0.155
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 12.0,
+      "t1": 13.1,
+      "text": "reports she's",
+      "bbox": [
+        0.3792,
+        0.7188,
+        0.2444,
+        0.025
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#afb1b1",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.086,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 13.5,
+      "t1": 17.1,
+      "text": "ALICE HUANG",
+      "bbox": [
+        0.6569,
+        0.1992,
+        0.1709,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0d0d0d",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.083,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.8% (about 34px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_029",
+        "text": "Alice Huang",
+        "rel": "during",
+        "dt": 0.1,
+        "word": "alicehuang"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 13.4,
+      "t1": 14.3,
+      "text": "Alice Huang",
+      "bbox": [
+        0.3931,
+        0.718,
+        0.2194,
+        0.0266
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7d7e80",
+        "weight": 0.165
+      },
+      "style_zh": "grey text, line height 2.7% (about 51px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 14.5,
+      "t1": 15.5,
+      "text": "no relation",
+      "bbox": [
+        0.4028,
+        0.7211,
+        0.1986,
+        0.0203
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#aeafb1",
+        "weight": 0.109
+      },
+      "style_zh": "grey text, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 14.9,
+      "t1": 17.1,
+      "text": "NO RELATION",
+      "bbox": [
+        0.6611,
+        0.2758,
+        0.1653,
+        0.0195
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#3b3b3b",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.095
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_032",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.5,
+      "t1": 15.9,
+      "text": "she's an",
+      "bbox": [
+        0.4222,
+        0.7195,
+        0.1542,
+        0.0227
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#8c8c8c",
+        "weight": 0.132
+      },
+      "style_zh": "grey text, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_033",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.9,
+      "t1": 16.7,
+      "text": "executive at",
+      "bbox": [
+        0.3931,
+        0.7227,
+        0.2194,
+        0.018
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#606362",
+        "weight": 0.119
+      },
+      "style_zh": "grey text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 16.3,
+      "t1": 17.6,
+      "text": "EXECUTIVE/MEGASPEED",
+      "bbox": [
+        0.6611,
+        0.4391,
+        0.1375,
+        0.0343
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#1d1f1e",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 1.7% (about 32px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_033",
+        "text": "executive at",
+        "rel": "during",
+        "dt": 0.4,
+        "word": "executive"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 16.3,
+      "t1": 17.6,
+      "text": "MEGASPEED",
+      "bbox": [
+        0.6625,
+        0.4594,
+        0.1153,
+        0.0133
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#070b0a",
+        "weight": 0.112
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 16.8,
+      "t1": 18.1,
+      "text": "a Singapore",
+      "bbox": [
+        0.3917,
+        0.7195,
+        0.2153,
+        0.025
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#606362",
+        "weight": 0.091
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 18.0,
+      "t1": 18.1,
+      "text": "DATACENTRES",
+      "bbox": [
+        0.6,
+        0.6148,
+        0.1403,
+        0.018
+      ],
+      "style": {
+        "fill": "#dedede",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#868686",
+        "highlight_name": "grey",
+        "weight": 0.056
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 18.0,
+      "t1": 20.6,
+      "text": "MEGASPEED",
+      "bbox": [
+        0.3833,
+        0.8203,
+        0.232,
+        0.0188
+      ],
+      "style": {
+        "fill": "#252625",
+        "fill_name": "black",
+        "stroke": "#d9d9d9",
+        "stroke_name": "white",
+        "stroke_ratio": 0.037,
+        "weight": 0.103
+      },
+      "style_zh": "black text, white outline, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 18.5,
+      "t1": 18.6,
+      "text": "DATA",
+      "bbox": [
+        0.5542,
+        0.5766,
+        0.0486,
+        0.0102
+      ],
+      "style": {
+        "fill": "#e0e0e0",
+        "fill_name": "white",
+        "weight": 0.101
+      },
+      "style_zh": "white text, line height 1.0% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 18.4,
+      "t1": 18.9,
+      "text": "data center",
+      "bbox": [
+        0.3986,
+        0.7227,
+        0.2042,
+        0.0172
+      ],
+      "style": {
+        "fill": "#eaeaea",
+        "fill_name": "white",
+        "box": true,
+        "box_color": "#9f9f9f",
+        "box_name": "grey",
+        "weight": 0.083
+      },
+      "style_zh": "white text, grey box, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 19.0,
+      "t1": 20.6,
+      "text": "SINGAPORE/DATA CENIRES",
+      "bbox": [
+        0.5306,
+        0.5383,
+        0.143,
+        0.0335
+      ],
+      "style": {
+        "fill": "#eaeaea",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#848484",
+        "highlight_name": "grey",
+        "weight": 0.03
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 19.0,
+      "t1": 19.4,
+      "text": "firm that",
+      "bbox": [
+        0.4167,
+        0.718,
+        0.1694,
+        0.025
+      ],
+      "style": {
+        "fill": "#9ca0a1",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 19.5,
+      "t1": 20.3,
+      "text": "buys Nvidia",
+      "bbox": [
+        0.3944,
+        0.718,
+        0.2125,
+        0.025
+      ],
+      "style": {
+        "fill": "#e4e4e4",
+        "fill_name": "white",
+        "stroke": "#9f9f9f",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.054,
+        "weight": 0.08
+      },
+      "style_zh": "white text, grey outline, line height 2.4% (about 46px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 20.0,
+      "t1": 20.6,
+      "text": "BUYS NVIDIA CHIPS",
+      "bbox": [
+        0.3944,
+        0.85,
+        0.2139,
+        0.0156
+      ],
+      "style": {
+        "fill": "#ededed",
+        "fill_name": "white",
+        "weight": 0.094
+      },
+      "style_zh": "white text, line height 1.4% (about 27px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 20.4,
+      "t1": 21.0,
+      "text": "chips",
+      "bbox": [
+        0.4486,
+        0.7195,
+        0.1056,
+        0.0234
+      ],
+      "style": {
+        "fill": "#e6e7e9",
+        "fill_name": "white",
+        "stroke": "#9c9f9e",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.057,
+        "weight": 0.085
+      },
+      "style_zh": "white text, grey outline, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 21.5,
+      "t1": 22.7,
+      "text": "ALICE HUANG/MEGASPEED",
+      "bbox": [
+        0.1111,
+        0.6906,
+        0.1805,
+        0.0602
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#030303",
+        "fill_name": "black",
+        "weight": 0.024
+      },
+      "style_zh": "black text, line height 1.7% (about 32px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 21.4,
+      "t1": 22.3,
+      "text": "US agencies",
+      "bbox": [
+        0.3931,
+        0.7188,
+        0.2194,
+        0.025
+      ],
+      "style": {
+        "fill": "#c1c5c6",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_050",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 22.5,
+      "t1": 23.1,
+      "text": "Beijing's Ministry",
+      "bbox": [
+        0.3458,
+        0.7164,
+        0.3083,
+        0.0305
+      ],
+      "style": {
+        "fill": "#505050",
+        "fill_name": "grey",
+        "weight": 0.065
+      },
+      "style_zh": "grey text, line height 2.9% (about 55px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 23.4,
+      "t1": 24.8,
+      "text": "BEIJING",
+      "bbox": [
+        0.5583,
+        0.4523,
+        0.1347,
+        0.0188
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#b4b7b6",
+        "fill_name": "grey",
+        "stroke": "#191b1a",
+        "stroke_name": "black",
+        "stroke_ratio": 0.031,
+        "weight": 0.076
+      },
+      "style_zh": "grey text, black outline, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_052",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 23.4,
+      "t1": 24.8,
+      "text": "MINISTRY OF STATE SECURITY",
+      "bbox": [
+        0.5556,
+        0.4758,
+        0.4042,
+        0.0188
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#090c0b",
+        "fill_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "black text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 23.5,
+      "t1": 23.6,
+      "text": "ofState",
+      "bbox": [
+        0.4236,
+        0.718,
+        0.1542,
+        0.025
+      ],
+      "style": {
+        "fill": "#f7f7f7",
+        "fill_name": "white",
+        "weight": 0.08
+      },
+      "style_zh": "white text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 23.7,
+      "t1": 24.8,
+      "text": "Security",
+      "bbox": [
+        0.4222,
+        0.7148,
+        0.1569,
+        0.0328
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#727473",
+        "fill_name": "grey",
+        "weight": 0.043
+      },
+      "style_zh": "grey text, line height 3.1% (about 59px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_055",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 25.0,
+      "t1": 26.0,
+      "text": "RECRUITED",
+      "bbox": [
+        0.3097,
+        0.2586,
+        0.182,
+        0.0406
+      ],
+      "style": {
+        "fill": "#080908",
+        "fill_name": "black",
+        "weight": 0.035
+      },
+      "style_zh": "black text, line height 1.8% (about 34px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_056",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 25.0,
+      "t1": 25.6,
+      "text": "ALICE HUANG/MEGASPEED",
+      "bbox": [
+        0.275,
+        0.6195,
+        0.2556,
+        0.0665
+      ],
+      "style": {
+        "fill": "#030303",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#a2a2a2",
+        "highlight_name": "grey",
+        "weight": 0.021
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 2.0% (about 38px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_057",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 24.8,
+      "t1": 25.5,
+      "text": "recruited her",
+      "bbox": [
+        0.3819,
+        0.7195,
+        0.2361,
+        0.0227
+      ],
+      "style": {
+        "fill": "#b0b0b0",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_058",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 25.5,
+      "t1": 25.6,
+      "text": "MEGASPEED",
+      "bbox": [
+        0.3014,
+        0.6461,
+        0.1597,
+        0.0188
+      ],
+      "style": {
+        "fill": "#0b0b0b",
+        "fill_name": "black",
+        "weight": 0.106
+      },
+      "style_zh": "black text, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_059",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 25.5,
+      "t1": 25.6,
+      "text": "to get",
+      "bbox": [
+        0.4403,
+        0.718,
+        0.1222,
+        0.0281
+      ],
+      "style": {
+        "fill": "#f8f8f8",
+        "fill_name": "white",
+        "weight": 0.071
+      },
+      "style_zh": "white text, line height 2.8% (about 54px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_063",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 26.0,
+      "t1": 26.4,
+      "text": "closeto",
+      "bbox": [
+        0.4236,
+        0.7188,
+        0.1514,
+        0.0234
+      ],
+      "style": {
+        "fill": "#cbcbcb",
+        "fill_name": "white",
+        "weight": 0.085
+      },
+      "style_zh": "white text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_064",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 26.4,
+      "t1": 27.0,
+      "text": "him",
+      "bbox": [
+        0.4625,
+        0.7188,
+        0.0778,
+        0.0242
+      ],
+      "style": {
+        "fill": "#b7babb",
+        "fill_name": "grey",
+        "weight": 0.083
+      },
+      "style_zh": "grey text, line height 2.4% (about 46px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_065",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 27.0,
+      "t1": 27.1,
+      "text": "her alleged",
+      "bbox": [
+        0.3972,
+        0.7195,
+        0.2042,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#191919",
+        "stroke_name": "grey",
+        "stroke": "#767676",
+        "stroke_ratio": 0.024,
+        "weight": 0.064
+      },
+      "style_zh": "black text, grey outline, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_066",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 27.3,
+      "t1": 27.7,
+      "text": "brief was",
+      "bbox": [
+        0.4125,
+        0.7188,
+        0.1778,
+        0.0242
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "weight": 0.304
+      },
+      "style_zh": "black text, bold, line height 2.4% (about 46px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_067",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 28.9,
+      "t1": 29.2,
+      "text": "intelligence",
+      "bbox": [
+        0.3903,
+        0.7156,
+        0.2222,
+        0.0312
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#191a1b",
+        "weight": 0.095
+      },
+      "style_zh": "black text, line height 3.1% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_068",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 29.4,
+      "t1": 29.9,
+      "text": "and push",
+      "bbox": [
+        0.4139,
+        0.7195,
+        0.1736,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "stroke_name": "white",
+        "stroke": "#cdcdcd",
+        "stroke_ratio": 0.05,
+        "weight": 0.155
+      },
+      "style_zh": "black text, white outline, line height 2.3% (about 45px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_069",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 30.0,
+      "t1": 30.5,
+      "text": "Nvidia to",
+      "bbox": [
+        0.4167,
+        0.718,
+        0.1667,
+        0.0242
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "stroke_name": "grey",
+        "stroke": "#b0b0b0",
+        "stroke_ratio": 0.05,
+        "weight": 0.15
+      },
+      "style_zh": "black text, grey outline, line height 2.4% (about 46px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_070",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 30.5,
+      "t1": 30.6,
+      "text": "supply its",
+      "bbox": [
+        0.4069,
+        0.718,
+        0.1861,
+        0.0281
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "stroke_name": "grey",
+        "stroke": "#939393",
+        "stroke_ratio": 0.054,
+        "weight": 0.136
+      },
+      "style_zh": "black text, grey outline, line height 2.8% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_071",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 30.9,
+      "t1": 32.2,
+      "text": "top chips",
+      "bbox": [
+        0.4125,
+        0.718,
+        0.1764,
+        0.0273
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#030303",
+        "stroke_name": "grey",
+        "stroke": "#636363",
+        "stroke_ratio": 0.025,
+        "weight": 0.113
+      },
+      "style_zh": "black text, grey outline, line height 2.5% (about 49px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_072",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 32.9,
+      "t1": 33.3,
+      "text": "Huang did",
+      "bbox": [
+        0.4042,
+        0.7172,
+        0.1917,
+        0.0273
+      ],
+      "style": {
+        "fill": "#050608",
+        "fill_name": "black",
+        "stroke": "#767676",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.049,
+        "weight": 0.126
+      },
+      "style_zh": "black text, grey outline, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_073",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 33.3,
+      "t1": 33.7,
+      "text": "press Trump",
+      "bbox": [
+        0.3819,
+        0.7195,
+        0.2347,
+        0.025
+      ],
+      "style": {
+        "fill": "#f3f7f8",
+        "fill_name": "white",
+        "weight": 0.08
+      },
+      "style_zh": "white text, line height 2.5% (about 48px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_074",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 33.9,
+      "t1": 35.0,
+      "text": "LOBBIED TRUMP.2026",
+      "bbox": [
+        0.0597,
+        0.7375,
+        0.2806,
+        0.0196
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#090d0f",
+        "fill_name": "black",
+        "weight": 0.074
+      },
+      "style_zh": "black text, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_075",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.0,
+      "t1": 35.8,
+      "text": "Nvidia sell",
+      "bbox": [
+        0.4,
+        0.7188,
+        0.1986,
+        0.0234
+      ],
+      "style": {
+        "fill": "#0b0b0b",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#818485",
+        "highlight_name": "grey",
+        "weight": 0.103
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_076",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 35.0,
+      "t1": 35.1,
+      "text": "L0BBIEDTRUMP.2026/LET NVIDIA SELL H2OOS TO CHINA",
+      "bbox": [
+        0.0611,
+        0.7398,
+        0.3667,
+        0.0289
+      ],
+      "style": {
+        "fill": "#1e1e1e",
+        "fill_name": "black",
+        "weight": 0.035
+      },
+      "style_zh": "black text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_077",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.5,
+      "t1": 35.6,
+      "text": "LOBBIED TRUMP.2026",
+      "bbox": [
+        0.0625,
+        0.7398,
+        0.275,
+        0.0156
+      ],
+      "style": {
+        "fill": "#191b1c",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#868686",
+        "highlight_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_078",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 35.1,
+      "t1": 35.7,
+      "text": "LET NVIDIA SELL H206S TO CHINA",
+      "bbox": [
+        0.0806,
+        0.7547,
+        0.3486,
+        0.0156
+      ],
+      "style": {
+        "fill": "#1f1f1f",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#535353",
+        "highlight_name": "grey",
+        "weight": 0.066
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_079",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.9,
+      "t1": 38.0,
+      "text": "NVIDIA H200",
+      "bbox": [
+        0.1347,
+        0.2938,
+        0.2361,
+        0.0203
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#b4b7b6",
+        "fill_name": "grey",
+        "weight": 0.098
+      },
+      "style_zh": "grey text, line height 2.0% (about 38px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_080",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 36.0,
+      "t1": 37.0,
+      "text": "H200s into",
+      "bbox": [
+        0.4,
+        0.718,
+        0.2028,
+        0.0242
+      ],
+      "style": {
+        "fill": "#a9abaa",
+        "fill_name": "grey",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, line height 2.4% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_081",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 36.4,
+      "t1": 37.9,
+      "text": "HOPPER GPU",
+      "bbox": [
+        0.75,
+        0.3055,
+        0.1417,
+        0.0156
+      ],
+      "style": {
+        "fill": "#424443",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#a9abaa",
+        "highlight_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_082",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 37.0,
+      "t1": 37.1,
+      "text": "China",
+      "bbox": [
+        0.4458,
+        0.7172,
+        0.1111,
+        0.0266
+      ],
+      "style": {
+        "fill": "#020202",
+        "fill_name": "black",
+        "weight": 0.107
+      },
+      "style_zh": "black text, line height 2.7% (about 51px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_083",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 37.0,
+      "t1": 37.9,
+      "text": "SXM MODULE",
+      "bbox": [
+        0.7667,
+        0.732,
+        0.1431,
+        0.0172
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#989898",
+        "fill_name": "grey",
+        "weight": 0.058
+      },
+      "style_zh": "grey text, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_084",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.9,
+      "t1": 37.9,
+      "text": "HBM3E·141 GB",
+      "bbox": [
+        0.0361,
+        0.7328,
+        0.1958,
+        0.0148
+      ],
+      "style": {
+        "fill": "#0b0b0b",
+        "fill_name": "black",
+        "weight": 0.094
+      },
+      "style_zh": "black text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_085",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.0,
+      "t1": 40.1,
+      "text": "ALICE HUANG",
+      "bbox": [
+        0.6042,
+        0.5812,
+        0.1611,
+        0.0203
+      ],
+      "style": {
+        "fill": "#1b1b1b",
+        "fill_name": "black",
+        "weight": 0.07
+      },
+      "style_zh": "black text, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_086",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.0,
+      "t1": 40.1,
+      "text": "H200 LOBBYING",
+      "bbox": [
+        0.1569,
+        0.5836,
+        0.1847,
+        0.0156
+      ],
+      "style": {
+        "fill": "#1c1c1c",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_087",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.0,
+      "t1": 38.1,
+      "text": "nothing yet",
+      "bbox": [
+        0.3944,
+        0.7164,
+        0.2153,
+        0.0305
+      ],
+      "style": {
+        "fill": "#373737",
+        "fill_name": "grey",
+        "weight": 0.032
+      },
+      "style_zh": "grey text, line height 3.0% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_088",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.1,
+      "t1": 38.7,
+      "text": "ties that",
+      "bbox": [
+        0.4194,
+        0.7172,
+        0.1639,
+        0.0258
+      ],
+      "style": {
+        "fill": "#c7c7c7",
+        "fill_name": "grey",
+        "weight": 0.078
+      },
+      "style_zh": "grey text, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_089",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.7,
+      "t1": 40.0,
+      "text": "toher",
+      "bbox": [
+        0.4403,
+        0.7172,
+        0.1208,
+        0.0258
+      ],
+      "style": {
+        "fill": "#565656",
+        "fill_name": "grey",
+        "weight": 0.078
+      },
+      "style_zh": "grey text, line height 2.5% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_090",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 39.4,
+      "t1": 40.1,
+      "text": "NO LINK ESTABLISHED",
+      "bbox": [
+        0.3931,
+        0.5258,
+        0.2153,
+        0.0133
+      ],
+      "style": {
+        "fill": "#0a0a0a",
+        "fill_name": "black",
+        "weight": 0.105
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_091",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 40.1,
+      "t1": 40.6,
+      "text": "WASHINGTON",
+      "bbox": [
+        0.3319,
+        0.5156,
+        0.1472,
+        0.0156
+      ],
+      "style": {
+        "fill": "#f8f8f8",
+        "fill_name": "white",
+        "weight": 0.091
+      },
+      "style_zh": "white text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_092",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 40.1,
+      "t1": 40.7,
+      "text": "MEMO:CIRCILAJED",
+      "bbox": [
+        0.3028,
+        0.532,
+        0.1722,
+        0.018
+      ],
+      "style": {
+        "fill": "#ececec",
+        "fill_name": "white",
+        "weight": 0.055
+      },
+      "style_zh": "white text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_093",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.1,
+      "t1": 41.3,
+      "text": "officials circulated",
+      "bbox": [
+        0.3306,
+        0.718,
+        0.3388,
+        0.025
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#dadada",
+        "fill_name": "white",
+        "stroke": "#9e9e9e",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.055,
+        "weight": 0.08
+      },
+      "style_zh": "white text, grey outline, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_094",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 41.1,
+      "text": "WASHINGTON:",
+      "bbox": [
+        0.3583,
+        0.5656,
+        0.1417,
+        0.0125
+      ],
+      "style": {
+        "fill": "#9c9c9c",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_095",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.5,
+      "t1": 41.6,
+      "text": "WASHINGTON:/MEMO:CTRCUEATED:",
+      "bbox": [
+        0.3931,
+        0.6219,
+        0.1778,
+        0.0304
+      ],
+      "style": {
+        "fill": "#f6f6f6",
+        "fill_name": "white",
+        "weight": 0.042
+      },
+      "style_zh": "white text, line height 1.3% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_096",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.4,
+      "t1": 41.8,
+      "text": "the memo",
+      "bbox": [
+        0.4028,
+        0.7203,
+        0.1931,
+        0.0227
+      ],
+      "style": {
+        "fill": "#e7e7e7",
+        "fill_name": "white",
+        "stroke": "#9f9f9f",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.052,
+        "multicolor": true,
+        "highlight": "#76797a",
+        "highlight_name": "grey",
+        "weight": 0.062
+      },
+      "style_zh": "white text, grey outline, keywords highlighted in grey, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_097",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.0,
+      "t1": 42.1,
+      "text": "WASHINGTON",
+      "bbox": [
+        0.6042,
+        0.5836,
+        0.1431,
+        0.0156
+      ],
+      "style": {
+        "fill": "#e5e5e5",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#a0a0a0",
+        "highlight_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_098",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.0,
+      "t1": 42.1,
+      "text": "ERGULATED",
+      "bbox": [
+        0.6444,
+        0.6031,
+        0.0944,
+        0.0102
+      ],
+      "style": {
+        "fill": "#cecece",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#848484",
+        "highlight_name": "grey",
+        "weight": 0.095
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.0% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_099",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.9,
+      "t1": 42.4,
+      "text": "just before",
+      "bbox": [
+        0.3986,
+        0.7195,
+        0.2028,
+        0.0227
+      ],
+      "style": {
+        "fill": "#9f9f9f",
+        "fill_name": "grey",
+        "stroke": "#ebebeb",
+        "stroke_name": "white",
+        "stroke_ratio": 0.051,
+        "weight": 0.168
+      },
+      "style_zh": "grey text, white outline, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_100",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 42.5,
+      "t1": 44.6,
+      "text": "WASHINGTON/MEHDEIRCHLATED",
+      "bbox": [
+        0.6292,
+        0.5031,
+        0.1778,
+        0.0305
+      ],
+      "style": {
+        "fill": "#e4e4e4",
+        "fill_name": "white",
+        "weight": 0.032
+      },
+      "style_zh": "white text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_101",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.4,
+      "t1": 42.6,
+      "text": "Trump flew",
+      "bbox": [
+        0.3972,
+        0.7195,
+        0.2097,
+        0.0227
+      ],
+      "style": {
+        "fill": "#b4b4b4",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 2.3% (about 44px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_102",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.6,
+      "t1": 44.8,
+      "text": "inmay",
+      "bbox": [
+        0.4111,
+        0.7055,
+        0.1806,
+        0.0422
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#a9a9a9",
+        "fill_name": "grey",
+        "weight": 0.057
+      },
+      "style_zh": "grey text, line height 3.0% (about 57px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_103",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 44.0,
+      "t1": 44.2,
+      "text": "BEIJING",
+      "bbox": [
+        0.1958,
+        0.4805,
+        0.0972,
+        0.0148
+      ],
+      "style": {
+        "fill": "#e2e5e4",
+        "fill_name": "white",
+        "weight": 0.068
+      },
+      "style_zh": "white text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_104",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 44.9,
+      "t1": 46.0,
+      "text": "Megaspeed's Malaysian",
+      "bbox": [
+        0.2889,
+        0.718,
+        0.4222,
+        0.0266
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "stroke_name": "grey",
+        "stroke": "#818181",
+        "stroke_ratio": 0.018,
+        "weight": 0.056
+      },
+      "style_zh": "black text, grey outline, line height 2.7% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_105",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.0,
+      "t1": 46.5,
+      "text": "affiliate",
+      "bbox": [
+        0.4222,
+        0.7164,
+        0.1542,
+        0.0273
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#2f2f2f",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.055
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_106",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.5,
+      "t1": 48.5,
+      "text": "bought $4.8 billion",
+      "bbox": [
+        0.3319,
+        0.7172,
+        0.3389,
+        0.0273
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#080908",
+        "stroke_name": "white",
+        "stroke": "#cbcbcb",
+        "stroke_ratio": 0.057,
+        "weight": 0.111
+      },
+      "style_zh": "black text, white outline, line height 2.4% (about 46px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_107",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.8,
+      "t1": 50.6,
+      "text": "$4.8BN",
+      "bbox": [
+        0.2569,
+        0.243,
+        0.4986,
+        0.082
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#cccccc",
+        "weight": 0.109
+      },
+      "style_zh": "white text, line height 8.2% (about 157px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_108",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 48.5,
+      "t1": 48.6,
+      "text": "of Nvidia",
+      "bbox": [
+        0.4167,
+        0.7172,
+        0.1681,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0b0b0b",
+        "stroke_name": "grey",
+        "stroke": "#9e9fa1",
+        "stroke_ratio": 0.046,
+        "weight": 0.141
+      },
+      "style_zh": "black text, grey outline, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_109",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 48.6,
+      "t1": 49.1,
+      "text": "kit",
+      "bbox": [
+        0.4708,
+        0.718,
+        0.0611,
+        0.0242
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#525252",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.062
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 2.4% (about 46px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_110",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 49.4,
+      "t1": 49.9,
+      "text": "in under",
+      "bbox": [
+        0.4208,
+        0.7188,
+        0.1597,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#afb3b4",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_111",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 50.0,
+      "t1": 50.1,
+      "text": "RRIDIA COUIPNENT/9020202",
+      "bbox": [
+        0.4028,
+        0.3297,
+        0.2041,
+        0.0297
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#262626",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.097
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_113",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 50.0,
+      "t1": 51.0,
+      "text": "two years",
+      "bbox": [
+        0.4056,
+        0.7195,
+        0.1903,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#070b0a",
+        "stroke_name": "grey",
+        "stroke": "#7f7f7f",
+        "stroke_ratio": 0.037,
+        "weight": 0.062
+      },
+      "style_zh": "black text, grey outline, line height 2.5% (about 49px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_114",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 50.5,
+      "t1": 50.6,
+      "text": "NVDIAEQUIPMEN",
+      "bbox": [
+        0.4056,
+        0.332,
+        0.1778,
+        0.0133
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#2c2c2c",
+        "weight": 0.112
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_115",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 51.0,
+      "t1": 51.6,
+      "text": "US inspectors",
+      "bbox": [
+        0.3722,
+        0.7164,
+        0.2583,
+        0.0297
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#060606",
+        "stroke_name": "white",
+        "stroke": "#cbcbcb",
+        "stroke_ratio": 0.046,
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.089
+      },
+      "style_zh": "black text, white outline, keywords highlighted in grey, line height 2.9% (about 55px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_116",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 52.0,
+      "t1": 52.1,
+      "text": "found some",
+      "bbox": [
+        0.3889,
+        0.7156,
+        0.2236,
+        0.0289
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#737272",
+        "weight": 0.052
+      },
+      "style_zh": "grey text, line height 2.9% (about 55px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_117",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 52.2,
+      "t1": 52.6,
+      "text": "of it",
+      "bbox": [
+        0.4583,
+        0.718,
+        0.0889,
+        0.025
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0c0f0e",
+        "stroke_name": "grey",
+        "stroke": "#bec0c0",
+        "stroke_ratio": 0.053,
+        "weight": 0.119
+      },
+      "style_zh": "black text, grey outline, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_118",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 53.0,
+      "t1": 54.0,
+      "text": "still boxed",
+      "bbox": [
+        0.4028,
+        0.7172,
+        0.1958,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#090c0b",
+        "stroke_name": "grey",
+        "stroke": "#808080",
+        "stroke_ratio": 0.046,
+        "weight": 0.116
+      },
+      "style_zh": "black text, grey outline, line height 2.5% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_119",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 54.0,
+      "t1": 56.1,
+      "text": "NVIDIA",
+      "bbox": [
+        0.4167,
+        0.3953,
+        0.1583,
+        0.0227
+      ],
+      "style": {
+        "fill": "#989a9a",
+        "fill_name": "grey",
+        "weight": 0.043
+      },
+      "style_zh": "grey text, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_120",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 54.0,
+      "t1": 56.5,
+      "text": "ON THE MEETINGS",
+      "bbox": [
+        0.4111,
+        0.4266,
+        0.1764,
+        0.0163
+      ],
+      "style": {
+        "fill": "#07090b",
+        "fill_name": "black",
+        "weight": 0.088
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_121",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 54.5,
+      "t1": 54.6,
+      "text": "Nvidia says",
+      "bbox": [
+        0.3958,
+        0.7164,
+        0.2097,
+        0.0289
+      ],
+      "style": {
+        "fill": "#878a8b",
+        "fill_name": "grey",
+        "weight": 0.069
+      },
+      "style_zh": "grey text, line height 2.9% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_122",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 55.0,
+      "t1": 56.5,
+      "text": "wereroutine",
+      "bbox": [
+        0.3792,
+        0.7172,
+        0.2403,
+        0.0281
+      ],
+      "style": {
+        "fill": "#4f4f4f",
+        "fill_name": "grey",
+        "weight": 0.072
+      },
+      "style_zh": "grey text, line height 2.0% (about 39px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_123",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 55.5,
+      "t1": 56.6,
+      "text": "\"Routine",
+      "bbox": [
+        0.2917,
+        0.4664,
+        0.4166,
+        0.0516
+      ],
+      "style": {
+        "fill": "#e9ebeb",
+        "fill_name": "white",
+        "stroke": "#303232",
+        "stroke_name": "black",
+        "stroke_ratio": 0.018,
+        "weight": 0.116
+      },
+      "style_zh": "white text, black outline, line height 4.9% (about 95px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_124",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 56.5,
+      "t1": 59.1,
+      "text": "BEIJING/ON THE SPY CLAIMS",
+      "bbox": [
+        0.3986,
+        0.3953,
+        0.2,
+        0.0477
+      ],
+      "style": {
+        "fill": "#101415",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#c6c6c6",
+        "highlight_name": "grey",
+        "weight": 0.042
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.7% (about 33px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_125",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 56.5,
+      "t1": 56.6,
+      "text": "ON THE SPY CLAIMS",
+      "bbox": [
+        0.4042,
+        0.4273,
+        0.1917,
+        0.0156
+      ],
+      "style": {
+        "fill": "#171717",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_126",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 56.5,
+      "t1": 57.1,
+      "text": "Beijing calls",
+      "bbox": [
+        0.3903,
+        0.7156,
+        0.2208,
+        0.0305
+      ],
+      "style": {
+        "fill": "#020202",
+        "fill_name": "black",
+        "stroke": "#2f2f2f",
+        "stroke_name": "black",
+        "stroke_ratio": 0.032,
+        "weight": 0.079
+      },
+      "style_zh": "black text, black outline, line height 2.8% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_127",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 57.5,
+      "t1": 57.6,
+      "text": "the spy",
+      "bbox": [
+        0.4264,
+        0.7156,
+        0.1472,
+        0.0328
+      ],
+      "style": {
+        "fill": "#f8f8f8",
+        "fill_name": "white",
+        "weight": 0.061
+      },
+      "style_zh": "white text, line height 3.3% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_128",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 58.0,
+      "t1": 58.1,
+      "text": "claims a",
+      "bbox": [
+        0.4222,
+        0.718,
+        0.1583,
+        0.0258
+      ],
+      "style": {
+        "fill": "#030303",
+        "fill_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "black text, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_129",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.5,
+      "t1": 59.1,
+      "text": "BEIJING",
+      "bbox": [
+        0.4069,
+        0.3977,
+        0.1792,
+        0.0188
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#121212",
+        "fill_name": "black",
+        "multicolor": true,
+        "highlight": "#a6a6a6",
+        "highlight_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.9% (about 36px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_130",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.5,
+      "t1": 59.5,
+      "text": "\"A smear",
+      "bbox": [
+        0.275,
+        0.4656,
+        0.4278,
+        0.0555
+      ],
+      "style": {
+        "fill": "#d9d9d9",
+        "fill_name": "white",
+        "stroke": "#343434",
+        "stroke_name": "black",
+        "stroke_ratio": 0.014,
+        "weight": 0.105
+      },
+      "style_zh": "white text, black outline, line height 5.5% (about 107px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_131",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.1,
+      "t1": 59.3,
+      "text": "smear",
+      "bbox": [
+        0.4417,
+        0.7234,
+        0.1181,
+        0.018
+      ],
+      "style": {
+        "fill": "#030303",
+        "fill_name": "black",
+        "weight": 0.078
+      },
+      "style_zh": "black text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_132",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 59.5,
+      "t1": 61.2,
+      "text": "CHARGES FILED",
+      "bbox": [
+        0.4236,
+        0.3945,
+        0.1542,
+        0.0156
+      ],
+      "style": {
+        "fill": "#5d605f",
+        "fill_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_133",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 59.5,
+      "t1": 59.6,
+      "text": "noone",
+      "bbox": [
+        0.4375,
+        0.7234,
+        0.1278,
+        0.018
+      ],
+      "style": {
+        "fill": "#020202",
+        "fill_name": "black",
+        "stroke": "#333333",
+        "stroke_name": "black",
+        "stroke_ratio": 0.04,
+        "weight": 0.211
+      },
+      "style_zh": "black text, black outline, bold, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_134",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 60.0,
+      "t1": 61.1,
+      "text": "0",
+      "bbox": [
+        0.4347,
+        0.432,
+        0.1653,
+        0.1031
+      ],
+      "style": {
+        "fill": "#e0e2e2",
+        "fill_name": "white",
+        "weight": 0.124
+      },
+      "style_zh": "white text, line height 10.1% (about 194px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_135",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 59.6,
+      "t1": 60.1,
+      "text": "has been",
+      "bbox": [
+        0.4139,
+        0.718,
+        0.1722,
+        0.025
+      ],
+      "style": {
+        "fill": "#cfcfcf",
+        "fill_name": "white",
+        "weight": 0.08
+      },
+      "style_zh": "white text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_136",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 60.5,
+      "t1": 61.2,
+      "text": "charged",
+      "bbox": [
+        0.4236,
+        0.7172,
+        0.1528,
+        0.0281
+      ],
+      "style": {
+        "fill": "#c8c8c8",
+        "fill_name": "grey",
+        "weight": 0.072
+      },
+      "style_zh": "grey text, line height 2.8% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_139",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 61.4,
+      "t1": 62.2,
+      "text": "Republicans have",
+      "bbox": [
+        0.3444,
+        0.718,
+        0.3167,
+        0.025
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#1f1f1f",
+        "weight": 0.06
+      },
+      "style_zh": "black text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_140",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 62.3,
+      "t1": 62.9,
+      "text": "given Huang",
+      "bbox": [
+        0.3889,
+        0.718,
+        0.225,
+        0.0273
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#101010",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_142",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 64.0,
+      "t1": 65.6,
+      "text": "HOUSE REPUBLICANS",
+      "bbox": [
+        0.0639,
+        0.1312,
+        0.2319,
+        0.0133
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#060707",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.119
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_143",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 63.8,
+      "t1": 64.3,
+      "text": "toagree",
+      "bbox": [
+        0.4194,
+        0.7203,
+        0.1597,
+        0.025
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#020504",
+        "stroke_name": "white",
+        "stroke": "#ebebeb",
+        "stroke_ratio": 0.057,
+        "weight": 0.119
+      },
+      "style_zh": "black text, white outline, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_144",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 64.0,
+      "t1": 65.6,
+      "text": "RESP0NDBY>WED11N0V",
+      "bbox": [
+        0.0722,
+        0.725,
+        0.3181,
+        0.0211
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#191919",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.101
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_146",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.5,
+      "t1": 65.6,
+      "text": "CLOSED-D00R BRIEFING18NOV",
+      "bbox": [
+        0.0736,
+        0.7688,
+        0.3958,
+        0.0164
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#020608",
+        "weight": 0.095
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_145",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.5,
+      "t1": 65.6,
+      "text": "briefing",
+      "bbox": [
+        0.3958,
+        0.7164,
+        0.2111,
+        0.0297
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000302",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.076,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "black text, keywords highlighted in white, line height 2.8% (about 54px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 1.556,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"JENSEN HUANG CEO\" appears",
+        "dt": -0.056,
+        "ref": "text_005"
+      }
+    },
+    {
+      "t": 4.992,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"US INTELLIGENCE\" appears",
+        "dt": 0.008,
+        "ref": "text_012"
+      }
+    },
+    {
+      "t": 6.943,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"一六食产\" appears",
+        "dt": -0.043,
+        "ref": "text_017"
+      }
+    },
+    {
+      "t": 9.033,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"the pair\" appears",
+        "dt": -0.033,
+        "ref": "text_022"
+      }
+    },
+    {
+      "t": 11.331,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "styled text \"MEMORANDUM\" appears",
+        "dt": 0.069,
+        "ref": "text_025"
+      }
+    },
+    {
+      "t": 13.433,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"Alice Huang\" appears",
+        "dt": -0.033,
+        "ref": "text_029"
+      }
+    },
+    {
+      "t": 16.219,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"EXECUTIVE MEGASP\" appears",
+        "dt": 0.081,
+        "ref": "text_034"
+      }
+    },
+    {
+      "t": 17.984,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"DATACENTRES\" appears",
+        "dt": 0.016,
+        "ref": "text_038"
+      }
+    },
+    {
+      "t": 18.437,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"data center\" appears",
+        "dt": -0.037,
+        "ref": "text_042"
+      }
+    },
+    {
+      "t": 19.423,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"buys Nvidia\" appears",
+        "dt": 0.077,
+        "ref": "text_045"
+      }
+    },
+    {
+      "t": 20.538,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"chips\" appears",
+        "dt": -0.138,
+        "ref": "text_047"
+      }
+    },
+    {
+      "t": 21.328,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"US agencies\" appears",
+        "dt": 0.072,
+        "ref": "text_049"
+      }
+    },
+    {
+      "t": 22.616,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Beijing's Minist\" appears",
+        "dt": -0.116,
+        "ref": "text_050"
+      }
+    },
+    {
+      "t": 23.719,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Security\" appears",
+        "dt": -0.019,
+        "ref": "text_054"
+      }
+    },
+    {
+      "t": 24.857,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"recruited her\" appears",
+        "dt": -0.057,
+        "ref": "text_057"
+      }
+    },
+    {
+      "t": 25.588,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"MEGASPEED\" appears",
+        "dt": -0.088,
+        "ref": "text_058"
+      }
+    },
+    {
+      "t": 26.378,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"him\" appears",
+        "dt": 0.022,
+        "ref": "text_064"
+      }
+    },
+    {
+      "t": 27.074,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"her alleged\" appears",
+        "dt": -0.074,
+        "ref": "text_065"
+      }
+    },
+    {
+      "t": 28.375,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 29.385,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"and push\" appears",
+        "dt": 0.015,
+        "ref": "text_068"
+      }
+    },
+    {
+      "t": 29.571,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"and push\" appears",
+        "dt": -0.171,
+        "ref": "text_068"
+      }
+    },
+    {
+      "t": 30.616,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"supply its\" appears",
+        "dt": -0.116,
+        "ref": "text_070"
+      }
+    },
+    {
+      "t": 30.929,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"top chips\" appears",
+        "dt": -0.029,
+        "ref": "text_071"
+      }
+    },
+    {
+      "t": 32.903,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Huang did\" appears",
+        "dt": -0.003,
+        "ref": "text_072"
+      }
+    },
+    {
+      "t": 33.297,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"press Trump\" appears",
+        "dt": 0.003,
+        "ref": "text_073"
+      }
+    },
+    {
+      "t": 35.236,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"LET NVIDIA SELL \" appears",
+        "dt": -0.136,
+        "ref": "text_078"
+      }
+    },
+    {
+      "t": 36.095,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"H200s into\" appears",
+        "dt": -0.095,
+        "ref": "text_080"
+      }
+    },
+    {
+      "t": 36.931,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"HBM3E·141 GB\" appears",
+        "dt": -0.031,
+        "ref": "text_084"
+      }
+    },
+    {
+      "t": 38.65,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"toher\" appears",
+        "dt": 0.05,
+        "ref": "text_089"
+      }
+    },
+    {
+      "t": 40.136,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"WASHINGTON\" appears",
+        "dt": -0.036,
+        "ref": "text_091"
+      }
+    },
+    {
+      "t": 42.028,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"WASHINGTON\" appears",
+        "dt": -0.028,
+        "ref": "text_097"
+      }
+    },
+    {
+      "t": 42.667,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"inmay\" appears",
+        "dt": -0.067,
+        "ref": "text_102"
+      }
+    },
+    {
+      "t": 44.989,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Megaspeed's Mala\" appears",
+        "dt": -0.089,
+        "ref": "text_104"
+      }
+    },
+    {
+      "t": 46.103,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"affiliate\" appears",
+        "dt": -0.103,
+        "ref": "text_105"
+      }
+    },
+    {
+      "t": 46.51,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"bought $4.8 bill\" appears",
+        "dt": -0.01,
+        "ref": "text_106"
+      }
+    },
+    {
+      "t": 49.528,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"in under\" appears",
+        "dt": -0.128,
+        "ref": "text_110"
+      }
+    },
+    {
+      "t": 49.981,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"RRIDIA COUIPNENT\" appears",
+        "dt": 0.019,
+        "ref": "text_111"
+      }
+    },
+    {
+      "t": 50.538,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"NVDIAEQUIPMEN\" appears",
+        "dt": -0.038,
+        "ref": "text_114"
+      }
+    },
+    {
+      "t": 51.096,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"US inspectors\" appears",
+        "dt": -0.096,
+        "ref": "text_115"
+      }
+    },
+    {
+      "t": 52.965,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"still boxed\" appears",
+        "dt": 0.035,
+        "ref": "text_118"
+      }
+    },
+    {
+      "t": 54.021,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"NVIDIA\" appears",
+        "dt": -0.021,
+        "ref": "text_119"
+      }
+    },
+    {
+      "t": 55.043,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"wereroutine\" appears",
+        "dt": -0.043,
+        "ref": "text_122"
+      }
+    },
+    {
+      "t": 56.517,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"BEIJING ON THE S\" appears",
+        "dt": -0.017,
+        "ref": "text_124"
+      }
+    },
+    {
+      "t": 57.98,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"claims a\" appears",
+        "dt": 0.02,
+        "ref": "text_128"
+      }
+    },
+    {
+      "t": 59.629,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"has been\" appears",
+        "dt": -0.029,
+        "ref": "text_135"
+      }
+    },
+    {
+      "t": 59.989,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"0\" appears",
+        "dt": 0.011,
+        "ref": "text_134"
+      }
+    },
+    {
+      "t": 61.521,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Republicans have\" appears",
+        "dt": -0.121,
+        "ref": "text_139"
+      }
+    },
+    {
+      "t": 63.878,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"toagree\" appears",
+        "dt": -0.078,
+        "ref": "text_143"
+      }
+    },
+    {
+      "t": 64.505,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"CLOSED-D00R BRIE\" appears",
+        "dt": -0.005,
+        "ref": "text_146"
+      }
+    }
+  ]
+}

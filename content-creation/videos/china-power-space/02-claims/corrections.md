@@ -1,0 +1,7 @@
+# Corrections — China power/space (what the sources say vs the raw thought)
+
+1. **"China was able to achieve AGI" — no.** Nobody has verifiably achieved AGI as of Nov 2026. What's true: DeepSeek R1 was called AI's "Sputnik moment" (Jan 2025), and Chinese models now run at ~27× less than Claude. The script says "the race to AGI runs on power" — the race, not the trophy.
+2. **"China dominates space" — not yet.** America launched about twice as many rockets in 2025 (192 vs 90), and Starlink has ~11,000 satellites up vs China's ~500. What's true: China has its own station (Tiangong, 2022), did the far-side Moon first (Chang'e-6, 2024), and has 28,000 satellites planned. The script keeps the honest gap — the video is stronger for it.
+3. **"China's power advantage is clean energy" — partly.** China added 357 GW of wind+solar in 2024, but it also started 94.5 GW of new coal — the most in a decade — and coal is still ~51% of its generation. The script says "China builds everything, all at once."
+4. **Per person, America still leads.** The US uses ~13,402 kWh per person vs China's ~7,290. China's 2.3× lead is total generation, driven by 1.4 billion people and a giant industrial base. The script includes this as the honest counter.
+5. **The sharpest verified contrast:** China wired a 500 MW solar plant straight into an AI data center in May 2026 (Zhongwei, Ningxia) — no grid, no queue. America's interconnection queue is 2,600 GW with a ~5-year median wait (LBNL). That contrast is the video's spine.

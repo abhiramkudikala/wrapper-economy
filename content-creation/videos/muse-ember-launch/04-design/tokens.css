@@ -1,0 +1,68 @@
+/* Muse Ember launch video — design tokens (single source of truth).
+   Build agent: use ONLY these tokens, no inline numbers.
+   9:16, 1080x1920, 30fps. Voice: Kokoro TTS placeholder. */
+
+:root{
+  /* Color — one accent per video: Ember blue (matches the Meta mark + cards) */
+  --bg:#0B0D10;            /* stage black */
+  --bg-white:#FFFFFF;      /* pattern-interrupt stage (S06 honest loss) */
+  --bg-blue:#1E40AF;       /* reserved: deep blue, only if the white stage is rejected at Gate B */
+  --text:#F5F5F2;          /* near-white text */
+  --text-dark:#0B0D10;     /* caption text on the white stage (S06 only) */
+  --accent:#2563EB;        /* Ember blue — highlights, key numbers */
+  --accent-light:#60A5FA;  /* Ember blue, light — key numbers on dark */
+  --good:#3DDC97;          /* win / higher number */
+  --bad:#FF4D4D;           /* loss — used only for the FrontierCode loss beat */
+  --muted:#9AA3B2;         /* secondary labels */
+  --card:#12161E;          /* inner evidence-card fill */
+  --line:#262E3A;          /* hairline divider */
+
+  /* Typography */
+  --font-hero:"Anton", "Archivo Black", sans-serif;   /* hero text/numbers, uppercase */
+  --font-body:"Inter", sans-serif;                    /* captions + on-screen body */
+  --font-mono:"JetBrains Mono", monospace;            /* model id / status pills */
+  --hero-size:150px;                                  /* hero numbers, 140–180px range */
+  --caption-size:80px;                                /* Inter 800, 72–88px range */
+  --caption-line-height:1.05;
+  --body-size:44px;
+  --pill-size:30px;
+
+  /* Safe zones (platform UI reserves) */
+  --safe-top:220px;
+  --safe-bottom:380px;
+  --safe-left:60px;
+  --safe-right:120px;
+  --caption-y-top:1250px;                             /* captions live y 1250–1450 */
+  --caption-y-bottom:1450px;
+
+  /* Watermark — permanent rule, every new build */
+  --watermark-text:"@thewrapper.economy";
+  --watermark-font:"Inter", sans-serif;
+  --watermark-weight:700;
+  --watermark-size:30px;                              /* 28–32px */
+  --watermark-opacity:0.60;                           /* 55–65% */
+  --watermark-right:40px;                             /* from right edge */
+  --watermark-y:1470px;                               /* y 1470–1530, above bottom reserve */
+  /* no box, no border, no animation, never over faces or captions */
+
+  /* Captions — speedy_devv grammar (permanent rule) */
+  /* Active word: BOLD + restrained minimal selection-style box (thin corner-dotted
+     outline). The old black-on-#FFD400 flood box is BANNED. */
+  --caption-active-outline:1px dotted var(--accent-light);
+  --caption-chunk-words:2;                            /* 2–4 words per chunk */
+  --caption-max-lines:2;
+
+  /* Motion — one tokens file, no inline numbers */
+  --ease-out-expo:cubic-bezier(0.16, 1, 0.3, 1);     /* text + logo reveals */
+  --ease-out-quint:cubic-bezier(0.22, 1, 0.36, 1);   /* premium entrances */
+  --ease-in-out-quart:cubic-bezier(0.76, 0, 0.24, 1);/* moves + camera pushes */
+  --ease-in-expo:cubic-bezier(0.7, 0, 0.84, 1);      /* fast exits */
+  --ease-out-back:cubic-bezier(0.34, 1.56, 0.64, 1); /* playful pop */
+  --enter-ms:400;                                     /* entrance duration */
+  --exit-ms:200;                                      /* exit = 40–50% of entrance */
+  --hero-reveal-ms:750;                               /* hero reveal, 600–900ms */
+  --push-in:1.08;                                     /* stills push-in 1.00 -> 1.08 */
+  --count-up-ms:1000;                                 /* hero number count-up 0.8–1.2s */
+  --hold-per-word-ms:300;                             /* text hold floor: 0.3s/word + 0.5s */
+  --hold-base-ms:500;
+}

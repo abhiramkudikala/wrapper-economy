@@ -1,0 +1,414 @@
+[
+ {
+  "beat": "B1 Hook",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 1.45,
+  "flow_upgrade": true,
+  "highlight": null,
+  "motion": [
+   "push-in",
+   "bokeh-drift"
+  ],
+  "on_screen": [
+   "DAY 1"
+  ],
+  "sfx": [],
+  "shot": "S01",
+  "start": 0.0,
+  "state": "locked",
+  "transition_in": "open",
+  "visual": {
+   "asset": "anu-bedroom",
+   "framing": "Anu in bed from behind, hot water bottle, 6:30 alarm glow, chai on bedside table; slow push-in",
+   "type": "code-illustration"
+  },
+  "vo": "Nobody tells you period pain isn't stomach pain."
+ },
+ {
+  "beat": "B1 Hook",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 3.25,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "drift",
+   "squeeze-loop"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S02",
+  "start": 1.45,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "uterus-hero",
+   "framing": "glossy 3D-style uterus centre-frame, already squeezing gently",
+   "type": "code-render"
+  },
+  "vo": "Nobody tells you period pain isn't stomach pain."
+ },
+ {
+  "beat": "B2 Myth-bust",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 6.28,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "fade-out",
+   "brighten"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S03",
+  "start": 3.25,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "stomach-fade",
+   "framing": "grey stomach outline fades out to the side; pink uterus stays centre and brightens",
+   "type": "code-render"
+  },
+  "vo": "Anu woke up to a cramp this morning \u2014 not her stomach."
+ },
+ {
+  "beat": "B2 Myth-bust",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 8.22,
+  "flow_upgrade": true,
+  "highlight": null,
+  "motion": [
+   "dissolve"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S04",
+  "start": 6.28,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "anu-hand-belly",
+   "framing": "brief insert: Anu's hand pressed to her belly, faceless; dissolves back to uterus",
+   "type": "code-illustration"
+  },
+  "vo": "Her uterus, doing its job."
+ },
+ {
+  "beat": "B3 Metaphor",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 12.62,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "clench",
+   "release",
+   "push-in"
+  ],
+  "on_screen": [
+   "UTERUS \u2014 A MUSCLE AT WORK"
+  ],
+  "sfx": [],
+  "shot": "S05",
+  "start": 8.22,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "uterus-muscle",
+   "framing": "uterus as working muscle: clench (pink deepens, glow pulses), release",
+   "type": "code-render"
+  },
+  "vo": "Her uterus is a muscle in a hard workout \u2014 squeezing, releasing,"
+ },
+ {
+  "beat": "B3 Metaphor",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 14.98,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "clench",
+   "peel-drift"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S06",
+  "start": 12.62,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "lining-peel",
+   "framing": "clench again; thin lining layer peels from inner wall and drifts down",
+   "type": "code-render"
+  },
+  "vo": "squeezing to push the old lining out."
+ },
+ {
+  "beat": "B4 Messengers",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 19.18,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "stream",
+   "tap",
+   "squeeze"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S07",
+  "start": 14.98,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "messenger-dots",
+   "framing": "gold messenger dots stream toward uterus and tap it; each tap triggers a squeeze",
+   "type": "code-render"
+  },
+  "vo": "Tiny messengers called prostaglandins tell her uterus to squeeze \u2014"
+ },
+ {
+  "beat": "B4 Messengers",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 23.74,
+  "flow_upgrade": false,
+  "highlight": {
+   "claim": "c1",
+   "start": 20.24,
+   "text": "48 hours"
+  },
+  "motion": [
+   "squeeze-decay",
+   "chip-pop"
+  ],
+  "on_screen": [
+   "\u2665 48 HOURS \u2014 PEAK"
+  ],
+  "sfx": [],
+  "shot": "S08",
+  "start": 19.18,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "messenger-peak",
+   "framing": "squeezes strongest at the start, then ease slightly",
+   "type": "code-render"
+  },
+  "vo": "they peak in the first 48 hours, so day one squeezes hardest."
+ },
+ {
+  "beat": "B5 Blood supply",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 27.36,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "pinch",
+   "reopen",
+   "push-in"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S09",
+  "start": 23.74,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "flow-pinch",
+   "framing": "pink blood-flow lines feeding uterus wall pinch shut on clench, reopen on release",
+   "type": "code-render"
+  },
+  "vo": "Each squeeze is so strong it pinches off its blood supply."
+ },
+ {
+  "beat": "B5 Blood supply",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 33.06,
+  "flow_upgrade": false,
+  "highlight": {
+   "claim": "c7",
+   "start": 29.46,
+   "text": "400"
+  },
+  "motion": [
+   "maroon-flash",
+   "chip-pop"
+  ],
+  "on_screen": [
+   "\u2665 400 mmHg"
+  ],
+  "sfx": [],
+  "shot": "S10",
+  "start": 27.36,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "pressure-flash",
+   "framing": "muscle flashes deeper maroon at the pinch \u2014 the cramp shown, not described",
+   "type": "code-render"
+  },
+  "vo": "In bad cramps, that pressure can top 400 \u2014 about twenty times its resting level."
+ },
+ {
+  "beat": "B5 Blood supply",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 36.7,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "reopen",
+   "settle"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S11",
+  "start": 33.06,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "flow-reopen",
+   "framing": "flow lines reopen; muscle settles back to pink",
+   "type": "code-render"
+  },
+  "vo": "No flow, no oxygen \u2014 that moment is the cramp."
+ },
+ {
+  "beat": "B6 How much blood",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 43.32,
+  "flow_upgrade": false,
+  "highlight": {
+   "claim": "c2",
+   "start": 38.5,
+   "text": "30"
+  },
+  "motion": [
+   "dissolve",
+   "count-up-fill"
+  ],
+  "on_screen": [
+   "\u2665 30\u201340 mL"
+  ],
+  "sfx": [],
+  "shot": "S12",
+  "start": 36.7,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "measuring-cup",
+   "framing": "shed lining dissolves into a small gold measuring cup filling to a low mark beside 2-3 small gold spoons",
+   "type": "code-render"
+  },
+  "vo": "All that shedding? Just 30 to 40 millilitres of blood for the whole period \u2014 two to three tablespoons."
+ },
+ {
+  "beat": "B7 Self-check",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 48.34,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "pulse-ring",
+   "slow-squeeze",
+   "drift"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S13",
+  "start": 43.32,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "abdomen-outline",
+   "framing": "faceless lower-abdomen outline in soft pink; pulsing gold ring marks where to press; uterus keeps slow squeeze",
+   "type": "code-render"
+  },
+  "vo": "Quick check, babe \u2014 press your lower belly. That tight ache? That's the muscle, mid-workout."
+ },
+ {
+  "beat": "B8 Validation",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 51.32,
+  "flow_upgrade": true,
+  "highlight": null,
+  "motion": [
+   "stretch",
+   "drift"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S14",
+  "start": 48.34,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "anu-stretch",
+   "framing": "Anu sits up in bed and stretches, morning light, shoulders dropping as she breathes out; back of head, faceless",
+   "type": "code-illustration"
+  },
+  "vo": "Anu's not being dramatic \u2014 and neither are you."
+ },
+ {
+  "beat": "B8 Validation",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 55.92,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "rest-glow",
+   "drift"
+  ],
+  "on_screen": [],
+  "sfx": [],
+  "shot": "S15",
+  "start": 51.32,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "uterus-rest",
+   "framing": "hero uterus render resting between squeezes, glow soft and steady",
+   "type": "code-render"
+  },
+  "vo": "Her body isn't broken. It's a muscle doing a hard workout, on schedule."
+ },
+ {
+  "beat": "B9 Tease",
+  "caption_mode": "word-highlight",
+  "credit": null,
+  "end": 66.96,
+  "flow_upgrade": false,
+  "highlight": null,
+  "motion": [
+   "morph-in",
+   "wave-rise",
+   "drift"
+  ],
+  "on_screen": [
+   "DAY 2"
+  ],
+  "sfx": [],
+  "shot": "S16",
+  "start": 55.92,
+  "state": "locked",
+  "transition_in": "morph",
+  "visual": {
+   "asset": "day2-card",
+   "framing": "Day 2 teaser card: gold DAY 2 label with rising flow-wave graphic underneath; card morphs in mid-line between 'heaviest' and 'first hormone shift' (~61s)",
+   "type": "code-render"
+  },
+  "vo": "She explains your body one day at a time. Follow \u2014 tomorrow, Anu wakes up to Day 2: the lining keeps shedding, her flow at its heaviest, her first hormone shift under way."
+ }
+]

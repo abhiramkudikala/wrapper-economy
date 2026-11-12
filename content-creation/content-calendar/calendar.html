@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#0B0D10; color:#F5F5F2; font-family:'Inter',sans-serif; overflow:hidden; }
+  .page { width:1080px; height:1350px; padding:46px 48px 36px; position:relative; }
+  .handle { font-family:'Inter',sans-serif; font-weight:800; font-size:21px; letter-spacing:2px; color:#9AA0A6; }
+  .handle b { color:#FFD400; }
+  h1 { font-family:'Anton','Archivo Black',sans-serif; font-size:88px; line-height:0.98; text-transform:uppercase; margin-top:14px; }
+  h1 .yl { color:#FFD400; }
+  .sub { font-size:25px; font-weight:600; color:#C9CDD3; margin-top:12px; }
+  .sub b { color:#F5F5F2; }
+  .grid { display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(3, 296px); gap:14px; margin-top:28px; }
+  .cell { border:2px solid #23272E; border-radius:18px; background:#101318; padding:20px 20px 16px; display:flex; flex-direction:column; }
+  .cell.sat { border-color:#C6F232; background:#12160A; }
+  .dow { font-family:'Anton','Archivo Black',sans-serif; font-size:30px; line-height:1; text-transform:uppercase; color:#9AA0A6; letter-spacing:1px; }
+  .fmt { font-family:'Anton','Archivo Black',sans-serif; font-size:33px; line-height:1.02; text-transform:uppercase; margin-top:10px; }
+  .fmt .yl { color:#FFD400; }
+  .fmt .lm { color:#C6F232; }
+  .desc { font-size:20px; font-weight:600; color:#C9CDD3; margin-top:8px; line-height:1.32; flex:1; }
+  .tag { align-self:flex-start; font-size:14px; font-weight:800; padding:6px 11px; border-radius:999px; letter-spacing:0.5px; white-space:nowrap; }
+  .tag.series { background:#2E3BFF; color:#fff; }
+  .tag.stand { background:transparent; border:2px solid #33383F; color:#9AA0A6; }
+  .tag.ytag { background:#C6F232; color:#0B0D10; }
+  .wide { grid-column:span 2; background:#FFD400; border-color:#FFD400; color:#0B0D10; justify-content:center; }
+  .wide .dow { color:#0B0D10; }
+  .wide .fmt { color:#0B0D10; }
+  .wide .desc { color:#1A1D21; font-size:22px; flex:none; }
+  .foot { position:absolute; bottom:28px; left:48px; right:48px; display:flex; justify-content:space-between; font-size:16px; font-weight:800; color:#9AA0A6; letter-spacing:1px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="handle">@THEWRAPPER<b>.ECONOMY</b></div>
+  <h1>WHAT WE POST<br><span class="yl">EVERY WEEK</span></h1>
+  <div class="sub">One topic a day. Seven days a week. <b>Stick to it.</b></div>
+
+  <div class="grid">
+    <div class="cell">
+      <div class="dow">MON</div>
+      <div class="fmt"><span class="yl">Explainer</span></div>
+      <div class="desc">One AI concept, explained from underneath.</div>
+      <div class="tag series">SERIES: EXPLAINED UNDERNEATH</div>
+    </div>
+
+    <div class="cell">
+      <div class="dow">TUE</div>
+      <div class="fmt"><span class="yl">Company</span> Deep Dive</div>
+      <div class="desc">One company, fully broken down. What it makes, what it hides.</div>
+      <div class="tag series">SERIES: TEARDOWN TUESDAY</div>
+    </div>
+
+    <div class="cell">
+      <div class="dow">WED</div>
+      <div class="fmt"><span class="yl">Fast</span> Update</div>
+      <div class="desc">Breaking news, sourced from the official announcement.</div>
+      <div class="tag stand">REACTIVE SLOT</div>
+    </div>
+
+    <div class="cell">
+      <div class="dow">THU</div>
+      <div class="fmt"><span class="yl">Explainer</span></div>
+      <div class="desc">Infrastructure, chips, data, or economics, explained.</div>
+      <div class="tag series">SERIES: EXPLAINED UNDERNEATH</div>
+    </div>
+
+    <div class="cell">
+      <div class="dow">FRI</div>
+      <div class="fmt"><span class="yl">The</span> Take</div>
+      <div class="desc">One proposal. One fightable claim.</div>
+      <div class="tag stand">STANDALONE</div>
+    </div>
+
+    <div class="cell sat">
+      <div class="dow">SAT</div>
+      <div class="fmt"><span class="lm">Documentary</span></div>
+      <div class="desc">One long story, 10 to 12 minutes, told properly.</div>
+      <div class="tag ytag">SERIES: DEEP DIVE SATURDAY</div>
+    </div>
+
+    <div class="cell">
+      <div class="dow">SUN</div>
+      <div class="fmt"><span class="yl">Weekly</span> Roundup</div>
+      <div class="desc">Six verified stories from the week. One per slide.</div>
+      <div class="tag series">SERIES: AI THIS WEEK</div>
+    </div>
+
+    <div class="cell wide">
+      <div class="dow">WE COVER A WIDE RANGE</div>
+      <div class="fmt">AI, Companies, Money, Chips, Data, Economics</div>
+      <div class="desc">One world, explained from underneath. Every day a new piece of it.</div>
+    </div>
+  </div>
+
+  <div class="foot"><span>@THEWRAPPER.ECONOMY</span><span>WEEKLY SCHEDULE</span></div>
+</div>
+</body>
+</html>

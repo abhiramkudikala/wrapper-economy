@@ -1,0 +1,21 @@
+{
+  "id": "c1-blog-promise",
+  "claim_id": "c1",
+  "url": "https://blog.google/innovation-and-ai/products/our-responsible-approach-to-building-guardrails-for-generative-ai/",
+  "publisher": "Google \u2014 The Keyword (blog)",
+  "date": "Published 2023-10-12; update Oct 16, 2026",
+  "highlight_text": "your content from Gmail, Docs and Drive is not seen by human reviewers",
+  "bbox": [
+    312,
+    479,
+    456,
+    442
+  ],
+  "clip": [
+    0,
+    179,
+    1080,
+    700
+  ],
+  "label": "Blog: the 2023 promise"
+}

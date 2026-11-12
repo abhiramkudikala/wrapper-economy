@@ -1,0 +1,12 @@
+	"input_tp" : "-6.23",
+	"input_lra" : "1.80",
+	"input_thresh" : "-34.38",
+	"output_i" : "-15.57",
+	"output_tp" : "-2.00",
+	"output_lra" : "1.50",
+	"output_thresh" : "-25.72",
+	"normalization_type" : "dynamic",
+	"target_offset" : "1.57"
+}
+[out#0/null @ 0x5da898294780] video:0KiB audio:20160KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:53.80 bitrate=N/A speed=51.5x elapsed=0:00:01.04    

@@ -1,0 +1,1070 @@
+{
+ "duration_s": 70.98,
+ "vo_end_s": 69.58,
+ "shots": [
+  {
+   "shot": "S01",
+   "start": 0.0,
+   "end": 4.41,
+   "first_word_start": 0.0,
+   "last_word_end": 3.94
+  },
+  {
+   "shot": "S02",
+   "start": 4.41,
+   "end": 10.01,
+   "first_word_start": 4.56,
+   "last_word_end": 9.24
+  },
+  {
+   "shot": "S03",
+   "start": 10.01,
+   "end": 17.81,
+   "first_word_start": 10.16,
+   "last_word_end": 17.3
+  },
+  {
+   "shot": "S04",
+   "start": 17.81,
+   "end": 24.71,
+   "first_word_start": 17.96,
+   "last_word_end": 24.26
+  },
+  {
+   "shot": "S05",
+   "start": 24.71,
+   "end": 32.39,
+   "first_word_start": 24.86,
+   "last_word_end": 31.94
+  },
+  {
+   "shot": "S06",
+   "start": 32.39,
+   "end": 35.99,
+   "first_word_start": 32.54,
+   "last_word_end": 35.54
+  },
+  {
+   "shot": "S07",
+   "start": 35.99,
+   "end": 42.87,
+   "first_word_start": 36.14,
+   "last_word_end": 42.44
+  },
+  {
+   "shot": "S08",
+   "start": 42.87,
+   "end": 50.05,
+   "first_word_start": 43.02,
+   "last_word_end": 49.5
+  },
+  {
+   "shot": "S09",
+   "start": 50.05,
+   "end": 56.67,
+   "first_word_start": 50.2,
+   "last_word_end": 56.26
+  },
+  {
+   "shot": "S10",
+   "start": 56.67,
+   "end": 65.23,
+   "first_word_start": 56.82,
+   "last_word_end": 64.84
+  },
+  {
+   "shot": "S11",
+   "start": 65.23,
+   "end": 70.98,
+   "first_word_start": 65.38,
+   "last_word_end": 69.58
+  }
+ ],
+ "events": {
+  "S01_hook_at": 0.0,
+  "S02_rent_compute_at": 1.57,
+  "S02_rent_power_at": 3.01,
+  "S02_rent_connectivity_at": 4.45,
+  "S03_card_at": 0.0,
+  "S03_wholly_at": 6.11,
+  "S04_filing_at": 0.55,
+  "S04_layers_at": 3.21,
+  "S05_launch_at": 0.15,
+  "S05_satellites_at": 2.41,
+  "S05_compute_at": 3.53,
+  "S05_energy_at": 5.95,
+  "S06_renting_at": 0.89,
+  "S06_google_at": 2.21,
+  "S07_card_at": 0.0,
+  "S07_24b_at": 2.27,
+  "S08_proposed_at": 0.15,
+  "S08_dec9_at": 3.63,
+  "S09_grid_at": 2.61,
+  "S09_bet_at": 5.01,
+  "S10_40of41_at": 6.53,
+  "S11_moat_at": 1.25,
+  "S11_bet_at": 3.63
+ },
+ "words": [
+  {
+   "text": "What",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "text": "if",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "text": "the",
+   "start": 0.34,
+   "end": 0.46
+  },
+  {
+   "text": "next",
+   "start": 0.46,
+   "end": 0.62
+  },
+  {
+   "text": "AI",
+   "start": 0.62,
+   "end": 0.92
+  },
+  {
+   "text": "giant",
+   "start": 0.92,
+   "end": 1.26
+  },
+  {
+   "text": "doesn't",
+   "start": 1.26,
+   "end": 1.52
+  },
+  {
+   "text": "just",
+   "start": 1.52,
+   "end": 1.66
+  },
+  {
+   "text": "own",
+   "start": 1.66,
+   "end": 1.92
+  },
+  {
+   "text": "AI",
+   "start": 1.92,
+   "end": 2.12
+  },
+  {
+   "text": "models,",
+   "start": 2.12,
+   "end": 2.54
+  },
+  {
+   "text": "but",
+   "start": 2.54,
+   "end": 2.78
+  },
+  {
+   "text": "the",
+   "start": 2.78,
+   "end": 2.9
+  },
+  {
+   "text": "infrastructure",
+   "start": 2.9,
+   "end": 3.26
+  },
+  {
+   "text": "beneath",
+   "start": 3.26,
+   "end": 3.68
+  },
+  {
+   "text": "them?",
+   "start": 3.68,
+   "end": 3.94
+  },
+  {
+   "text": "Most",
+   "start": 4.56,
+   "end": 4.78
+  },
+  {
+   "text": "AI",
+   "start": 4.78,
+   "end": 5.08
+  },
+  {
+   "text": "companies",
+   "start": 5.08,
+   "end": 5.52
+  },
+  {
+   "text": "rent",
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "text": "their",
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "text": "compute.",
+   "start": 5.98,
+   "end": 6.3
+  },
+  {
+   "text": "They",
+   "start": 7.08,
+   "end": 7.22
+  },
+  {
+   "text": "rent",
+   "start": 7.22,
+   "end": 7.42
+  },
+  {
+   "text": "power.",
+   "start": 7.42,
+   "end": 7.76
+  },
+  {
+   "text": "They",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "text": "rent",
+   "start": 8.56,
+   "end": 8.86
+  },
+  {
+   "text": "connectivity.",
+   "start": 8.86,
+   "end": 9.24
+  },
+  {
+   "text": "In",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "text": "February",
+   "start": 10.24,
+   "end": 10.54
+  },
+  {
+   "text": "2026,",
+   "start": 10.54,
+   "end": 11.44
+  },
+  {
+   "text": "SpaceX",
+   "start": 11.86,
+   "end": 12.14
+  },
+  {
+   "text": "completed",
+   "start": 12.14,
+   "end": 12.68
+  },
+  {
+   "text": "its",
+   "start": 12.68,
+   "end": 12.88
+  },
+  {
+   "text": "acquisition",
+   "start": 12.88,
+   "end": 13.34
+  },
+  {
+   "text": "of",
+   "start": 13.34,
+   "end": 13.62
+  },
+  {
+   "text": "xAI.",
+   "start": 14.22,
+   "end": 14.42
+  },
+  {
+   "text": "The",
+   "start": 14.82,
+   "end": 14.96
+  },
+  {
+   "text": "AI",
+   "start": 14.96,
+   "end": 15.2
+  },
+  {
+   "text": "lab",
+   "start": 15.2,
+   "end": 15.5
+  },
+  {
+   "text": "became",
+   "start": 15.5,
+   "end": 15.88
+  },
+  {
+   "text": "its",
+   "start": 15.88,
+   "end": 16.12
+  },
+  {
+   "text": "wholly",
+   "start": 16.12,
+   "end": 16.4
+  },
+  {
+   "text": "owned",
+   "start": 16.4,
+   "end": 16.68
+  },
+  {
+   "text": "subsidiary.",
+   "start": 16.68,
+   "end": 17.3
+  },
+  {
+   "text": "That's",
+   "start": 17.96,
+   "end": 18.24
+  },
+  {
+   "text": "the",
+   "start": 18.24,
+   "end": 18.36
+  },
+  {
+   "text": "filing,",
+   "start": 18.36,
+   "end": 18.62
+  },
+  {
+   "text": "not",
+   "start": 18.96,
+   "end": 19.06
+  },
+  {
+   "text": "a",
+   "start": 19.06,
+   "end": 19.2
+  },
+  {
+   "text": "rumour.",
+   "start": 19.64,
+   "end": 19.84
+  },
+  {
+   "text": "One",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "text": "company",
+   "start": 20.24,
+   "end": 20.54
+  },
+  {
+   "text": "now",
+   "start": 20.54,
+   "end": 20.76
+  },
+  {
+   "text": "holds",
+   "start": 20.76,
+   "end": 21.02
+  },
+  {
+   "text": "rockets,",
+   "start": 21.02,
+   "end": 21.32
+  },
+  {
+   "text": "satellites,",
+   "start": 21.7,
+   "end": 21.9
+  },
+  {
+   "text": "AI",
+   "start": 22.42,
+   "end": 22.56
+  },
+  {
+   "text": "models,",
+   "start": 22.56,
+   "end": 22.98
+  },
+  {
+   "text": "and",
+   "start": 23.28,
+   "end": 23.34
+  },
+  {
+   "text": "the",
+   "start": 23.34,
+   "end": 23.44
+  },
+  {
+   "text": "compute",
+   "start": 23.44,
+   "end": 23.64
+  },
+  {
+   "text": "that",
+   "start": 23.64,
+   "end": 23.82
+  },
+  {
+   "text": "runs",
+   "start": 23.82,
+   "end": 24.0
+  },
+  {
+   "text": "them.",
+   "start": 24.0,
+   "end": 24.26
+  },
+  {
+   "text": "Launch",
+   "start": 24.86,
+   "end": 25.18
+  },
+  {
+   "text": "puts",
+   "start": 25.18,
+   "end": 25.46
+  },
+  {
+   "text": "hardware",
+   "start": 25.46,
+   "end": 25.82
+  },
+  {
+   "text": "in",
+   "start": 25.82,
+   "end": 26.06
+  },
+  {
+   "text": "orbit.",
+   "start": 26.06,
+   "end": 26.34
+  },
+  {
+   "text": "Satellites",
+   "start": 27.12,
+   "end": 27.58
+  },
+  {
+   "text": "move",
+   "start": 27.58,
+   "end": 27.82
+  },
+  {
+   "text": "the",
+   "start": 27.82,
+   "end": 28.02
+  },
+  {
+   "text": "data.",
+   "start": 28.02,
+   "end": 28.24
+  },
+  {
+   "text": "Compute",
+   "start": 28.24,
+   "end": 29.18
+  },
+  {
+   "text": "trains",
+   "start": 29.18,
+   "end": 29.52
+  },
+  {
+   "text": "the",
+   "start": 29.52,
+   "end": 29.78
+  },
+  {
+   "text": "models.",
+   "start": 29.78,
+   "end": 30.14
+  },
+  {
+   "text": "Energy",
+   "start": 30.66,
+   "end": 31.06
+  },
+  {
+   "text": "powers",
+   "start": 31.06,
+   "end": 31.36
+  },
+  {
+   "text": "all",
+   "start": 31.36,
+   "end": 31.66
+  },
+  {
+   "text": "of",
+   "start": 31.66,
+   "end": 31.78
+  },
+  {
+   "text": "it.",
+   "start": 31.78,
+   "end": 31.94
+  },
+  {
+   "text": "And",
+   "start": 32.54,
+   "end": 32.82
+  },
+  {
+   "text": "it's",
+   "start": 32.82,
+   "end": 33.04
+  },
+  {
+   "text": "already",
+   "start": 33.04,
+   "end": 33.28
+  },
+  {
+   "text": "renting",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "text": "compute",
+   "start": 33.52,
+   "end": 33.86
+  },
+  {
+   "text": "capacity",
+   "start": 33.86,
+   "end": 34.3
+  },
+  {
+   "text": "to",
+   "start": 34.3,
+   "end": 34.6
+  },
+  {
+   "text": "Google",
+   "start": 34.6,
+   "end": 34.84
+  },
+  {
+   "text": "and",
+   "start": 34.84,
+   "end": 35.14
+  },
+  {
+   "text": "Anthropic.",
+   "start": 35.14,
+   "end": 35.54
+  },
+  {
+   "text": "Now",
+   "start": 36.14,
+   "end": 36.28
+  },
+  {
+   "text": "the",
+   "start": 36.28,
+   "end": 36.42
+  },
+  {
+   "text": "next",
+   "start": 36.42,
+   "end": 36.58
+  },
+  {
+   "text": "step",
+   "start": 36.58,
+   "end": 36.8
+  },
+  {
+   "text": "is",
+   "start": 36.8,
+   "end": 36.98
+  },
+  {
+   "text": "proposed.",
+   "start": 36.98,
+   "end": 37.32
+  },
+  {
+   "text": "A",
+   "start": 38.02,
+   "end": 38.04
+  },
+  {
+   "text": "roughly",
+   "start": 38.04,
+   "end": 38.26
+  },
+  {
+   "text": "twenty-four",
+   "start": 38.26,
+   "end": 38.72
+  },
+  {
+   "text": "billion",
+   "start": 38.72,
+   "end": 39.02
+  },
+  {
+   "text": "dollar",
+   "start": 39.02,
+   "end": 39.22
+  },
+  {
+   "text": "gas-fired",
+   "start": 39.02,
+   "end": 39.86
+  },
+  {
+   "text": "power",
+   "start": 39.86,
+   "end": 40.12
+  },
+  {
+   "text": "plant",
+   "start": 40.12,
+   "end": 40.42
+  },
+  {
+   "text": "and",
+   "start": 40.42,
+   "end": 40.64
+  },
+  {
+   "text": "supercomputing",
+   "start": 40.64,
+   "end": 41.22
+  },
+  {
+   "text": "facility",
+   "start": 41.22,
+   "end": 41.56
+  },
+  {
+   "text": "in",
+   "start": 41.56,
+   "end": 41.78
+  },
+  {
+   "text": "Starbase,",
+   "start": 41.78,
+   "end": 42.1
+  },
+  {
+   "text": "Texas.",
+   "start": 42.18,
+   "end": 42.44
+  },
+  {
+   "text": "Proposed,",
+   "start": 43.02,
+   "end": 43.56
+  },
+  {
+   "text": "not",
+   "start": 43.82,
+   "end": 43.94
+  },
+  {
+   "text": "built.",
+   "start": 43.94,
+   "end": 44.22
+  },
+  {
+   "text": "The",
+   "start": 44.86,
+   "end": 44.98
+  },
+  {
+   "text": "city",
+   "start": 44.98,
+   "end": 45.18
+  },
+  {
+   "text": "considers",
+   "start": 45.18,
+   "end": 45.58
+  },
+  {
+   "text": "the",
+   "start": 45.58,
+   "end": 45.78
+  },
+  {
+   "text": "tax",
+   "start": 45.78,
+   "end": 46.0
+  },
+  {
+   "text": "breaks",
+   "start": 46.0,
+   "end": 46.22
+  },
+  {
+   "text": "on",
+   "start": 46.22,
+   "end": 46.5
+  },
+  {
+   "text": "December",
+   "start": 46.5,
+   "end": 46.74
+  },
+  {
+   "text": "ninth.",
+   "start": 47.24,
+   "end": 47.44
+  },
+  {
+   "text": "The",
+   "start": 47.74,
+   "end": 47.84
+  },
+  {
+   "text": "filing",
+   "start": 47.84,
+   "end": 48.12
+  },
+  {
+   "text": "gives",
+   "start": 48.26,
+   "end": 48.46
+  },
+  {
+   "text": "no",
+   "start": 48.4,
+   "end": 48.56
+  },
+  {
+   "text": "capacity",
+   "start": 48.56,
+   "end": 49.02
+  },
+  {
+   "text": "figures.",
+   "start": 49.02,
+   "end": 49.5
+  },
+  {
+   "text": "Owning",
+   "start": 50.2,
+   "end": 50.48
+  },
+  {
+   "text": "its",
+   "start": 50.48,
+   "end": 50.66
+  },
+  {
+   "text": "own",
+   "start": 50.66,
+   "end": 50.84
+  },
+  {
+   "text": "power",
+   "start": 50.84,
+   "end": 51.18
+  },
+  {
+   "text": "could",
+   "start": 51.18,
+   "end": 51.38
+  },
+  {
+   "text": "skip",
+   "start": 51.38,
+   "end": 51.56
+  },
+  {
+   "text": "a",
+   "start": 51.56,
+   "end": 51.7
+  },
+  {
+   "text": "years-long",
+   "start": 51.7,
+   "end": 52.16
+  },
+  {
+   "text": "wait",
+   "start": 52.16,
+   "end": 52.4
+  },
+  {
+   "text": "for",
+   "start": 52.4,
+   "end": 52.56
+  },
+  {
+   "text": "the",
+   "start": 52.56,
+   "end": 52.66
+  },
+  {
+   "text": "grid.",
+   "start": 52.66,
+   "end": 52.9
+  },
+  {
+   "text": "But",
+   "start": 53.44,
+   "end": 53.68
+  },
+  {
+   "text": "twenty-four",
+   "start": 53.68,
+   "end": 54.06
+  },
+  {
+   "text": "billion",
+   "start": 54.06,
+   "end": 54.32
+  },
+  {
+   "text": "dollars",
+   "start": 54.32,
+   "end": 54.52
+  },
+  {
+   "text": "is",
+   "start": 54.32,
+   "end": 54.9
+  },
+  {
+   "text": "a",
+   "start": 54.9,
+   "end": 55.06
+  },
+  {
+   "text": "bet,",
+   "start": 55.06,
+   "end": 55.2
+  },
+  {
+   "text": "not",
+   "start": 55.48,
+   "end": 55.72
+  },
+  {
+   "text": "a",
+   "start": 55.72,
+   "end": 55.98
+  },
+  {
+   "text": "moat.",
+   "start": 55.98,
+   "end": 56.26
+  },
+  {
+   "text": "Permits,",
+   "start": 56.82,
+   "end": 57.32
+  },
+  {
+   "text": "gas",
+   "start": 57.6,
+   "end": 57.8
+  },
+  {
+   "text": "prices,",
+   "start": 57.8,
+   "end": 58.2
+  },
+  {
+   "text": "and",
+   "start": 58.52,
+   "end": 58.64
+  },
+  {
+   "text": "local",
+   "start": 58.64,
+   "end": 58.92
+  },
+  {
+   "text": "opposition",
+   "start": 58.92,
+   "end": 59.38
+  },
+  {
+   "text": "can",
+   "start": 59.38,
+   "end": 59.78
+  },
+  {
+   "text": "all",
+   "start": 59.78,
+   "end": 60.1
+  },
+  {
+   "text": "slow",
+   "start": 60.1,
+   "end": 60.34
+  },
+  {
+   "text": "it",
+   "start": 60.34,
+   "end": 60.52
+  },
+  {
+   "text": "down.",
+   "start": 60.52,
+   "end": 60.8
+  },
+  {
+   "text": "Voters",
+   "start": 61.48,
+   "end": 61.8
+  },
+  {
+   "text": "just",
+   "start": 61.8,
+   "end": 61.96
+  },
+  {
+   "text": "rejected",
+   "start": 61.96,
+   "end": 62.34
+  },
+  {
+   "text": "data",
+   "start": 62.34,
+   "end": 62.6
+  },
+  {
+   "text": "centres",
+   "start": 62.75,
+   "end": 62.95
+  },
+  {
+   "text": "in",
+   "start": 62.9,
+   "end": 63.2
+  },
+  {
+   "text": "forty",
+   "start": 63.2,
+   "end": 63.52
+  },
+  {
+   "text": "of",
+   "start": 63.52,
+   "end": 63.7
+  },
+  {
+   "text": "forty-one",
+   "start": 63.7,
+   "end": 64.06
+  },
+  {
+   "text": "local",
+   "start": 64.06,
+   "end": 64.38
+  },
+  {
+   "text": "votes.",
+   "start": 64.38,
+   "end": 64.84
+  },
+  {
+   "text": "So",
+   "start": 65.38,
+   "end": 65.6
+  },
+  {
+   "text": "is",
+   "start": 65.6,
+   "end": 65.76
+  },
+  {
+   "text": "this",
+   "start": 65.76,
+   "end": 65.94
+  },
+  {
+   "text": "the",
+   "start": 65.94,
+   "end": 66.1
+  },
+  {
+   "text": "infrastructure",
+   "start": 66.1,
+   "end": 66.48
+  },
+  {
+   "text": "moat",
+   "start": 66.48,
+   "end": 66.88
+  },
+  {
+   "text": "of",
+   "start": 66.88,
+   "end": 67.0
+  },
+  {
+   "text": "the",
+   "start": 67.0,
+   "end": 67.12
+  },
+  {
+   "text": "AI",
+   "start": 67.12,
+   "end": 67.38
+  },
+  {
+   "text": "era,",
+   "start": 67.38,
+   "end": 67.76
+  },
+  {
+   "text": "or",
+   "start": 67.76,
+   "end": 68.22
+  },
+  {
+   "text": "the",
+   "start": 68.22,
+   "end": 68.38
+  },
+  {
+   "text": "most",
+   "start": 68.38,
+   "end": 68.5
+  },
+  {
+   "text": "expensive",
+   "start": 68.5,
+   "end": 68.86
+  },
+  {
+   "text": "bet",
+   "start": 68.86,
+   "end": 69.18
+  },
+  {
+   "text": "in",
+   "start": 69.18,
+   "end": 69.36
+  },
+  {
+   "text": "AI?",
+   "start": 69.36,
+   "end": 69.58
+  }
+ ]
+}

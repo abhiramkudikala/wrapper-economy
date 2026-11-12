@@ -1,0 +1,1373 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-2.59",
+   "label_probs": {
+    "live_action": 0.6,
+    "still_motion": 0.35,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real event photo of Jensen + Alice (warm restaurant light)",
+    "Host is a real filmed talking head, not AI — consistent face, hands, sweater across all 35 shots",
+    "Giant keyword text is composited in the editor"
+   ],
+   "description": "Hook: split frame — top is a real event photo of Jensen Huang with Alice Huang (face-inset zoom box on her), bottom is Nickson talking head. Giant white condensed caps across the middle: 'THE CEO OF THE MOST IMPORTANT COMPANY IN THE WORLD JUST ADMITTED / CHINESE HONEYPOT'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "2.59-3.59",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Same studio, same sweater, same chair as every host shot — one continuous filmed take cut up"
+   ],
+   "description": "Talking head only, medium shot, Nickson at his desk. VO: 'that he [cheated on his wife]'. Camera slowly pushes in.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "3.59-4.80",
+   "label_probs": {
+    "still_motion": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "still_photo",
+   "evidence": [
+    "Real concert photo — crowd silhouettes at the bottom, stage lights",
+    "No host in frame for 1.2s — the only full-screen photo beat besides #33"
+   ],
+   "description": "FULL-SCREEN still photo (host drops out): Jensen Huang and his wife on a giant circular concert screen. Slow push-in. Small white mono caps centre: 'CHEATED' then 'ON HIS WIFE.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "4.80-5.30",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head, medium shot. VO: 'And excuse me, but this gets insane.' Hand gesture, camera push-in continues.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "5.30-6.34",
+   "label_probs": {
+    "live_action": 0.85,
+    "still_motion": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Photo is a real event still, not generated — same photo set as #1/#7"
+   ],
+   "description": "Split: photo on top (Jensen/Alice), host below. VO introduces Alice Huang.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "6.34-7.17",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: 'Same last name, no relation.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "7.17-10.18",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real event photo — natural skin, glass in hand, background people",
+    "Captions are 2-word chunks, word-synced, mono caps"
+   ],
+   "description": "Split: event photo of Jensen (black tee) with Alice (pink dress) on top, slow push-in; host below. Small white mono captions at the seam: 'SO THE WOMAN / THAT JENSEN / AN AFFAIR WITH / IS NAMED'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "10.18-11.76",
+   "label_probs": {
+    "live_action": 0.85,
+    "still_motion": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Same photo set as #7"
+   ],
+   "description": "Split: photo on top, host below, hand gestures. VO: Alice Huang's name lands.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "11.76-12.64",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: 'Same last name, no relation.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "12.64-16.31",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Top image is a dark product render/stock photo of chips — used as B-roll, not evidence"
+   ],
+   "description": "Split: dark chip-render/stock photo on top (Megaspeed-era chips), host below. VO: she's an executive at a Singapore company that buys a ton of chips from Nvidia.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "16.31-16.98",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Megaspeed logo is a real logo; chip boards are a stock/render image"
+   ],
+   "description": "Split: Megaspeed logo + dark chip boards on top, host below. Captions 'WELL.' / 'ACCORDING' at the seam.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "16.98-19.06",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot, readable headline + body text",
+    "Evidence shown at the exact moment the VO cites it"
+   ],
+   "description": "Split: Jerusalem Post article screenshot on top — 'Nvidia CEO targeted by Chinese-recruited woman in suspected industrial espionage plot - report' with the Alice Huang paragraph visible — host below. VO: 'according to a US intelligence memo'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "19.06-22.90",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real event photo"
+   ],
+   "description": "Split: event photo on top, host below. VO: recruited by China's top spy agency with a mission to get close to Jensen.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "22.90-24.82",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: US intelligence still working out what Beijing wanted.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "24.82-25.02",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "0.2s duration — tool over-segmentation of a jump cut"
+   ],
+   "description": "Talking head only, 0.2s flash cut — a jump cut inside one host take, not a new shot in editorial terms.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "25.02-28.90",
+   "label_probs": {
+    "live_action": 0.85,
+    "still_motion": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real event photo"
+   ],
+   "description": "Split: photo on top, host below. VO: 'But let's think about it.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "28.90-29.95",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: Nvidia's chips are some of the most restricted technology America has.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "29.95-31.95",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real street photo — traffic, buildings, daylight"
+   ],
+   "description": "Split: Beijing street scene photo on top, host below. VO: our government decides which chips China is even allowed to buy.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "31.95-37.16",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot, headline + deck readable"
+   ],
+   "description": "Split: Fortune article screenshot on top — 'A Guide to How America Controls Nvidia Chip Exports to China' — host below.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "37.16-39.16",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real Capitol photo, daylight"
+   ],
+   "description": "Split: US Capitol photo on top, host below. VO: 'And who's been [lobbying] in Washington to loosen those rules?'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "39.16-40.79",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot with byline and date visible",
+    "The tool's cg_3d 0.39 label is wrong — this is a flat screenshot, not a render"
+   ],
+   "description": "Split: Weekend News Today article screenshot on top — 'Jensen Huang blasts U.S. curbs on the sale of Nvidia chips to China: Export control was a failure' (Stuart Dyos, May 22, 2025) — host below. Captions 'SAYING / TO LOOSEN / THOSE RULES?'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "40.79-41.92",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: 'Our boy Jensen.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "41.92-45.00",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real document screenshot — names list, 'SOURCE: WHITEHOUSE.GOV' line"
+   ],
+   "description": "Split: President's Council of Advisors on Science and Technology member list on top (Andreessen, Jensen Huang, Zuckerberg, Lisa Su, Larry Ellison names visible) — host below. VO: 'Same guy who sits on the President's science and technology council.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "45.00-46.05",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Continuous filmed take"
+   ],
+   "description": "Talking head only. VO: 'Now we're connecting the dots.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "46.05-47.97",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot"
+   ],
+   "description": "Split: Bloomberg article screenshot on top — 'NVIDIA pushes back against report linking CEO Jensen Huang to suspected Chinese intelligence asset' — host below. VO: 'But to be fair, none of this is proven.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "47.97-51.68",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot"
+   ],
+   "description": "Split: South China Morning Post article screenshot on top — 'China dismisses US report of suspected spy' — host below. VO: 'China's denying everything. And Nvidia says no secrets were shared.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "51.68-56.14",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real stock photo of chess pieces — the tool's cg_3d 0.64 label is wrong; it is a photograph",
+    "The visual metaphor carries the theory beat"
+   ],
+   "description": "Split: black-and-white chess photo on top (a fallen king, shallow depth of field) — host below. VO: 'there's a world where Jensen was playing 4D chess. He knew she was a honeypot.' Captions 'I MEAN. / WAS PLAYING / HE KNEW / AND WAS'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "56.14-59.69",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real article screenshot"
+   ],
+   "description": "Split: Bloomberg article screenshot on top — 'Nvidia Board to Probe Spying Case After CEO Admits Affair' — host below. VO: 'Probably not. I'm not going to rule out anything at this point.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "59.69-61.02",
+   "label_probs": {
+    "live_action": 0.6,
+    "code_render": 0.35,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+code_render",
+   "evidence": [
+    "The card is flat vector type built in the editor — the video's only code-rendered graphic besides #30"
+   ],
+   "description": "Split: code-rendered title card on top — 'THE AI RACE' in white mono caps on black — host below. VO: 'Because how crazy is this?'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "61.02-64.27",
+   "label_probs": {
+    "live_action": 0.6,
+    "code_render": 0.35,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+code_render",
+   "evidence": [
+    "Flat vector graphic, built in the editor; colours are the two flags, not a photo"
+   ],
+   "description": "Split: code-rendered graphic on top — blue 'USA' box vs red 'CHINA' box, 'WHO BUILDS THE MOST POWERFUL AI?' below — host below. Captions 'IS THIS RACE / AND CHINA OVER / THE MOST / AND WHO LEADS'. VO: the race over who builds the most powerful AI and leads the next century.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "64.27-66.32",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real data-centre photo"
+   ],
+   "description": "Split: server-rack photo on top (blue data-centre aisle), host below. VO: the race 'relies heavily on Nvidia's chips'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "66.32-67.86",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.15,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+still_photo",
+   "evidence": [
+    "Real macro photo of a chip"
+   ],
+   "description": "Split: chip macro photo on top (green die on a board), host below. VO: 'to huge advantage for the US.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "67.86-69.44",
+   "label_probs": {
+    "still_motion": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "still_photo",
+   "evidence": [
+    "Real Capitol photo — the second full-screen photo beat; the tool's still_motion 0.86 is right here"
+   ],
+   "description": "FULL-SCREEN still photo (host drops out): US Capitol, daylight, slow push-in. No captions visible in the sampled frames.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "69.44-71.66",
+   "label_probs": {
+    "live_action": 0.7,
+    "screen_capture": 0.25,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action+screenshot",
+   "evidence": [
+    "Real headline screenshot"
+   ],
+   "description": "Split: news headline screenshot on top — 'Nvidia CEO under growing scrutiny amid reported ties to Chinese spy' (Ben Borkowski) — host below. Captions 'AND THE / HONEYPOT / JUST / LET ME KNOW'. VO: 'And a Chinese honeypot might have just compromised that.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "71.66-73.99",
+   "label_probs": {
+    "live_action": 0.95,
+    "ai_video": 0.05
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "Full-screen host for the last 2.3s — the B-roll drops away so the CTA lands face to face",
+    "The mic pickup is the only prop move in the video"
+   ],
+   "description": "CLOSER — full-screen talking head, medium close-up, host picks up the mic, leans into camera. Captions 'LET ME KNOW / I'LL CATCH YOU / NEXT ONE.' VO: 'Let me know [what you think] — I'll catch you in the next one. Peace.' His sweater carries a cartoon caricature of Jensen Huang.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  }
+ ],
+ "aspects": {
+  "framing": {
+   "shot_size": "Medium shot ~50%, medium close-up ~40%, close-up ~9% (host); B-roll fills the top half of the split frame",
+   "camera_angle": "Eye level on the host; B-roll is whatever the source photo/article is",
+   "composition": "Persistent vertical split: evidence on top (~55%), host on bottom (~45%); captions sit at the seam; two full-screen photo beats (#3, #33) and one full-screen host closer (#35)"
+  },
+  "camera": {
+   "camera_support": "Fixed tripod on the host with a slow continuous push-in; B-roll stills get a slow push-in (Ken Burns)",
+   "lens": "Normal/short telephoto look on the host; shallow depth of field, background bokeh",
+   "speed": "Slow push-in throughout; no handheld shake"
+  },
+  "lighting": {
+   "location": "Indoor studio",
+   "key_light": "Soft frontal key at subject height, ~1.3:1 ratio",
+   "light_quality": "Soft, wide lit-to-shadow ramp",
+   "fill_light": "Warm practicals (orange bokeh screens) behind the host",
+   "rim_light": "None obvious",
+   "catchlight": "Not checked",
+   "practicals": "Orange/red bokeh screens, desk lamp glow",
+   "color_temp": "Warm (~4000-5000K look), cinematic dark grade",
+   "lighting_setup": "One soft key + warm practical background"
+  },
+  "grade": {
+   "color_grade": "Warm, dark and desaturated cinematic; host side is warm, B-roll keeps its own colour; black top bar on article shots"
+  }
+ },
+ "cast": {
+  "host": "Roberto Nickson (@rpnickson) — real filmed talking head, green sweater with a cartoon Jensen Huang caricature, white chair, desk, warm orange bokeh screens behind him; one continuous studio take cut into 35 shots",
+  "in_photos": "Jensen Huang and Alice Huang (real event photos); Jensen's wife (concert-screen photo, shot 3)",
+  "in_documents": "Jerusalem Post, Fortune, Bloomberg (x2), SCMP, Weekend News Today, Ben Borkowski headline — real article screenshots"
+ },
+ "packaging": {
+  "captions": "Small white mono caps (typewriter style), 2-4 words per chunk, word-synced, centred at the seam between B-roll and host; 87 subtitle lines",
+  "keyword_labels": "Giant white condensed caps for the hook ('CHINESE HONEYPOT') and small white mono labels for emphasis words ('CHEATED', 'ON HIS WIFE', 'ALICE HUANG', 'HONEYPOT') — 131 text labels, 50 SFX hits land on label-ins",
+  "title_cards": "Two code-rendered cards only: 'THE AI RACE' and 'USA vs CHINA / WHO BUILDS THE MOST POWERFUL AI?'",
+  "cta": "Face-to-face closer: host picks up the mic — 'Let me know, I'll catch you in the next one. Peace.' No comment-to-DM, no link promise"
+ }
+}

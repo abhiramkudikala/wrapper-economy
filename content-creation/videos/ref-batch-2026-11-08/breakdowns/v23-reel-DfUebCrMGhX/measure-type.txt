@@ -1,0 +1,10 @@
+f001.jpg caption: 26px@540 -> 52px@1080 = 2.7%H
+f002.jpg caption: 27px@540 -> 54px@1080 = 2.8%H
+f004.jpg caption: 20px@540 -> 40px@1080 = 2.1%H | gold $6.3B: 80px@540 -> 160px@1080 = 8.3%H
+f018.jpg caption: 27px@540 -> 54px@1080 = 2.8%H | x4 bar: 287px@540 -> 574px@1080 = 29.9%H
+f046.jpg caption: 20px@540 -> 40px@1080 = 2.1%H | formula: 36px@540 -> 72px@1080 = 3.8%H
+f092.jpg caption: 19px@540 -> 38px@1080 = 2.0%H | big number: 39px@540 -> 78px@1080 = 4.1%H
+f103.jpg caption: 26px@540 -> 52px@1080 = 2.7%H | big number: 26px@540 -> 52px@1080 = 2.7%H
+f125.jpg caption: 28px@540 -> 56px@1080 = 2.9%H | $2B/$3B: 32px@540 -> 64px@1080 = 3.3%H
+f130.jpg caption: 27px@540 -> 54px@1080 = 2.8%H | key digits: 288px@540 -> 576px@1080 = 30.0%H
+f137.jpg caption: 27px@540 -> 54px@1080 = 2.8%H

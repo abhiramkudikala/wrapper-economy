@@ -1,0 +1,377 @@
+{
+ "project": "labs-election-spending",
+ "shots": [
+  {
+   "assets": [
+    "a01"
+   ],
+   "camera": "push-in 1.00->1.08, slow drift up the Capitol",
+   "displays": [
+    {
+     "at": 1.14,
+     "text": "$81 MILLION",
+     "word": "$81"
+    }
+   ],
+   "end": 3.16,
+   "id": "S01",
+   "notes": "HOOK 1. Real Capitol photo full-bleed from frame 1 \u2014 the building IS the hook. '$81 MILLION' lands on '$81' @1.14, Anton hero, accent yellow. Black scrim bottom for captions.",
+   "shot": "HOOK 1 \u2014 Capitol, full-bleed",
+   "start": 0.0,
+   "transition": "none (frame 1)",
+   "vo": "The AI labs spent $81 million on the election."
+  },
+  {
+   "assets": [
+    "a02"
+   ],
+   "camera": "push-in 1.00->1.07, slow drift down the ballot box",
+   "displays": [
+    {
+     "at": 4.2,
+     "text": "NEVER SAID AI",
+     "word": "never"
+    }
+   ],
+   "end": 5.44,
+   "id": "S02",
+   "notes": "HOOK 2. Real ballot drop box photo full-bleed. 'NEVER SAID AI' lands on 'never' @4.20 \u2014 the twist inside the hook. Whip transition from S01.",
+   "shot": "HOOK 2 \u2014 ballot box, full-bleed",
+   "start": 3.8,
+   "transition": "whip 0.2s",
+   "vo": "The ads never said the word AI."
+  },
+  {
+   "assets": [],
+   "camera": "slow drift left across the split bars",
+   "displays": [
+    {
+     "at": 6.14,
+     "text": "TWO RIVAL SUPER PACS",
+     "word": "Two"
+    }
+   ],
+   "end": 8.06,
+   "id": "S03",
+   "notes": "Black stage. Two bars slide in from opposite sides \u2014 LTF blue left, Public First coral right \u2014 meeting in the middle. 'TWO RIVAL SUPER PACS' lands on 'Two' @6.14. Stage flip white->black.",
+   "shot": "STAKE \u2014 two bars meet",
+   "start": 6.14,
+   "transition": "stage flip",
+   "vo": "Two rival super PACs."
+  },
+  {
+   "assets": [
+    "l01"
+   ],
+   "camera": "push-in 1.00->1.05 on the logo card",
+   "displays": [
+    {
+     "at": 9.18,
+     "text": "OPENAI LOGO",
+     "word": "open"
+    },
+    {
+     "at": 10.88,
+     "text": "LIGHT RULES",
+     "word": "light"
+    }
+   ],
+   "end": 11.56,
+   "id": "S04",
+   "notes": "White stage. OpenAI logo on a white card, slides in from left. Logo lands on 'open' @9.18. 'LIGHT RULES' in LTF blue lands on 'light' @10.88. Stage flip black->white.",
+   "shot": "SIDE 1 \u2014 OpenAI logo card",
+   "start": 8.5,
+   "transition": "stage flip",
+   "vo": "One backed by OpenAI's president wants light rules."
+  },
+  {
+   "assets": [
+    "l02"
+   ],
+   "camera": "push-in 1.00->1.05 on the logo card",
+   "displays": [
+    {
+     "at": 13.02,
+     "text": "ANTHROPIC LOGO",
+     "word": "Anthropic"
+    },
+    {
+     "at": 14.54,
+     "text": "STRICT RULES",
+     "word": "strict"
+    }
+   ],
+   "end": 15.28,
+   "id": "S05",
+   "notes": "White stage. Anthropic logo on a white card, slides in from right (mirror of S04). Logo lands on 'Anthropic' @13.02. 'STRICT RULES' in Public First coral lands on 'strict' @14.54.",
+   "shot": "SIDE 2 \u2014 Anthropic logo card",
+   "start": 12.22,
+   "transition": "hard cut",
+   "vo": "One funded by Anthropic's co-founder wants strict rules."
+  },
+  {
+   "assets": [],
+   "camera": "slow zoom-out on the VS diagram",
+   "displays": [
+    {
+     "at": 17.34,
+     "text": "THEY FOUGHT EACH OTHER",
+     "word": "They"
+    }
+   ],
+   "end": 18.08,
+   "id": "S06",
+   "notes": "Black stage. The two bars from S03 return, now colliding in the center with a VS chip. 'THEY FOUGHT EACH OTHER' lands on 'They' @17.34. Stage flip white->black.",
+   "shot": "THE WAR \u2014 bars collide",
+   "start": 15.82,
+   "transition": "stage flip",
+   "vo": "They didn't fight Congress. They fought each other."
+  },
+  {
+   "assets": [
+    "a04"
+   ],
+   "camera": "slow push-in on the Manhattan aerial band",
+   "displays": [
+    {
+     "at": 18.74,
+     "text": "$27 MILLION",
+     "word": "$27"
+    },
+    {
+     "at": 21.38,
+     "text": "NY-12",
+     "word": "New"
+    }
+   ],
+   "end": 22.46,
+   "id": "S07",
+   "notes": "Black stage, Manhattan aerial as a wide band (never stretched). '$27 MILLION' count-up lands on '$27' @18.74, money gold, then scale punch. 'NY-12' chip lands on 'New' @21.38.",
+   "shot": "ONE RACE \u2014 $27M count-up + Manhattan",
+   "start": 18.74,
+   "transition": "hard cut",
+   "vo": "$27 million in one House race. New York's 12th district."
+  },
+  {
+   "assets": [
+    "a03"
+   ],
+   "camera": "push-in 1.00->1.06 on the headshot card",
+   "displays": [
+    {
+     "at": 24.02,
+     "text": "ALEX BORES",
+     "word": "Alex"
+    },
+    {
+     "at": 24.94,
+     "text": "WROTE NY'S AI SAFETY LAW",
+     "word": "wrote"
+    }
+   ],
+   "end": 26.8,
+   "id": "S08",
+   "notes": "White stage. Real Alex Bores official headshot on a card, left; 'ALEX BORES' nameplate lands on 'Alex' @24.02. 'WROTE NY'S AI SAFETY LAW' chip appears on 'wrote' @24.94. Stage flip black->white.",
+   "shot": "THE TARGET \u2014 Bores headshot card",
+   "start": 23.06,
+   "transition": "stage flip",
+   "vo": "The target: Alex Bores, who wrote New York's AI safety law."
+  },
+  {
+   "assets": [],
+   "camera": "zoom punch 1.00->1.06 on 'lost'",
+   "displays": [
+    {
+     "at": 27.16,
+     "text": "$8M AGAINST",
+     "word": "$8"
+    },
+    {
+     "at": 28.7,
+     "text": "$15M FOR",
+     "word": "$15"
+    },
+    {
+     "at": 31.14,
+     "text": "HE LOST",
+     "word": "lost"
+    }
+   ],
+   "end": 31.38,
+   "id": "S09",
+   "notes": "PATTERN INTERRUPT (48%). Black stage. Split bars: blue '$8M AGAINST' @27.16, coral '$15M FOR' @28.70. Then the red 'HE LOST' stamp slams on 'lost' @31.14 \u2014 zoom punch + hit SFX. Stage flip white->black + whip.",
+   "shot": "THE RESULT \u2014 $8M vs $15M, HE LOST stamp",
+   "start": 27.16,
+   "transition": "stage flip + whip",
+   "vo": "$8 million against him. $15 million for him. He lost."
+  },
+  {
+   "assets": [],
+   "camera": "slow drift across the ad grid",
+   "displays": [],
+   "end": 34.48,
+   "id": "S10",
+   "notes": "Black stage. A grid of 95 small ad-card outlines fades in, one per frame. '95 ADS' count lands on '95' @34.48. Short bridge shot into S11.",
+   "shot": "THE TWIST 1 \u2014 95 ad cards",
+   "start": 31.94,
+   "transition": "hard cut",
+   "vo": "And here's the part nobody noticed. Of 95 ads..."
+  },
+  {
+   "assets": [],
+   "camera": "slow zoom-in as 88 cards dim",
+   "displays": [
+    {
+     "at": 34.48,
+     "text": "95 ADS",
+     "word": "95"
+    },
+    {
+     "at": 37.6,
+     "text": "ONLY 7",
+     "word": "seven"
+    },
+    {
+     "at": 38.4,
+     "text": "MENTIONED AI",
+     "word": "AI"
+    }
+   ],
+   "end": 38.7,
+   "id": "S11",
+   "notes": "Black stage. 88 of the 95 ad cards dim to grey; 7 stay lit in accent yellow. 'ONLY 7' lands on 'seven' @37.60, 'MENTIONED AI' on 'AI' @38.40.",
+   "shot": "THE TWIST 2 \u2014 7 of 95 stay lit",
+   "start": 34.48,
+   "transition": "hard cut",
+   "vo": "Of 95 ads these super PACs ran, only 7 mentioned AI."
+  },
+  {
+   "assets": [],
+   "camera": "tracking shot following the key phrase",
+   "displays": [
+    {
+     "at": 39.44,
+     "text": "BOUGHT AN ELECTION",
+     "word": "They"
+    },
+    {
+     "at": 40.42,
+     "text": "WITHOUT SAYING AI",
+     "word": "AI"
+    }
+   ],
+   "end": 42.1,
+   "id": "S12",
+   "notes": "Black stage. 'BOUGHT AN ELECTION' lands on 'They' @39.44; 'WITHOUT SAYING AI' lands on 'AI' @40.42 \u2014 the word AI appears on screen for the first time as the VO says it. The two lines cross-fade into each other.",
+   "shot": "THE TWIST 3 \u2014 bought an election",
+   "start": 39.44,
+   "transition": "hard cut",
+   "vo": "They bought an election about AI, without saying AI."
+  },
+  {
+   "assets": [],
+   "camera": "slow drift right along the win bars",
+   "displays": [
+    {
+     "at": 44.6,
+     "text": "41 OF 48",
+     "word": "41"
+    },
+    {
+     "at": 44.6,
+     "text": "LIGHT-REGULATION SIDE",
+     "word": "41"
+    }
+   ],
+   "end": 47.96,
+   "id": "S13",
+   "notes": "Black stage. Win bars: LTF blue bar fills to 41/48, count-up lands on '41' @44.60. 'LIGHT-REGULATION SIDE' label under the bar.",
+   "shot": "SCOREBOARD 1 \u2014 41 of 48 (blue)",
+   "start": 42.74,
+   "transition": "hard cut",
+   "vo": "Both sides claim they won. 41 of 48 candidates backed by the light-regulation side."
+  },
+  {
+   "assets": [],
+   "camera": "slow drift left along the win bars",
+   "displays": [
+    {
+     "at": 48.42,
+     "text": "10 OF 17",
+     "word": "10"
+    },
+    {
+     "at": 48.42,
+     "text": "STRICT SIDE",
+     "word": "10"
+    }
+   ],
+   "end": 50.36,
+   "id": "S14",
+   "notes": "Black stage. Public First coral bar fills to 10/17, count-up lands on '10' @48.42. 'STRICT SIDE' label under the bar.",
+   "shot": "SCOREBOARD 2 \u2014 10 of 17 (coral)",
+   "start": 48.42,
+   "transition": "hard cut",
+   "vo": "10 of 17 on the strict side."
+  },
+  {
+   "assets": [],
+   "camera": "slow push-in on the voter gauge",
+   "displays": [
+    {
+     "at": 51.96,
+     "text": "2 IN 3 VOTERS",
+     "word": "two"
+    },
+    {
+     "at": 52.42,
+     "text": "43 CITIES VOTED TO RESTRICT DATA CENTERS",
+     "word": "say"
+    }
+   ],
+   "end": 54.38,
+   "id": "S15",
+   "notes": "White stage. Voter gauge: a 2/3-filled bar, '2 IN 3 VOTERS' lands on 'two' @51.96. 'SAY AI WILL HARM MORE THAN HELP' appears on 'say' @52.42. Stage flip black->white.",
+   "shot": "THE VOTERS \u2014 2 in 3 gauge",
+   "start": 50.84,
+   "transition": "stage flip",
+   "vo": "But the voters? Two-thirds say AI will harm more than help."
+  },
+  {
+   "assets": [
+    "a01"
+   ],
+   "camera": "slow push-in on the dimmed Capitol",
+   "displays": [
+    {
+     "at": 56.18,
+     "text": "$110 MILLION",
+     "word": "$110"
+    },
+    {
+     "at": 60.6,
+     "text": "THEIR BOSSES",
+     "word": "bosses"
+    },
+    {
+     "at": 61.74,
+     "text": "PERSONALLY.",
+     "word": "Personally"
+    },
+    {
+     "at": 63.92,
+     "text": "THE ADS NEVER SAID AI",
+     "word": "AI"
+    }
+   ],
+   "end": 64.22,
+   "id": "S16",
+   "notes": "PAYOFF + LOOP. Black stage, Capitol photo dimmed behind (loop echo of S01). '$110 MILLION' lands on '$110' @56.18. 'THEIR BOSSES' on 'bosses' @60.60. 'PERSONALLY.' on 'Personally' @61.74 \u2014 accent yellow. Final line 'THE ADS NEVER SAID AI' lands on 'AI' @63.92, echoing the hook. Stage flip white->black. No music over the final line.",
+   "shot": "PAYOFF \u2014 $110M, their bosses, loop",
+   "start": 54.88,
+   "transition": "stage flip",
+   "vo": "The whole fight cost over $110 million. And the companies didn't even write the checks. Their bosses did. Personally. The ads never said AI."
+  }
+ ],
+ "total_duration_s": 64.63
+}

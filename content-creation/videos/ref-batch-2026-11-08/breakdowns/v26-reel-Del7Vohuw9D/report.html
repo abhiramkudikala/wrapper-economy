@@ -1,0 +1,551 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-Del7Vohuw9D.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-Del7Vohuw9D.mp4</h1>
+<p><b>Verdict</b>: Mixed production: live action 92% + 3D render 7% + code / template render 1%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: live footage (37.5s); audio: voice + 26 sound effects; packaging: 6 subtitle lines, styled text ×10, text labels ×124, 23 sound effects land on text / sticker pops</p>
+<ul>
+<li>40.867s · 1080×1920 · 30.0fps · 9:16; 11 shots, 3.72s average; transitions: cut×8, dissolve×1, jump cut×1</li>
+<li>Confidence (duration-weighted) 47%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 11/11 shots by eye; merged into the verdict</li>
+<li>Remake: 1 3D render shot → 1 generation unit, 1 Seedance 2.5 call; live action 9 shots → 7 scenes, 8 camera setups; code render / screen capture 1 shot → 1 code project (see “Remake plan”)</li>
+<li>⚠️ 10 open questions, see “Open questions” first: Shot #1 (0.0–3.5s): live action at only 50% confidence, runner-up ai_video</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.917;background:rgb(46,160,67)' title='live action'>live action 92%</div><div class='bar' style='flex:0.073;background:rgb(14,165,233)' title='3D render'>3D render 7%</div><div class='bar' style='flex:0.01;background:rgb(245,158,11)' title='code / template render'>code / template render 1%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Reviewer verdict — single biggest strength: STORYTELLING</h2>
+<p><b>Strength: storytelling.</b> A complete 3-act story in 40.9 seconds — 12 beats, one narration sentence per beat, no wasted line — and every narrative turn is staged visually rather than explained:</p>
+<ul>
+<li><b>The twist is shown, not told (18.0–20.2s):</b> the cause of the deaths is a doctor walking in profile from a door labelled “Autopsy Room” to a door labelled “Patient Room”, with no handwashing in between. Two door signs + one walk = the entire mechanism. Zero exposition.</li>
+<li><b>One prop tells both halves (15.4–24.8s):</b> the same black chart card first draws a red curve <i>rising</i> (deaths climb, 1846–1860) and then a green curve <i>plunging</i> (death rate drops after hand disinfection). Same chart, opposite direction, opposite colour — the before/after is the story.</li>
+<li><b>The reversal lands 1.7s after the triumph (25.2–26.9s):</b> “but doctors rejected his idea” on a clipboard, REJECTED in red. The hero wins the data and loses the room.</li>
+<li><b>The hand appears three times as a visual rhyme:</b> raised in the study when Semmelweis is named (7.2–9.4s), washing at the sink when the solution lands (20.5–22.8s), rising into a spotlight for the moral (32.4–35.4s). The thesis is a gesture, repeated.</li>
+<li><b>Every beat ends on a micro-cliffhanger:</b> “unknowingly killing their own patients” (how?), “a simple habit” (what habit?), “rejected his idea” (why?), “proved why he was right” (how?). The narration never gives two answers in one sentence.</li>
+<li><b>Vindication is outsourced to a document:</b> a newspaper front page (“The Daily Chronicle”, 26.9–30.1s) so the narrator never has to argue — the world catches up on paper.</li>
+</ul></section>
+<section class='card'><h2>Storytelling flagship</h2>
+<p>Beat-by-beat structure (narration timings from Whisper-small transcript, <code>whisper-transcript.txt</code>; 16 narration lines, 12 beats). Lift this as the storytelling model.</p>
+<table>
+<tr><th>#</th><th>Beat</th><th>Time</th><th>Narration (verbatim)</th><th>What it shows</th><th>What it does</th><th>Staging device</th></tr>
+<tr><td>1</td><td>Hook</td><td>0.0–3.0s</td><td>“Doctors were unknowingly killing their own patients”</td><td>Night hospital exterior, red-lit windows, red cross, ambulance; slow push-in</td><td>Accusation + mystery: the doctors are the killers and you don't know how yet</td><td>Red = danger code; wide establishing shot; no text on screen, the voice carries it</td></tr>
+<tr><td>2</td><td>Promise</td><td>3.0–6.8s</td><td>“until one man discovered a simple habit that could save lives.”</td><td>Push into an OR window → surgeon → circular iris wipe → blue sky/field + Semmelweis portrait card; kinetic line: “DISCOVERED” in red, “A SIMPLE HABIT THAT COULD SAVE LIVES” in dark blue</td><td>Names the shape of the answer (one man, one simple habit) without revealing it — open loop #1</td><td>Colour flips red → bright blue/green (danger → hope); only DISCOVERED is red</td></tr>
+<tr><td>3</td><td>Hero named</td><td>7.2–9.4s</td><td>“His name was Ignaz Semmelweis.”</td><td>Full-body figure in a study, hand raised; torn-paper black label “Ignaz Semmelweis” in red serif</td><td>Gives the open loop a name and a face; the raised hand rhymes with the habit before you know it</td><td>Portrait → full body (scale out, identity in)</td></tr>
+<tr><td>4</td><td>Stakes</td><td>9.8–15.2s</td><td>“In the 1840s, he noticed women were dying from childbirth fever at alarming rates.”</td><td>“1840s” on graph paper; taped vintage photo of mothers; chart card slides over (axes “Women Deaths” / “Years”)</td><td>Puts victims on screen, then converts sympathy into data</td><td>Paper-desk stage: history as physical evidence; photo first (feeling), chart second (proof)</td></tr>
+<tr><td>5</td><td>Evidence 1</td><td>15.4–18.0s</td><td>“He discovered that doctors were going from autopsies”</td><td>Red curve draws itself upward and steepens across 1850–1860; camera tracks the line</td><td>The rising line makes the death toll something you watch grow</td><td>Animated line chart — the data moves and the camera follows it like a character</td></tr>
+<tr><td>6</td><td>Evidence 2 — the twist</td><td>18.0–20.2s</td><td>“to patients without washing their hands.”</td><td>Doctor walks in profile past “Autopsy Room”, crosses a void, enters “Patient Room”</td><td>The twist: the cause is shown, not told</td><td>Side-scroller walk; the empty space between the doors IS the missing handwash</td></tr>
+<tr><td>7</td><td>Solution</td><td>20.5–22.8s</td><td>“So he introduced hand disinfection.”</td><td>POV hands washing at a modern sink, “HAND DISINFECTANT” bottle</td><td>The answer in one shot, first-person — you do it with him</td><td>Cut from 1840s staging to a modern sink: time collapses, the habit is timeless</td></tr>
+<tr><td>8</td><td>Result</td><td>23.0–24.8s</td><td>“The death rate dropped dramatically,”</td><td>Green curve plunges down the same black chart; “THE DEATH RATE / DROPPED DRAMATIC[ALLY]” in white typewriter + green bold</td><td>Mirror image of beat 5: same chart, opposite direction, opposite colour</td><td>Colour flip is the payoff; green fill floods the frame</td></tr>
+<tr><td>9</td><td>Reversal</td><td>25.2–26.9s</td><td>“but doctors rejected his idea.”</td><td>Clipboard on wood: “DOCTORS / REJECTED / HIS IDEA.” — REJECTED in red</td><td>The tragedy: the hero wins the data and loses the room</td><td>Fastest beat; a clipboard, not a chart — bureaucracy vs evidence</td></tr>
+<tr><td>10</td><td>Vindication</td><td>26.9–30.1s</td><td>“Years later, germ theory proved why he was right.”</td><td>“The Daily Chronicle” front page on red fabric, stethoscope + thermometer (37.0°C); headline “Scientific evidence confirms microbes cause disease” highlighted yellow</td><td>Time jump + outside authority (press + microscope photo) vindicates him after death</td><td>Newspaper = the world catching up; longest hold of the second half so the headline can be read</td></tr>
+<tr><td>11</td><td>Moral</td><td>30.6–35.4s</td><td>“He didn't know about bacteria, but he discovered that clean hands could save lives.”</td><td>Red 3D microbes in a microscope iris → one open hand rises into a spotlight cone on grid paper, small italic words appearing one by one</td><td>Reframes the hero: right without knowing why; the hand is the final image, the habit made sacred</td><td>The hand returns (beat 3's raised hand, now lit like an icon); slow, quiet, no kinetic shouting</td></tr>
+<tr><td>12</td><td>CTA</td><td>35.7–40.4s</td><td>“The editors making work like this started with a project file from earnedits.com.”</td><td>“THE EDITORS MAKING WORK LIKE THIS” in red/black kinetic type → laptop on a desk showing EarnEdits.com (7 categories, Before/After, timeline, search bar typing the URL)</td><td>The story becomes the demo: the reel sells the tool that made the reel</td><td>Same paper texture as the story, so the ad feels like the next page, not a break</td></tr>
+</table>
+<p><b>Reusable story rules:</b> (1) One short sentence per beat, 2–5s each; no line carries two answers. (2) Show the mechanism, don't say it — the doors walk replaces a paragraph. (3) One prop, two directions — the chart rises red, then plunges green. (4) Colour is the emotion track: red → blue/green → black/red → green → red → white. (5) A repeated gesture is the thesis — the hand appears 3×. (6) End every beat on a micro-cliffhanger. (7) Outsource vindication to a document. (8) The CTA reuses the story's stage. (9) Accuracy flag: the newspaper date “Apr 12, 1885” is dramatised — germ theory had no single 1885 newspaper confirmation, and Semmelweis died in 1865; vindication came gradually (Lister 1867, Koch 1876–82, Pasteur). Copy the structure, verify every date/proof before use.</p></section>
+<section class='card'><h2>Build rules to copy (reviewer's numbers)</h2>
+<ul>
+<li><b>Typography:</b> main kinetic line dark blue #264457 bold, ~123px ≈ 6.4% of frame height; keyword “DISCOVERED” red #f52024, ~92px ≈ 4.8%; words slide horizontally, one phrase at a time, ~2s per line. Serif italic for dates (“1840s”, ~10%+). Typewriter/mono for the result line (“THE DEATH RATE”, white + green bold). Torn-paper black label with red serif for the hero's name. Newspaper headline is part of the picture, yellow marker highlight on “Scientific evidence”.</li>
+<li><b>Captions:</b> no karaoke word-by-word captions — narration is carried by full-sentence kinetic lines that slide in; the 6 “subtitle” lines the tool found are mostly OCR of on-screen text.</li>
+<li><b>Cut pacing:</b> tool says 11 shots / 14.7 cuts/min / 4.16s average. <b>Real pace ≈ 15 scenes / ~22 cuts/min / ~2.7s average</b> — tool shot_008 hides 4 scenes and iris wipes hide other cuts. Beats run 1.7–5.4s, one narration sentence each.</li>
+<li><b>Transitions:</b> circular iris wipes between acts (OR → sky, chart → clipboard → newspaper → microbes); hard cuts within acts. No jump cuts, no punch-ins.</li>
+<li><b>Music:</b> no steady beat detected (onset-flux autocorrelation max r = 0.025; tool also reports music present = false). Beatless ambient/cinematic underscore under the narration — use a pad, not a BPM track. Key is not measurable from the mixed track (voice dominates; weak G# minor, corr 0.47 — do not use).</li>
+<li><b>SFX:</b> 26 packaging sync events, 23 landing on text/sticker pops; 8 acoustic transients in the mix (3 pops, 4 dings, 1 hit per tool forensics, low confidence). Rule: one soft pop/ding per text entrance.</li>
+<li><b>Voice:</b> single female narrator, F0 median 234.6 Hz, calm documentary tone; 16 lines; RMS −15.6 dBFS, peak −0.9 dBFS. Full transcript in <code>whisper-transcript.txt</code>.</li>
+<li><b>Colour/grade:</b> halftone dot texture overlay on everything (print/comic grain); red #f52024 danger, green plunge, blue-sky hope, white moral/CTA; overall cool grade.</li>
+<li><b>Verdict dispute (reviewer vs tool):</b> the tool verdict says “live action 92%”. My image review disagrees: the reel is heavily mixed — AI-generated figures (Semmelweis full-body, corridor walk), 3D microbes, still-motion cards, code-rendered charts/type. 6/11 shots are flagged “disputed” in the summary; the fusion follows the tools on the AI/live-action axis, so the tool's label stands in the verdict. Treat “live action 92%” as “photographic-looking pixels”, not “filmed with a camera”. For a remake: the OR and handwash shots are real stock and sourceable; the figures, chart, newspaper, microbes and laptop are all buildable in code/AI/3D — do not try to film them.</li>
+</ul></section>
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>Ignaz Semmelweis</td><td>person</td><td>Bald, bearded, long black 19th-century coat; painted portrait on a red card, then a full-body figure in a study</td><td>Hero — the doctor who discovered hand disinfection</td><td>Female narrator speaks for him; he never speaks on camera</td><td>—</td></tr><tr><td>B</td><td>Surgeon</td><td>person</td><td>Green scrubs, cap, mask, gloved hands over a patient</td><td>Opening image — modern surgery, the world Semmelweis changed</td><td>—</td><td>—</td></tr><tr><td>C</td><td>Walking doctor</td><td>person</td><td>White coat, dark trousers, profile walk, motion-blurred legs</td><td>The cause, staged: walks from the Autopsy Room to the Patient Room without washi</td><td>—</td><td>—</td></tr><tr><td>D</td><td>Narrator</td><td>person</td><td>Voice only, never seen</td><td>Female narrator, entire story in 16 short sentences, one per beat</td><td>Female, F0 median 234.6 Hz (tool audio forensics); calm, documentary tone</td><td>—</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Hospital exterior, night</td><td>Present day (opening)</td><td>Red-lit windows, red cross sign, ambulance</td><td>—</td></tr><tr><td>S2</td><td>Operating room</td><td>Present day</td><td>Green scrubs, monitors, surgical lamps</td><td>—</td></tr><tr><td>S3</td><td>Sky over a green field (graphic stage)</td><td>Timeless</td><td>Bright blue sky, green grass, portrait card</td><td>—</td></tr><tr><td>S4</td><td>Graph-paper desk</td><td>1840s (the story&#x27;s past)</td><td>White grid paper, tape, vintage photo card, black chart card</td><td>—</td></tr><tr><td>S5</td><td>Empty corridor void with two doors</td><td>1840s</td><td>Pale blue-grey void, wooden doors labelled Autopsy Room / Patient Room</td><td>—</td></tr><tr><td>S6</td><td>Modern sink; wood desk; red fabric</td><td>1840s result / present-day proof</td><td>White sink, clipboard, newspaper with stethoscope and thermometer</td><td>—</td></tr><tr><td>S7</td><td>Microscope view, then spotlight on paper</td><td>Timeless (moral)</td><td>Red 3D microbes, then a white light cone and one open hand</td><td>—</td></tr><tr><td>S8</td><td>Laptop on a desk</td><td>Present day (CTA)</td><td>Brown desk, laptop showing EarnEdits.com</td><td>—</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>Red-cross hospital sign: Opening image; red = danger code for the whole reel</li>
+<li>Semmelweis painted portrait on red card: Hero introduction; portrait is a historical painting, not a photo</li>
+<li>Vintage photo card of mothers: The victims, shown as a group — never a single face in close-up</li>
+<li>Deaths chart (Women Deaths vs Years 1846-1860): The evidence: red curve rises, then green curve plunges — the same chart tells both halves</li>
+<li>Autopsy Room / Patient Room doors: Two flat door signs; the walk between them IS the explanation of the cause</li>
+<li>Hand disinfectant bottle + sink: The solution in one shot: POV hands washing</li>
+<li>Clipboard &#x27;DOCTORS REJECTED HIS IDEA.&#x27;: The reversal, on a wood desk — three words, red REJECTED</li>
+<li>The Daily Chronicle newspaper, Apr 12 1885: Fictionalised front page (dramatised date — germ theory had no single 1885 newspaper confirmation); yellow-highlighted headline, microbe SEM photo, stethoscope,</li>
+<li>Laptop showing EarnEdits.com: The CTA: the story itself is the portfolio demo for the editing product</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -15.6 dBFS, peak -0.9 dBFS; sound runs across cuts, laid in post as one bed (background changes 4.7dB at cuts vs 4.0dB within shots)</li>
+<li>Sources: Video type: live footage (location sound + music added in post) → voice: human recording; SFX: location sound</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>71% of the duration; pitch about 234.6Hz (female-leaning)</li>
+<li>Source: human recording (human_recording 73%, tts 20%, ai_video_native 7%)</li>
+<ul>
+<li>92% of the picture is live footage: the voice is most likely location sound or a human voice-over</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (26)</p>
+<details><summary>all 26 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>4.45s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>5.49s</td><td>ding</td><td>text label &quot;ASPLE&quot; appears</td><td>text label &quot;ASPLE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.45s</td><td>ding</td><td>text label &quot;LIVES&quot; appears</td><td>text label &quot;LIVES&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.02s</td><td>ding</td><td>text label &quot;1840s&quot; appears</td><td>text label &quot;1840s&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.45s</td><td>whoosh</td><td>text label &quot;Women Deaths&quot; appears</td><td>text label &quot;Women Deaths&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.07s</td><td>whoosh</td><td>text label &quot;WomenDeaths&quot; appears</td><td>text label &quot;WomenDeaths&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.50s</td><td>ding</td><td>—</td><td>text label &quot;1846&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>14.12s</td><td>ding</td><td>—</td><td>text label &quot;1854 Years&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>15.52s</td><td>whoosh</td><td>text label &quot;Autopsy Room&quot; appears</td><td>text label &quot;Autopsy Room&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>20.98s</td><td>whoosh</td><td>text label &quot;HAND&quot; appears</td><td>text label &quot;HAND&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>23.96s</td><td>ding</td><td>text label &quot;THE DEATH RATE&quot; appears</td><td>styled text &quot;THE DEATH RATE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.01s</td><td>pop</td><td>text label &quot;DOCTORS&quot; appears</td><td>styled text &quot;DOCTORS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.60s</td><td>ding</td><td>text label &quot;HIS IDEA.&quot; appears</td><td>styled text &quot;HIS IDEA.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>27.46s</td><td>whoosh</td><td>styled text &quot;The Daily Chrvci&quot; appears</td><td>styled text &quot;The Daily Chrvci&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>28.10s</td><td>whoosh</td><td>text label &quot;The Daily Chroni&quot; appears</td><td>text label &quot;evidence&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.11s</td><td>whoosh</td><td>text label &quot;SCIENCE WORLD&quot; appears</td><td>text label &quot;SCIENCE WORLD&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.55s</td><td>ding</td><td>text label &quot;The Daily Chroni&quot; appears</td><td>text label &quot;The Daily Chroni&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>34.54s</td><td>whoosh</td><td>text label &quot;山&quot; appears</td><td>text label &quot;山&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.44s</td><td>ding</td><td>—</td><td>subtitle &quot;MAKINGWORK&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>37.09s</td><td>pop</td><td>text label &quot;LKETHIS&quot; appears</td><td>text label &quot;LKETHIS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>37.92s</td><td>ding</td><td>text label &quot;H&quot; appears</td><td>text label &quot;H&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>38.64s</td><td>hit</td><td>text label &quot;After&quot; appears</td><td>text label &quot;After&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.27s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>39.54s</td><td>pop</td><td>—</td><td>text label &quot;Clea&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>39.93s</td><td>hit</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>40.16s</td><td>pop</td><td>—</td><td>text label &quot;EarnEdits works &quot; appears</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: location sound (live_sync 65%, library_editor 24%, ai_native 12%)</li>
+<ul>
+<li>The picture is mostly live footage: the ambience is most likely location sound</li>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Faceless historical explainer, narrator-led. The hero is a historical figure shown as a painted portrait plus a full-body AI/costumed figure; every other human is hands, a walking silhouette or a vint</li>
+<li>Framing: shot size close-up 20%, medium close-up 17%, close-up of chart 13%; camera angle eye level; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: moving camera (gimbal / handheld pan) 87%, fixed camera (tripod / mount / on the desk) 13%; typical move pull-out</li>
+<li>Lighting: soft frontal light (flat light). Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.1:1 (0.2 stops); hard light (sharp shadow edge); colour temperature cool (daylight / cool-white LED); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>Grade: natural (close to the original colours); normal saturation, normal contrast, normal blacks, overall cool</li>
+<li>Editing: 14.7 cuts per minute, 4.16s average live-action shot; 6 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 8%; 29% of cuts land in pauses of the speech</li>
+<li>Format: tabletop / object shoot (face as subject 6%, objects / hands as subject 94%, handheld 87%); image readers: 9:16 vertical, 1080x1920, 30fps, 40.9s. Faceless. Single female narrator throughout (Whisper transcript, 16 lines). No on-screen presenter. Ends with a product CTA for EarnEdits.com — the story IS the portfolio demo.</li>
+</ul>
+<p><b>Shooting plan for the remake</b></p>
+<ol>
+<li>Format: tabletop / object shoot</li>
+<li>Framing: mostly close-up, eye level</li>
+<li>Camera: moving camera (gimbal / handheld pan) 87%, fixed camera (tripod / mount / on the desk) 13%; typical move pull-out</li>
+<li>Lighting: soft frontal light (flat light) — a large source from the camera side, almost no shadow on the subject: facing a window, a ring light, or a big softbox behind the camera</li>
+<li>Editing: 14.7 cuts per minute, 4.16s average live-action shot; 6 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 8%; 29% of cuts land in pauses of the speech</li>
+</ol>
+<p>Gear:</p>
+<ul>
+<li>one large soft light straight above the desk / behind the camera (or two, symmetrical at 45°)</li>
+<li>white desk or white cards to bounce; shadows go lighter</li>
+<li>Note: background clearly blurred (shallow depth of field / portrait mode)</li>
+</ul>
+<details><summary>Per-item measurements and image readings (21)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>close-up</td><td>measured; agent review</td></tr><tr><td>Framing</td><td>camera angle</td><td>eye level</td><td>agent review</td></tr><tr><td>Framing</td><td>composition</td><td>each beat fills the frame in turn</td><td>agent review</td></tr><tr><td>Camera</td><td>camera support</td><td>moving camera</td><td>measured: moving camera (gimbal / handheld pan); agent review</td></tr><tr><td>Camera</td><td>lens</td><td>normal</td><td>agent review</td></tr><tr><td>Camera</td><td>speed</td><td>iris wipes between beats</td><td>agent review</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>6 set-ups: (1) hospital exterior night, (2) OR, (3) sky-field portrait stage, (4) graph-paper desk (photo + chart cards), (5) corridor void with doors, (6) sink / newspaper / microscope / spotlight hand, (7) laptop desk. Everything is composited on two recurring stages: the graph-paper desk and a flat void.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>To confirm — mixed stock footage, AI-generated figures, 3D microbes and template graphics; no camera metadata survives. 24fps source upconverted to 30fps (period-2 sharpness oscillation, no duplicate frames).</td><td>agent review</td></tr><tr><td>Lighting</td><td>location</td><td>paper desk stage</td><td>agent review</td></tr><tr><td>Lighting</td><td>key light</td><td>soft frontal</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>hard light (sharp shadow edge)</td><td>measured; agent review: soft</td></tr><tr><td>Lighting</td><td>fill</td><td>even</td><td>agent review</td></tr><tr><td>Lighting</td><td>rim / backlight</td><td>red rim on roofline</td><td>agent review</td></tr><tr><td>Lighting</td><td>practicals</td><td>tap, stethoscope</td><td>agent review</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>cool (daylight / cool-white LED)</td><td>measured; agent review: neutral</td></tr><tr><td>Lighting</td><td>lighting set-up</td><td>soft frontal light (flat light)</td><td>agent review</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>Cool daylight key throughout. Red practical glow in the hospital opening; hard spotlight cone in the closing moral; flat soft light on the paper-desk scenes.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured; agent review: white sink, green plunge, red fabric, black newspaper type; halftone overlay</td></tr><tr><td>Grade</td><td>overall grade</td><td>Halftone dot texture overlay on everything (print/comic grain). Colour story: red (danger) -&gt; bright blue/green sky-field (hope) -&gt; black/red chart (evidence) -&gt; green plunge (result) -&gt; red newspaper/microbes (vindication) -&gt; white (moral + CTA).</td><td>agent review</td></tr><tr><td>Editing</td><td>editing style</td><td>11 tool shots but ~15 real scenes: shot_008 holds 4 scenes (handwash, green plunge, clipboard, newspaper) and wipes/irises hide cuts elsewhere. Real pace ~22 cuts/min, ~2.7s average scene. Transitions are circular iris wipes between acts, not hard cuts. Every beat lands on one narration sentence; kinetic type slides in word by word and SFX pops land on text entrances.</td><td>agent review</td></tr><tr><td>Format</td><td>video format</td><td>9:16 vertical, 1080x1920, 30fps, 40.9s. Faceless. Single female narrator throughout (Whisper transcript, 16 lines). No on-screen presenter. Ends with a product CTA for EarnEdits.com — the story IS the portfolio demo.</td><td>measured: tabletop / object shoot; agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>6 subtitle lines (middle/top, up to 1 rows): grey text, grey outline, line height 3.8%; entrance: hard in×4, fade in×2; keywords change colour as they are spoken</li>
+<li>styled text ×10 (large size, red fill, blue fill, tilted, multi-colour / gradient): &quot;DISCOVERED&quot;, &quot;AT COULDSAVE L&quot;, &quot;THE DEATH RATE&quot;, &quot;DOCTORS&quot;, &quot;HIS IDEA.&quot;, &quot;The Daily Chrv&quot; …</li>
+<li>text label ×124 (3 of them follow an object): &quot;HOSPITAL&quot;, &quot;HOSPITAL&quot;, &quot;ASPLE&quot;, &quot;LIVES&quot;, &quot;TCOUL&quot;, &quot;1840s&quot; …</li>
+<li>SFX hits on: text label in ×18, styled text in ×4, subtitle in ×1</li>
+<li>Placed by spoken line ×1 (with new wording they follow the line, not the old second): styled text &quot;AT COULDSAVE L&quot; → 0.2s before &quot;HABITTHAT&quot;</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.50–0.60s</td><td>text label</td><td>HOSPITAL</td><td>blue text, white outline, line height 4.9% (about 94px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>HOSPITAL</td><td>white text, blue outline, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–5.10s</td><td>styled text</td><td>DISCOVERED</td><td>red text, bold, line height 4.8% (about 92px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.50–5.60s</td><td>text label</td><td>ASPLE</td><td>blue text, line height 5.0% (about 96px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>5.80–7.60s</td><td>styled text</td><td>AT COULDSAVE LIVES</td><td>blue text, blue outline, line height 6.4% (about 123px)</td><td>hard out</td><td>—</td></tr><tr><td>6.00–6.10s</td><td>subtitle</td><td>HABITTHAT</td><td>blue text, line height 4.9% (about 94px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.50–7.60s</td><td>text label</td><td>LIVES</td><td>blue text, blue outline, line height 6.4% (about 123px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>7.50–7.60s</td><td>text label</td><td>TCOUL</td><td>blue text, blue outline, line height 7.9% (about 151px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.50–9.60s</td><td>subtitle · follows an object</td><td>Ignaz Semmelweis</td><td>red text, keywords highlighted in black, line height 3.5% (about 68px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>10.00–10.20s</td><td>text label</td><td>1840s</td><td>grey text, grey outline, line height 19.4% (about 372px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>12.50–12.60s</td><td>text label</td><td>Women Deaths</td><td>grey text, line height 13.6% (about 261px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>13.00–13.10s</td><td>text label</td><td>WomenDeaths</td><td>grey text, orange box, line height 14.0% (about 268px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>13.00–13.10s</td><td>text label</td><td>1848</td><td>grey text, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>text label</td><td>1846</td><td>grey text, line height 2.4% (about 46px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>13.50–13.60s</td><td>text label</td><td>1850</td><td>grey text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>text label</td><td>1856</td><td>grey text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.00–14.10s</td><td>text label</td><td>1854 ⏎ Years</td><td>grey text, grey outline, line height 2.5% (about 49px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>14.00–14.10s</td><td>text label</td><td>1850</td><td>grey text, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.00–14.10s</td><td>text label</td><td>1852</td><td>grey text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>1860</td><td>grey text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>1858</td><td>grey text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>1856</td><td>grey text, line height 2.7% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>1854 ⏎ Years</td><td>grey text, grey outline, line height 2.4% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>1852</td><td>grey text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.00–15.10s</td><td>text label</td><td>1860</td><td>black text, keywords highlighted in grey, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.00–15.10s</td><td>text label</td><td>1858</td><td>black text, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.00–15.10s</td><td>text label</td><td>1856</td><td>grey text, line height 2.7% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.00–15.10s</td><td>text label</td><td>1854</td><td>black text, keywords highlighted in grey, line height 3.0% (about 57px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.50–15.60s</td><td>text label</td><td>Autopsy Room</td><td>grey text, white outline, keywords highlighted in black, line height 4.3% (about 83px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>16.00–16.80s</td><td>subtitle · follows an object</td><td>Autopsy Room</td><td>grey text, grey outline, line height 3.6% (about 69px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>16.90–17.20s</td><td>subtitle</td><td>Autopsy Room</td><td>grey text, grey outline, line height 4.0% (about 76px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>18.50–18.60s</td><td>subtitle</td><td>ntRoom</td><td>grey text, grey outline, line height 3.4% (about 66px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.00–21.10s</td><td>text label</td><td>HAND</td><td>grey text, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>21.00–21.10s</td><td>text label</td><td>DISINFECTA</td><td>grey text, line height 2.4% (about 46px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>24.00–25.20s</td><td>styled text</td><td>THE DEATH RATE</td><td>grey text, line height 3.5% (about 67px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>26.00–26.60s</td><td>styled text · follows an object</td><td>DOCTORS</td><td>grey text, grey outline, line height 6.3% (about 121px)</td><td>fade in / fade out</td><td>pop</td></tr><tr><td>26.50–26.60s</td><td>styled text</td><td>HIS IDEA.</td><td>grey text, line height 6.6% (about 127px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>27.50–27.60s</td><td>styled text</td><td>The Daily Chrvcide</td><td>grey text, grey outline, line height 8.1% (about 156px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>27.50–27.60s</td><td>text label</td><td>Scientific evidenc ⏎ cause disease</td><td>black text, grey outline, white box, line height 9.1% (about 174px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>27.50–27.60s</td><td>text label</td><td>confirms microbe</td><td>black text, grey outline, line height 9.8% (about 188px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>27.50–27.60s</td><td>text label</td><td>ATurning</td><td>grey text, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>27.50–27.60s</td><td>text label</td><td>Point in</td><td>grey text, line height 2.7% (about 51px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>evidence</td><td>black text, line height 5.0% (about 96px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>28.00–28.60s</td><td>text label · follows an object</td><td>confirms</td><td>black text, yellow outline, line height 5.7% (about 110px)</td><td>hard in</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>Germtheory,oncedoubted,snowprovenbynewre</td><td>white text, line height 4.1% (about 78px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>showing thatmicroscopicorganisms areresp</td><td>white text, keywords highlighted in black, line height 3.9% (about 75px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>A Turning ⏎ Medicine</td><td>black text, line height 2.1% (about 40px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>Pointin</td><td>grey text, keywords highlighted in black, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>confirmed that tiny</td><td>grey text, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>microorganisms-</td><td>grey text, line height 1.8% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>are thereal causeof</td><td>white text, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.60s</td><td>text label</td><td>Healthier Lives ⏎ theory opensthedoorto</td><td>white text, keywords highlighted in black, line height 2.5% (about 47px)</td><td>type-on</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>The confirmation of germ ⏎ bettrntaonvcc</td><td>white text, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>theory opensthe door to ⏎ andmedical tre</td><td>white text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>reuctionin the ead</td><td>white text, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>ofdisease</td><td>grey text, line height 1.1% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–29.10s</td><td>text label</td><td>supporisthegerm ⏎ waythe world ⏎ and tre</td><td>white text, line height 2.1% (about 40px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.00–29.10s</td><td>text label</td><td>cleanercommunities</td><td>orange text, line height 2.5% (about 48px)</td><td>hard in</td><td>—</td></tr><tr><td>28.40–28.70s</td><td>text label</td><td>Pointin ⏎ Years ofresearch have ⏎ microo</td><td>white text, keywords highlighted in black, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.40–28.60s</td><td>styled text</td><td>and treats illness.</td><td>white text, keywords highlighted in grey, line height 2.2% (about 42px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.50–30.60s</td><td>text label</td><td>MONDAY,</td><td>white text, line height 1.5% (about 28px)</td><td>hard in / slide out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.50–30.60s</td><td>text label</td><td>APR12.1885</td><td>white text, line height 1.8% (about 35px)</td><td>hard in / slide out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.50–28.60s</td><td>text label</td><td>SCIENCE ⏎ WORLD</td><td>white text, keywords highlighted in grey, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.50–30.60s</td><td>styled text</td><td>REALLYGREATSITE.COM</td><td>grey text, keywords highlighted in grey, line height 2.4% (about 46px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.50–30.60s</td><td>text label</td><td>ADAILY NEWSPAPER FOBABRIGHTER TOMOROW</td><td>white text, line height 3.7% (about 70px)</td><td>hard in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.50–30.10s</td><td>styled text</td><td>VOL.21.NO.184</td><td>grey text, keywords highlighted in grey, line height 2.1% (about 41px)</td><td>hard in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>28.50–28.70s</td><td>text label</td><td>s microbes ⏎ showing that microscopic or</td><td>black text, white outline, white box, line height 6.0% (about 115px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.50–28.60s</td><td>text label</td><td>Germthryncedoubtedisnowprovenbywresearch</td><td>black text, white box, line height 6.3% (about 122px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.50–28.60s</td><td>text label</td><td>andmedical reatents</td><td>white text, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.00–29.20s</td><td>text label</td><td>cause disease</td><td>black text, yellow outline, line height 7.1% (about 137px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.00–29.60s</td><td>text label</td><td>confirmed that tiny</td><td>grey text, line height 2.7% (about 52px)</td><td>hard in</td><td>—</td></tr><tr><td>29.00–29.10s</td><td>text label</td><td>ingthe</td><td>grey text, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.00–29.10s</td><td>text label</td><td>Healthier Lives ⏎ bettertotn ⏎ ahealther</td><td>white text, line height 2.7% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.00–29.10s</td><td>text label</td><td>The confrmation of germ</td><td>grey text, white box, keywords highlighted in black, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.00–29.60s</td><td>text label</td><td>theoryopensthedoorto</td><td>white text, line height 3.1% (about 59px)</td><td>hard in</td><td>—</td></tr><tr><td>29.00–30.10s</td><td>text label</td><td>reductionin the spread</td><td>orange text, line height 2.8% (about 53px)</td><td>fade out</td><td>—</td></tr><tr><td>29.00–30.10s</td><td>text label</td><td>of disease</td><td>orange text, line height 1.6% (about 30px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>29.00–31.40s</td><td>text label · follows an object</td><td>37.0</td><td>white text, grey outline, line height 5.7% (about 109px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>29.00–30.10s</td><td>text label</td><td>The Daily Chronicle ⏎ Scientific evidenc</td><td>black text, yellow outline, line height 7.7% (about 148px)</td><td>fade in</td><td>—</td></tr><tr><td>29.50–29.60s</td><td>text label</td><td>HEALTH</td><td>brown text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–30.10s</td><td>text label</td><td>Germthryoncedoubted,isnowprovenbywresear</td><td>black text, yellow outline, line height 7.1% (about 137px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–29.70s</td><td>text label</td><td>nowknownas germs ⏎ evidence strongly ⏎ w</td><td>white text, keywords highlighted in grey, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–29.70s</td><td>text label</td><td>are thereal causeof ⏎ theory,changing th</td><td>white text, keywords highlighted in grey, line height 2.7% (about 51px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–29.60s</td><td>text label</td><td>NewDiscoveries,</td><td>black text, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–30.60s</td><td>text label</td><td>NewDiscoveries, ⏎ The confirmation of ge</td><td>white text, keywords highlighted in grey, line height 2.9% (about 55px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>29.50–29.70s</td><td>text label</td><td>redaction in the spread</td><td>white text, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–30.60s</td><td>text label</td><td>HealthierLives ⏎ bettrantoncn</td><td>white text, line height 2.9% (about 55px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>29.90–30.20s</td><td>text label</td><td>A Turning</td><td>grey text, line height 3.0% (about 57px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.00–30.20s</td><td>text label</td><td>SCIENCE ⏎ WORLD</td><td>white text, keywords highlighted in grey, line height 1.6% (about 31px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>30.00–30.20s</td><td>text label</td><td>SOCIETY</td><td>grey text, line height 1.5% (about 28px)</td><td>hard in</td><td>—</td></tr><tr><td>30.00–30.10s</td><td>text label</td><td>confirms microbes</td><td>black text, yellow outline, line height 9.4% (about 181px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.00–30.10s</td><td>text label</td><td>Medicine ⏎ confirmed that tiny ⏎ are the</td><td>white text, keywords highlighted in grey, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.00–30.60s</td><td>text label</td><td>nowknownas germs ⏎ diseases.This scienti</td><td>white text, line height 2.8% (about 54px)</td><td>fade in</td><td>—</td></tr><tr><td>30.00–30.70s</td><td>text label</td><td>Global Impact</td><td>grey text, keywords highlighted in black, line height 2.6% (about 50px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>30.00–30.60s</td><td>text label</td><td>Thenewscentif cnns ⏎ wordwide.leading to</td><td>white text, line height 2.8% (about 53px)</td><td>fade in</td><td>—</td></tr><tr><td>30.00–30.20s</td><td>text label</td><td>cleaner comunite</td><td>orange text, line height 2.7% (about 51px)</td><td>hard in</td><td>—</td></tr><tr><td>30.00–30.60s</td><td>text label</td><td>safer</td><td>orange text, line height 0.9% (about 17px)</td><td>—</td><td>—</td></tr><tr><td>30.00–30.20s</td><td>text label</td><td>hostalsandimt</td><td>white text, line height 3.2% (about 61px)</td><td>hard in</td><td>—</td></tr><tr><td>30.30–31.10s</td><td>text label</td><td>Germthryoncedoubted,isnowprovenbynwrsear</td><td>black text, yellow outline, line height 7.2% (about 138px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>30.30–30.80s</td><td>text label</td><td>causec</td><td>black text, yellow outline, line height 5.0% (about 96px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>30.40–30.80s</td><td>text label</td><td>disease</td><td>black text, yellow outline, line height 5.2% (about 99px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>30.40–30.70s</td><td>text label</td><td>and treatsillness.</td><td>white text, keywords highlighted in grey, line height 2.3% (about 45px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>The Daily Chronicle ⏎ confirmsmicrobes ⏎</td><td>black text, line height 7.6% (about 146px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>30.50–30.80s</td><td>text label</td><td>SCIENCE ⏎ WORLD ⏎ VOL.2,NO.184</td><td>white text, keywords highlighted in grey, line height 1.8% (about 35px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>Scientific evidence</td><td>black text, yellow outline, line height 9.6% (about 185px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>Pointin ⏎ confirmed that tiny ⏎ are ther</td><td>white text, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>cleaner commnitue</td><td>white text, line height 2.9% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>hospitals andasiniticant</td><td>white text, line height 3.2% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>theoryopensthedoorto</td><td>white text, line height 3.2% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>nactionin thespread</td><td>orange text, line height 2.9% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>markingamjorsepfowad</td><td>white text, line height 3.3% (about 63px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–30.60s</td><td>text label</td><td>of disease</td><td>orange text, line height 1.7% (about 33px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.50–32.60s</td><td>styled text</td><td>discovered</td><td>black text, grey outline, line height 14.1% (about 271px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>33.00–34.10s</td><td>text label</td><td>hands</td><td>black text, line height 6.6% (about 127px)</td><td>hard in</td><td>—</td></tr><tr><td>34.50–35.10s</td><td>text label · follows an object</td><td>山</td><td>orange text, orange outline, keywords highlighted in grey, line height 22.2% (about 426px)</td><td>fade in / shrink out</td><td>whoosh</td></tr><tr><td>34.50–35.40s</td><td>text label</td><td>lives.</td><td>black text, white outline, line height 4.9% (about 94px)</td><td>fade out</td><td>—</td></tr><tr><td>36.00–37.10s</td><td>text label</td><td>THE EDITORS</td><td>red text, line height 5.2% (about 100px)</td><td>slide in / slide out</td><td>—</td></tr><tr><td>36.30–36.60s</td><td>text label</td><td>LIKE</td><td>grey text, line height 6.4% (about 123px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>36.40–37.50s</td><td>subtitle</td><td>MAKINGWORK</td><td>grey text, line height 4.0% (about 77px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>37.00–37.10s</td><td>text label</td><td>LKETHIS</td><td>black text, grey outline, line height 5.9% (about 113px)</td><td>hard in / hard out</td><td>pop</td></tr></tbody></table>
+</details>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>5.80s</td><td>styled text &quot;AT COULDSAVE L&quot;</td><td>0.2s before &quot;HABITTHAT&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>1 3D render shot → 1 generation unit, 1 Seedance 2.5 call; live action 9 shots → 7 scenes, 8 camera setups; code render / screen capture 1 shot → 1 code project</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 1 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 1 call in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the styled text, text label on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#9</td><td>32.5–35.5s</td><td>3.0s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 9&#x27;s first frame (shots/shot_009_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #9 · 3.0s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 32.5–35.5s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Red 3D microbes floating in a circular microscope view; then a single open hand rising from below into a cone of white spotlight on graph paper</li>
+<li>Generate 4s and trim to 3.0s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; high key (bright overall, almost no shadows), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background slightly soft. Follow the action, camera movement and cutting rhythm of @视频1.
+Microbes drift in a red microscope circle, then a hand rises into a spotlight as small italic words appear one by one
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Microbes drift in a red microscope circle, then a hand rises into a spotlight as small italic words appear one by one
+</pre>
+</details>
+<h3>Shooting scenes</h3>
+<p>Shoot every shot of one scene before moving to the next; within a scene, shoot the wider sizes first and the close-ups last so the lighting is set only once. Leave about 1s of handle at both ends of every take.</p>
+<p><b>S1</b>: shots #1 (3.47s on screen); Night push-in on a red-lit hospital exterior: glowing red-cross sign, red windows, an ambulance passes at the bottom. Narration hook: &#x27;Doctors were unknowingly killing their own patients.&#x27;</p>
+<ul>
+<li>Lighting: outdoor soft light (overcast / open shade), frontal (from the camera side; both sides of the subject about equally bright), about 1.2:1 (0.2 stops), cool (daylight / cool-white LED)</li>
+<li>Setup wide · moving camera (gimbal / handheld pan) · push-in: shots #1, 3.47s on screen, shoot about 5.5s</li>
+</ul>
+<p><b>S2</b>: shots #2 (4.37s on screen); Camera pushes into one lit hospital window to a surgeon operating, then a blue circular iris wipe opens onto a bright sky over a green field, with Semmelweis&#x27;s painted portrait on a red card. Kinetic line begins: &#x27;...discovered a simple habit that could save lives.&#x27;</p>
+<ul>
+<li>Lighting: high key (bright overall, almost no shadows), frontal (from the camera side; both sides of the subject about equally bright), about 1.3:1 (0.4 stops), cool (daylight / cool-white LED)</li>
+<li>Setup medium close-up · moving camera (gimbal / handheld pan) · pull-out: shots #2, 4.37s on screen, shoot about 6.4s</li>
+</ul>
+<p><b>S3</b>: shots #3 (2.17s on screen); Full-body Semmelweis in a 19th-century study raises his open hand; a torn-paper black label reads &#x27;Ignaz Semmelweis&#x27; in red serif. Narration names him.</p>
+<ul>
+<li>Lighting: three-quarter key + fill (standard set-up), frame left, three-quarter front, about 1.4:1 (0.5 stops), warm (about 3000–4000K)</li>
+<li>Setup medium close-up · moving camera (gimbal / handheld pan) · pull-out: shots #3, 2.17s on screen, shoot about 4.2s</li>
+</ul>
+<p><b>S4</b>: shots #4, #5, #7 (10.1s on screen); &#x27;1840s&#x27; in big serif italic on graph paper; a taped vintage photo card of mothers in a maternity ward slides in. Narration sets the time and the victims: women dying of childbirth fever.</p>
+<ul>
+<li>Lighting: backlit / background brighter than subject, frontal (from the camera side; both sides of the subject about equally bright), about 1.1:1 (0.1 stops), cool (daylight / cool-white LED)</li>
+<li>Setup full shot · moving camera (gimbal / handheld pan) · pull-out: shots #7, 4.63s on screen, shoot about 6.6s</li>
+<li>Setup close-up · moving camera (gimbal / handheld pan) · pan / track/pull-out: shots #4, #5, 5.47s on screen, shoot about 9.5s</li>
+</ul>
+<p><b>S5</b>: shots #6 (5.03s on screen); The red deaths curve climbs and accelerates across 1850-1860 as the camera tracks along it, while the narration explains doctors went from autopsies to patients without washing their hands.</p>
+<ul>
+<li>Lighting: soft frontal light (flat light), frontal (from the camera side; both sides of the subject about equally bright), about 1.1:1 (0.1 stops), cool (daylight / cool-white LED)</li>
+<li>Setup close-up · moving camera (gimbal / handheld pan) · pan / track: shots #6, 5.03s on screen, shoot about 7.0s</li>
+</ul>
+<p><b>S6</b>: shots #8 (7.37s on screen); Four beats in one tool shot: (1) POV hands washing at a modern sink; (2) green curve plunges with &#x27;THE DEATH RATE DROPPED DRAMATICALLY&#x27;; (3) clipboard on wood: &#x27;DOCTORS REJECTED HIS IDEA.&#x27;; (4) newspaper on red fabric with stethoscope and thermometer: &#x27;Scientific evidence confirms microbes cause disease&#x27;.</p>
+<ul>
+<li>Lighting: soft frontal light (flat light), frontal (from the camera side; both sides of the subject about equally bright), about 1.1:1 (0.2 stops), warm (about 3000–4000K)</li>
+<li>Setup close-up · moving camera (gimbal / handheld pan) · pull-out: shots #8, 7.37s on screen, shoot about 9.4s</li>
+</ul>
+<p><b>S7</b>: shots #11 (4.97s on screen); Outro title in red/black kinetic type, then a laptop product pitch for EarnEdits.com: category grid, Before/After edit, timeline UI, search bar typing &#x27;EarnEdits.com&#x27;. Narration: &#x27;The editors making work like this started with a project file from earnedits.com.&#x27;</p>
+<ul>
+<li>Lighting: soft frontal light (flat light), frontal (from the camera side; both sides of the subject about equally bright), about 1.1:1 (0.2 stops), cool (daylight / cool-white LED)</li>
+<li>Setup medium · fixed camera (tripod / mount / on the desk) · static: shots #11, 4.97s on screen, shoot about 7.0s</li>
+</ul>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #10 (35.5–35.9s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>UI / document: HTML / CSS cards and layout matched to the frame (radius, shadow, type sizes), elements enter with spring(); a real UI can be screen-recorded</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#10</td><td>35.5–35.9s</td><td>UI / document</td><td>Flash/transition frame into the outro: white paper, one small red word &#x27;THE&#x27; appearing.</td><td>static frame, elements move inside it</td><td>ground #e0dee0 · #e6e6ea #edecf1 #d7d5d7 #cdcbce</td><td>—</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #10 35.5–35.9s · 1 events</summary>
+<img class='sb' src="shots/shot_010_strip.jpg" alt="#10 35.5–35.9s" loading="lazy">
+<ul>
+<li>Ground #e0dee0; other main colours #e6e6ea #edecf1 #d7d5d7 #cdcbce</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_010_elements.jpg" alt="#10 35.5–35.9s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 14%–90%, y 0%–55% · #efecee · <a href="shots/shot_010_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 17%–20%, y 13%–16% · #eae8ea · <a href="shots/shot_010_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 89%–91%, y 27%–33% · #ebe8ea · <a href="shots/shot_010_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 77%–80%, y 43%–45% · #ebe8ea · <a href="shots/shot_010_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 20%–23%, y 45%–48% · #ece9eb · <a href="shots/shot_010_st_05.jpg">crop</a></li>
+<li>S6. never moves: shape / text block · x 26%–28%, y 48%–52% · #eae6ea · <a href="shots/shot_010_st_06.jpg">crop</a></li>
+<li>S7. never moves: shape / text block · x 58%–100%, y 64%–100% · #b2aeb0 · <a href="shots/shot_010_st_07.jpg">crop</a></li>
+<li>S8. never moves: shape / text block · x 0%–16%, y 93%–100% · #b5b1b3 · <a href="shots/shot_010_st_08.jpg">crop</a></li>
+<li>35.83–35.90s · middle left (x 13%–36%, y 40%–45%) · appears, instant · #e1d2d5 · <a href="shots/shot_010_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>9 shots, 37.47s (92%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #1 (00:00.000): live footage, whole frame</li>
+<li>Shot #2 (00:03.467): live footage, whole frame</li>
+<li>Shot #3 (00:07.833): live footage, whole frame</li>
+<li>Shot #4 (00:10.000): live footage, whole frame</li>
+<li>Shot #5 (00:12.500): live footage, whole frame</li>
+<li>Shot #6 (00:15.467): live footage, whole frame</li>
+<li>Shot #7 (00:20.500): live footage, whole frame</li>
+<li>Shot #8 (00:25.133): live footage, whole frame</li>
+<li>Shot #11 (00:35.900): live footage, whole frame</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>3.47s</td><td>live action 50%</td><td>the user&#x27;s real material: live footage</td><td>text</td><td>smooth move</td><td>Night push-in on a red-lit hospital exte…</td><td>reshoot · S1</td></tr><tr><td>2</td><td>00:03.467</td><td>4.37s</td><td>live action 68%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, styled text</td><td>smooth move</td><td>Camera pushes into one lit hospital wind…</td><td>reshoot · S2</td></tr><tr><td>3</td><td>00:07.833</td><td>2.17s</td><td>live action 44%</td><td>the user&#x27;s real material: live footage</td><td>subtitle</td><td>smooth move</td><td>Full-body Semmelweis in a 19th-century s…</td><td>reshoot · S3</td></tr><tr><td>4</td><td>00:10.000</td><td>2.50s</td><td>live action 36%</td><td>the user&#x27;s real material: live footage</td><td>—</td><td>smooth move</td><td>&#x27;1840s&#x27; in big serif italic on graph pap…</td><td>reshoot · S4</td></tr><tr><td>5</td><td>00:12.500</td><td>2.97s</td><td>live action 41%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text</td><td>smooth move</td><td>An old chart card slides over the photo …</td><td>reshoot · S4</td></tr><tr><td>6</td><td>00:15.467</td><td>5.03s</td><td>live action 53%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, title</td><td>smooth move</td><td>The red deaths curve climbs and accelera…</td><td>reshoot · S5</td></tr><tr><td>7</td><td>00:20.500</td><td>4.63s</td><td>live action 40%</td><td>the user&#x27;s real material: live footage</td><td>title, styled text</td><td>smooth move</td><td>A doctor in a white coat walks left-to-r…</td><td>reshoot · S4</td></tr><tr><td>8</td><td>00:25.133</td><td>7.37s</td><td>live action 51%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, styled text</td><td>smooth move</td><td>Four beats in one tool shot: (1) POV han…</td><td>reshoot · S6</td></tr><tr><td>9</td><td>00:32.500</td><td>3.00s</td><td>3D render 45%</td><td>rendered by the creator</td><td>subtitle, text, styled text</td><td>smooth move</td><td>Microscope view of red 3D microbes, then…</td><td>AI generation / 3D render · G1</td></tr><tr><td>10</td><td>00:35.500</td><td>0.40s</td><td>code / template render 58%</td><td>rendered by the creator</td><td>—</td><td>static (subject moves)</td><td>Flash/transition frame into the outro: w…</td><td>code render · Part 1</td></tr><tr><td>11</td><td>00:35.900</td><td>4.97s</td><td>live action 28%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text, title</td><td>static (subject moves)</td><td>Outro title in red/black kinetic type, t…</td><td>reshoot · S7</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #1 (0.0–3.5s): live action at only 50% confidence, runner-up ai_video</li>
+<li>Shot #3 (7.8–10.0s): Tools say live action, the image review says AI-generated video; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #4 (10.0–12.5s): Tools say live action, the image review says still image + pan/zoom; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #5 (12.5–15.5s): Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #6 (15.5–20.5s): Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #7 (20.5–25.1s): Tools say live action, the image review says AI-generated video; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #8 (25.1–32.5s): Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #9 (32.5–35.5s): 3D render at only 45% confidence, runner-up live_action</li>
+<li>Shot #10 (35.5–35.9s): code / template render at only 58% confidence, runner-up live_action</li>
+<li>Shot #11 (35.9–40.9s): Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:03.467 · live action + code / editor overlays (text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: live action 43%, AI-generated video 24%, 3D render 19%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.75, 148 colours, 7% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.12) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Temporal noise 1.32, 24% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Facade windows repeat identically: same room interior in every lit window, perfectly symmetrical building, no people visible</li>
+<li>[spideyyy-agent review] Tool pixel evidence argues live action (noise sigma 1.75, temporal noise 1.32, sensor noise present) so the call is split — to confirm whether this is a 3D render, AI video or a real building shot</li>
+<li>[spideyyy-agent review] Halftone dot texture overlays the whole frame (post effect, present across the entire reel)</li>
+<li>Picture: Night push-in on a red-lit hospital exterior: glowing red-cross sign, red windows, an ambulance passes at the bottom. Narration hook: &#x27;Doctors were unknowingly killing their own patients.&#x27;</li>
+<li>Camera / lighting: wide; low angle; moving camera; outdoor soft light (overcast / open shade); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): HOSPITAL</li>
+<li>Text track (text/middle): HOSPITAL</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Night exterior of a hospital, all windows glowing red, large red cross sign on the roof, ambulance in the foreground, dark stormy sky, halftone print texture, cinematic push-in</li>
+<li>Video prompt: Slow push-in on a red-lit hospital building at night, windows glowing red, ambulance driving past in the foreground</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:03.467–00:07.833 · live action + code / editor overlays (subtitles, styled text); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: live action 68%, AI-generated video 20%, 3D render 3%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.63, 160 colours, 2% flat blocks</li>
+<li>Temporal noise 1.56, 20% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] OR shot looks like real stock: plausible monitor UI, natural gloved hands, surgical lamp glare</li>
+<li>[spideyyy-agent review] Semmelweis portrait is a painted historical portrait (flat painterly skin, red backdrop card) — a still, not footage</li>
+<li>[spideyyy-agent review] Sky and green field are a still photo revealed by a circular iris wipe; only the wipe moves</li>
+<li>Picture: Camera pushes into one lit hospital window to a surgeon operating, then a blue circular iris wipe opens onto a bright sky over a green field, with Semmelweis&#x27;s painted portrait on a red card. Kinetic line begins: &#x27;...discovered a simple habit that could save lives.&#x27;</li>
+<li>Camera / lighting: medium close-up; eye level; moving camera; high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): DISCOVERED / ASPLE / HABITTHAT / THAT COULD SAVE LIVE</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Surgeon in green scrubs operating under bright surgical lamps, monitors behind; then a painted portrait of a bearded 19th-century man on a red card floating over a bright blue sky and green field</li>
+<li>Video prompt: Push into a hospital window to reveal a surgeon operating, then a circular iris wipe opens to a bright sky with a portrait card</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:07.833–00:10.000 · live action + code / editor overlays (subtitles); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 37%, live action 36%, 3D render 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says AI-generated video; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 28% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 0% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=1.39, 128 colours, 2% flat blocks</li>
+<li>Temporal noise 1.63, 19% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Waxy over-smooth skin, stiff raised-hand pose, background anatomical posters slightly garbled</li>
+<li>[spideyyy-agent review] Figure barely moves — only a slow push-in — reads as a still portrait animated with Ken Burns</li>
+<li>[spideyyy-agent review] Cannot confirm real costumed actor vs AI-generated figure from pixels alone — to confirm</li>
+<li>Picture: Full-body Semmelweis in a 19th-century study raises his open hand; a torn-paper black label reads &#x27;Ignaz Semmelweis&#x27; in red serif. Narration names him.</li>
+<li>Camera / lighting: medium close-up; eye level; moving camera; three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): Semmelweis / Ignaz Semmelweis</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Bearded 19th-century man in a long black coat standing in a wood-panelled study with anatomical posters, right hand raised open-palm, torn black paper label with red serif text</li>
+<li>Video prompt: Slow push-in on a standing 19th-century doctor raising his open hand in a study</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:10.000–00:12.500 · live action; brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: live action 36%, 3D render 32%, AI-generated video 18%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says still image + pan/zoom; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.54, 44 colours, 2% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.51) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Temporal noise 1.84, 17% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Grid paper, tape and photo card are flat graphic layers sliding as rigid cards</li>
+<li>[spideyyy-agent review] &#x27;1840s&#x27; is large black serif italic type laid on the paper</li>
+<li>[spideyyy-agent review] The B&amp;W group photo of women is soft/blurred — real historical photo vs AI vintage-style image undecidable at this resolution (to confirm)</li>
+<li>Picture: &#x27;1840s&#x27; in big serif italic on graph paper; a taped vintage photo card of mothers in a maternity ward slides in. Narration sets the time and the victims: women dying of childbirth fever.</li>
+<li>Camera / lighting: close-up of paper desk; top-down; moving camera; backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): 1840s</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Graph paper background with a large black serif &#x27;1840s&#x27; and a taped vintage black-and-white photo card of a group of women in 1840s dresses</li>
+<li>Video prompt: A vintage photo card slides onto a graph-paper desk under a large &#x27;1840s&#x27; title</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:12.500–00:15.467 · live action + code / editor overlays (subtitles, text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: live action 41%, 3D render 30%, AI-generated video 14%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Text on objects in the scene (not subtitles): 1846, 1848, 1850</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.74, 48 colours, 3% flat blocks</li>
+<li>Temporal noise 1.18, 36% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] The chart is a designed blackboard-style graphic (axes &#x27;Women Deaths&#x27; / &#x27;Years&#x27; 1846-1854) taped over the photo card</li>
+<li>[spideyyy-agent review] Camera pans across it as a rigid layer; the red curve starts drawing itself</li>
+<li>Picture: An old chart card slides over the photo card; axes read &#x27;Women Deaths&#x27; vs &#x27;Years&#x27; 1846-1854. The red curve begins to draw itself from 1846.</li>
+<li>Camera / lighting: close-up of chart card; top-down; moving camera; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): 1858 / 1860 / 1856 / 1854</li>
+<li>Text track (subtitle/middle): Women Deaths / WomenDeaths</li>
+<li>Text track (subtitle/middle): 1846 / 1848 / 1850 / 1852</li>
+<li>Text track (subtitle/middle): Years / 1858 / 1860 / 1854</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Old black chart card taped onto graph paper, white axes labelled Women Deaths and Years 1846 to 1860, a thin red line starting to rise from the left</li>
+<li>Video prompt: Camera pans across a vintage chart card as a red line begins drawing itself upward</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:15.467–00:20.500 · live action + code / editor overlays (subtitles, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: live action 53%, 3D render 19%, AI-generated video 17%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Text on objects in the scene (not subtitles): Autopsy Room, Patient Room</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.75, 74 colours, 8% flat blocks</li>
+<li>Temporal noise 1.35, 31% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] The red line draws itself upward and steepens while the camera tracks along it — a classic animated line-chart</li>
+<li>[spideyyy-agent review] Axes continue to 1860; the curve accelerates, which is the visual argument (deaths rising)</li>
+<li>Picture: The red deaths curve climbs and accelerates across 1850-1860 as the camera tracks along it, while the narration explains doctors went from autopsies to patients without washing their hands.</li>
+<li>Camera / lighting: close-up of chart; top-down; moving camera; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): ntRoom / Patient Room</li>
+<li>Text track (title/top): Autopsy Room</li>
+<li>Text track (title/top): Autopsy Room / Patient Room</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Close tracking view of a black chart where a red line curves steeply upward across the years 1850 to 1860</li>
+<li>Video prompt: Camera tracks along a red line chart as the line draws itself upward and steepens</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:20.500–00:25.133 · live action + code / editor overlays (title, styled text); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 36%, live action 33%, 3D render 17%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says AI-generated video; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.52, 96 colours, 5% flat blocks</li>
+<li>Temporal noise 1.20, 35% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Empty gradient grey-blue void — no real location, no skirting, no ceiling</li>
+<li>[spideyyy-agent review] Doors are flat graphic signs (&#x27;Autopsy Room&#x27;, &#x27;Patient Room&#x27;) sliding past like a side-scroller</li>
+<li>[spideyyy-agent review] Walk cycle is floaty with motion-blurred legs and a stiff torso; no contact shadow matching a real floor</li>
+<li>Picture: A doctor in a white coat walks left-to-right in profile past the &#x27;Autopsy Room&#x27; door, crosses empty space, and enters the &#x27;Patient Room&#x27; door. The cause is shown, not told: autopsy to patient, no handwashing in between.</li>
+<li>Camera / lighting: full shot; profile / side view; moving camera; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (title/top): HAND / DISINFECTA / THE DEATH RATE</li>
+<li>Text track (title/top): DROPPED DRAM / DROPPED DRAMATICALY</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: A doctor in a white coat walking in profile across an empty pale blue-grey void, passing a wooden door labelled Autopsy Room, then another labelled Patient Room, flat side-scroller staging</li>
+<li>Video prompt: A doctor walks left to right in profile past an Autopsy Room door, then enters a Patient Room door, in an empty studio void</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 00:25.133–00:32.500 · live action + code / editor overlays (subtitles, styled text); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: live action 43%, 3D render 27%, code / template render 8%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Text on objects in the scene (not subtitles): New Disowenes, Henlies Liwes, The confirmation of germ, DOCTORS, REJECTED, Scientific evidenc</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.26, 97 colours, 3% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.49) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Temporal noise 1.49, 23% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] UNDER-SEGMENTED: this tool shot holds 4 real scenes — handwash POV, green plunge chart, clipboard rejection, newspaper vindication. Recommend splitting at ~25.5 / ~26.5 / ~27.5s</li>
+<li>[spideyyy-agent review] Hands at a modern sink have real skin texture and water, with a &#x27;HAND DISINFECTANT&#x27; bottle — real stock footage</li>
+<li>[spideyyy-agent review] Green plunge chart and &#x27;THE DEATH RATE DROPPED DRAMATICALLY&#x27; are typewriter-style graphic type; clipboard &#x27;DOCTORS REJECTED HIS IDEA.&#x27; is a designed card</li>
+<li>[spideyyy-agent review] Newspaper is a fictional designed front page (&#x27;The Daily Chronicle&#x27;, Apr 12 1885, yellow-highlighted headline, stock microbe SEM photo) with a real stethoscope and a thermometer reading 37.0C as props</li>
+<li>[spideyyy-agent review] Red microbes at 32.4s are glossy 3D models inside a circular iris</li>
+<li>Picture: Four beats in one tool shot: (1) POV hands washing at a modern sink; (2) green curve plunges with &#x27;THE DEATH RATE DROPPED DRAMATICALLY&#x27;; (3) clipboard on wood: &#x27;DOCTORS REJECTED HIS IDEA.&#x27;; (4) newspaper on red fabric with stethoscope and thermometer: &#x27;Scientific evidence confirms microbes cause disease&#x27;.</li>
+<li>Camera / lighting: close-up; top-down on sink and newspaper, eye level on clipboard; moving camera; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): New Disowenes / Henlies Liwes / The confirmation of germ / theory opensthe door to</li>
+<li>Text track (subtitle/bottom): 370℃ / 37.0</li>
+<li>Text track (subtitle/middle): DOCTORS / REJECTED / Scientific evidenc / confirms microbe</li>
+<li>Text track (subtitle/middle): HIS IDEA. / ATurning / Point in / Germtheory,oncedoubted,snowprovenbynewre</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: POV hands washing under a tap with a hand disinfectant bottle; then a green line plunging down a black chart; then a clipboard reading DOCTORS REJECTED HIS IDEA; then a vintage newspaper front page with a yellow-highlighted headline, stethoscope and thermometer on red fabric</li>
+<li>Video prompt: Hands wash at a sink, a green chart line plunges, a clipboard card reads DOCTORS REJECTED HIS IDEA, then a newspaper front page slides in with a stethoscope and thermometer</li>
+</ul>
+</ul>
+</details>
+<details><summary>#9 00:32.500–00:35.500 · 3D render + code / editor overlays (subtitles, text labels, styled text)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 41%, live action 27%, AI-generated video 18%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=1.53, 26 colours, 3% flat blocks</li>
+<li>Temporal noise 1.53, 28% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Red microbes are glossy 3D virus/bacterium models with depth-of-field blur inside a circular microscope iris</li>
+<li>[spideyyy-agent review] Then a hard cut to a white spotlight cone on grid paper with a real open hand rising from the bottom and small italic serif words appearing one by one (&#x27;that / could / ...&#x27;)</li>
+<li>Picture: Microscope view of red 3D microbes, then a single open hand rises into a spotlight cone on grid paper as the moral lands: &#x27;He didn&#x27;t know about bacteria, but he discovered that clean hands could save lives.&#x27;</li>
+<li>Camera / lighting: close-up; top-down on paper; fixed camera; high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): discovered / that / hands</li>
+<li>Text track (subtitle/middle): hands / lives.</li>
+<li>Text track (text/middle): 山</li>
+<li>Text track (text/middle): 山</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: Red 3D microbes floating in a circular microscope view; then a single open hand rising from below into a cone of white spotlight on graph paper</li>
+<li>Video prompt: Microbes drift in a red microscope circle, then a hand rises into a spotlight as small italic words appear one by one</li>
+</ul>
+</ul>
+</details>
+<details><summary>#10 00:35.500–00:35.900 · code / template render</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 50%, live action 23%, film / TV footage 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>[spideyyy-agent review] 0.4s flash frame — near-white paper with a single small red word &#x27;THE&#x27; mid-animation; a transition frame into the outro title, not a scene</li>
+<li>Picture: Flash/transition frame into the outro: white paper, one small red word &#x27;THE&#x27; appearing.</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#11 00:35.900–00:40.867 · live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: live action 28%, AI-generated video 27%, 3D render 23%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says code / template render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=1.21, 42 colours, 6% flat blocks</li>
+<li>[spideyyy-agent review] &#x27;THE EDITORS MAKING WORK LIKE THIS&#x27; is kinetic red/black type on white paper texture, words appearing one by one</li>
+<li>[spideyyy-agent review] The laptop on a desk is a clean product render: flat brown texture, weak contact shadow, screen shows designed EarnEdits.com UI (&#x27;7 Categories - 7 different Styles&#x27;, Before/After, timeline, search bar typing &#x27;EarnEdits.com&#x27;) — a graphic, not a real screen recording</li>
+<li>Picture: Outro title in red/black kinetic type, then a laptop product pitch for EarnEdits.com: category grid, Before/After edit, timeline UI, search bar typing &#x27;EarnEdits.com&#x27;. Narration: &#x27;The editors making work like this started with a project file from earnedits.com.&#x27;</li>
+<li>Camera / lighting: medium; eye level; fixed camera; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): THE EDITORS / MAKING WORK / MAKINGWORK / After</li>
+<li>Text track (subtitle/middle): LIKE / LKETHIS / H / Real Feedback From Real Creators</li>
+<li>Text track (text/middle): Bsfore</li>
+<li>Text track (subtitle/middle): Real Feedback From Real Creators / Clea / ontent / EarnEdits works in4simple steps</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: A laptop on a brown desk showing a dark website with a category grid and a Before/After photo edit, with a blue search bar above it reading EarnEdits.com</li>
+<li>Video prompt: Kinetic title text, then a laptop on a desk showing the EarnEdits.com website while a search bar types the URL</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Lavf62.12.102</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

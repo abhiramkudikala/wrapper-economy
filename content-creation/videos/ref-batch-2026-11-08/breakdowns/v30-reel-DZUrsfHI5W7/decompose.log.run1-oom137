@@ -1,0 +1,22 @@
+12:45:42 INFO video reel-DZUrsfHI5W7.mp4 1080x1920 23.97fps 70.66s
+12:47:48 INFO detected 18 shots
+12:50:51 INFO packaging layer: subtitle timeline, 花字, stickers
+13:34:38 INFO shot_001 00:00.000-00:05.005 det=code_render(55%) dynamic
+13:35:39 INFO shot_002 00:05.005-00:08.009 det=code_render(65%) dynamic
+13:36:42 INFO shot_003 00:08.009-00:09.093 det=screen_capture(44%) dynamic
+13:38:10 INFO shot_004 00:09.093-00:10.386 det=code_render(37%) dynamic
+13:38:51 INFO shot_005 00:10.386-00:11.888 det=code_render(68%) dynamic
+13:40:35 INFO shot_006 00:11.888-00:19.354 det=code_render(66%) mostly_static
+13:42:20 INFO shot_007 00:19.354-00:26.404 det=code_render(49%) dynamic
+13:44:02 INFO shot_008 00:26.404-00:28.072 det=cg_3d(54%) dynamic
+13:45:27 INFO shot_009 00:28.072-00:31.159 det=code_render(77%) mostly_static
+13:46:05 INFO shot_010 00:31.159-00:32.786 det=code_render(75%) mostly_static
+13:47:34 INFO shot_011 00:32.786-00:38.792 det=code_render(88%) dynamic
+13:49:03 INFO shot_012 00:38.792-00:40.043 det=code_render(54%) dynamic
+13:50:21 INFO shot_013 00:40.043-00:44.131 det=code_render(50%) dynamic
+13:51:48 INFO shot_014 00:44.131-00:45.341 det=code_render(49%) dynamic
+13:54:07 INFO shot_015 00:45.341-01:00.732 det=code_render(69%) dynamic
+13:54:37 INFO shot_016 01:00.732-01:01.608 det=code_render(78%) mostly_static
+13:56:06 INFO shot_017 01:01.608-01:05.780 det=code_render(75%) dynamic
+13:57:17 INFO shot_018 01:05.780-01:10.660 det=code_render(88%) dynamic
+DECOMPOSE_EXIT:137

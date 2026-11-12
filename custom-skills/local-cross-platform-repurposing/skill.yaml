@@ -1,0 +1,23 @@
+name: local_cross_platform_repurposing
+title: Local cross platform repurposing
+description: Turn one idea into many platform-native posts for The Wrapper Economy — atomize the core insight, then rebuild it natively per platform (new hook, format, length, CTA; same truth and voice). Use to fan one story across X and LinkedIn, atomize long material into many posts, or convert formats (insight → LinkedIn carousel, thread, lesson). Repurposing is NOT reposting.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_cross_platform_repurposing:dd90d2f00618eb179b2412515e63deb6fe7bb073024cb3021f944287168cb49c
+  - load_evidence:skill_inventory:local_content_calendar:d520272c2818dc6113a504ab388b46495fe08ec9d7b38bac13b6485d5ce207e3
+  - load_evidence:skill_inventory:local_scheduling_and_queue:85d2fe718d2d10165055ccb87e7daf353fc24dc803a81ecbe156d0316cc9f20f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window produces Instagram or Reddit repurposed output from this skill; X and LinkedIn repurposing keeps its pre-change success baseline.
+    window_days: 21
+  rationale: 'Consolidation review of the 12 active learned skills found no mergeable pair without losing a distinct method: the design cluster is complementary by design (local_frontend_design''s Operating Rules pair it with local_ui_ux_pro_max for the searchable database and checklist, while local_theme_factory styles artifacts and local_webapp_testing tests apps), and the content skills are pipeline stages that local_content_writing already indexes as a toolbox (strategy, calendar, writing, hooks, captions, repurposing, scheduling, short video). The one defect found is a stale-scope defect in local_cross_platform_repurposing, the same class already fixed in local_content_calendar and local_scheduling_and_queue: its description, When to use, Step 2, and Wrapper Economy pattern still instruct X/IG/LinkedIn/Reddit outputs including an Instagram carousel and a Reddit discussion post, contradicting the standing rules in MEMORY.md (Instagram uploads are Abhiram''s own and never drafted or queued by Muse; Reddit parked) and the corrected calendar and scheduling skills (X and LinkedIn only). The deterministic repeated-handoff-suppression candidates were rejected as policy, not skill, evidence: 0 recurring, validation, or replay failures, 0 failed cron runs, and only one isolated create_options tool failure with no reusable pattern. The proposal preserves the atomize-to-adapt method and changes only the platform scope.'
+  status: active
+  review_after: 2026-11-21T09:58:31.605481+00:00
+  reviewed_at: 2026-10-31T09:58:31.605481+00:00
+  run_id: sirun_dba6ac9ab8b64ce3bd28b9440527577e

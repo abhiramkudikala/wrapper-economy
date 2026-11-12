@@ -1,0 +1,102 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,38,&H00565858,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,38,&H005B5A59,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,31,&H0020CFE8,&H0000FFFF,&H001C2F39,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_4,Sans,34,&H0021C9E3,&H0000FFFF,&H00364045,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_5,Sans,36,&H0022CEED,&H0000FFFF,&H00225367,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_6,Sans,27,&H005A5A5A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,34,&H001AD0EE,&H0000FFFF,&H00245265,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_8,Sans,32,&H00555958,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,33,&H00E8ECEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_10,Sans,31,&H0020CAE8,&H0000FFFF,&H001D2E35,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_11,Sans,30,&H0022CAE3,&H0000FFFF,&H001E2D33,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_12,Sans,34,&H0021D1EE,&H0000FFFF,&H00255366,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_13,Sans,35,&H00EAECEB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_14,Sans,33,&H001DCEED,&H0000FFFF,&H0019303A,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_15,Sans,34,&H00575959,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_16,Sans,35,&H005C5B5A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,30,&H003594A2,&H0000FFFF,&H00172528,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_18,Sans,37,&H0021D1EE,&H0000FFFF,&H00325868,&H00000000,0,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+Style: subtitle_19,Sans,33,&H005D5E5F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_20,Sans,35,&H0018CEED,&H0000FFFF,&H001C3037,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_21,Sans,30,&H00575959,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,31,&H001AD0EE,&H0000FFFF,&H001F3036,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_23,Sans,35,&H0020CEEA,&H0000FFFF,&H001A2C33,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: subtitle_24,Sans,29,&H00525556,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,31,&H005A5A5A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,36,&H00595857,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,35,&H00ECEFED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,33,&H005A5A5A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_29,Sans,35,&H001FD0EE,&H0000FFFF,&H0025576E,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_30,Sans,32,&H0019CCEA,&H0000FFFF,&H00203137,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_31,Sans,25,&H00ECF1F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_32,Sans,32,&H005A5B59,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_33,Sans,37,&H00EBF0EF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_34,Sans,40,&H001DCCE7,&H0000FFFF,&H0028576B,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_35,Sans,43,&H0015CEEA,&H0000FFFF,&H0046555C,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: subtitle_36,Sans,32,&H00EAECEB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_37,Sans,32,&H005A5A5A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,30,&H00E4EAEA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_39,Sans,35,&H001AD3F2,&H0000FFFF,&H000D5E78,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_40,Sans,34,&H00E6EAE9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_41,Sans,36,&H005B5A59,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,32,&H00EBEDEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_43,Sans,36,&H0022D0E9,&H0000FFFF,&H001A4F63,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: subtitle_44,Sans,30,&H00EDF0EE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_45,Sans,34,&H001BCFE8,&H0000FFFF,&H00135269,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_46,Sans,29,&H00EAECEB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.30,subtitle_1,,0,0,0,,{\pos(362,962)}This is what happens\Nwhen you ask a human
+Dialogue: 0,0:00:00.00,0:00:02.30,subtitle_2,,0,0,0,,{\pos(362,985)}when you ask a human
+Dialogue: 0,0:00:02.50,0:00:03.10,subtitle_3,,0,0,0,,{\pos(360,960)\fad(200,200)}to draw a circle.
+Dialogue: 0,0:00:03.50,0:00:05.00,subtitle_4,,0,0,0,,{\pos(361,964)}And this is what happens
+Dialogue: 0,0:00:05.00,0:00:06.90,subtitle_5,,0,0,0,,{\pos(361,939)}when you ask a computer
+Dialogue: 0,0:00:05.00,0:00:06.90,subtitle_6,,0,0,0,,{\pos(359,983)}to do it.
+Dialogue: 0,0:00:07.00,0:00:09.30,subtitle_7,,0,0,0,,{\pos(362,940)}Computer is perfect
+Dialogue: 0,0:00:07.00,0:00:09.30,subtitle_8,,0,0,0,,{\pos(359,986)}every time.
+Dialogue: 0,0:00:09.40,0:00:12.00,subtitle_9,,0,0,0,,{\pos(360,938)}Same circle,
+Dialogue: 0,0:00:09.40,0:00:12.00,subtitle_10,,0,0,0,,{\pos(362,982)}a million times over.
+Dialogue: 0,0:00:12.00,0:00:13.30,subtitle_11,,0,0,0,,{\pos(359,959)}But look at this one.
+Dialogue: 0,0:00:13.40,0:00:15.40,subtitle_12,,0,0,0,,{\pos(361,937)}It's crooked because
+Dialogue: 0,0:00:13.40,0:00:15.40,subtitle_13,,0,0,0,,{\pos(359,984)}your hand shook.
+Dialogue: 0,0:00:15.40,0:00:16.50,subtitle_14,,0,0,0,,{\pos(362,962)}It's lopsided because
+Dialogue: 0,0:00:16.50,0:00:18.10,subtitle_15,,0,0,0,,{\pos(360,961)}you were thinking about
+Dialogue: 0,0:00:17.00,0:00:18.10,subtitle_16,,0,0,0,,{\pos(360,986)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}something else.
+Dialogue: 0,0:00:18.40,0:00:19.70,subtitle_17,,0,0,0,,{\pos(359,961)}It doesn't close perfectly
+Dialogue: 0,0:00:19.80,0:00:21.30,subtitle_18,,0,0,0,,{\pos(360,940)}because you rushed
+Dialogue: 0,0:00:19.80,0:00:21.30,subtitle_19,,0,0,0,,{\pos(359,985)}the ending.
+Dialogue: 0,0:00:21.40,0:00:23.30,subtitle_20,,0,0,0,,{\pos(360,939)}Nobody else on earth
+Dialogue: 0,0:00:21.40,0:00:23.30,subtitle_21,,0,0,0,,{\pos(360,981)}would draw this
+Dialogue: 0,0:00:23.40,0:00:24.90,subtitle_22,,0,0,0,,{\pos(359,962)}exact circle again.
+Dialogue: 0,0:00:25.00,0:00:27.00,subtitle_23,,0,0,0,,{\pos(359,941)}Not even you,
+Dialogue: 0,0:00:25.00,0:00:27.00,subtitle_24,,0,0,0,,{\pos(359,986)}if you tried again.
+Dialogue: 0,0:00:27.00,0:00:28.10,subtitle_25,,0,0,0,,{\pos(359,962)}That's the thing
+Dialogue: 0,0:00:27.50,0:00:28.10,subtitle_26,,0,0,0,,{\pos(360,986)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}about people.
+Dialogue: 0,0:00:28.50,0:00:30.60,subtitle_27,,0,0,0,,{\pos(359,962)}We'renotvaluable
+Dialogue: 0,0:00:29.50,0:00:32.80,subtitle_28,,0,0,0,,{\pos(359,985)}because we're perfect.
+Dialogue: 0,0:00:30.90,0:00:32.80,subtitle_29,,0,0,0,,{\pos(361,936)}We're valuable
+Dialogue: 0,0:00:33.00,0:00:33.60,subtitle_30,,0,0,0,,{\pos(361,962)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Every flaw is proof
+Dialogue: 0,0:00:34.00,0:00:36.00,subtitle_31,,0,0,0,,{\pos(361,945)}someonewas
+Dialogue: 0,0:00:34.50,0:00:35.60,subtitle_32,,0,0,0,,{\pos(361,985)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}actually there.
+Dialogue: 0,0:00:36.00,0:00:38.10,subtitle_33,,0,0,0,,{\pos(360,939)}A machine can copy
+Dialogue: 0,0:00:36.00,0:00:39.60,subtitle_34,,0,0,0,,{\pos(361,985)}what you make.
+Dialogue: 0,0:00:38.50,0:00:39.60,subtitle_35,,0,0,0,,{\pos(361,960)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}It can't copy
+Dialogue: 0,0:00:40.00,0:00:42.00,subtitle_36,,0,0,0,,{\pos(359,942)}So stop trying
+Dialogue: 0,0:00:40.00,0:00:42.00,subtitle_37,,0,0,0,,{\pos(359,985)}to be perfect.
+Dialogue: 0,0:00:42.00,0:00:43.70,subtitle_38,,0,0,0,,{\pos(361,937)}Perfect is
+Dialogue: 0,0:00:42.00,0:00:43.70,subtitle_39,,0,0,0,,{\pos(361,985)}replaceable.
+Dialogue: 0,0:00:44.00,0:00:45.60,subtitle_40,,0,0,0,,{\pos(361,952)}And if you want
+Dialogue: 0,0:00:45.00,0:00:45.60,subtitle_41,,0,0,0,,{\pos(360,986)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}to keep growing
+Dialogue: 0,0:00:46.00,0:00:47.40,subtitle_42,,0,0,0,,{\pos(360,963)}without chasing perfect,
+Dialogue: 0,0:00:47.50,0:00:48.80,subtitle_43,,0,0,0,,{\pos(362,961)}CommentEvoLVE
+Dialogue: 0,0:00:48.90,0:00:50.20,subtitle_44,,0,0,0,,{\pos(361,938)}and I'll send you
+Dialogue: 0,0:00:48.90,0:00:50.20,subtitle_45,,0,0,0,,{\pos(360,983)}the affirmations
+Dialogue: 0,0:00:50.30,0:00:51.70,subtitle_46,,0,0,0,,{\pos(359,962)}that help you do it.

@@ -1,0 +1,9 @@
+:root{
+  --bg:#0B0D10; --text:#F5F5F2; --accent:#FF7A1A; --accent-light:#FFB37A;
+  --good:#3DDC97; --bad:#FF4D4D; --muted:#9AA0A6;
+  --ink:#141414; --paper:#E9E7E2; --paper-border:#D8D5CE; --paper-ink:#141414; --paper-muted:#5A564E;
+  --card:#12161E; --line:#262E3A;
+}
+/* Static solid stages only (upload-77). No ShaderBackground, no Pixelfx backdrop, no animated gradient. */
+/* Captions: Inter 800 word-synced; active word = bold + thin corner-dotted selection box in accent. NEVER the black-on-#FFD400 flood box. */
+/* Watermark: @thewrapper.economy, bottom-right, Inter 700 ~30px, white 55-65% opacity. */

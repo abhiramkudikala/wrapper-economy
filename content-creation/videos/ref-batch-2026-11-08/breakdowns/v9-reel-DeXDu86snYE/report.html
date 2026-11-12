@@ -1,0 +1,341 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-DeXDu86snYE.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-DeXDu86snYE.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 3D render 78% + code / template render 22%; overlays: styled text, static sticker, subtitles, title (composited in code / an editor); audio: voice + music 80.7BPM (stock library music) + 35 sound effects; packaging: 22 subtitle lines, styled text ×5, text labels ×13, stickers / GIFs ×3, 26 sound effects land on text / sticker pops</p>
+<ul>
+<li>29.6s · 720×1280 · 30.0fps · 9:16; 5 shots, 5.92s average; transitions: cut×4</li>
+<li>Confidence (duration-weighted) 88%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 5/5 shots by eye; merged into the verdict</li>
+<li>Remake: 4 3D render shots → 3 generation units, 3 Seedance 2.5 calls; code render / screen capture 1 shot → 1 code project (see “Remake plan”)</li>
+<li>⚠️ 1 open questions, see “Open questions” first: voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.777;background:rgb(14,165,233)' title='3D render'>3D render 78%</div><div class='bar' style='flex:0.223;background:rgb(245,158,11)' title='code / template render'>code / template render 22%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>The balloon</td><td>product</td><td>Glossy saturated-orange latex balloon, perfect ellipsoid, soft white specular band, small knotted tail at the bottom</td><td>Protagonist — the object the viewer is made to wait for; revealed at ~12s to be</td><td>—</td><td>#1, #2, #3, #4, #5</td></tr><tr><td>B</td><td>The needle</td><td>other</td><td>Long thin steel needle, vertical, reflective shaft, sharp point</td><td>Antagonist / promise — descends for 23 seconds and finally pops the balloon</td><td>—</td><td>#1, #2, #3, #4, #5</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Black void (3D scene)</td><td>Whole video</td><td>Pure black background, single warm key light from upper right, orange balloon as the only object</td><td>#1, #2, #3, #4, #5</td></tr><tr><td>S2</td><td>Phone mockup (composited Instagram feed)</td><td>~16-21.7s</td><td>iPhone-style frame centred on black, &#x27;For you&#x27; feed, &#x27;your.brand&#x27; / &#x27;FYD Studios&#x27; accounts, fast clips inside</td><td>#2</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>FRAMES TO IMPACT countdown (shots #1, #2): Large white numerals 209→001, bottom-centre, 0-7.7s; turns orange under 040; the hook that makes viewers wait</li>
+<li>&#x27;watching X.Xs&#x27; pill (shots #2, #3, #4, #5): Small dark pill with orange dot, top-centre, live elapsed timer 7.5-29.5s; narrates the viewer&#x27;s own retention back to them</li>
+<li>Wireframe mesh overlay (shots #2): Orange triangle mesh over the dented balloon + micro-labels &#x27;balloon_latex.mesh 127,680 polys / needle_steel.mesh 1.0 mm / no camera. no balloon.&#x27;, ~12-14.5s —</li>
+<li>FYD Studios logo (shots #5): Flat orange 4-point-star mark + &#x27;FYD STUDIOS&#x27; wordmark, ~24-29.6s</li>
+<li>DM &#x27;POP&#x27; CTA pill (shots #5): Outlined pill, &#x27;DM &quot;POP&quot; for a free ad idea&#x27;, + &#x27;fydstudios.com&#x27;, ~26-29.6s</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -16.9 dBFS, peak -1.8 dBFS; each clip carries its own sound (background jumps 11.3dB at cuts vs 7.0dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); music: stock library music; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>32% of the duration; pitch about 128.2Hz (male-leaning); sung</li>
+<li>Source: to confirm (tts 43%, human_recording 43%, ai_video_native 14%)</li>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>Tempo: 80.7 BPM (or 40.4/161.5); key F major (confidence 0.885); 57% of the duration (0.0–17.0s); section changes at 7.0s, 16.0s; ending: ends_early</li>
+<li>Cuts vs beat: 0% of cuts land on a beat (chance: about 11%)</li>
+<li>Source: stock library music (existing_library 60%, ai_generated 20%, popular_song 20%)</li>
+<ul>
+<li>The music is a bed under the picture: in a regular video the bed usually comes from a stock library (prior)</li>
+<li>How to confirm: Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; &quot;original sound - @creator&quot; → uploaded by the creator (for music videos, usually an AI song)</li>
+<li>How to confirm: Run it through Shazam / ACRCloud or another song-ID service: a hit means an existing song</li>
+</ul>
+<li>Remake: The original track leans stock library music: search a library by BPM / mood / key for a similar track, or generate a royalty-free track in a similar style with AI</li>
+</ul>
+<p><b>Sound effects</b> (35)</p>
+<details><summary>all 35 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.61s</td><td>pop</td><td>text label &quot;189&quot; appears</td><td>counter &quot;189&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>0.99s</td><td>whoosh</td><td>text label &quot;174&quot; appears</td><td>counter &quot;174&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.62s</td><td>pop</td><td>text label &quot;159&quot; appears</td><td>counter &quot;159&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.99s</td><td>whoosh</td><td>text label &quot;144&quot; appears</td><td>counter &quot;144&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.58s</td><td>pop</td><td>text label &quot;129&quot; appears</td><td>counter &quot;129&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.00s</td><td>whoosh</td><td>text label &quot;114&quot; appears</td><td>counter &quot;114&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.45s</td><td>ding</td><td>text label &quot;099&quot; appears</td><td>counter &quot;099&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.04s</td><td>pop</td><td>text label &quot;084&quot; appears</td><td>counter &quot;084&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.49s</td><td>whoosh</td><td>text label &quot;069&quot; appears</td><td>counter &quot;069&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.97s</td><td>ding</td><td>text label &quot;054&quot; appears</td><td>counter &quot;054&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.47s</td><td>ding</td><td>text label &quot;039&quot; appears</td><td>counter &quot;039&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>6.11s</td><td>ding</td><td>text label &quot;024&quot; appears</td><td>counter &quot;024&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.49s</td><td>ding</td><td>text label &quot;watching 17.7s N&quot; appears</td><td>counter &quot;watching 17.7s N&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.97s</td><td>pop</td><td>styled text &quot;that&quot; appears</td><td>subtitle &quot;A balloon that&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.06s</td><td>whoosh</td><td>text label &quot;balloon_latex.me&quot; appears</td><td>subtitle &quot;327,680po1ys 1.0&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.99s</td><td>ding</td><td>text label &quot;noballoon&quot; appears</td><td>subtitle &quot;And you&#x27;re still&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.51s</td><td>ding</td><td>text label &quot;waiting for it t&quot; appears</td><td>subtitle &quot;waiting for it t&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>15.31s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>17.53s</td><td>pop</td><td>—</td><td>subtitle &quot;that was&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>17.72s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>19.18s</td><td>ding</td><td>—</td><td>subtitle &quot;We&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>21.08s</td><td>pop</td><td>text label &quot;can&#x27;t scroll pas&quot; appears</td><td>styled text &quot;can&#x27;t scroll pas&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.52s</td><td>click</td><td>—</td><td>counter &quot;watching 23.2s&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>21.65s</td><td>pop</td><td>—</td><td>counter &quot;watching 23.2s&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>21.86s</td><td>ding</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>22.93s</td><td>hit</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>22.99s</td><td>hit</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>24.46s</td><td>pop</td><td>text label &quot;STUDIOS&quot; appears</td><td>title &quot;FYD&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.01s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>25.47s</td><td>whoosh</td><td>—</td><td>subtitle &quot;STUDIOS&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>25.95s</td><td>ding</td><td>—</td><td>text label &quot;DM&quot;Pop&quot;for a fre&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>26.62s</td><td>pop</td><td>—</td><td>subtitle &quot;fydstudios.com&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>26.96s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>27.88s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>28.09s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Glossy 3D product-render minimalism: one orange balloon on a black void, warm specular, flat orange/white typography, meta retention-hook copy</li>
+<li>Framing: shot size medium close-up 94%, close-up 6%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 89%, moving camera (gimbal / handheld pan) 11%; typical move push-in</li>
+<li>Lighting: night / low-light ambient, no dedicated fill. Key light frame right (side light), from above (ceiling light / street lamp / high source); lighting ratio about 3.2:1 (1.7 stops); hard light (sharp shadow edge); colour temperature neutral (about 5000K); subject and background differ in colour temperature: mixed sources (e.g. warm lamp + cool window light / screen); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: vivid, high saturation; high saturation, normal contrast, normal blacks, overall neutral</li>
+<li>Editing: 8.1 cuts per minute, 5.92s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>fixed camera (tripod / mount / on the desk)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>Virtual 3D camera only: locked-off wide (0-1.8s), slow macro push-in on the balloon crown (1.8-16s), held macro for the pierce/pop (21.7-24s). No real camera.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>Blender / Cinema 4D / Houdini-style 3D render (balloon soft-body + needle), composited and captioned in an editor (After Effects / CapCut-class tool); phone mockup is a UI composite</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>hard light (sharp shadow edge)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>neutral (about 5000K)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>3D studio lighting, not photographed: warm key from upper frame-right, soft specular band across the balloon, pure black void background, no fill — the balloon&#x27;s own bounce lights the dent interior. Wireframe reveal (12-14.5s) is lit by the mesh itself.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>vivid, high saturation</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Vivid high-saturation orange (#E85A17-ish) on black; neutral-to-warm; crushed blacks, glossy highlights; captions white with the key word in orange; logo flat orange gradient</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>22 subtitle lines (bottom/middle/top, up to 2 rows): black text, keywords highlighted in grey, line height 2.2%; entrance: hard in×9, type-on×7, fade in×1, scale pop×1; keywords change colour as they are spoken</li>
+<li>styled text ×5 (large size, multi-colour / gradient, tilted, orange fill, moves with the picture, no outline or box): &quot;for 7&quot;, &quot;that&quot;, &quot;that was your &quot;, &quot;can&#x27;t scroll&quot;, &quot;can&#x27;t scroll p&quot;</li>
+<li>title ×2: &quot;FYD&quot;, &quot;STUDIOS&quot;</li>
+<li>text label ×14: &quot;REC00:00:04:07&quot;, &quot;balloon_latex.&quot;, &quot;no camera.no b&quot;, &quot;1.0mm&quot;, &quot;noballoon&quot;, &quot;nocamera.&quot; …</li>
+<li>counter ×16: &quot;204&quot;, &quot;189&quot;, &quot;174&quot;, &quot;159&quot;, &quot;144&quot;, &quot;129&quot; …</li>
+<li>Stickers / GIFs: &#x27;100MM MACRO&#x27; top-right camera-HUD label (follows the &#x27;85MM&#x27; label of shot 001) ×1, Orange wireframe triangle-mesh overlay over the dented balloon (3D viewport reveal, not a sticker) ×1, Phone mockup frame (iPhone-style device + Instagram feed UI) composited over black, with clips playing inside ×1</li>
+<li>SFX hits on: counter_in ×15, subtitle in ×8, cut ×3, styled text in ×1, title in ×1, text label in ×1</li>
+<li>Placed by spoken line ×7 (with new wording they follow the line, not the old second): text label &quot;1.0mm&quot; → 0.0s into &quot;327,680po1ys 1.0mm&quot;, on &quot;10mm&quot;, text label &quot;FYD Studios&quot; → 2.5s into &quot;FYD Studios&quot;, on &quot;fydstudios&quot;, Orange wireframe triangl → 0.0s into &quot;327,680po1ys 1.0mm&quot; …</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (55 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–1.80s</td><td>subtitle</td><td>85MM</td><td>black text, keywords highlighted in grey, line height 1.9% (about 24px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–7.70s</td><td>text label</td><td>REC00:00:04:07</td><td>black text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–7.60s</td><td>subtitle</td><td>FRAMES TO IMPACT</td><td>black text, line height 1.5% (about 19px)</td><td>fade out</td><td>—</td></tr><tr><td>0.00–0.10s</td><td>counter</td><td>204</td><td>white text, black outline, line height 4.8% (about 61px)</td><td>hard out</td><td>—</td></tr><tr><td>0.50–0.60s</td><td>counter</td><td>189</td><td>white text, brown outline, line height 4.8% (about 62px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>1.00–1.10s</td><td>counter</td><td>174</td><td>white text, black outline, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>1.50–1.60s</td><td>counter</td><td>159</td><td>white text, black outline, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>1.80–7.70s</td><td>subtitle</td><td>100MMMACRO</td><td>black text, bold, line height 1.5% (about 19px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>2.00–2.10s</td><td>counter</td><td>144</td><td>white text, black outline, line height 5.0% (about 64px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>2.50–2.60s</td><td>counter</td><td>129</td><td>white text, line height 5.0% (about 64px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>3.00–3.10s</td><td>counter</td><td>114</td><td>white text, black outline, line height 5.0% (about 64px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>3.50–3.70s</td><td>counter</td><td>099</td><td>white text, brown outline, line height 4.8% (about 62px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>4.00–4.10s</td><td>counter</td><td>084</td><td>white text, black outline, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>4.50–4.60s</td><td>counter</td><td>069</td><td>white text, black outline, line height 4.8% (about 62px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>5.00–5.10s</td><td>counter</td><td>054</td><td>white text, brown outline, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>5.50–5.60s</td><td>counter</td><td>039</td><td>orange text, keywords highlighted in brown, line height 4.8% (about 61px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>6.00–6.10s</td><td>counter</td><td>024</td><td>orange text, keywords highlighted in brown, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>6.50–7.10s</td><td>counter</td><td>001</td><td>orange text, keywords highlighted in brown, line height 4.8% (about 61px)</td><td>fade in</td><td>—</td></tr><tr><td>7.50–21.10s</td><td>counter</td><td>watching 17.7s ⏎ Now imagine</td><td>black text, keywords highlighted in white, line height 2.0% (about 26px)</td><td>fade in / shrink out</td><td>ding</td></tr><tr><td>7.50–10.80s</td><td>subtitle · follows an object</td><td>You just watched a balloon</td><td>white text, white outline, keywords highlighted in brown, line height 2.9% (about 37px)</td><td>type-on / fade out</td><td>—</td></tr><tr><td>8.50–10.80s</td><td>subtitle</td><td>for 7 seconds.</td><td>brown text, line height 4.6% (about 59px)</td><td>hard out</td><td>—</td></tr><tr><td>9.50–9.70s</td><td>styled text</td><td>for 7</td><td>white text, brown outline, keywords highlighted in orange, line height 4.8% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.00–12.60s</td><td>subtitle · follows an object</td><td>A balloon that</td><td>orange text, white outline, line height 2.7% (about 34px)</td><td>type-on / fade out (bounces / changes colour midway)</td><td>pop</td></tr><tr><td>11.00–11.30s</td><td>styled text</td><td>that</td><td>orange text, line height 3.0% (about 38px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>11.50–12.60s</td><td>subtitle</td><td>doesn&#x27;t exist.</td><td>black text, keywords highlighted in orange, line height 4.4% (about 56px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>12.00–14.10s</td><td>subtitle</td><td>327,680po1ys ⏎ 1.0mm</td><td>black text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>whoosh</td></tr><tr><td>12.00–14.10s</td><td>text label</td><td>balloon_latex.mesh ⏎ needle_steel.mesh</td><td>black text, keywords highlighted in orange, line height 1.5% (about 19px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>12.00–12.60s</td><td>text label</td><td>no camera.no balloon</td><td>black text, line height 1.7% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>12.00–12.10s</td><td>text label</td><td>1.0mm</td><td>brown text, keywords highlighted in brown, line height 1.6% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.00–15.90s</td><td>subtitle · follows an object</td><td>And you&#x27;re still here,</td><td>black text, white outline, line height 2.8% (about 36px)</td><td>type-on / hard out (bounces / changes colour midway)</td><td>ding</td></tr><tr><td>13.00–13.60s</td><td>text label</td><td>noballoon</td><td>black text, keywords highlighted in grey, line height 1.6% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.00–13.60s</td><td>text label</td><td>nocamera.</td><td>black text, keywords highlighted in grey, line height 1.3% (about 17px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>subtitle</td><td>needle steel mesh</td><td>black text, line height 1.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.00–14.10s</td><td>subtitle</td><td>nocamera ne balloon</td><td>black text, keywords highlighted in grey, line height 1.6% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.00–14.10s</td><td>subtitle</td><td>1-0mm</td><td>black text, keywords highlighted in grey, line height 1.6% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–15.60s</td><td>subtitle · follows an object</td><td>waiting for it to pop.</td><td>white text, brown outline, keywords highlighted in orange, line height 5.7% (about 73px)</td><td>type-on / hard out</td><td>ding</td></tr><tr><td>15.00–16.10s</td><td>text label</td><td>your.brand</td><td>white text, line height 2.8% (about 36px)</td><td>hard out</td><td>—</td></tr><tr><td>16.00–19.10s</td><td>subtitle · follows an object</td><td>Now imagine</td><td>black text, white outline, line height 3.0% (about 39px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>16.00–21.10s</td><td>text label</td><td>9:41</td><td>white text, line height 1.7% (about 22px)</td><td>pop / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>16.00–16.10s</td><td>text label</td><td>For you</td><td>white text, line height 3.2% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>16.50–21.10s</td><td>text label</td><td>Foryou</td><td>black text, white outline, line height 2.1% (about 27px)</td><td>fade in</td><td>—</td></tr><tr><td>16.50–18.10s</td><td>text label</td><td>your.brand</td><td>grey text, keywords highlighted in white, line height 2.0% (about 25px)</td><td>slide in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>16.50–21.10s</td><td>subtitle</td><td>FYD Studios</td><td>black text, line height 2.0% (about 26px)</td><td>fade in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>17.50–17.60s</td><td>subtitle</td><td>that was</td><td>white text, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>18.00–19.10s</td><td>styled text</td><td>that was your brand.</td><td>orange text, keywords highlighted in white, line height 6.0% (about 77px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>19.00–19.10s</td><td>subtitle</td><td>We</td><td>black text, white outline, line height 2.7% (about 34px)</td><td>hard out</td><td>ding</td></tr><tr><td>19.00–21.10s</td><td>text label</td><td>FYD Studios</td><td>black text, white outline, line height 2.0% (about 26px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>19.50–21.10s</td><td>subtitle · follows an object</td><td>We make films people</td><td>black text, white outline, line height 3.0% (about 38px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>19.50–20.70s</td><td>styled text</td><td>can&#x27;t scroll</td><td>orange text, line height 4.3% (about 55px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>20.00–20.10s</td><td>subtitle</td><td>FYDStudios</td><td>black text, white outline, line height 1.8% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.00–21.10s</td><td>styled text</td><td>can&#x27;t scroll past.</td><td>orange text, line height 5.3% (about 68px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>21.00–21.10s</td><td>text label</td><td>46EEK572</td><td>grey text, grey outline, line height 2.7% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.50–22.60s</td><td>subtitle</td><td>22.7s</td><td>black text, line height 1.9% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>25.40–29.60s</td><td>subtitle</td><td>STUDIOS</td><td>orange text, keywords highlighted in brown, line height 2.3% (about 30px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>26.50–29.60s</td><td>subtitle</td><td>fydstudios.com</td><td>grey text, line height 1.7% (about 22px)</td><td>pop</td><td>pop</td></tr></tbody></table>
+</details>
+<p><b>Stickers / GIFs / picture-in-picture</b></p>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Position</th><th>Motion</th><th>Confidence</th><th>Crop</th></tr></thead><tbody><tr><td>1.80–7.70s</td><td>&#x27;100MM MACRO&#x27; top-right camera-HUD label (follows the &#x27;85MM&#x27; label of shot 001)</td><td>top-right corner</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>12.00–14.50s</td><td>Orange wireframe triangle-mesh overlay over the dented balloon (3D viewport reveal, not a sticker)</td><td>full frame, over the balloon</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>16.00–21.70s</td><td>Phone mockup frame (iPhone-style device + Instagram feed UI) composited over black, with clips playing inside</td><td>centred, ~60% of frame height</td><td>static</td><td>confirmed</td><td>—</td></tr></tbody></table>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>12.00s</td><td>text label &quot;1.0mm&quot;</td><td>0.0s into &quot;327,680po1ys 1.0mm&quot;, on &quot;10mm&quot;</td></tr><tr><td>12.00s</td><td>Orange wireframe triangl</td><td>0.0s into &quot;327,680po1ys 1.0mm&quot;</td></tr><tr><td>16.00s</td><td>Phone mockup frame (iPho</td><td>0.5s before &quot;FYD Studios&quot;</td></tr><tr><td>18.00s</td><td>styled text &quot;that was your &quot;</td><td>1.5s into &quot;FYD Studios&quot;</td></tr><tr><td>19.00s</td><td>text label &quot;FYD Studios&quot;</td><td>2.5s into &quot;FYD Studios&quot;, on &quot;fydstudios&quot;</td></tr><tr><td>19.50s</td><td>styled text &quot;can&#x27;t scroll&quot;</td><td>3.0s into &quot;FYD Studios&quot;</td></tr><tr><td>21.00s</td><td>styled text &quot;can&#x27;t scroll p&quot;</td><td>4.5s into &quot;FYD Studios&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>4 3D render shots → 3 generation units, 3 Seedance 2.5 calls; code render / screen capture 1 shot → 1 code project</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 4 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 3 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, counter, styled text, sticker on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1</td><td>0.0–1.8s</td><td>1.8s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#2</td><td>1.8–21.7s</td><td>19.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 2&#x27;s first frame (shots/shot_002_first.jpg)</td></tr><tr><td>G3</td><td>#3–#4</td><td>21.7–23.0s</td><td>1.3s</td><td>multi-shot</td><td>first frame = last frame of G2, continue the action</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #1 · 1.8s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 0.0–1.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 黑色背景中央一个橙色气球，表面光滑有高光，顶部一根垂直钢针正向下逼近，电影感3D渲染，竖屏9:16</li>
+<li>Generate 4s and trim to 1.8s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), neutral (about 5000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+钢针从画面顶部匀速垂直下降，气球静止，镜头缓慢推近，倒计时数字不断减少
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+A steel needle descends vertically from the top of frame toward a glossy orange balloon centred on a pure black background; slow push-in; a large countdown number ticks down at the bottom.
+</pre>
+</details>
+<p><b>G2 · 3D render · shots #2 · 19.9s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 1.8–21.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 黑色背景上橙色气球顶部被钢针压出深窝的微距特写，3D渲染，高光柔和，竖屏9:16</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), neutral (about 5000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+钢针缓慢压入气球顶部形成深窝，气球表面平滑变形，镜头缓慢推近；随后画面切换成线框网格透视，再切到手机样机播放快剪蒙太奇
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Extreme macro of a steel needle pressing a deep dent into the crown of a glossy orange balloon, smooth 3D soft-body deformation, slow push-in; the render briefly switches to an orange wireframe mesh, then cuts to a phone mockup playing a fast montage.
+</pre>
+</details>
+<p><b>G3 · 3D render · shots #3, #4 · 1.3s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 21.7–23.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 橙色气球顶部深窝特写，钢针尖端触到窝底，黑色背景，3D渲染微距</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), neutral (about 5000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–0.5s): 针尖轻触气球凹陷底部，画面几乎静止，等待引爆
+Shot 2 (0.5–1.3s): 钢针刺入气球，表面被拉长、变薄、发白，紧绷到极限
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-0.5s): Macro of a needle tip touching the floor of a deep dent in a glossy orange balloon on black; near-static hold, tension before the pop.
+Shot 2 (0.5-1.3s): A needle pierces a glossy orange balloon; the membrane stretches, thins and turns pale around the puncture, macro 3D render.
+</pre>
+</details>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #5 (23.0–29.6s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>data chart: SVG / D3 scales for axes and marks, numbers counted up with interpolate(), bars / lines grown with spring()</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#5</td><td>23.0–29.6s</td><td>data chart</td><td>Segment A (~23.0-24.0s): the balloon finally pops — orange latex shards scatter across the black frame as the needle retracts upward. Segment B (~24.0-29.6s): black screen, the FYD Studios 4-point-star mark fades/scales in (orange gradient), &#x27;FYD STUDIOS&#x27; wordmark below it, then the pill CTA &#x27;DM &quot;POP&quot; for a free ad idea&#x27; and &#x27;fydstudios.com&#x27; fade in. The &#x27;watching X.Xs&#x27; pill keeps counting to 29.5s.</td><td>static</td><td>ground #060203 · #fda75e #2a1109 #502b1e #e15916</td><td>watching 23.2s / watching 23.7s / watching 24.2s / watching24.7s / watching25.2s / watching 25.7s</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #5 23.0–29.6s · 8 events</summary>
+<img class='sb' src="shots/shot_005_strip.jpg" alt="#5 23.0–29.6s" loading="lazy">
+<ul>
+<li>Ground #060203; other main colours #fda75e #2a1109 #502b1e #e15916</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_005_elements.jpg" alt="#5 23.0–29.6s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 40%–47%, y 8%–10% · #514f52 · <a href="shots/shot_005_st_01.jpg">crop</a></li>
+<li>Continuous layer: 2% of the frame moves through the whole shot (x 20%–80%, y 8%–55%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>23.07–23.87s · top (x 47%–60%, y 0%–21%) · disappears, unfolds upward (draw-on / grow / wipe), ease-in-out · #36302f · text “watching 23.2s / watching 23.7s / watching 24.2s” · <a href="shots/shot_005_el_01.jpg">crop</a></li>
+<li>23.13–23.60s · top right (x 56%–100%, y 9%–35%) · disappears, moves rightward, linear · #ff7a36 · <a href="shots/shot_005_el_02.jpg">crop</a></li>
+<li>23.20–23.33s · top left (x 0%–22%, y 15%–31%) · changes, moves leftward, instant · #0a0301 · <a href="shots/shot_005_el_03.jpg">crop</a></li>
+<li>23.40–23.80s · bottom right (x 71%–91%, y 89%–100%) · changes, moves rightward, ease-in-out · #020003 · <a href="shots/shot_005_el_04.jpg">crop</a></li>
+<li>23.47–23.67s · bottom right (x 93%–100%, y 76%–87%) · disappears, moves downward, linear · #3c170a · <a href="shots/shot_005_el_05.jpg">crop</a></li>
+<li>23.47–23.67s · bottom left (x 0%–4%, y 76%–82%) · disappears, ease-out · #381706 · <a href="shots/shot_005_el_06.jpg">crop</a></li>
+<li>26.47–26.93s · bottom (x 22%–78%, y 75%–80%) · changes, ease-out · #451915 · text “STUDIOS / DM &quot;pop&quot; for a free ad idea / DM&quot;Pop&quot;for a free ad idea” · <a href="shots/shot_005_el_07.jpg">crop</a></li>
+<li>26.73–26.93s · bottom (x 40%–58%, y 81%–84%) · appears, slides rightward, linear · #363336 · text “fydstudios.com” · <a href="shots/shot_005_el_08.jpg">crop</a></li>
+</ul>
+</details>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>1.80s</td><td>3D render 86%</td><td>rendered by the creator</td><td>subtitle, title</td><td>smooth move</td><td>Wide shot, full orange balloon centred o…</td><td>AI generation / 3D render · G1</td></tr><tr><td>2</td><td>00:01.800</td><td>19.87s</td><td>3D render 88%</td><td>rendered by the creator</td><td>subtitle, title, styled text, static sticker</td><td>static (subject moves)</td><td>Segment A (1.8–~16s): extreme macro of t…</td><td>AI generation / 3D render · G2</td></tr><tr><td>3</td><td>00:21.667</td><td>0.53s</td><td>3D render 88%</td><td>rendered by the creator</td><td>title</td><td>static</td><td>Hard cut back from the phone mockup to t…</td><td>AI generation / 3D render · G3</td></tr><tr><td>4</td><td>00:22.200</td><td>0.80s</td><td>3D render 89%</td><td>rendered by the creator</td><td>title</td><td>smooth move</td><td>The needle pierces the balloon membrane:…</td><td>AI generation / 3D render · G3</td></tr><tr><td>5</td><td>00:23.000</td><td>6.60s</td><td>code / template render 90%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>Segment A (~23.0-24.0s): the balloon fin…</td><td>code render · Part 1</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:01.800 · 3D render + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 78%, code / template render 6%, AI-generated video 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 52% flat colour blocks, 95% of pixels use only 36 colours, 34% axis-aligned edges</li>
+<li>[spideyyy-agent review] Perfect balloon geometry: smooth ellipsoid, stable specular highlight, no deformation or flicker across 4 sampled frames</li>
+<li>[spideyyy-agent review] Flat pure-black background, zero sensor noise, 95% of pixels use only 36 colours (tool)</li>
+<li>[spideyyy-agent review] Needle descends in a perfectly straight vertical line with constant speed — keyframed 3D motion, not a physical rig</li>
+<li>[spideyyy-agent review] Countdown numerals and REC/85MM labels are composited overlays, not in-scene objects</li>
+<li>Picture: Wide shot, full orange balloon centred on black void, steel needle descending vertically from top frame edge toward the balloon crown. Slow push-in. Composited camera HUD: red REC dot + running timecode top-left, &#x27;85MM&#x27; top-right, &#x27;FRAMES TO IMPACT&#x27; + large countdown numerals (209→160) bottom-centre. No cut inside the shot.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right (side light); lighting ratio about 2.6:1 (1.4 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): FRAMES TO IMPACT / 204 / 189 / 174</li>
+<li>Text track (title/top): REC00:00:00:07 / 85MM / REC00:00:00:22 / REC00:00:01:07</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 黑色背景中央一个橙色气球，表面光滑有高光，顶部一根垂直钢针正向下逼近，电影感3D渲染，竖屏9:16</li>
+<li>Video prompt: 钢针从画面顶部匀速垂直下降，气球静止，镜头缓慢推近，倒计时数字不断减少</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:01.800–00:21.667 · 3D render + code / editor overlays (subtitles, title, styled text, static sticker)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 70%, code / template render 15%, AI-generated video 5%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): 9:41, For you, Foryou</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 9.30s, 15.77s</li>
+<li>Rendered texture: 50% flat colour blocks, 95% of pixels use only 59 colours, 49% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 3 frames, correlation 0.76) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Macro close-up of the balloon crown denting under the needle: deformation is smooth, symmetric and physically plausible for a 3D soft-body sim, with zero texture boiling or flicker</li>
+<li>[spideyyy-agent review] At ~12-14.5s the render switches to an orange wireframe mesh over the dent — the video itself reveals the CGI construction, with on-screen text &#x27;balloon_latex.mesh 127,680 polys / needle_steel.mesh 1.0 mm / no camera. no balloon.&#x27;</li>
+<li>[spideyyy-agent review] From ~16s the frame is a composited phone mockup (Instagram-style &#x27;For you&#x27; feed, account &#x27;your.brand&#x27; / &#x27;FYD Studios&#x27;) with fast clips playing inside the phone screen — a code/editor composite, not a camera shot</li>
+<li>[spideyyy-agent review] Tool merged two different segments into one 19.9s shot; see split_suggestion</li>
+<li>[spideyyy-agent review] This shot looks like several cuts merged; suggest splitting at 00:16.000 (3D render→code / template render): Hard cut at ~16s from full-screen 3D balloon to phone-mockup composite; the two halves have different production methods</li>
+<li>Picture: Segment A (1.8–~16s): extreme macro of the balloon crown as the needle presses a deep dent into it; camera slowly pushes in and reframes. Countdown runs 155→001, then captions appear word-by-word: &#x27;You just watched a balloon for 7 seconds.&#x27; / &#x27;A balloon that doesn&#x27;t exist.&#x27; / &#x27;And you&#x27;re still here, waiting for it to pop.&#x27; A persistent &#x27;watching X.Xs&#x27; pill appears top-centre from ~7.5s. Segment B (~16–21.7s): hard cut to a phone mockup centred on black; inside the phone a fast montage plays (snack/product ad, motorbike rider, sports car rear, couple by a car) while captions read &#x27;Now imagine that was your brand.&#x27; / &#x27;We make films people can&#x27;t scroll past.&#x27;</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frame right (side light); lighting ratio about 3.2:1 (1.7 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): FRAMES TO IMPACT / 144 / 129 / 114</li>
+<li>Text track (subtitle/bottom): balloon latex.mesh / 327,680p01ys / needle_steel/mesh / 1.0mm</li>
+<li>Text track (subtitle/middle): You just / You just watched a / You just watched a balloon / A balloon</li>
+<li>Text track (subtitle/middle): 9:41 / For you / Foryou / your.brand</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 黑色背景上橙色气球顶部被钢针压出深窝的微距特写，3D渲染，高光柔和，竖屏9:16</li>
+<li>Video prompt: 钢针缓慢压入气球顶部形成深窝，气球表面平滑变形，镜头缓慢推近；随后画面切换成线框网格透视，再切到手机样机播放快剪蒙太奇</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:21.667–00:22.200 · 3D render + code / editor overlays (title)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 72%, code / template render 13%, AI-generated video 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>The picture is large saturated colour fields with almost no material texture (9% fine-texture pixels; footage, AI and 3D renders keep fabric / skin / noise texture): vector / gradient graphics drawn by code</li>
+<li>Rendered texture: 59% flat colour blocks, 95% of pixels use only 55 colours, 62% axis-aligned edges</li>
+<li>[spideyyy-agent review] DISAGREE with tool (code_render 60%): these frames are the same 3D balloon macro as shot_002 — same dent geometry, same lighting, same &#x27;watching 21.8s&#x27; pill, needle touching the dent floor</li>
+<li>[spideyyy-agent review] No vector/flat-colour fields: the image is a continuous shaded 3D surface with soft specular falloff</li>
+<li>[spideyyy-agent review] The 21.67s boundary is just the cut back from the phone mockup to the full-screen balloon; nothing about the picture itself is code-rendered</li>
+<li>Picture: Hard cut back from the phone mockup to the full-screen 3D balloon macro. Needle tip touches the floor of the dent; balloon surface glows where the needle presses. &#x27;watching 21.8s&#x27; pill persists top-centre. Static framing, subject barely moves — a held breath before the pop.</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (title/top): watching / 22.2s</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 橙色气球顶部深窝特写，钢针尖端触到窝底，黑色背景，3D渲染微距</li>
+<li>Video prompt: 针尖轻触气球凹陷底部，画面几乎静止，等待引爆</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:22.200–00:23.000 · 3D render + code / editor overlays (title)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 71%, code / template render 14%, AI-generated video 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>The picture is large saturated colour fields with almost no material texture (6% fine-texture pixels; footage, AI and 3D renders keep fabric / skin / noise texture): vector / gradient graphics drawn by code</li>
+<li>Rendered texture: 59% flat colour blocks, 95% of pixels use only 47 colours, 61% axis-aligned edges</li>
+<li>[spideyyy-agent review] DISAGREE with tool (code_render 67%): needle visibly pierces and stretches the balloon membrane; the surface deforms and thins around the puncture with continuous shading — a 3D sim, not flat vector art</li>
+<li>[spideyyy-agent review] Lighting and specular stay consistent with shots 002/003; the 22.2s boundary is an artefact of the brightness change as the membrane stretches, not a production change</li>
+<li>Picture: The needle pierces the balloon membrane: the orange surface stretches, thins and turns translucent white around the puncture point as the needle sinks in. Camera holds the macro framing. The pop itself lands just after this shot ends (~23.0-23.5s).</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (title/top): watching / 22.7s</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 钢针刺穿橙色气球表面，膜被拉伸变薄发白，微距3D渲染</li>
+<li>Video prompt: 钢针刺入气球，表面被拉长、变薄、发白，紧绷到极限</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:23.000–00:29.600 · code / template render</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 58%, 3D render 29%, AI-generated video 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 72% flat colour blocks, 95% of pixels use only 8 colours, 35% axis-aligned edges</li>
+<li>96% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+<li>[spideyyy-agent review] First frame (23.07s) still shows the whole 3D balloon with the needle at its crown, then orange latex shards fly (~23.5s, confirmed in 1fps frames) — the pop is 3D, same render as shots 001-004</li>
+<li>[spideyyy-agent review] From ~24s the frame is pure black with a flat orange 4-point-star logo, &#x27;FYD STUDIOS&#x27; wordmark, pill CTA &#x27;DM POP for a free ad idea&#x27; and &#x27;fydstudios.com&#x27; — flat vector/code graphics, 96% of background pixels never change (tool)</li>
+<li>[spideyyy-agent review] Tool merged the 3D pop and the code logo outro into one shot; see split_suggestion</li>
+<li>[spideyyy-agent review] This shot looks like several cuts merged; suggest splitting at 00:24.000 (3D render→code / template render): Pop (3D) ends ~24s; logo/CTA outro (code render) runs 24-29.6s</li>
+<li>Picture: Segment A (~23.0-24.0s): the balloon finally pops — orange latex shards scatter across the black frame as the needle retracts upward. Segment B (~24.0-29.6s): black screen, the FYD Studios 4-point-star mark fades/scales in (orange gradient), &#x27;FYD STUDIOS&#x27; wordmark below it, then the pill CTA &#x27;DM &quot;POP&quot; for a free ad idea&#x27; and &#x27;fydstudios.com&#x27; fade in. The &#x27;watching X.Xs&#x27; pill keeps counting to 29.5s.</li>
+<li>Text track (text in the picture/bottom): FYD / STUDIOS</li>
+<li>Text track (text in the picture/bottom): STUDIOS / DM &quot;pop&quot; for a free ad idea / fydstudios.com / DM&quot;Pop&quot;for a free ad idea</li>
+<li>Text track (text in the picture/middle): FYD / FY! / FY!!</li>
+<li>Text track (text in the picture/top): watching 23.2s / watching 23.7s / watching 24.2s / watching24.7s</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>AVC Coding</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

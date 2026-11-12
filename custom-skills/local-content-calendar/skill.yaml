@@ -1,0 +1,24 @@
+name: local_content_calendar
+title: Content calendar
+description: Build the sustainable posting rhythm for The Wrapper Economy — cadence sized to capacity, recurring pillar × format × slot buckets, named series, reactive room. Owns the recurring system; filling a specific week is done in the calendar folder. Use when planning the operating rhythm or when cadence needs resizing.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_content_calendar:97810b1bba49a0ceb22d1681dac23a81f2dad4415b42dbdcc54261e46212ecb9
+  - MEMORY.md:content-creation-operation:2-posts-per-day-from-2026-09-30
+  - MEMORY.md:content-creation-operation:approval-before-scheduling-mandatory-2026-09-29
+  - MEMORY.md:content-creation-operation:media-mandatory-every-post-2026-10-02
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Planning and scheduling runs follow the 2x2 operating rule (9:00 AM flagship + 8:00 PM signal, X + LinkedIn only, approval and media gates intact), and the stale pilot cadence language (X 3 threads/week, LinkedIn 3x/week, IG 4x/week, Reddit warmup) does not reappear in any run output.
+    window_days: 21
+  rationale: 'local_content_calendar''s ''Current operating rhythm'' section is frozen at the Sept 22–28 pilot (X 3 threads/week, LinkedIn 3x/week, Instagram 4x/week, Reddit warmup). Every line of it contradicts Abhiram''s standing rules since: two posts per day per platform on X + LinkedIn only (9:00 AM flagship + 8:00 PM signal, since 2026-09-30), Instagram never drafted or queued by Muse, Reddit parked, approval mandatory before scheduling anything (2026-09-29), and media mandatory on every post (2026-10-02). A worker planning from this skill would build the wrong cadence on the wrong platforms. The section is rewritten to the current 2x2 operating rules and the buckets example is pointed at CONTENT_CALENDAR.md v2.'
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

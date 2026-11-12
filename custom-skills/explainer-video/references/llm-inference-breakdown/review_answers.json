@@ -1,0 +1,714 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-13.10",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat cream background, 95% of pixels use only 9 colours, 65% flat colour blocks (tool evidence).",
+    "Chat cards, chat bubbles, token counter and the GPU-memory grid are flat vector shapes with hard edges; no texture, grain or shading.",
+    "Background never changes while local elements move (2D compositing / code motion graphics)."
+   ],
+   "description": "Hook + problem setup on the cream canvas. A 'Support chat' card sits centre; chat bubbles pop in one by one ('Do you ship to Canada?', \"What's your refund policy?\", 'Items can be sent back'), a 'TOKENS 5' counter ticks, then three Request pills (Request 1: 32 tokens, Request 2: 22, Request 3: 25) appear at top with dashed arrows dropping into a 'GPU memory' grid whose coloured squares (blue, pink, purple) fill cell by cell. Bottom word captions, practicalskills.ai watermark bottom-centre.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "13.10-20.07",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "83% flat colour blocks, 5-colour palette, 98% of background pixels static while elements move (tool evidence).",
+    "GPU chip icon, coloured request dots and the time bars are flat vector shapes; the flame icon is a flat glyph."
+   ],
+   "description": "The cost of naive serving. A grey GPU chip icon sits top-centre; coloured request dots fly in toward it. Below, a horizontal 'GPU' time bar (orange/grey/green segments) fills left to right with a moving playhead line and a 'time' arrow; under it three stacked bars grow: 'WAITING' (long, orange), 'MANAGING MEMORY' (grey), 'USEFUL WORK' (short, green). An orange flame icon appears above the GPU. Ends with an orange bar wiping up from the bottom (transition).",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "20.07-20.20",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Single 0.13 s near-black frame; the caption word 'that's' carries across it and the next frame is the cream canvas again.",
+    "It is the middle of the orange wipe transition that ends shot 2, not a scene. Tool's cg_3d label (0.62) is a false split on a transition flash."
+   ],
+   "description": "Transition flash: one near-black frame inside the orange wipe from shot 2 to shot 4. No content of its own.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "20.20-29.53",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "74% flat colour blocks, 6-colour palette, 98% of background static (tool evidence).",
+    "The 'INFERENCE ENGINE' window is a flat macOS-style card (traffic-light dots); the brain icon, scheduler bars and memory grid are flat vector."
+   ],
+   "description": "Definition of an inference engine. A cream 'INFERENCE ENGINE' window card (macOS traffic-light dots) fades in centre and fills in: pink brain icon labelled 'TRAINED MODEL', then a 'SCHEDULER' block (R1-R4 horizontal blue bars) and a 'MEMORY' grid. A vertical line drops from the card to a GPU chip icon below. The card then slides left and the vLLM wordmark pops in right with a huge orange '3' and 'KEY TECHNIQUES' beneath it.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "vLLM wordmark",
+     "is_real_material": true,
+     "note": "real brand wordmark, rendered as a flat vector logo in-scene"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "29.53-40.60",
+   "label_probs": {
+    "code_render": 0.93,
+    "screen_capture": 0.05,
+    "cg_3d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "65% flat colour blocks, 97% of background static while bars animate (tool evidence).",
+    "The comparison chart is flat vector (blue bars, tan IDLE gaps, BUSY pill); no real UI chrome, no cursor, no window frame — the tool's screen_capture runner-up (0.29) is rejected on visual inspection."
+   ],
+   "description": "Technique 1: continuous batching. Big black title 'CONTINUOUS BATCHING' top. A 'STATIC BATCH' panel (4 slots, blue bars with tan IDLE gaps that shift as requests finish) sits above a 'CONTINUOUS' panel (4 slots, solid blue bars filling, green 'BUSY' pill). The static bars animate to show idle gaps, then the continuous bars fill solid to show the GPU staying busy.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "40.60-49.20",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "71% flat colour blocks, 21-colour palette, 97% of background static (tool evidence).",
+    "K/V matrices are flat grids of decimal numbers; the request tables are flat vector grids."
+   ],
+   "description": "Technique 2 setup: paged attention, part 1. Title 'PAGED ATTENTION' top. Token pills ('Items can be sent back in 30 days') sit left of two matrices labelled K and V — grids of small decimal numbers. The frame then shows four 'REQUEST 1-4' tables (grids of numbers) side by side.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "49.20-63.07",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "68% flat colour blocks, 7-colour palette (tool evidence).",
+    "The block table is a flat 2D grid of squares that fill one by one; no 3D shading, perspective or lighting — the tool's cg_3d runner-up (0.29) is rejected."
+   ],
+   "description": "Technique 2, part 2: the block table. A large empty grid (light tan cells) fills the frame; blue squares drop in one by one at scattered positions, then pink, purple and dark squares join until the grid is a mosaic. Below, a 'Block table' card (columns 0 1 2 3, values 3 17 42 66) and 'LIKE OS PAGES' with coloured dots and a green check appear.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "63.07-81.47",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "72% flat colour blocks, 11-colour palette, 97% of background static (tool evidence).",
+    "Token blocks, chat bubbles, the 'CACHE HIT' stamp and the prefill bar are all flat vector shapes."
+   ],
+   "description": "Technique 3: prefix caching. Title 'PREFIX CACHING' top. Left: a row of green 'CACHED' token blocks with a dashed arrow down to three rows of token blocks (green shared prefix boxed in orange, 'SAME PREFIX' label; blue, purple and pink tails). Right: a 'System prompt — 500 tokens' card, three black chat bubbles ('Where's my order?', 'Can I return shoes?', 'Do you ship to Canada?') whose grey token blocks fill green one row at a time, a tilted green 'CACHE HIT' stamp, and a 'PREFILL WORK' bar with a short orange segment.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "81.47-88.67",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "75% flat colour blocks, 14-colour palette, 96% of background static (tool evidence).",
+    "The transformer stack (Embedding / Attention / Feed-forward) and the vLLM R1-R12 grid are flat vector diagrams."
+   ],
+   "description": "Payoff. A transformer stack diagram (Embedding, Attention, Feed-forward, xN) with token pills ('What's your refund policy?') below it, and the big title 'WHAT IT CAN DO'. Then a vLLM grid (R1-R12) fills with green checkmarks, 'HOW' appears, and 'HOW EFFICIENTLY' replaces it with EFFICIENTLY in orange.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "vLLM label",
+     "is_real_material": true,
+     "note": "real brand name rendered as flat vector text in-scene"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "88.67-92.53",
+   "label_probs": {
+    "code_render": 0.95,
+    "cg_3d": 0.03,
+    "anim_2d": 0.02
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "82% flat colour blocks, 9-colour palette, 95% of adjacent frames exact duplicates (tool evidence).",
+    "LIKE / SAVE / SHARE with flat thumbs-up, bookmark and paper-plane icons; no camera, no texture."
+   ],
+   "description": "CTA / outro on the cream canvas. Three rows: a thumbs-up icon + 'LIKE', a green bookmark + 'SAVE', a blue paper plane + 'SHARE' — big black bold words. Below: 'Follow me for more such AI insights' and the large practicalskills.ai wordmark with its brain-and-gear logo, centred.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "practicalskills.ai wordmark",
+     "is_real_material": true,
+     "note": "creator's own brand mark, large, centre-bottom"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera — code-rendered vector, static frame, elements animate inside it; scene changes are orange wipe transitions",
+   "gear_guess": "Motion-graphics tool (After Effects / Remotion / Manim-style code render); no camera involved"
+  },
+  "lighting": {
+   "lighting_overall": "No lighting — flat vector, no shadows except soft card drop-shadows; the dark wipe frames are a near-black #12120D fill"
+  },
+  "grade": {
+   "grade_overall": "Flat, high-key cream (#F4EBCE) with warm-black text and saturated accents (orange #FF6416, blue #226BFF, green #17855C); no filmic grade"
+  },
+  "editing": {
+   "editing": "Long scenes (avg ~10 s), 9 real scenes + 1 transition flash; ~5.8 cuts/min; cuts are orange wipe transitions, not hard cuts; SFX (ding/pop/whoosh) land on text and graphic entrances, not on a music beat (no beat detected)"
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30 fps, H.264/AAC, 92.5 s; continuous male voiceover; quiet ambient music bed ~25 dB under the voice; word-by-word bottom captions"
+  }
+ },
+ "cast": {
+  "style": "Flat vector motion-graphics explainer, 9:16 vertical. Cream canvas (#F4EBCE) with warm-black text, bright orange accent, blue/purple/pink/green data colours. Bold sans titles, word-by-word bottom captions with an orange highlight on the spoken word, persistent practicalskills.ai watermark. No camera, no lighting, no people — everything is code-rendered vector.",
+  "characters": [],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "A flat cream canvas (code-rendered stage, 720x1280)",
+    "when": "whole video 0-92.5s",
+    "look": "Warm cream background #F4EBCE; dark near-black wipe transitions between scenes; vector cards, grids, bars and diagrams appear, animate and leave; word captions run along the bottom",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "practicalskills.ai wordmark + brain-and-gear logo",
+    "note": "Persistent bottom-centre watermark (0-88.9s, small) and large centre in the CTA (88.7-92.5s); '.ai' in orange",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "vLLM wordmark",
+    "note": "Real brand wordmark; large in shot 4 (with the orange '3') and as a small label in shot 9",
+    "shots": [
+     4,
+     9
+    ]
+   },
+   {
+    "name": "GPU chip icon",
+    "note": "Grey flat chip glyph, top-centre in shots 1-2, below the inference-engine window in shot 4",
+    "shots": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "name": "Pink brain icon",
+    "note": "Flat brain glyph labelled TRAINED MODEL inside the inference-engine window",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "name": "CACHE HIT stamp",
+    "note": "Tilted green outline stamp that pops onto the prefix-caching scene",
+    "shots": [
+     8
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": false,
+    "what": "GPU time bar + WAITING / MANAGING MEMORY / USEFUL WORK bars (shot 2) — in-picture vector graphic, not an overlay"
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": false,
+    "what": "STATIC BATCH slot 1 bar (shot 5) — in-picture vector bar"
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": false,
+    "what": "STATIC BATCH slot 2 bar (shot 5) — in-picture vector bar"
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": false,
+    "what": "STATIC BATCH slot 3 bar (shot 5) — in-picture vector bar"
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": false,
+    "what": "STATIC BATCH slot 4 bar (shot 5) — in-picture vector bar"
+   },
+   {
+    "id": "sticker_06",
+    "is_overlay": false,
+    "what": "CONTINUOUS batch bars (shot 5) — in-picture vector bars"
+   },
+   {
+    "id": "sticker_07",
+    "is_overlay": false,
+    "what": "Block table card (shot 7) — in-picture vector card"
+   },
+   {
+    "id": "sticker_08",
+    "is_overlay": false,
+    "what": "Chat bubble 'Where's my order?' + token blocks (shot 8) — in-picture vector graphic"
+   },
+   {
+    "id": "sticker_09",
+    "is_overlay": false,
+    "what": "Chat bubble 'Can I return shoes?' + token blocks (shot 8) — in-picture vector graphic"
+   },
+   {
+    "id": "sticker_10",
+    "is_overlay": false,
+    "what": "Chat bubble 'Do you ship to Canada?' + token blocks (shot 8) — in-picture vector graphic"
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_002",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_003",
+    "kind": "label"
+   },
+   {
+    "id": "text_005",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_007",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_008",
+    "kind": "title"
+   },
+   {
+    "id": "text_009",
+    "kind": "label"
+   },
+   {
+    "id": "text_010",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_012",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_011",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_013",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_015",
+    "kind": "label"
+   },
+   {
+    "id": "text_016",
+    "kind": "label"
+   },
+   {
+    "id": "text_017",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_019",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_020",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_021",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_022",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_023",
+    "kind": "label"
+   },
+   {
+    "id": "text_025",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_028",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_031",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_030",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_032",
+    "kind": "label"
+   },
+   {
+    "id": "text_035",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_037",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_038",
+    "kind": "label"
+   },
+   {
+    "id": "text_039",
+    "kind": "label"
+   },
+   {
+    "id": "text_040",
+    "kind": "label"
+   },
+   {
+    "id": "text_042",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_043",
+    "kind": "label"
+   },
+   {
+    "id": "text_044",
+    "kind": "label"
+   },
+   {
+    "id": "text_045",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_046",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_047",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_048",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_051",
+    "kind": "label"
+   },
+   {
+    "id": "text_052",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_053",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_054",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_055",
+    "kind": "label"
+   },
+   {
+    "id": "text_056",
+    "kind": "label"
+   },
+   {
+    "id": "text_057",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_058",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_059",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_060",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_061",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_065",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_063",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_066",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_068",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_070",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_069",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_071",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_072",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_073",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_074",
+    "kind": "label"
+   },
+   {
+    "id": "text_076",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_077",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_078",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_079",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_081",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_084",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_083",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_085",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_087",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_088",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_089",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_090",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_091",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_093",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_094",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_097",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_098",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_099",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_100",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_102",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_105",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_107",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_109",
+    "kind": "label"
+   }
+  ],
+  "missed": []
+ }
+}

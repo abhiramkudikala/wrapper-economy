@@ -1,0 +1,120 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,23,&H00000202,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_2,Sans,21,&H00000204,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,18,&H00050302,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_4,Sans,58,&H00F8FAFB,&H0000FFFF,&H00060C30,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_5,Sans,59,&H00F7FAFC,&H0000FFFF,&H00040E41,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: counter_6,Sans,60,&H00F7FAFC,&H0000FFFF,&H00060B2D,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_7,Sans,60,&H00F7FAFC,&H0000FFFF,&H00040A2E,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_8,Sans,18,&H00000202,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_9,Sans,61,&H00F7FAFC,&H0000FFFF,&H00060F27,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_10,Sans,61,&H00F7FAFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_11,Sans,61,&H00F8FBF9,&H0000FFFF,&H00050F2B,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_12,Sans,59,&H00F7FAFC,&H0000FFFF,&H00051545,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: counter_13,Sans,60,&H00F7FAFC,&H0000FFFF,&H00040F2E,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_14,Sans,59,&H00F7FAFC,&H0000FFFF,&H00050F30,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: counter_15,Sans,60,&H00F8FAFB,&H0000FFFF,&H00031643,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: counter_16,Sans,58,&H001D5FED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_17,Sans,60,&H001041AF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_18,Sans,58,&H001649BE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_19,Sans,25,&H000B0B0B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_20,Sans,28,&H00072261,&H0000FFFF,&H00F6F6F6,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_21,Sans,56,&H00284E95,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_22,Sans,58,&H00F4F9FC,&H0000FFFF,&H00081D50,&H00000000,0,0,0,0,100,100,0,-1,1,3,0,5,0,0,0,1
+Style: subtitle_23,Sans,28,&H00033CA5,&H0000FFFF,&H00F6F6F6,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: huazi_24,Sans,32,&H00195ACC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-8,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,53,&H002265F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,20,&H0001000C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_27,Sans,18,&H00000209,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_28,Sans,20,&H0005091B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_29,Sans,19,&H001E2640,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,25,&H00010211,&H0000FFFF,&H00F6F6F6,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_31,Sans,19,&H00131A2E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_32,Sans,16,&H000A1224,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_33,Sans,19,&H0001000C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_34,Sans,20,&H0001000C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,19,&H0001000C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_36,Sans,53,&H00F2F8FB,&H0000FFFF,&H000E3784,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_37,Sans,31,&H00F8F6F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,34,&H00060A11,&H0000FFFF,&H009698A1,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_39,Sans,21,&H00DBDBDB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_40,Sans,32,&H00F9F7F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_41,Sans,24,&H00080605,&H0000FFFF,&H00FDFCFB,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: label_42,Sans,20,&H00060403,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_43,Sans,19,&H0001000C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,60,&H00F7F9FA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: huazi_45,Sans,59,&H002366F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_46,Sans,32,&H00060A11,&H0000FFFF,&H009698A1,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_47,Sans,19,&H00060403,&H0000FFFF,&H00F9F7F6,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_48,Sans,30,&H00060A11,&H0000FFFF,&H009698A1,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: huazi_49,Sans,52,&H001750D0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_50,Sans,20,&H00050302,&H0000FFFF,&H00FAFAFA,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: huazi_51,Sans,52,&H002267F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_52,Sans,25,&H008F8889,&H0000FFFF,&H003B3637,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_53,Sans,23,&H00000202,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,28,&H002A61D0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,19,&H00A2A2A2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.80,subtitle_1,,0,0,0,,{\pos(640,136)}85MM
+Dialogue: 1,0:00:00.00,0:00:07.70,label_2,,0,0,0,,{\pos(167,137)}REC00:00:04:07
+Dialogue: 0,0:00:00.00,0:00:07.60,subtitle_3,,0,0,0,,{\pos(359,938)\fad(200,200)}FRAMES TO IMPACT
+Dialogue: 1,0:00:00.00,0:00:00.10,counter_4,,0,0,0,,{\pos(361,988)}204
+Dialogue: 1,0:00:00.50,0:00:00.60,counter_5,,0,0,0,,{\pos(360,989)}189
+Dialogue: 1,0:00:01.00,0:00:01.10,counter_6,,0,0,0,,{\pos(360,989)}174
+Dialogue: 1,0:00:01.50,0:00:01.60,counter_7,,0,0,0,,{\pos(360,989)}159
+Dialogue: 0,0:00:01.80,0:00:07.70,subtitle_8,,0,0,0,,{\pos(603,135)\fad(200,200)}100MMMACRO
+Dialogue: 1,0:00:02.00,0:00:02.10,counter_9,,0,0,0,,{\pos(361,988)}144
+Dialogue: 1,0:00:02.50,0:00:02.60,counter_10,,0,0,0,,{\pos(359,988)}129
+Dialogue: 1,0:00:03.00,0:00:03.10,counter_11,,0,0,0,,{\pos(360,988)}114
+Dialogue: 1,0:00:03.50,0:00:03.70,counter_12,,0,0,0,,{\pos(359,989)}099
+Dialogue: 1,0:00:04.00,0:00:04.10,counter_13,,0,0,0,,{\pos(360,989)}084
+Dialogue: 1,0:00:04.50,0:00:04.60,counter_14,,0,0,0,,{\pos(359,989)}069
+Dialogue: 1,0:00:05.00,0:00:05.10,counter_15,,0,0,0,,{\pos(360,989)}054
+Dialogue: 1,0:00:05.50,0:00:05.60,counter_16,,0,0,0,,{\pos(359,988)}039
+Dialogue: 1,0:00:06.00,0:00:06.10,counter_17,,0,0,0,,{\pos(360,989)}024
+Dialogue: 1,0:00:06.50,0:00:07.10,counter_18,,0,0,0,,{\pos(359,988)\fad(200,200)}001
+Dialogue: 1,0:00:07.50,0:00:21.10,counter_19,,0,0,0,,{\pos(361,136)\fad(200,200)}watching 17.7s\NNow imagine
+Dialogue: 0,0:00:07.50,0:00:10.80,subtitle_20,,0,0,0,,{\pos(360,875)\fad(200,200)}You just watched a balloon
+Dialogue: 0,0:00:08.50,0:00:10.80,subtitle_21,,0,0,0,,{\pos(358,937)}for 7 seconds.
+Dialogue: 1,0:00:09.50,0:00:09.70,huazi_22,,0,0,0,,{\pos(226,932)}for 7
+Dialogue: 0,0:00:11.00,0:00:12.60,subtitle_23,,0,0,0,,{\pos(360,877)\fad(200,200)}A balloon that
+Dialogue: 1,0:00:11.00,0:00:11.30,huazi_24,,0,0,0,,{\pos(428,889)}that
+Dialogue: 0,0:00:11.50,0:00:12.60,subtitle_25,,0,0,0,,{\pos(360,932)}doesn't exist.
+Dialogue: 0,0:00:12.00,0:00:14.10,subtitle_26,,0,0,0,,{\pos(305,1065)}327,680po1ys\N1.0mm
+Dialogue: 1,0:00:12.00,0:00:14.10,label_27,,0,0,0,,{\pos(134,1065)}balloon_latex.mesh\Nneedle_steel.mesh
+Dialogue: 1,0:00:12.00,0:00:12.60,label_28,,0,0,0,,{\pos(428,1077)}no camera.no balloon
+Dialogue: 1,0:00:12.00,0:00:12.10,label_29,,0,0,0,,{\pos(273,1077)}1.0mm
+Dialogue: 0,0:00:13.00,0:00:15.90,subtitle_30,,0,0,0,,{\pos(359,879)}And you're still here,
+Dialogue: 1,0:00:13.00,0:00:13.60,label_31,,0,0,0,,{\pos(478,1076)}noballoon
+Dialogue: 1,0:00:13.00,0:00:13.60,label_32,,0,0,0,,{\pos(373,1078)}nocamera.
+Dialogue: 0,0:00:13.50,0:00:13.60,subtitle_33,,0,0,0,,{\pos(129,1076)}needle steel mesh
+Dialogue: 0,0:00:14.00,0:00:14.10,subtitle_34,,0,0,0,,{\pos(427,1078)}nocamera ne balloon
+Dialogue: 0,0:00:14.00,0:00:14.10,subtitle_35,,0,0,0,,{\pos(274,1078)}1-0mm
+Dialogue: 0,0:00:14.50,0:00:15.60,subtitle_36,,0,0,0,,{\pos(361,938)}waiting for it to pop.
+Dialogue: 1,0:00:15.00,0:00:16.10,label_37,,0,0,0,,{\pos(342,539)}your.brand
+Dialogue: 0,0:00:16.00,0:00:19.10,subtitle_38,,0,0,0,,{\pos(361,156)}Now imagine
+Dialogue: 1,0:00:16.00,0:00:21.10,label_39,,0,0,0,,{\pos(268,401)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}9:41
+Dialogue: 1,0:00:16.00,0:00:16.10,label_40,,0,0,0,,{\pos(511,476)}For you
+Dialogue: 1,0:00:16.50,0:00:21.10,label_41,,0,0,0,,{\pos(361,416)\fad(200,200)}Foryou
+Dialogue: 1,0:00:16.50,0:00:18.10,label_42,,0,0,0,,{\pos(263,454)}your.brand
+Dialogue: 0,0:00:16.50,0:00:21.10,subtitle_43,,0,0,0,,{\pos(267,1054)\fad(200,200)}FYD Studios
+Dialogue: 0,0:00:17.50,0:00:17.60,subtitle_44,,0,0,0,,{\pos(184,211)}that was
+Dialogue: 1,0:00:18.00,0:00:19.10,huazi_45,,0,0,0,,{\pos(359,207)}that was your brand.
+Dialogue: 0,0:00:19.00,0:00:19.10,subtitle_46,,0,0,0,,{\pos(230,158)}We
+Dialogue: 1,0:00:19.00,0:00:21.10,label_47,,0,0,0,,{\pos(265,455)\fad(200,200)}FYD Studios
+Dialogue: 0,0:00:19.50,0:00:21.10,subtitle_48,,0,0,0,,{\pos(359,158)}We make films people
+Dialogue: 1,0:00:19.50,0:00:20.70,huazi_49,,0,0,0,,{\pos(281,213)}can't scroll
+Dialogue: 0,0:00:20.00,0:00:20.10,subtitle_50,,0,0,0,,{\pos(265,900)}FYDStudios
+Dialogue: 1,0:00:21.00,0:00:21.10,huazi_51,,0,0,0,,{\pos(358,211)}can't scroll past.
+Dialogue: 1,0:00:21.00,0:00:21.10,label_52,,0,0,0,,{\pos(380,801)}46EEK572
+Dialogue: 0,0:00:21.50,0:00:22.60,subtitle_53,,0,0,0,,{\pos(415,111)}22.7s
+Dialogue: 0,0:00:25.40,0:00:29.60,subtitle_54,,0,0,0,,{\pos(351,922)}STUDIOS
+Dialogue: 0,0:00:26.50,0:00:29.60,subtitle_55,,0,0,0,,{\pos(361,1058)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}fydstudios.com

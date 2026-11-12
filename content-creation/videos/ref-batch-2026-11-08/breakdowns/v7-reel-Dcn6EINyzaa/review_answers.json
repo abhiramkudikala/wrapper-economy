@@ -1,0 +1,954 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-7.80",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Black ground; the lit part is almost all fine white dots / hairline curves (tool: 95% of pixels use only 2 colours, graphic_score 0.984) - particle/line graphics, no shaded surface, no photo texture",
+    "Thin white signal lines weave and branch across the frame; tiny text labels ('too many thoughts', 'image_prompt.txt', 'app.py') pop in along the lines - the text IS the rendered picture, not an overlay layer",
+    "Two small blue glow nodes; lines converge into a ring at ~7.7s"
+   ],
+   "description": "Dark near-black canvas. Thin white hairline lines (signal traces) drift, branch and weave horizontally across the frame, with small glowing blue nodes where lines meet. Tiny white/grey text labels flicker in along the lines ('too many thoughts', 'image_prompt.txt', 'app.py', '12 new messages', 'meeting at 5pm') - the visual metaphor is scattered thoughts/signals across countless systems. Slow push-in; near the end the lines gather and curve into a white ring. No people, no camera - pure code-rendered motion graphics.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "纯黑背景上细白发光线条如信号轨迹般横向蜿蜒、分支，线上点缀微小蓝光节点和细小白字标签，极简科技感",
+    "video_prompt": "白色细线在黑底上缓慢流动、分支、汇聚，两端蓝光节点闪烁，小字标签沿线依次浮现，最后线条收拢成一个圆环，镜头缓慢推进",
+    "video_prompt_en": "Thin white signal lines drift, branch and converge across a pure black background, small blue glow nodes pulsing, tiny white text labels appearing along the lines, ending as the lines gather into a ring; slow push-in"
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "7.80-8.90",
+   "label_probs": {
+    "cg_3d": 0.6,
+    "code_render": 0.4
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "A perfectly circular black disc with a smooth glowing blue rim on a clean white ground - geometry is exact, shading is smooth and uniform, no photo noise or texture",
+    "Outer blue rings expand outward from the disc in smooth concentric circles; the word 'connected.' sits small and grey in the disc centre",
+    "Cannot tell 3D render from a code-rendered gradient ring from pixels alone; the soft rim glow and disc shading lean 3D, the flat white ground and perfect rings lean code - split 0.6/0.4"
+   ],
+   "description": "White void. A glossy black disc sits dead centre, ringed by a thin glowing blue rim. The word 'connected.' appears in small grey type in the disc centre. Concentric blue rings pulse outward from the disc and expand off-frame. Static camera, 1.1s - a clean product-orb transition beat.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "OpenAI-style orb/disc (no wordmark visible)",
+     "is_real_material": false,
+     "note": "Glowing black disc with blue rim - the visual bridge from 'scattered signals' to 'connected'"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "纯白背景中央一个黑色光泽圆盘，边缘一圈细蓝色辉光，盘心小字 connected.，极简产品感",
+    "video_prompt": "黑色圆盘静止居中，蓝色光环从边缘向外扩散成同心圆，盘心浮现小字 connected.，镜头不动",
+    "video_prompt_en": "A glossy black disc centred on a pure white background, a thin blue glowing rim, small grey text 'connected.' in the centre; concentric blue rings expand outward"
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "8.90-11.30",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Blue concentric rings expand on a white ground (tool: 61% duplicate frames, 96% of background pixels never change - template/motion-graphics animation, not footage)",
+    "Rings dissolve to a small centred 'OpenAI' wordmark card; palette is 2 colours, 63% flat blocks - flat vector graphics"
+   ],
+   "description": "White ground. Large blue concentric rings (varying blue shades, soft edges) expand outward from centre and dissolve. A small white card with the black 'OpenAI' wordmark fades in at centre and holds. Flat, clean, vector-style motion graphics; no camera, no texture.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "OpenAI wordmark",
+     "is_real_material": true,
+     "note": "Real brand wordmark composited on a white card at centre, ~9.5-11.3s"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "纯白背景，蓝色同心圆环由中心向外扩散，中央一张白色小卡片上是黑色 OpenAI 字标",
+    "video_prompt": "蓝色同心圆环从中心向外扩散并淡出，随后中央浮现 OpenAI 字标卡片并停留",
+    "video_prompt_en": "Blue concentric rings expand outward from the centre of a white background and dissolve, then a small white card with the black OpenAI wordmark fades in at centre"
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "11.30-15.53",
+   "label_probs": {
+    "ai_video": 0.6,
+    "live_action": 0.25,
+    "still_motion": 0.15
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Bright airy seascape under a pale sky: smooth, slightly dreamy, almost noiseless gradients and a slow push-in - consistent with AI-generated (Sora-style) scenery; no sensor noise, no handheld jitter, no verifiable real-world detail",
+    "The prompt bar and poster cards are crisp graphic overlays composited on top (frosted-glass UI, flat poster art) - those are code/rendered, the moving seascape underneath is the AI-or-live question",
+    "OpenAI's own ads of this campaign are Sora-generated; leaning AI 0.6, but a graded stock seascape cannot be ruled out from pixels alone - to confirm would need the source file or an AIGC label"
+   ],
+   "description": "Bright pale seascape, slow push-in. A frosted-glass prompt bar floats centre: 'What will we build?' above it, the input line '+ Design typography posters that stop scrolling.' with a '5.5 Medium' model picker, mic icon and blue send arrow. Mid-shot a fan of colourful typographic poster cards bursts in ('BEYOND THE NOISE', 'PERSPECTIVE', 'Your design is under...') and flies past. Ends on large black text 'Seconds.' over a white-blue gradient. The voice says 'Describe what you imagine and explore multiple possibilities in seconds'.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "name": "ChatGPT-style prompt bar with '5.5 Medium' model picker",
+     "is_real_material": false,
+     "note": "Rendered UI mock, not a real screen recording - frosted glass, no cursor, no real interface chrome"
+    },
+    {
+     "kind": "graphic",
+     "name": "Colourful typographic poster cards (BEYOND THE NOISE, PERSPECTIVE)",
+     "is_real_material": false,
+     "note": "Flat poster art composited as a fan/burst"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "明亮通透的海面与淡色天空，中央悬浮磨砂玻璃质感的聊天输入框，极简、空气感、冷色调",
+    "video_prompt": "镜头缓慢推进海面，中央输入框浮现问题 What will we build?，随后一叠彩色海报卡片从中心向外飞散，最后画面渐变为白底大字 Seconds.",
+    "video_prompt_en": "Slow push-in over a bright pale seascape; a frosted-glass prompt bar appears centre asking 'What will we build?', then a fan of colourful typographic poster cards bursts outward, ending on large black text 'Seconds.' on white"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "wide shot",
+     "camera_angle": "eye level",
+     "composition": "Prompt bar centred; seascape fills the frame, horizon upper third"
+    },
+    "camera": {
+     "camera_support": "cannot be determined (generated footage)",
+     "lens": "cannot be determined",
+     "speed": "normal"
+    },
+    "lighting": {
+     "location": "outdoors; daytime",
+     "key_light": "soft daylight from above, diffuse",
+     "light_quality": "soft light",
+     "fill_light": "none visible - bright high-key wash",
+     "rim_light": "none",
+     "catchlight": "not applicable",
+     "practicals": "none",
+     "color_temp": "cool",
+     "lighting_setup": "Bright high-key daylight wash, low contrast, lifted blacks"
+    },
+    "grade": {
+     "color_grade": "Airy / light - pale blues and whites, low saturation, low contrast, lifted blacks"
+    }
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "15.53-17.43",
+   "label_probs": {
+    "ai_video": 0.5,
+    "live_action": 0.3,
+    "still_motion": 0.2
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Misty evergreen forest, photographic texture but very smooth gradients and no visible noise/handheld motion - could be AI-generated scenery, graded stock, or a still photo with a slow Ken Burns drift; undecidable from pixels alone",
+    "A dark VS Code-style editor window slides in from the left and grows - the window is a crisp UI screenshot/mock composited over the forest, not part of the scene"
+   ],
+   "description": "Misty pine forest in soft grey-green, slow drift. A dark code-editor window (VS Code style, macOS traffic-light dots) slides in from the left over the forest, showing Python code with syntax highlighting. The forest stays visible around the window edges.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "name": "VS Code-style editor window with Python code",
+     "is_real_material": false,
+     "note": "Crisp UI mock composited over the forest; no cursor, no real screen-recording artefacts"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "雾气弥漫的松树林，灰绿色调，左侧叠加一个深色代码编辑器窗口，显示彩色语法高亮的 Python 代码",
+    "video_prompt": "雾林缓慢漂移，一个深色代码编辑器窗口从左侧滑入并放大，露出 Python 代码，森林仍环绕在窗口四周",
+    "video_prompt_en": "A misty evergreen forest drifts slowly; a dark code-editor window slides in from the left and grows, showing syntax-highlighted Python code, forest still visible around it"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "wide shot",
+     "camera_angle": "eye level",
+     "composition": "Forest full-frame; editor window enters left, off-centre"
+    },
+    "camera": {
+     "camera_support": "cannot be determined (generated/stock footage)",
+     "lens": "cannot be determined",
+     "speed": "normal"
+    },
+    "lighting": {
+     "location": "outdoors; daytime, fog",
+     "key_light": "diffuse overcast daylight",
+     "light_quality": "soft light",
+     "fill_light": "none",
+     "rim_light": "none",
+     "catchlight": "not applicable",
+     "practicals": "none",
+     "color_temp": "cool",
+     "lighting_setup": "Flat foggy daylight, low contrast"
+    },
+    "grade": {
+     "color_grade": "Cool misty grade - desaturated greens/greys, lifted blacks, low contrast"
+    }
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "17.43-17.80",
+   "label_probs": {
+    "ai_video": 0.5,
+    "screen_capture": 0.3,
+    "code_render": 0.2
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "0.37s - this is a single transition fragment, not a real shot: same misty forest + same editor window as shots 005 and 007, caught mid-wipe as the editor window expands; the tool's 32% live_action label is a segmentation artefact of the flash/wipe",
+    "No independent content: forest background identical to shot 005, editor identical to shot 007"
+   ],
+   "description": "Transition flash (0.37s). The misty forest continues and the dark editor window expands to fill more of the frame - the wipe between the forest-intro and the code-fix sequence. No new content; treat as part of shots 005/007, not a standalone cut.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "name": "VS Code-style editor window (same as shots 005/007)",
+     "is_real_material": false,
+     "note": "Same composited editor mock, mid-transition"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "17.80-19.70",
+   "label_probs": {
+    "screen_capture": 0.45,
+    "ai_video": 0.35,
+    "code_render": 0.2
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "The dominant subject is a full VS Code window: legible Python code, macOS traffic-light dots, menu bar (File Edit View Go Run Terminal Window Help), status bar - a real-looking editor UI, either a screen recording or a pixel-faithful mock; no cursor movement is visible in the sheet",
+    "Code lines get green highlight rows with green checkmarks and one red row with a red X ('latency_target = \"SECONDS\"', 'Fixing issue...') - the check/X treatment is post-production annotation composited on the editor",
+    "Background is the same red-tinted misty forest as shot 005 - photographic/AI scenery behind a UI layer"
+   ],
+   "description": "Red-tinted misty forest background. A dark VS Code window fills most of the frame showing a Python function process_task: context = gather_context(task), signals = analyze(context), options = explore(signals). Lines highlight green one by one with green checkmarks; the line latency_target = 'SECONDS' highlights red with a red X and 'Fixing issue...' appears at right. The voice says 'Find what's broken and let OpenAI make it work'.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "name": "VS Code window with process_task Python code",
+     "is_real_material": false,
+     "note": "Editor UI composited over forest; green/red highlight rows and check/X marks are post annotation"
+    },
+    {
+     "kind": "graphic",
+     "name": "Green checkmarks / red X line highlights",
+     "is_real_material": false,
+     "note": "Post-production annotation on the editor"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "红色调雾林背景上一个深色 VS Code 编辑器窗口，Python 代码逐行变绿并打勾，一行标红打叉",
+    "video_prompt": "编辑器窗口中代码逐行亮起绿色并出现勾选标记，latency_target 一行变红打叉并出现 Fixing issue 字样",
+    "video_prompt_en": "A dark VS Code window over a red-tinted misty forest; Python code lines highlight green one by one with checkmarks, while the latency_target line highlights red with an X and 'Fixing issue...' appears"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "medium shot",
+     "camera_angle": "eye level",
+     "composition": "Editor window centred, forest visible at edges"
+    },
+    "camera": {
+     "camera_support": "cannot be determined (composited UI over generated/stock background)",
+     "lens": "cannot be determined",
+     "speed": "normal"
+    },
+    "lighting": {
+     "location": "outdoors (background) / screen UI",
+     "key_light": "screen glow (editor) + diffuse daylight (forest)",
+     "light_quality": "soft light",
+     "fill_light": "none",
+     "rim_light": "none",
+     "catchlight": "not applicable",
+     "practicals": "none",
+     "color_temp": "cool with red forest tint",
+     "lighting_setup": "Screen UI over a red-tinted foggy forest"
+    },
+    "grade": {
+     "color_grade": "Red-tinted forest behind a dark editor; high contrast UI on soft background"
+    }
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "19.70-21.00",
+   "label_probs": {
+    "ai_video": 0.55,
+    "screen_capture": 0.25,
+    "cg_3d": 0.2
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Same misty forest as shots 005/006, photographic but smooth and noiseless - leaning AI-generated (Sora) scenery, stock not excluded",
+    "Editor window now smaller, centred, and a glowing blue-purple 3D cube sits inside the editor pane - the cube is a clean 3D render (smooth gradient faces, soft glow, no texture), composited into the UI",
+    "The cube is the only clearly-3D element; the forest is the AI-or-live question"
+   ],
+   "description": "Misty pine forest, slow drift. The dark editor window sits centre-frame, smaller than in shot 007, and inside it a glowing blue-to-purple 3D cube rotates/floats beside the code lines. The cube's faces are smooth gradients with a soft glow. Ends as the scene fades toward the cream data-paper sequence.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "name": "VS Code-style editor window (smaller, centred)",
+     "is_real_material": false,
+     "note": "Same composited editor mock"
+    },
+    {
+     "kind": "graphic",
+     "name": "Glowing blue-purple 3D cube inside the editor",
+     "is_real_material": false,
+     "note": "Clean 3D render composited into the editor pane"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "雾气松树林背景，中央一个深色代码编辑器窗口，窗口内漂浮一个蓝紫渐变发光立方体",
+    "video_prompt": "雾林缓慢漂移，中央编辑器窗口内的蓝紫发光立方体缓缓转动，窗口保持居中",
+    "video_prompt_en": "A misty pine forest drifts slowly; a dark editor window sits centre-frame with a glowing blue-to-purple 3D cube rotating inside it beside the code"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "wide shot",
+     "camera_angle": "eye level",
+     "composition": "Forest full-frame; editor window centred"
+    },
+    "camera": {
+     "camera_support": "cannot be determined (generated/stock footage)",
+     "lens": "cannot be determined",
+     "speed": "normal"
+    },
+    "lighting": {
+     "location": "outdoors; daytime, fog",
+     "key_light": "diffuse overcast daylight",
+     "light_quality": "soft light",
+     "fill_light": "none",
+     "rim_light": "none",
+     "catchlight": "not applicable",
+     "practicals": "none",
+     "color_temp": "cool",
+     "lighting_setup": "Flat foggy daylight behind a dark UI window"
+    },
+    "grade": {
+     "color_grade": "Cool misty grade, desaturated greens; the cube adds a saturated blue-violet accent"
+    }
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "21.00-24.27",
+   "label_probs": {
+    "code_render": 0.85,
+    "anim_2d": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Pale cream paper ground; dozens of small orange dots with tiny labels ('Clients', 'Feedback', 'Reports', 'Trends', 'Sales', 'Docs'...) joined by hairline connectors - a flat data-constellation graphic, no photo texture, no shading, 95% of pixels use only 3 colours",
+    "Dots drift and the constellation slowly resolves toward a branching tree shape at the right edge - code-driven motion graphics / data-viz, not footage"
+   ],
+   "description": "Cream textured-paper field. A constellation of small orange dots, each with a tiny grey label (Clients, Feedback, Reports, Trends, Sales, Docs, Data, Team, Tasks...), drifts slowly, joined by faint hairline lines. The dots gradually gather and the pattern begins to resolve into a branching tree. Flat, minimal, infographic-style motion graphics.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "米白纸纹背景上几十个小橙点带细小文字标签，由细线相连成星座图，极简信息图风格",
+    "video_prompt": "橙色圆点与标签在米白纸面上缓慢漂移、连线，星座图逐渐向右侧聚拢、长成树枝的形状",
+    "video_prompt_en": "Small orange dots with tiny labels drift on a cream paper-textured field, joined by hairline lines; the constellation slowly gathers and resolves toward a branching tree shape"
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "24.27-26.57",
+   "label_probs": {
+    "code_render": 0.65,
+    "anim_2d": 0.35
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "A hand-drawn-style branching tree grows across a cream paper background; each twig carries a tiny text label and small yellow/green leaves pop in - smooth vector lines, flat fills, no photo texture, no 3D shading",
+    "Growth is smooth and procedural (branches extend, leaves pop in sequence) - code-driven data-viz/motion graphics; the hand-drawn wobble leans 2D animation, hence the 0.35 anim_2d split"
+   ],
+   "description": "Cream paper field. A brown branching tree grows from bottom-left toward the right, twig by twig, each branch tip carrying a tiny label; small yellow and green leaves pop in along the branches in sequence. The voice says 'Bring scattered information together, connect the dots and uncover what matters' - the tree IS the 'connected dots' metaphor made literal. Flat vector / data-viz motion graphics with a hand-drawn feel.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "米白纸纹背景上一棵棕色手绘风大树向右生长，枝头带细小文字标签，黄绿小叶点缀，扁平信息图风格",
+    "video_prompt": "树枝从左下角一节节向右生长，每根细枝末端带小标签，黄绿叶子依次弹出，镜头缓慢拉远",
+    "video_prompt_en": "A brown hand-drawn-style tree grows twig by twig from the bottom-left across a cream paper field, tiny labels on each branch tip, small yellow and green leaves popping in sequence; slow pull-out"
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "26.57-31.00",
+   "label_probs": {
+    "ai_video": 0.6,
+    "live_action": 0.4
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Flower field under a blue sky, photographic texture, slow push-in; flowers and sky look natural and detailed - could be real stock footage or Sora; no deformation, flicker or geometry errors visible, and no sensor noise/handheld cues either way - undecidable from pixels alone, leaning AI only because the rest of the campaign's scenery (seascape, forest) is AI-leaning and OpenAI's own ads use Sora",
+    "Text 'One place to Imagine / Build / Discover' cycles with the keyword in blue; ends on the white OpenAI logo + wordmark centred over the field"
+   ],
+   "description": "Low white wildflowers fill the lower half, blue sky with soft clouds above, slow push-in. Centre text cycles: 'One place to Imagine' (Imagine in blue), then 'Build', then 'Discover'. The shot ends on the white OpenAI logo and wordmark centred over the flowers. The voice says 'One place to imagine, build and discover. OpenAI'.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "OpenAI logo + wordmark (white)",
+     "is_real_material": true,
+     "note": "Real brand lockup composited centre-frame at ~29.5-31s"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "蓝天下白色野花花海，花朵占画面下半部，柔和云朵，写实摄影感、明亮通透",
+    "video_prompt": "镜头缓慢推进花海，中央文字依次变为 One place to Imagine / Build / Discover（关键词蓝色），最后浮现白色 OpenAI 标志与字标",
+    "video_prompt_en": "Slow push-in over a field of small white wildflowers under a blue sky with soft clouds; centre text cycles 'One place to Imagine / Build / Discover' with the keyword in blue, ending on the white OpenAI logo and wordmark"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "wide shot",
+     "camera_angle": "eye level, slight low angle",
+     "composition": "Flowers lower half, sky upper half; text and logo centred"
+    },
+    "camera": {
+     "camera_support": "cannot be determined (generated or stock footage)",
+     "lens": "cannot be determined",
+     "speed": "normal"
+    },
+    "lighting": {
+     "location": "outdoors; daytime",
+     "key_light": "bright daylight from above",
+     "light_quality": "soft light",
+     "fill_light": "none - bright high-key",
+     "rim_light": "none",
+     "catchlight": "not applicable",
+     "practicals": "none",
+     "color_temp": "cool daylight",
+     "lighting_setup": "Bright high-key daylight, low contrast, lifted blacks"
+    },
+    "grade": {
+     "color_grade": "Bright natural daylight grade - saturated blue sky, white flowers, low contrast, airy"
+    }
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No real camera setups: the video is a composite of code-rendered motion graphics (shots 001-003, 009-010), AI-generated/stock scenery (004, 005, 008, 011) and composited UI mocks (005-008). No people, no handheld, no tripod - all camera moves are slow push-ins/pull-outs applied in post or in generation.",
+   "gear_guess": "No camera. Built in a motion-graphics / compositing tool (After Effects / Remotion-style pipeline) with AI-generated scenery (likely Sora, given it is an OpenAI ad) and rendered UI mocks."
+  },
+  "lighting": {
+   "lighting_overall": "No photographed lighting: each section is lit by its own render - dark signal-space (001), clean white void (002-003), bright high-key daylight (004, 011), foggy cool forest (005-008), flat cream paper (009-010). Overall grade: cool, low contrast, lifted blacks, airy - except the dark opening."
+  },
+  "grade": {
+   "grade_overall": "Cool and airy throughout after the dark opening: pale blues/whites, low saturation, low contrast, lifted blacks. The opening 0-7.8s is the only dark section (near-black with white lines and blue glow). The red-tinted forest in shot 007 is the only warm accent."
+  },
+  "editing": {
+   "editing": "11 tool shots in 31s, but shot 006 (0.37s) is a transition fragment, so the real pace is ~10 cuts in 31s = ~19 cuts/min, average real shot ~3.1s. Structure: chaos 0-7.8s (scattered signals) -> connection beat 7.8-11.3s (orb, rings, OpenAI card) -> three capability demos 11.3-21s (imagine/posters, code/fix, cube) -> synthesis 21-26.6s (constellation -> tree) -> payoff 26.6-31s (flower field + 'One place to Imagine, Build, Discover' + logo). Transitions: hard cuts mostly, with 2 flash cuts and 1 jump cut per the tool. Cuts land on voice beats, not on the music beat (beat-synced: False)."
+  },
+  "format": {
+   "format": "1280x720, 30fps, 16:9 landscape, 31.0s. Instagram reel download (re-encoded); native format is a 16:9 brand film, not a vertical reel."
+  }
+ },
+ "cast": {
+  "style": "Faceless OpenAI brand film: no people, no presenter. Airy minimalism - dark signal-chaos resolving into bright white/blue daylight; flat vector graphics + AI-generated nature scenery + composited UI mocks; cool, low-contrast, lifted-blacks grade.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Male narrator (voice only)",
+    "kind": "person",
+    "look": "Never seen - voice only",
+    "role": "Narrator - delivers the whole script in a calm, measured male voice (~149Hz)",
+    "voice": "Calm male voice-over, clear and unhurried; the tool flags it as sung/rap-rhythmic, but Whisper transcription shows straight narration with a rhythmic cadence",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Dark signal-space (code render)",
+    "when": "0-7.8s",
+    "look": "Near-black void, white hairline signal lines, blue glow nodes, tiny text labels",
+    "shots": [
+     1
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "White void (orb + rings)",
+    "when": "7.8-11.3s",
+    "look": "Clean white ground, black disc with blue rim, expanding blue rings, OpenAI card",
+    "shots": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Bright seascape",
+    "when": "11.3-15.5s",
+    "look": "Pale blue sea and sky, prompt bar, bursting poster cards",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Misty forest + code editor",
+    "when": "15.5-21s",
+    "look": "Foggy evergreen forest; dark VS Code window composited over it; red tint in shot 007, glowing cube in 008",
+    "shots": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "Cream data-paper (constellation -> tree)",
+    "when": "21-26.6s",
+    "look": "Textured cream paper, orange labelled dots resolving into a brown branching tree",
+    "shots": [
+     9,
+     10
+    ]
+   },
+   {
+    "id": "S6",
+    "where": "Wildflower field under blue sky",
+    "when": "26.6-31s",
+    "look": "White wildflowers, blue sky, soft clouds; OpenAI logo end card",
+    "shots": [
+     11
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "OpenAI logo + wordmark",
+    "note": "White card with black wordmark at ~9.5-11.3s; white logo+wordmark end card at ~29.5-31s",
+    "shots": [
+     3,
+     11
+    ]
+   },
+   {
+    "name": "ChatGPT-style prompt bar ('What will we build?', '5.5 Medium' model picker)",
+    "note": "Frosted-glass UI mock, not a real screen recording",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "name": "Typographic poster cards (BEYOND THE NOISE, PERSPECTIVE)",
+    "note": "Flat poster art bursting from the prompt bar",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "name": "VS Code-style editor window (process_task code, green checks, red X, glowing cube)",
+    "note": "UI mock composited over the forest; check/X annotations are post-production",
+    "shots": [
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": "title"
+   },
+   {
+    "id": "text_031",
+    "kind": "title"
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": "counter"
+   },
+   {
+    "id": "text_039",
+    "kind": "counter"
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": "title"
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   }
+  ],
+  "missed": [
+   {
+    "t0": 26.6,
+    "t1": 29.5,
+    "what": "Centre text cycling 'One place to Imagine / Build / Discover' with the keyword in blue - the main title of the payoff, not in the tool's text list as a title",
+    "where": "centre frame"
+   },
+   {
+    "t0": 29.5,
+    "t1": 31.0,
+    "what": "White OpenAI logo + wordmark end card over the flower field",
+    "where": "centre frame"
+   }
+  ]
+ }
+}

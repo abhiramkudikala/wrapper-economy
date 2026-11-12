@@ -1,0 +1,917 @@
+[
+ {
+  "word": "America",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "has",
+  "start": 0.34,
+  "end": 0.7
+ },
+ {
+  "word": "the",
+  "start": 0.7,
+  "end": 0.84
+ },
+ {
+  "word": "biggest",
+  "start": 0.84,
+  "end": 1.02
+ },
+ {
+  "word": "AI",
+  "start": 1.02,
+  "end": 1.32
+ },
+ {
+  "word": "companies,",
+  "start": 1.32,
+  "end": 1.76
+ },
+ {
+  "word": "but",
+  "start": 2.3,
+  "end": 2.58
+ },
+ {
+  "word": "China",
+  "start": 2.58,
+  "end": 2.84
+ },
+ {
+  "word": "might",
+  "start": 2.84,
+  "end": 3.06
+ },
+ {
+  "word": "be",
+  "start": 3.06,
+  "end": 3.22
+ },
+ {
+  "word": "competing",
+  "start": 3.22,
+  "end": 3.54
+ },
+ {
+  "word": "on",
+  "start": 3.54,
+  "end": 3.76
+ },
+ {
+  "word": "a",
+  "start": 3.76,
+  "end": 3.86
+ },
+ {
+  "word": "completely",
+  "start": 3.86,
+  "end": 4.12
+ },
+ {
+  "word": "different",
+  "start": 4.12,
+  "end": 4.46
+ },
+ {
+  "word": "level.",
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "Stanford's",
+  "start": 5.36,
+  "end": 5.84
+ },
+ {
+  "word": "2026",
+  "start": 5.84,
+  "end": 6.48
+ },
+ {
+  "word": "AI",
+  "start": 6.48,
+  "end": 6.96
+ },
+ {
+  "word": "index",
+  "start": 6.96,
+  "end": 7.38
+ },
+ {
+  "word": "says",
+  "start": 7.38,
+  "end": 7.8
+ },
+ {
+  "word": "the",
+  "start": 7.8,
+  "end": 8.0
+ },
+ {
+  "word": "gap",
+  "start": 8.0,
+  "end": 8.2
+ },
+ {
+  "word": "between",
+  "start": 8.2,
+  "end": 8.48
+ },
+ {
+  "word": "the",
+  "start": 8.48,
+  "end": 8.66
+ },
+ {
+  "word": "best",
+  "start": 8.66,
+  "end": 8.84
+ },
+ {
+  "word": "American",
+  "start": 8.84,
+  "end": 9.2
+ },
+ {
+  "word": "and",
+  "start": 9.2,
+  "end": 9.44
+ },
+ {
+  "word": "Chinese",
+  "start": 9.44,
+  "end": 9.66
+ },
+ {
+  "word": "models",
+  "start": 9.66,
+  "end": 10.1
+ },
+ {
+  "word": "is",
+  "start": 10.1,
+  "end": 10.34
+ },
+ {
+  "word": "down",
+  "start": 10.34,
+  "end": 10.56
+ },
+ {
+  "word": "to",
+  "start": 10.56,
+  "end": 10.72
+ },
+ {
+  "word": "just",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "word": "2",
+  "start": 10.96,
+  "end": 11.28
+ },
+ {
+  "word": ".7%.",
+  "start": 11.28,
+  "end": 12.3
+ },
+ {
+  "word": "In",
+  "start": 12.3,
+  "end": 12.86
+ },
+ {
+  "word": "2023,",
+  "start": 12.86,
+  "end": 13.36
+ },
+ {
+  "word": "it",
+  "start": 13.94,
+  "end": 14.0
+ },
+ {
+  "word": "was",
+  "start": 14.0,
+  "end": 14.12
+ },
+ {
+  "word": "over",
+  "start": 14.12,
+  "end": 14.3
+ },
+ {
+  "word": "17",
+  "start": 14.3,
+  "end": 14.64
+ },
+ {
+  "word": "points,",
+  "start": 14.64,
+  "end": 15.02
+ },
+ {
+  "word": "and",
+  "start": 15.7,
+  "end": 15.84
+ },
+ {
+  "word": "China",
+  "start": 15.84,
+  "end": 16.14
+ },
+ {
+  "word": "isn't",
+  "start": 16.14,
+  "end": 16.58
+ },
+ {
+  "word": "locking",
+  "start": 16.58,
+  "end": 16.8
+ },
+ {
+  "word": "its",
+  "start": 16.8,
+  "end": 17.0
+ },
+ {
+  "word": "models",
+  "start": 17.0,
+  "end": 17.24
+ },
+ {
+  "word": "away.",
+  "start": 17.24,
+  "end": 17.56
+ },
+ {
+  "word": "DeepSeq",
+  "start": 18.32,
+  "end": 18.8
+ },
+ {
+  "word": "gave",
+  "start": 18.8,
+  "end": 19.0
+ },
+ {
+  "word": "its",
+  "start": 19.0,
+  "end": 19.18
+ },
+ {
+  "word": "reasoning",
+  "start": 19.18,
+  "end": 19.46
+ },
+ {
+  "word": "model",
+  "start": 19.46,
+  "end": 19.76
+ },
+ {
+  "word": "away,",
+  "start": 19.76,
+  "end": 20.16
+ },
+ {
+  "word": "open",
+  "start": 20.44,
+  "end": 20.7
+ },
+ {
+  "word": "weights,",
+  "start": 20.7,
+  "end": 21.0
+ },
+ {
+  "word": "free.",
+  "start": 21.24,
+  "end": 21.48
+ },
+ {
+  "word": "Alibaba's",
+  "start": 22.08,
+  "end": 22.62
+ },
+ {
+  "word": "Quen",
+  "start": 22.62,
+  "end": 22.86
+ },
+ {
+  "word": "passed",
+  "start": 22.86,
+  "end": 23.12
+ },
+ {
+  "word": "a",
+  "start": 23.12,
+  "end": 23.32
+ },
+ {
+  "word": "billion",
+  "start": 23.32,
+  "end": 23.54
+ },
+ {
+  "word": "downloads",
+  "start": 23.54,
+  "end": 24.04
+ },
+ {
+  "word": "over",
+  "start": 24.04,
+  "end": 24.32
+ },
+ {
+  "word": "taking",
+  "start": 24.32,
+  "end": 24.6
+ },
+ {
+  "word": "Meta's",
+  "start": 24.6,
+  "end": 25.0
+ },
+ {
+  "word": "Lama.",
+  "start": 25.0,
+  "end": 25.24
+ },
+ {
+  "word": "Then,",
+  "start": 25.9,
+  "end": 26.18
+ },
+ {
+  "word": "it",
+  "start": 26.42,
+  "end": 26.46
+ },
+ {
+  "word": "gets",
+  "start": 26.46,
+  "end": 26.68
+ },
+ {
+  "word": "physical.",
+  "start": 26.68,
+  "end": 27.06
+ },
+ {
+  "word": "China",
+  "start": 27.64,
+  "end": 27.92
+ },
+ {
+  "word": "installed",
+  "start": 27.92,
+  "end": 28.4
+ },
+ {
+  "word": "2095",
+  "start": 28.4,
+  "end": 29.18
+ },
+ {
+  "word": ",000",
+  "start": 29.18,
+  "end": 29.8
+ },
+ {
+  "word": "industrial",
+  "start": 29.8,
+  "end": 30.16
+ },
+ {
+  "word": "robots",
+  "start": 30.16,
+  "end": 30.64
+ },
+ {
+  "word": "in",
+  "start": 30.64,
+  "end": 30.88
+ },
+ {
+  "word": "one",
+  "start": 30.88,
+  "end": 31.06
+ },
+ {
+  "word": "year.",
+  "start": 31.06,
+  "end": 31.28
+ },
+ {
+  "word": "America",
+  "start": 31.86,
+  "end": 32.24
+ },
+ {
+  "word": "34",
+  "start": 32.24,
+  "end": 32.9
+ },
+ {
+  "word": ",000.",
+  "start": 32.9,
+  "end": 33.44
+ },
+ {
+  "word": "Nearly",
+  "start": 33.98,
+  "end": 34.3
+ },
+ {
+  "word": "nine",
+  "start": 34.3,
+  "end": 34.66
+ },
+ {
+  "word": "times",
+  "start": 34.66,
+  "end": 35.04
+ },
+ {
+  "word": "as",
+  "start": 35.04,
+  "end": 35.22
+ },
+ {
+  "word": "many.",
+  "start": 35.22,
+  "end": 35.44
+ },
+ {
+  "word": "AI",
+  "start": 35.98,
+  "end": 36.2
+ },
+ {
+  "word": "isn't",
+  "start": 36.2,
+  "end": 36.72
+ },
+ {
+  "word": "just",
+  "start": 36.72,
+  "end": 36.94
+ },
+ {
+  "word": "in",
+  "start": 36.94,
+  "end": 37.18
+ },
+ {
+  "word": "the",
+  "start": 37.18,
+  "end": 37.28
+ },
+ {
+  "word": "cloud.",
+  "start": 37.28,
+  "end": 37.6
+ },
+ {
+  "word": "It's",
+  "start": 38.04,
+  "end": 38.42
+ },
+ {
+  "word": "on",
+  "start": 38.42,
+  "end": 38.56
+ },
+ {
+  "word": "the",
+  "start": 38.56,
+  "end": 38.66
+ },
+ {
+  "word": "factory",
+  "start": 38.66,
+  "end": 38.9
+ },
+ {
+  "word": "floor.",
+  "start": 38.9,
+  "end": 39.22
+ },
+ {
+  "word": "And",
+  "start": 39.94,
+  "end": 40.18
+ },
+ {
+  "word": "behind",
+  "start": 40.18,
+  "end": 40.46
+ },
+ {
+  "word": "it,",
+  "start": 40.46,
+  "end": 40.72
+ },
+ {
+  "word": "a",
+  "start": 40.96,
+  "end": 41.02
+ },
+ {
+  "word": "plan.",
+  "start": 41.02,
+  "end": 41.2
+ },
+ {
+  "word": "China's",
+  "start": 41.94,
+  "end": 42.24
+ },
+ {
+  "word": "five",
+  "start": 42.24,
+  "end": 42.44
+ },
+ {
+  "word": "-year",
+  "start": 42.44,
+  "end": 42.64
+ },
+ {
+  "word": "plan",
+  "start": 42.64,
+  "end": 43.0
+ },
+ {
+  "word": "mentions",
+  "start": 43.0,
+  "end": 43.46
+ },
+ {
+  "word": "AI",
+  "start": 43.46,
+  "end": 43.86
+ },
+ {
+  "word": "52",
+  "start": 43.86,
+  "end": 44.48
+ },
+ {
+  "word": "times.",
+  "start": 44.48,
+  "end": 44.84
+ },
+ {
+  "word": "Its",
+  "start": 45.62,
+  "end": 45.72
+ },
+ {
+  "word": "AI",
+  "start": 45.72,
+  "end": 45.98
+ },
+ {
+  "word": "plus",
+  "start": 45.98,
+  "end": 46.26
+ },
+ {
+  "word": "push",
+  "start": 46.26,
+  "end": 46.58
+ },
+ {
+  "word": "targets",
+  "start": 46.58,
+  "end": 46.88
+ },
+ {
+  "word": "90",
+  "start": 46.88,
+  "end": 47.22
+ },
+ {
+  "word": "%",
+  "start": 47.22,
+  "end": 47.54
+ },
+ {
+  "word": "of",
+  "start": 47.54,
+  "end": 47.7
+ },
+ {
+  "word": "industry",
+  "start": 47.7,
+  "end": 48.04
+ },
+ {
+  "word": "on",
+  "start": 48.04,
+  "end": 48.38
+ },
+ {
+  "word": "AI",
+  "start": 48.38,
+  "end": 48.66
+ },
+ {
+  "word": "by",
+  "start": 48.66,
+  "end": 48.92
+ },
+ {
+  "word": "2030.",
+  "start": 48.92,
+  "end": 49.34
+ },
+ {
+  "word": "Data",
+  "start": 50.1,
+  "end": 50.24
+ },
+ {
+  "word": "centers",
+  "start": 50.24,
+  "end": 50.48
+ },
+ {
+  "word": "move",
+  "start": 50.48,
+  "end": 50.84
+ },
+ {
+  "word": "west",
+  "start": 50.84,
+  "end": 51.22
+ },
+ {
+  "word": "to",
+  "start": 51.22,
+  "end": 51.52
+ },
+ {
+  "word": "the",
+  "start": 51.52,
+  "end": 51.64
+ },
+ {
+  "word": "cheap",
+  "start": 51.64,
+  "end": 51.86
+ },
+ {
+  "word": "green",
+  "start": 51.86,
+  "end": 52.12
+ },
+ {
+  "word": "power.",
+  "start": 52.12,
+  "end": 52.46
+ },
+ {
+  "word": "America",
+  "start": 53.06,
+  "end": 53.42
+ },
+ {
+  "word": "still",
+  "start": 53.42,
+  "end": 53.72
+ },
+ {
+  "word": "leads",
+  "start": 53.72,
+  "end": 54.06
+ },
+ {
+  "word": "where",
+  "start": 54.06,
+  "end": 54.26
+ },
+ {
+  "word": "it",
+  "start": 54.26,
+  "end": 54.38
+ },
+ {
+  "word": "counts",
+  "start": 54.38,
+  "end": 54.54
+ },
+ {
+  "word": "for",
+  "start": 54.54,
+  "end": 54.78
+ },
+ {
+  "word": "it.",
+  "start": 54.78,
+  "end": 54.94
+ },
+ {
+  "word": "23",
+  "start": 54.94,
+  "end": 55.8
+ },
+ {
+  "word": "times",
+  "start": 55.8,
+  "end": 56.22
+ },
+ {
+  "word": "the",
+  "start": 56.22,
+  "end": 56.38
+ },
+ {
+  "word": "private",
+  "start": 56.38,
+  "end": 56.64
+ },
+ {
+  "word": "AI",
+  "start": 56.64,
+  "end": 56.9
+ },
+ {
+  "word": "investment.",
+  "start": 56.9,
+  "end": 57.44
+ },
+ {
+  "word": "50",
+  "start": 58.1,
+  "end": 58.36
+ },
+ {
+  "word": "top",
+  "start": 58.36,
+  "end": 58.64
+ },
+ {
+  "word": "models",
+  "start": 58.64,
+  "end": 58.98
+ },
+ {
+  "word": "to",
+  "start": 58.98,
+  "end": 59.14
+ },
+ {
+  "word": "China's",
+  "start": 59.14,
+  "end": 59.54
+ },
+ {
+  "word": "30.",
+  "start": 59.54,
+  "end": 59.76
+ },
+ {
+  "word": "So",
+  "start": 60.38,
+  "end": 60.7
+ },
+ {
+  "word": "what",
+  "start": 60.7,
+  "end": 60.98
+ },
+ {
+  "word": "does",
+  "start": 60.98,
+  "end": 61.16
+ },
+ {
+  "word": "winning",
+  "start": 61.16,
+  "end": 61.36
+ },
+ {
+  "word": "mean?",
+  "start": 61.36,
+  "end": 61.66
+ },
+ {
+  "word": "The",
+  "start": 62.2,
+  "end": 62.3
+ },
+ {
+  "word": "best",
+  "start": 62.3,
+  "end": 62.54
+ },
+ {
+  "word": "model?",
+  "start": 62.54,
+  "end": 62.92
+ },
+ {
+  "word": "Or",
+  "start": 63.5,
+  "end": 63.8
+ },
+ {
+  "word": "the",
+  "start": 63.8,
+  "end": 64.12
+ },
+ {
+  "word": "country",
+  "start": 64.12,
+  "end": 64.36
+ },
+ {
+  "word": "that",
+  "start": 64.36,
+  "end": 64.54
+ },
+ {
+  "word": "puts",
+  "start": 64.54,
+  "end": 64.7
+ },
+ {
+  "word": "AI",
+  "start": 64.7,
+  "end": 65.02
+ },
+ {
+  "word": "everywhere",
+  "start": 65.02,
+  "end": 65.4
+ },
+ {
+  "word": "fastest?",
+  "start": 65.4,
+  "end": 65.8
+ },
+ {
+  "word": "The",
+  "start": 66.52,
+  "end": 66.7
+ },
+ {
+  "word": "gap",
+  "start": 66.7,
+  "end": 66.92
+ },
+ {
+  "word": "is",
+  "start": 66.92,
+  "end": 67.16
+ },
+ {
+  "word": "2",
+  "start": 67.16,
+  "end": 67.34
+ },
+ {
+  "word": ".7%.",
+  "start": 67.34,
+  "end": 68.38
+ },
+ {
+  "word": "The",
+  "start": 68.38,
+  "end": 69.12
+ },
+ {
+  "word": "race",
+  "start": 69.12,
+  "end": 69.36
+ },
+ {
+  "word": "is",
+  "start": 69.36,
+  "end": 69.58
+ },
+ {
+  "word": "four",
+  "start": 69.58,
+  "end": 69.82
+ },
+ {
+  "word": "layers",
+  "start": 69.82,
+  "end": 70.04
+ },
+ {
+  "word": "deep.",
+  "start": 70.04,
+  "end": 70.36
+ }
+]

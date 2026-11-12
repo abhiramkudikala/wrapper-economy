@@ -1,0 +1,505 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-DfW_jkbsGlP.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-DfW_jkbsGlP.mp4</h1>
+<p><b>Verdict</b>: Mixed production: code / template render 70% + 3D render 30%; overlays: animated sticker / GIF, styled text, text labels, static graphics, subtitles (composited in code / an editor); real material used: screen recording (19.8s); audio: voice + 141 sound effects; packaging: 302 subtitle lines, styled text ×1, text labels ×118, stickers / GIFs ×2, 132 sound effects land on text / sticker pops</p>
+<ul>
+<li>122.867s · 1080×1920 · 30.0fps · 9:16; 11 shots, 11.17s average; transitions: cut×8, dissolve×2</li>
+<li>Confidence (duration-weighted) 83%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 11/11 shots by eye; merged into the verdict</li>
+<li>Remake: 4 3D render shots → 4 generation units, 4 Seedance 2.5 calls; code render / screen capture 7 shots → 1 code project (3 parts) (see “Remake plan”)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.7;background:rgb(245,158,11)' title='code / template render'>code / template render 70%</div><div class='bar' style='flex:0.3;background:rgb(14,165,233)' title='3D render'>3D render 30%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>Host</td><td>other</td><td>Young man, brown hair, green mirrored visor sunglasses, red t-shirt; ~16 poses: thumbs-up, pointing up, arms crossed, hand-up stop, waving, hand on chest, hand on chin (thinking), peace sign, both index fingers up, scratching head, shrugging, flexing (both arms up), hands on cheeks (shock), hand ove</td><td>Presenter/reactor — stands bottom-frame in nearly every shot (absent from the ho</td><td>Male voice-over, calm teacher pace (TTS per audio forensics)</td><td>—</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>White solid stage</td><td>shots 2, 3, 5, 6, 7, 8, 10</td><td>—</td><td>—</td></tr><tr><td>S2</td><td>Black solid stage</td><td>shots 1, 4, 9, 11</td><td>—</td><td>—</td></tr><tr><td>S3</td><td>Grey stage (bad-news beat)</td><td>shot 8 (last frame), shot 10 (last frame</td><td>—</td><td>—</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -16.7 dBFS, peak -0.8 dBFS; sound runs across cuts, laid in post as one bed (background changes 12.2dB at cuts vs 21.7dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>62% of the duration; pitch about 107.0Hz (male-leaning); sung</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (141)</p>
+<details><summary>all 60 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.46s</td><td>ding</td><td>text label &quot;doesn&#x27;t&quot; appears</td><td>subtitle &quot;OSWITCH&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.08s</td><td>whoosh</td><td>text label &quot;its&quot; appears</td><td>text label &quot;its&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.56s</td><td>ding</td><td>text label &quot;outside&quot; appears</td><td>text label &quot;outside&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.94s</td><td>whoosh</td><td>text label &quot;outside&quot; appears</td><td>text label &quot;outside&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.39s</td><td>ding</td><td>text label &quot;4nd&quot; appears</td><td>text label &quot;4nd&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.84s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>4.17s</td><td>ding</td><td>text label &quot;directly&quot; appears</td><td>text label &quot;directly&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.54s</td><td>whoosh</td><td>text label &quot;Zelda,&quot; appears</td><td>text label &quot;Zelda,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.06s</td><td>pop</td><td>text label &quot;Animal Crossing.&quot; appears</td><td>text label &quot;Animal Crossing.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.21s</td><td>ding</td><td>text label &quot;They now run&quot; appears</td><td>text label &quot;They now run&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.23s</td><td>ding</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>11.60s</td><td>ding</td><td>text label &quot;On a phone?&quot; appears</td><td>text label &quot;On a phone?&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.85s</td><td>ding</td><td>—</td><td>text label &quot;An emulator&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>13.87s</td><td>pop</td><td>—</td><td>text label &quot;pretends&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>14.40s</td><td>ding</td><td>text label &quot;to be the&quot; appears</td><td>text label &quot;to be the&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.66s</td><td>ding</td><td>text label &quot;and&quot; appears</td><td>text label &quot;NINTENDO&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>15.16s</td><td>ding</td><td>text label &quot;and&quot; appears</td><td>text label &quot;and&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>15.84s</td><td>ding</td><td>text label &quot;main+0x185a4clre&quot; appears</td><td>subtitle &quot;main+0x1859c cmp&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>16.34s</td><td>ding</td><td>text label &quot;sound sonido&quot; appears</td><td>subtitle &quot;main+0x185a0 mai&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.01s</td><td>ding</td><td>—</td><td>text label &quot;On an iPhone,&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>18.30s</td><td>ding</td><td>text label &quot;that&#x27;s slow,&quot; appears</td><td>text label &quot;that&#x27;s slow,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>20.60s</td><td>pop</td><td>text label &quot;create&quot; appears</td><td>text label &quot;create&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>23.37s</td><td>whoosh</td><td>text label &quot;translated.&quot; appears</td><td>text label &quot;translated.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.17s</td><td>pop</td><td>text label &quot;Remember&quot; appears</td><td>text label &quot;Remember&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.51s</td><td>ding</td><td>text label &quot;PS5&quot; appears</td><td>text label &quot;PS5&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.09s</td><td>ding</td><td>text label &quot;running on a Pc?&quot; appears</td><td>text label &quot;running on a Pc?&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.57s</td><td>ding</td><td>text label &quot;trick.&quot; appears</td><td>text label &quot;trick.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.81s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>28.33s</td><td>pop</td><td>text label &quot;BATTERY&quot; appears</td><td>subtitle &quot;arm&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>28.65s</td><td>pop</td><td>text label &quot;made byiNvidia.&quot; appears</td><td>text label &quot;made byiNvidia.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.13s</td><td>ding</td><td>text label &quot;10o&quot; appears</td><td>text label &quot;10o&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.81s</td><td>ding</td><td>text label &quot;517d5f88&quot; appears</td><td>text label &quot;517d5f88&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>31.03s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>31.34s</td><td>pop</td><td>—</td><td>text label &quot;517d5f88&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>32.31s</td><td>pop</td><td>text label &quot;Same&quot; appears</td><td>text label &quot;Same&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>33.34s</td><td>ding</td><td>—</td><td>text label &quot;cmp w15，w18&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>34.90s</td><td>pop</td><td>—</td><td>text label &quot;b.eq 0x181fc&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>36.03s</td><td>pop</td><td>text label &quot;What&#x27;s&quot; appears</td><td>text label &quot;What&#x27;s&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>38.33s</td><td>whoosh</td><td>text label &quot;around thegame.&quot; appears</td><td>text label &quot;around thegame.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.40s</td><td>pop</td><td>text label &quot;Your&quot; appears</td><td>text label &quot;progress,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>40.84s</td><td>ding</td><td>text label &quot;controller:&quot; appears</td><td>text label &quot;controller:&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>41.60s</td><td>ding</td><td>—</td><td>text label &quot;Progress saved.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>41.90s</td><td>typing</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>42.05s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>42.47s</td><td>ding</td><td>—</td><td>subtitle &quot;nn::fs::Commit&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>43.46s</td><td>ding</td><td>text label &quot;And every image&quot; appears</td><td>text label &quot;And every image&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>46.15s</td><td>whoosh</td><td>text label &quot;called shaders,&quot; appears</td><td>text label &quot;called shaders,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.23s</td><td>whoosh</td><td>text label &quot;NVN&quot; appears</td><td>subtitle &quot;NVN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.60s</td><td>ding</td><td>text label &quot;NVN&quot; appears</td><td>text label &quot;NVN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.09s</td><td>whoosh</td><td>text label &quot;language.&quot; appears</td><td>text label &quot;language.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.72s</td><td>pop</td><td>text label &quot;Your iPhone&quot; appears</td><td>text label &quot;understands&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.08s</td><td>pop</td><td>text label &quot;NVN NVN NVN&quot; appears</td><td>subtitle &quot;NVN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.87s</td><td>ding</td><td>text label &quot;nxnative&quot; appears</td><td>text label &quot;nxnative&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>50.07s</td><td>pop</td><td>text label &quot;of it.&quot; appears</td><td>text label &quot;of it.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>52.15s</td><td>pop</td><td>text label &quot;before you insta&quot; appears</td><td>text label &quot;before you insta&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>53.20s</td><td>pop</td><td>text label &quot;rewrites&quot; appears</td><td>text label &quot;rewrites&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>54.30s</td><td>pop</td><td>text label &quot;where the game&quot; appears</td><td>text label &quot;where the game&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>56.38s</td><td>whoosh</td><td>text label &quot;with its own&quot; appears</td><td>text label &quot;with its own&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>56.55s</td><td>ding</td><td>text label &quot;StandsinfortheHo&quot; appears</td><td>text label &quot;StandsinfortheHo&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>57.16s</td><td>whoosh</td><td>text label &quot;oftheSwitch&#x27;s&quot; appears</td><td>text label &quot;oftheSwitch&#x27;s&quot; appears</td><td>deterministic_anchored</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+<ul>
+<li>Separated stems: <code>stems/original.wav</code> (original), <code>stems/vocals.wav</code> (dry voice; transient sound effects land here too), <code>stems/music.wav</code> (music + ambience)</li>
+</ul>
+<div class='stems'><div>original: <audio controls preload='none' src='stems/original.wav'></audio></div><div>dry voice: <audio controls preload='none' src='stems/vocals.wav'></audio></div><div>music + ambience: <audio controls preload='none' src='stems/music.wav'></audio></div></div>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Code-rendered flat-vector explainer on clean solid stages (white/black flip per beat, grey for the bad-news beat); one persistent 2D cartoon host bottom-frame; NO persistent nav this time — instead li</li>
+<li>Framing: shot size medium close-up 100%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 66%, handheld 27%, moving camera (gimbal / handheld pan) 7%</li>
+<li>Lighting: night / low-light ambient, no dedicated fill. Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.2:1 (0.2 stops); soft light (wide lit-to-shadow ramp); colour temperature cool (daylight / cool-white LED); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: natural (close to the original colours); normal saturation, normal contrast, normal blacks, overall cool</li>
+<li>Editing: 4.9 cuts per minute, 11.17s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>fixed camera (tripod / mount / on the desk)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>No camera — fully code-rendered stage with 3D-rendered devices, real game footage on device screens, and real teardown photos composited in; fixed 9:16 composition with diagram middle, host bottom.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>None — built in code (getkeyframes.com per creator bio/captions).</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (wide lit-to-shadow ramp)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>cool (daylight / cool-white LED)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>No lighting — flat vector; the 3D devices have baked-in studio shading; game footage and teardown photos have their own light.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Natural/flat: white stage, black stage, grey bad-news stage, blue selection boxes, red host shirt; game footage and teardown photos carry their own colour; no film grade.</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>302 subtitle lines (bottom/middle, up to 6 rows): white text, line height 2.1%; entrance: hard in×194, scale pop×31, type-on×17, slide in×15, fade in×8; keywords change colour as they are spoken</li>
+<li>styled text ×5 (multi-colour / gradient, thick outline, pop-in entrance, yellow fill): &quot;x86-64&quot;, &quot;9:41&quot;, &quot;16&quot;, &quot;30&quot;, &quot;Yourcollection&quot;</li>
+<li>text label ×364 (15 of them follow an object): &quot;Nintendo&quot;, &quot;CSWITCH&quot;, &quot;doesn&#x27;t&quot;, &quot;MARIOKNRT&quot;, &quot;SWITCH&quot;, &quot;Animal&quot; …</li>
+<li>Stickers / GIFs: animated sticker / GIF ×2</li>
+<li>SFX hits on: text label in ×116, subtitle in ×14, cut ×1, styled text in ×1, sticker out ×1</li>
+<li>Placed by spoken line ×2 (with new wording they follow the line, not the old second): text label &quot;frames&quot; → 0.2s into &quot;60fps(30ontheSwitc&quot;, on &quot;ames&quot;, text label &quot;wheretheSwitch&quot; → 1.2s into &quot;60fps(30ontheSwitc&quot;, on &quot;theswitch&quot;</li>
+<li>1 persistent layers (unchanged across cuts: lay each on once for its span, not per shot): animated sticker / GIF 74.4–91.7s</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–0.90s</td><td>text label</td><td>Nintendo</td><td>white text, black outline, line height 3.7% (about 70px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–1.60s</td><td>text label</td><td>CSWITCH</td><td>red text, red outline, red box, keywords highlighted in white, line height 3.8% (about 74px)</td><td>(bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.00–1.70s</td><td>subtitle</td><td>ZELDA</td><td>white text, cyan box, line height 3.6% (about 70px)</td><td>fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.40–0.90s</td><td>text label</td><td>doesn&#x27;t</td><td>grey text, line height 3.6% (about 69px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>0.50–1.10s</td><td>subtitle</td><td>OSWITCH</td><td>red text, line height 2.0% (about 39px)</td><td>hard in</td><td>ding</td></tr><tr><td>0.50–2.40s</td><td>subtitle</td><td>OSWITCH</td><td>red text, red outline, black box, keywords highlighted in grey, line height 2.5% (about 48px)</td><td>slide in / fade out</td><td>—</td></tr><tr><td>0.50–0.70s</td><td>text label</td><td>MARIOKNRT</td><td>grey text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>0.50–1.60s</td><td>text label</td><td>SWITCH</td><td>red text, red outline, line height 4.5% (about 87px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>0.50–1.60s</td><td>text label</td><td>Animal</td><td>orange text, line height 2.0% (about 39px)</td><td>pop / shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.50–1.60s</td><td>subtitle</td><td>Crossing</td><td>black text, grey outline, line height 2.0% (about 39px)</td><td>pop / slide out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.90–1.10s</td><td>text label</td><td>games</td><td>white text, line height 2.9% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>its</td><td>grey text, line height 3.9% (about 75px)</td><td>hard out</td><td>whoosh</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>CSWITCH</td><td>white text, red outline, black box, line height 3.1% (about 60px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–2.20s</td><td>text label</td><td>INTENDO</td><td>red text, line height 1.9% (about 37px)</td><td>fade in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>subtitle</td><td>CSWITCH</td><td>red text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>subtitle</td><td>EPIKMIN</td><td>green text, bold, line height 2.2% (about 42px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>subtitle</td><td>ZELDA</td><td>grey text, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>CSWITCH</td><td>red text, red outline, line height 2.7% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.80s</td><td>subtitle</td><td>OSWITCH</td><td>red text, red outline, keywords highlighted in grey, line height 2.9% (about 55px)</td><td>slide in / fade out</td><td>—</td></tr><tr><td>1.00–1.70s</td><td>subtitle</td><td>METROID</td><td>brown text, line height 2.4% (about 46px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>1.00–1.20s</td><td>text label</td><td>NINTENDO</td><td>red text, line height 2.1% (about 41px)</td><td>hard in</td><td>—</td></tr><tr><td>1.00–2.00s</td><td>text label</td><td>AINTENDO</td><td>red text, red outline, keywords highlighted in red, line height 2.8% (about 53px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>1.00–1.60s</td><td>text label</td><td>CSWITCH</td><td>red text, black box, line height 2.3% (about 43px)</td><td>pop / fade out</td><td>—</td></tr><tr><td>1.00–1.60s</td><td>text label</td><td>D</td><td>red text, bold, line height 0.9% (about 17px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>1.00–1.60s</td><td>text label</td><td>HADES</td><td>grey text, line height 1.6% (about 31px)</td><td>pop / fade out</td><td>—</td></tr><tr><td>1.00–2.10s</td><td>text label · follows an object</td><td>OSWITCH</td><td>red text, red outline, keywords highlighted in black, line height 2.9% (about 55px)</td><td>pop (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.50–1.70s</td><td>text label</td><td>outside</td><td>grey text, grey outline, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>aswire</td><td>red text, red outline, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>subtitle</td><td>SWITCH</td><td>red text, red outline, keywords highlighted in grey, line height 2.9% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>subtitle</td><td>GSWITCH</td><td>red text, red outline, line height 2.4% (about 46px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>SWITCH</td><td>red text, red outline, line height 3.2% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>CDSWITCH</td><td>red text, red outline, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.70s</td><td>text label</td><td>OSWITCH</td><td>red text, red outline, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>STARDEW</td><td>green text, grey outline, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>CUPHEAC</td><td>yellow text, line height 1.6% (about 31px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>Luigis</td><td>green text, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>WALLEY</td><td>grey text, keywords highlighted in blue, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>OSWITCH</td><td>red text, red outline, keywords highlighted in white, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.90–2.10s</td><td>text label</td><td>outside</td><td>white text, black outline, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>1.90–3.20s</td><td>text label</td><td>Nintendo</td><td>white text, red outline, keywords highlighted in red, line height 7.8% (about 151px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>2.40–3.30s</td><td>text label</td><td>Nintendo</td><td>red text, white outline, blue box, line height 8.1% (about 156px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.90–3.20s</td><td>text label</td><td>So the</td><td>grey text, keywords highlighted in white, line height 3.9% (about 75px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.40–3.70s</td><td>text label</td><td>4nd</td><td>white text, line height 4.6% (about 89px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>4.10–4.30s</td><td>text label</td><td>directly</td><td>white text, black outline, line height 4.1% (about 78px)</td><td>hard in / fade out</td><td>ding</td></tr><tr><td>4.10–4.50s</td><td>text label</td><td>put them]</td><td>grey text, line height 4.1% (about 79px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.10–5.20s</td><td>text label</td><td>iPhone.</td><td>white text, black outline, line height 3.7% (about 70px)</td><td>hard in</td><td>—</td></tr><tr><td>5.10–5.20s</td><td>subtitle</td><td>CSWITCH</td><td>white text, red box, line height 3.8% (about 72px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.10–5.20s</td><td>subtitle</td><td>ZELDA</td><td>white text, cyan outline, cyan box, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.60–6.20s</td><td>text label</td><td>Zelda,</td><td>white text, black outline, line height 4.3% (about 83px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>6.10–6.80s</td><td>text label</td><td>Mario Kart,</td><td>white text, black outline, line height 4.4% (about 84px)</td><td>slide out</td><td>—</td></tr><tr><td>7.00–7.30s</td><td>text label</td><td>Animal Crossing..</td><td>grey text, keywords highlighted in white, line height 5.4% (about 103px)</td><td>hard out</td><td>pop</td></tr><tr><td>7.50–8.10s</td><td>text label</td><td>l</td><td>white text, line height 0.9% (about 17px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>7.70–9.80s</td><td>subtitle</td><td>9:41</td><td>blue text, keywords highlighted in white, line height 1.3% (about 26px)</td><td>pop / shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>8.10–8.30s</td><td>text label</td><td>They now run</td><td>grey text, keywords highlighted in white, line height 4.7% (about 90px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>8.60–8.80s</td><td>text label</td><td>on an iPhone,</td><td>white text, line height 4.3% (about 83px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.20–9.80s</td><td>text label</td><td>like any other</td><td>white text, line height 4.2% (about 80px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>10.50–11.00s</td><td>text label</td><td>Buthow</td><td>grey text, line height 4.8% (about 93px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.30–12.70s</td><td>text label</td><td>even possible</td><td>black text, line height 3.8% (about 72px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>11.30–12.00s</td><td>text label</td><td>OSWITCH</td><td>white text, red outline, line height 3.8% (about 74px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>11.60–12.70s</td><td>text label</td><td>On a phone?</td><td>grey text, grey outline, line height 3.9% (about 74px)</td><td>type-on / hard out</td><td>ding</td></tr><tr><td>12.80–12.90s</td><td>text label</td><td>An emulator</td><td>black text, line height 3.9% (about 75px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>14.80–18.00s</td><td>subtitle</td><td>SWITCH.</td><td>white text, line height 2.0% (about 39px)</td><td>hard in</td><td>—</td></tr><tr><td>14.80–17.00s</td><td>subtitle · follows an object</td><td>main+0x185a4clrex</td><td>white text, black outline, line height 2.3% (about 44px)</td><td>pop / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>14.80–16.00s</td><td>subtitle</td><td>main+0x1859c cmp w15, w17</td><td>black text, line height 2.3% (about 44px)</td><td>pop / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>14.80–15.50s</td><td>subtitle</td><td>main+0x185a0 b.eq 0x181fc</td><td>white text, line height 2.1% (about 40px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>15.90–16.00s</td><td>subtitle</td><td>main+0x1859c cmp w15, w17</td><td>white text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>16.40–16.50s</td><td>subtitle</td><td>main+0x185a0 ⏎ main+0x185a4clrex ⏎ main+</td><td>black text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>16.80–17.00s</td><td>subtitle</td><td>main+0x185a8 mov w0, w17 ⏎ main+0x185ac</td><td>black text, keywords highlighted in white, line height 2.2% (about 42px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.40–17.50s</td><td>subtitle</td><td>main+0x185ac Ldr x8,[x19， #0x10] ⏎ main+</td><td>white text, line height 2.4% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.40–17.50s</td><td>subtitle</td><td>main+0x185b4 svc #0x21 ⏎ main+0x185b8cbn</td><td>black text, grey outline, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.70–18.10s</td><td>subtitle</td><td>main+0x185b8 cbnz w0, 0x185e8</td><td>grey text, keywords highlighted in white, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.90–18.00s</td><td>subtitle</td><td>main+0x185bcLdr</td><td>grey text, keywords highlighted in white, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.90–18.10s</td><td>subtitle</td><td>main+0x185c0 add w9， w9, #0x1 ⏎ main+0x1</td><td>black text, white outline, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>18.40–18.50s</td><td>subtitle</td><td>str w9，[sp，#0x2c]</td><td>white text, line height 2.2% (about 42px)</td><td>—</td><td>—</td></tr><tr><td>18.40–18.50s</td><td>subtitle</td><td>main+0x185ccb.ne 0x185a8</td><td>black text, white outline, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>18.40–22.60s</td><td>subtitle · follows an object</td><td>main+0x185cc b.ne 0x185a8 ⏎ main+0x185d0</td><td>black text, line height 2.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>18.90–22.60s</td><td>subtitle</td><td>SWITCH.</td><td>white text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>19.40–23.00s</td><td>subtitle</td><td>codepage</td><td>black text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>20.50–21.20s</td><td>subtitle</td><td>mprotecto</td><td>brown text, keywords highlighted in black, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.50–22.60s</td><td>subtitle</td><td>mprotect of a code page failed （errno 13</td><td>brown text, keywords highlighted in red, line height 2.2% (about 42px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>23.00–26.20s</td><td>subtitle</td><td>main+0x185ccb.ne 0x185a8 ⏎ main+0x185d0</td><td>black text, line height 2.1% (about 41px)</td><td>—</td><td>—</td></tr><tr><td>24.10–26.70s</td><td>subtitle</td><td>speedy_devv</td><td>white text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>25.70–26.90s</td><td>subtitle</td><td>main+0x185cc b.ne 0x185a8</td><td>white text, line height 2.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>25.70–26.90s</td><td>subtitle</td><td>main+0x185d8 Ldp x29, x30, [sp]</td><td>grey text, keywords highlighted in white, line height 2.7% (about 51px)</td><td>hard out</td><td>—</td></tr><tr><td>26.60–26.80s</td><td>subtitle</td><td>AMD Zen 2 ·x86-64</td><td>white text, line height 1.1% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>26.60–26.70s</td><td>subtitle</td><td>main+0x185d0 svc #0x21</td><td>white text, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>26.60–26.70s</td><td>subtitle</td><td>main+0x185d4 m0v w0,wzr</td><td>grey text, keywords highlighted in white, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>27.60–36.50s</td><td>subtitle</td><td>nVIDIA</td><td>white text, black outline, line height 1.2% (about 24px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>27.60–34.40s</td><td>subtitle</td><td>ADKB23201</td><td>grey text, grey box, line height 0.9% (about 17px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.20–31.30s</td><td>subtitle</td><td>arm</td><td>cyan text, line height 2.4% (about 46px)</td><td>slide in / hard out</td><td>pop</td></tr><tr><td>28.70–31.50s</td><td>subtitle</td><td>NVIDIA</td><td>black text, line height 1.9% (about 36px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>30.20–31.50s</td><td>subtitle</td><td>arm</td><td>cyan text, line height 2.4% (about 46px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>32.80–33.10s</td><td>subtitle</td><td>[x10]</td><td>white text, line height 2.4% (about 46px)</td><td>hard out</td><td>—</td></tr><tr><td>32.80–33.40s</td><td>subtitle · follows an object</td><td>cmp w15，w17</td><td>white text, line height 1.6% (about 30px)</td><td>type-on</td><td>—</td></tr><tr><td>33.30–34.30s</td><td>subtitle</td><td>b.eq 0x181fc</td><td>white text, line height 1.8% (about 35px)</td><td>hard out</td><td>—</td></tr><tr><td>34.30–34.40s</td><td>subtitle</td><td>nop ⏎ ldxr w18,</td><td>grey text, line height 1.8% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>34.80–34.90s</td><td>subtitle</td><td>movw0，w17 ⏎ movx1，x8</td><td>white text, line height 1.8% (about 34px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.90–36.50s</td><td>subtitle</td><td>SVC #0x21</td><td>white text, line height 2.1% (about 41px)</td><td>hard out</td><td>—</td></tr><tr><td>36.30–36.40s</td><td>subtitle</td><td>SVC #0x21</td><td>white text, line height 2.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>37.30–38.30s</td><td>text label</td><td>is</td><td>grey text, line height 2.9% (about 56px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>37.40–38.00s</td><td>text label</td><td>everything</td><td>white text, blue outline, line height 4.7% (about 91px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>37.40–38.30s</td><td>text label</td><td>Nintendo built</td><td>grey text, keywords highlighted in white, line height 3.5% (about 68px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>38.30–38.60s</td><td>text label</td><td>around thegame.</td><td>grey text, line height 5.7% (about 109px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>38.30–39.10s</td><td>subtitle</td><td>Save progress?</td><td>black text, grey outline, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>38.30–39.10s</td><td>text label</td><td>06 ⏎ 27 ⏎ 2023 ⏎ RoomofAv</td><td>black text, orange box, keywords highlighted in grey, line height 1.6% (about 31px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.30–40.00s</td><td>text label</td><td>Your</td><td>black text, grey outline, bold, line height 4.0% (about 76px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>39.30–40.10s</td><td>text label</td><td>G6N20V4A ⏎ 20128</td><td>grey text, grey outline, keywords highlighted in grey, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.40–40.00s</td><td>text label</td><td>progress,</td><td>white text, black box, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>39.40–39.80s</td><td>subtitle</td><td>Save progress?</td><td>black text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.40–39.50s</td><td>subtitle</td><td>06 ⏎ 27 ⏎ 202311:29PM</td><td>black text, keywords highlighted in white, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.40–39.80s</td><td>subtitle</td><td>Room of Awakening</td><td>black text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>40.90–41.50s</td><td>text label</td><td>controller:</td><td>white text, black outline, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>41.50–42.10s</td><td>text label</td><td>Progress saved.</td><td>black text, white outline, line height 1.9% (about 36px)</td><td>type-on / hard out</td><td>ding</td></tr><tr><td>42.50–43.40s</td><td>subtitle</td><td>nn::fs::Commit</td><td>grey text, keywords highlighted in white, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>42.50–43.10s</td><td>text label</td><td>nn::hid::GetNpadStates ⏎ Progresssaved.</td><td>black text, line height 1.9% (about 37px)</td><td>hard out</td><td>—</td></tr><tr><td>42.50–43.40s</td><td>subtitle</td><td>nn::audio::AppendAudioOutBuffer</td><td>black text, white outline, line height 2.0% (about 39px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>43.00–43.10s</td><td>text label</td><td>system.</td><td>white text, black outline, line height 3.6% (about 69px)</td><td>hard in</td><td>—</td></tr><tr><td>43.00–43.10s</td><td>text label</td><td>Progresssaved.</td><td>black text, white outline, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>43.50–44.50s</td><td>text label</td><td>And every image</td><td>grey text, grey outline, keywords highlighted in white, line height 4.5% (about 86px)</td><td>—</td><td>ding</td></tr><tr><td>43.60–44.20s</td><td>text label</td><td>pixel</td><td>black text, line height 1.3% (about 26px)</td><td>pop / hard out</td><td>—</td></tr></tbody></table>
+</details>
+<p><b>Stickers / GIFs / picture-in-picture</b></p>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Position</th><th>Motion</th><th>Confidence</th><th>Crop</th></tr></thead><tbody><tr><td>73.20–73.50s</td><td>animated sticker / GIF</td><td>x10% y34% w80% h26%</td><td>animated</td><td>confirmed（appears and disappears mid-shot）</td><td><img src="packaging/sticker_01.jpg" alt="sticker_01" loading="lazy"></td></tr><tr><td>74.40–91.70s</td><td>animated sticker / GIF</td><td>x50% y77% w10% h9%</td><td>animated</td><td>medium（unchanged across a cut）</td><td><img src="packaging/sticker_02.jpg" alt="sticker_02" loading="lazy"></td></tr></tbody></table>
+<ul>
+<li>1 more things that pop up in the picture were not counted as stickers (elements appear on their own in 3D / animation / layout shots)</li>
+</ul>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>68.60s</td><td>text label &quot;frames&quot;</td><td>0.2s into &quot;60fps(30ontheSwitc&quot;, on &quot;ames&quot;</td></tr><tr><td>69.60s</td><td>text label &quot;wheretheSwitch&quot;</td><td>1.2s into &quot;60fps(30ontheSwitc&quot;, on &quot;theswitch&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>4 3D render shots → 4 generation units, 4 Seedance 2.5 calls; code render / screen capture 7 shots → 1 code project (3 parts)</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 4 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 4 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the text label, subtitle, styled text, sticker on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1</td><td>0.0–10.4s</td><td>10.4s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#2</td><td>10.4–13.0s</td><td>2.6s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 2&#x27;s first frame (shots/shot_002_first.jpg)</td></tr><tr><td>G3</td><td>#4</td><td>36.4–50.4s</td><td>13.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 4&#x27;s first frame (shots/shot_004_first.jpg)</td></tr><tr><td>G4</td><td>#7</td><td>64.3–74.3s</td><td>9.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 7&#x27;s first frame (shots/shot_007_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #1 · 10.4s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 0.0–10.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Hook: &#x27;Nintendo — So the community — Mario Kart, — like any other app.&#x27; A 3D Switch with Mario Kart on screen, a cloud of community avatars, a floating game card. The community, not the company, is the subject.
+</pre>
+<p><b>G2 · 3D render · shots #2 · 2.6s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 10.4–13.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.6s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+The question beat: &#x27;But how is that even possible on — An&#x27; — the iPhone running Zelda, a giant &#x27;?&#x27;, a floating Switch game card. The whole video&#x27;s question in one shot (2.6s).
+</pre>
+<p><b>G3 · 3D render · shots #4 · 13.9s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 36.4–50.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+The explainer, part 2: &#x27;the controller: ... of tiny ... none of it.&#x27; The Joy-Con, the shader count (22,946), the MultiplyHighS32 helper — how the emulator translates the Switch&#x27;s work. Host facepalms at the difficulty.
+</pre>
+<p><b>G4 · 3D render · shots #7 · 9.9s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 64.3–74.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+The proof beat: &#x27;iPhone app. — runs it at 30, — of 115&#x27; — Zelda at 60 fps every vsync / 30 fps every 2nd vsync on Switch, and a mosaic of 115 game covers counting up. Host flexes, then holds his cheeks in shock.
+</pre>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #3 (13.0–36.4s)</li>
+<li>Part 2: shots #5, #6 (50.4–64.3s)</li>
+<li>Part 3: shots #8, #9, #10, #11 (74.3–122.9s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>data chart: SVG / D3 scales for axes and marks, numbers counted up with interpolate(), bars / lines grown with spring()</li>
+<li>kinetic type: Word-by-word spring() entrances (offset + scale + opacity), highlight boxes on key words; match font, size and leading from the frame</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#3</td><td>13.0–36.4s</td><td>data chart</td><td>The explainer, part 1 (23.5s, longest explanatory hold): &#x27;An emulator — create — made by — directly on your iPhone&#x27;s chip.&#x27; Teardown photos prove the claim: the Switch&#x27;s chip, the iPhone&#x27;s chip, the same svc calls.</td><td>static</td><td>ground #f8f7f9 · #45424a #b2afb0 #ddcdc5 #635b5f</td><td>is an / is an app that / to be the / and / translates / line</td></tr><tr><td>#5</td><td>50.4–52.3s</td><td>data chart</td><td>The project reveal (2s bridge): &#x27;nxnative — nxnative fixes all — before&#x27; — the GitHub star count ticks up live from 0 to 10.5k. The proof number IS the scene.</td><td>static frame, elements move inside it</td><td>ground #f8f7f9 · #0d0d13 #dadade #e21d36 #323237</td><td>nn::hid::GetNpadStates / all of that / nxnative / fixes / before you install.</td></tr><tr><td>#6</td><td>52.3–64.3s</td><td>data chart</td><td>The build beat: &#x27;before you — with its — Apple&#x27;s — iPhone&#x27; — terminal commands, the 16,266-docs grid, the iPhone on a cable. The video teaches that you build it yourself.</td><td>static</td><td>ground #f8f7f9 · #1f2c52 #303d75 #dfcac1 #df1835</td><td>before you install. / It/rewritesl / rewrites / the spots / where the game / calls the Switch,</td></tr><tr><td>#8</td><td>74.3–79.5s</td><td>kinetic type</td><td>The twist: &#x27;of 115 games. — comes from — the two — Nintendo shut down.&#x27; The 115-game mosaic, the Ryujinx/Yuzu credits, then the GitHub 404s — Nintendo killed the emulators this project builds on. The stage itself goes grey.</td><td>static</td><td>ground #f8f8fc · #e3e2e7 #b8b5ba #e12537 #e7c5b6</td><td>dm/third_party/ryujinx / And / Andpartof its / comesfrom / comesfrom Yuzu / and</td></tr><tr><td>#9</td><td>79.5–91.8s</td><td>data chart</td><td>The workaround: &#x27;A — on an iPhone — is the installer: — for you.&#x27; A one-click installer repo, an AI assistant as the build option, the .ipa file. Host drinks from a mug — the casual beat after the bad news.</td><td>static</td><td>ground #0c0e12 · #2c2e39 #4c4950 #da192c #726767</td><td>second project, / MacNativeGames, / MacNativeGames / does / does the same / on</td></tr><tr><td>#10</td><td>91.8–111.5s</td><td>data chart</td><td>The legitimacy beat (19.8s): &#x27;And — and a free — an iPhone 15 — from the App Store.&#x27; The star counter ticks live while the video stresses: free, your own iPhone 15, from the App Store, nothing from any game in the repo. The legal cover, told as a counter.</td><td>static frame, elements move inside it</td><td>ground #f5f7fb · #16151b #decec6 #5b565b #7e7c79</td><td>And it&#x27;s moving / fast. / nxnative / nxnative went / On October / onOctober 13th</td></tr><tr><td>#11</td><td>111.5–122.9s</td><td>kinetic type</td><td>The CTA, shown not just spoken: &#x27;from your own Switch, ... Mario Kart rival. ... GitHub pages.&#x27; The final frame is the DM thread itself — &#x27;Replied to your comment SWITCH, Here you go&#x27; with both repo links. The comment-to-DM mechanic is demonstrated on screen as social proof. Host: shrug, holding keys, holding a game disc, thumbs-up.</td><td>static frame, elements move inside it</td><td>ground #020409 · #222125 #414652 #e01831 #e7c7b1</td><td>Neither / givesyou games. / gives you games. / You need your / with / with the</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #3 13.0–36.4s (dissolve in) · 4 events</summary>
+<img class='sb' src="shots/shot_003_strip.jpg" alt="#3 13.0–36.4s (dissolve in)" loading="lazy">
+<ul>
+<li>Ground #f8f7f9; other main colours #45424a #b2afb0 #ddcdc5 #635b5f</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_003_elements.jpg" alt="#3 13.0–36.4s (dissolve in)" loading="lazy">
+<ul>
+<li><a href="shots/shot_003_ly_01.jpg">crop L1</a> <a href="shots/shot_003_ly_02.jpg">crop L2</a> · Continuous layer: 6% of the frame moves through the whole shot (x 31%–84%, y 18%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>29.70–30.23s · middle (x 42%–78%, y 57%–62%) · appears, slides leftward, ease-in-out · #47434a · text “main+0x18598 ldxr w17， [x10] / main+0x18598 ldxr w17, [x10] / ldxr w17,[x10]” · <a href="shots/shot_003_el_01.jpg">crop</a></li>
+<li>30.03–30.23s · middle (x 16%–82%, y 50%–70%) · changes, moves leftward, ease-in · #48444a · text “main+0x18598 ldxr w17， [x10] / main+0x1859c cmp w15, w17 / main+0x185a0 b.eq 0x181fc” · <a href="shots/shot_003_el_02.jpg">crop</a></li>
+<li>31.23–31.83s · middle (x 47%–84%, y 50%–62%) · changes, moves rightward, ease-in-out · #544f54 · text “ldxr w17,[x10]” · <a href="shots/shot_003_el_03.jpg">crop</a></li>
+<li>34.10–35.97s · bottom (x 47%–80%, y 42%–100%) · changes, moves upward, linear · #caa79f · text “NINTENDO / SWITCH. / code codigo” · <a href="shots/shot_003_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #5 50.4–52.3s · 0 events</summary>
+<img class='sb' src="shots/shot_005_strip.jpg" alt="#5 50.4–52.3s" loading="lazy">
+<ul>
+<li>Ground #f8f7f9; other main colours #0d0d13 #dadade #e21d36 #323237</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_005_elements.jpg" alt="#5 50.4–52.3s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 67%–87%, y 35%–48% · #060406 · <a href="shots/shot_005_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 58%–62%, y 90%–95% · #e31030 · <a href="shots/shot_005_st_02.jpg">crop</a></li>
+<li><a href="shots/shot_005_ly_01.jpg">crop L1</a> <a href="shots/shot_005_ly_02.jpg">crop L2</a> · Continuous layer: 21% of the frame moves through the whole shot (x 18%–82%, y 16%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<details><summary>Motion #6 52.3–64.3s · 4 events</summary>
+<img class='sb' src="shots/shot_006_strip.jpg" alt="#6 52.3–64.3s" loading="lazy">
+<ul>
+<li>Ground #f8f7f9; other main colours #1f2c52 #303d75 #dfcac1 #df1835</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_006_elements.jpg" alt="#6 52.3–64.3s" loading="lazy">
+<ul>
+<li><a href="shots/shot_006_ly_01.jpg">crop L1</a> <a href="shots/shot_006_ly_02.jpg">crop L2</a> · Continuous layer: 12% of the frame moves through the whole shot (x 16%–80%, y 18%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>52.40–52.53s · bottom (x 7%–93%, y 56%–99%) · changes, moves rightward, instant · #f9f7f9 · text “main+0x185f4 svc #0x21 / main+0x185f4 bhost_gate” · <a href="shots/shot_006_el_01.jpg">crop</a></li>
+<li>53.27–53.33s · bottom right (x 60%–76%, y 80%–86%) · disappears, instant · #f9c8ad · <a href="shots/shot_006_el_02.jpg">crop</a></li>
+<li>58.20–58.27s · middle left (x 9%–44%, y 66%–67%) · disappears, instant · #c6c6cb · <a href="shots/shot_006_el_03.jpg">crop</a></li>
+<li>62.07–63.40s · bottom (x 9%–71%, y 65%–99%) · changes, moves upward, ease-out · #e9b69e · <a href="shots/shot_006_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #8 74.3–79.5s (dissolve in) · 0 events</summary>
+<img class='sb' src="shots/shot_008_strip.jpg" alt="#8 74.3–79.5s (dissolve in)" loading="lazy">
+<ul>
+<li>Ground #f8f8fc; other main colours #e3e2e7 #b8b5ba #e12537 #e7c5b6</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_008_elements.jpg" alt="#8 74.3–79.5s (dissolve in)" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 42%–55%, y 91%–100% · #e2102c · <a href="shots/shot_008_st_01.jpg">crop</a></li>
+<li><a href="shots/shot_008_ly_01.jpg">crop L1</a> <a href="shots/shot_008_ly_02.jpg">crop L2</a> · Continuous layer: 11% of the frame moves through the whole shot (x 16%–84%, y 16%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<details><summary>Motion #9 79.5–91.8s · 2 events</summary>
+<img class='sb' src="shots/shot_009_strip.jpg" alt="#9 79.5–91.8s" loading="lazy">
+<ul>
+<li>Ground #0c0e12; other main colours #2c2e39 #4c4950 #da192c #726767</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_009_elements.jpg" alt="#9 79.5–91.8s" loading="lazy">
+<ul>
+<li><a href="shots/shot_009_ly_01.jpg">crop L1</a> <a href="shots/shot_009_ly_02.jpg">crop L2</a> · Continuous layer: 14% of the frame moves through the whole shot (x 11%–87%, y 18%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>90.27–91.73s · bottom (x 42%–80%, y 81%–100%) · changes, moves upward, ease-in-out · #ada9ab · <a href="shots/shot_009_el_01.jpg">crop</a></li>
+<li>91.67–91.73s · middle (x 29%–49%, y 48%–51%) · appears, instant · #b7b5bd · text “ly05010 / ly05010419/MacNativeGames / Breathof theWild nativelyonApplesilicon” · <a href="shots/shot_009_el_02.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #10 91.8–111.5s · 1 events</summary>
+<img class='sb' src="shots/shot_010_strip.jpg" alt="#10 91.8–111.5s" loading="lazy">
+<ul>
+<li>Ground #f5f7fb; other main colours #16151b #decec6 #5b565b #7e7c79</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_010_elements.jpg" alt="#10 91.8–111.5s" loading="lazy">
+<ul>
+<li><a href="shots/shot_010_ly_01.jpg">crop L1</a> <a href="shots/shot_010_ly_02.jpg">crop L2</a> · Continuous layer: 5% of the frame moves through the whole shot (x 31%–89%, y 18%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>103.03–103.63s · middle right (x 64%–84%, y 38%–45%) · disappears, scales up, linear · #f4f1f3 · text “2 days / Thu / Fri” · <a href="shots/shot_010_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #11 111.5–122.9s · 2 events</summary>
+<img class='sb' src="shots/shot_011_strip.jpg" alt="#11 111.5–122.9s" loading="lazy">
+<ul>
+<li>Ground #020409; other main colours #222125 #414652 #e01831 #e7c7b1</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_011_elements.jpg" alt="#11 111.5–122.9s" loading="lazy">
+<ul>
+<li><a href="shots/shot_011_ly_01.jpg">crop L1</a> <a href="shots/shot_011_ly_02.jpg">crop L2</a> · Continuous layer: 30% of the frame moves through the whole shot (x 7%–93%, y 18%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>120.87–120.93s · top (x 4%–96%, y 26%–27%) · changes, instant · #090709 · <a href="shots/shot_011_el_01.jpg">crop</a></li>
+<li>120.93–121.80s · top (x 24%–76%, y 15%–22%) · appears, slides rightward, ease-in · #324b66 · text “Neither / givesyou games. / gives you games.” · <a href="shots/shot_011_el_02.jpg">crop</a></li>
+</ul>
+</details>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>1 shots, 19.77s (16%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #10 (01:31.767): screen recording, part of the frame x8% y38% w84% h31%</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>10.40s</td><td>3D render 90%</td><td>rendered by the creator</td><td>subtitle</td><td>static (subject moves)</td><td>Hook: &#x27;Nintendo — So the community — Mar…</td><td>AI generation / 3D render · G1</td></tr><tr><td>2</td><td>00:10.400</td><td>2.57s</td><td>3D render 90%</td><td>rendered by the creator</td><td>subtitle, graphic</td><td>smooth move</td><td>The question beat: &#x27;But how is that even…</td><td>AI generation / 3D render · G2</td></tr><tr><td>3</td><td>00:12.967</td><td>23.47s</td><td>code / template render 66%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>The explainer, part 1 (23.5s, longest ex…</td><td>code render · Part 1</td></tr><tr><td>4</td><td>00:36.433</td><td>13.93s</td><td>3D render 91%</td><td>rendered by the creator</td><td>text, subtitle</td><td>static (subject moves)</td><td>The explainer, part 2: &#x27;the controller: …</td><td>AI generation / 3D render · G3</td></tr><tr><td>5</td><td>00:50.367</td><td>1.97s</td><td>code / template render 88%</td><td>rendered by the creator</td><td>—</td><td>static (subject moves)</td><td>The project reveal (2s bridge): &#x27;nxnativ…</td><td>code render · Part 2</td></tr><tr><td>6</td><td>00:52.333</td><td>12.00s</td><td>code / template render 87%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>The build beat: &#x27;before you — with its —…</td><td>code render · Part 2</td></tr><tr><td>7</td><td>01:04.333</td><td>9.93s</td><td>3D render 87%</td><td>rendered by the creator</td><td>text, subtitle, styled text, animated sticker / GIF</td><td>handheld shake</td><td>The proof beat: &#x27;iPhone app. — runs it a…</td><td>AI generation / 3D render · G4</td></tr><tr><td>8</td><td>01:14.267</td><td>5.20s</td><td>code / template render 87%</td><td>rendered by the creator</td><td>animated sticker / GIF</td><td>static</td><td>The twist: &#x27;of 115 games. — comes from —…</td><td>code render · Part 3</td></tr><tr><td>9</td><td>01:19.467</td><td>12.30s</td><td>code / template render 87%</td><td>rendered by the creator</td><td>animated sticker / GIF</td><td>static</td><td>The workaround: &#x27;A — on an iPhone — is t…</td><td>code render · Part 3</td></tr><tr><td>10</td><td>01:31.767</td><td>19.77s</td><td>code / template render 88%</td><td>mixed (includes real material): screen recording</td><td>—</td><td>static (subject moves)</td><td>The legitimacy beat (19.8s): &#x27;And — and …</td><td>code render · Part 3</td></tr><tr><td>11</td><td>01:51.533</td><td>11.33s</td><td>code / template render 79%</td><td>rendered by the creator</td><td>—</td><td>static (subject moves)</td><td>The CTA, shown not just spoken: &#x27;from yo…</td><td>code render · Part 3</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Nothing needs a second look</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:10.400 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 68%, code / template render 19%, AI-generated video 4%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): CUPHEAN, SWITCH, OSWITCH, CSWITCH, doesn&#x27;t, SWITCH</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.17) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Nintendo Switch console is a 3D render (clean studio shading, floating game card); Mario Kart gameplay pixels play on its screen — real game footage embedded inside the rendered device</li>
+<li>[spideyyy-agent review] Community avatar cloud (dozens of circular profile photos) and Nintendo logos are composited on a black code stage; kinetic captions &#x27;Nintendo&#x27;, &#x27;So the community&#x27;, &#x27;Mario Kart,&#x27;, &#x27;like any other app.&#x27; with selection-boxed keywords</li>
+<li>[spideyyy-agent review] No host in the first frames — the Switch is the hook&#x27;s hero, not the presenter</li>
+<li>Picture: Hook: &#x27;Nintendo — So the community — Mario Kart, — like any other app.&#x27; A 3D Switch with Mario Kart on screen, a cloud of community avatars, a floating game card. The community, not the company, is the subject.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): MARIOKNRT / Animal / Cnossing / CSWITCH</li>
+<li>Text track (subtitle/bottom): CUPHEAN / SWITCH / OSWITCH / CDSWITCH</li>
+<li>Text track (subtitle/middle): CSWITCH / doesn&#x27;t / SWITCH / INTENDO</li>
+<li>Text track (subtitle/middle): ZELDA / ELDA / CSWITCH / aswire</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Hook: &#x27;Nintendo — So the community — Mario Kart, — like any other app.&#x27; A 3D Switch with Mario Kart on screen, a cloud of community avatars, a floating game card. The community, not the company, is the subject.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:10.400–00:12.967 · 3D render + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 60%, code / template render 28%, AI-generated video 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 37% flat colour blocks, 95% of pixels use only 76 colours, 31% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.13) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] White code stage; iPhone is a 3D render with Zelda gameplay footage on its screen; giant black &#x27;?&#x27; is flat vector type</li>
+<li>[spideyyy-agent review] Host poses: scratching head, shrugging, pointing up — the question beat is acted by the host&#x27;s body</li>
+<li>Picture: The question beat: &#x27;But how is that even possible on — An&#x27; — the iPhone running Zelda, a giant &#x27;?&#x27;, a floating Switch game card. The whole video&#x27;s question in one shot (2.6s).</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): OSWITCH / CSWITCH</li>
+<li>Text track (subtitle/middle): on / On a phone?</li>
+<li>Text track (title/top): Buthow / even / even possible / An emulator</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: The question beat: &#x27;But how is that even possible on — An&#x27; — the iPhone running Zelda, a giant &#x27;?&#x27;, a floating Switch game card. The whole video&#x27;s question in one shot (2.6s).</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:12.967–00:36.433 · code / template render</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 58%, screen recording / screenshot 27%, 3D render 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 13.80s, 22.83s, 26.10s</li>
+<li>Rendered texture: 39% flat colour blocks, 95% of pixels use only 50 colours, 42% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.04) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] White code stage; the iPhone teardown photos (logic board, NVIDIA chip, arm label, &#x27;svc #0x21&#x27; code tags) are real hardware photos composited onto the stage — iFixit-style teardown imagery</li>
+<li>[spideyyy-agent review] Switch with &#x27;NINTENDO SWITCH&#x27; red screen and a code card (main=0x185c, svc #0x21) are flat recreations; host: pointing, arms crossed, thumbs-up</li>
+<li>Picture: The explainer, part 1 (23.5s, longest explanatory hold): &#x27;An emulator — create — made by — directly on your iPhone&#x27;s chip.&#x27; Teardown photos prove the claim: the Switch&#x27;s chip, the iPhone&#x27;s chip, the same svc calls.</li>
+<li>Text track (text in the picture/bottom): code codigo / line linea / word palabra / play jugar</li>
+<li>Text track (text in the picture/middle): pretends / doesn&#x27;t / translated. / PS5</li>
+<li>Text track (text in the picture/middle): NINTENDO / SWITCH. / movx1，x8 / SWITCH</li>
+<li>Text track (text in the picture/middle): main+0x18598 ldxr w17， [x10] / main+0x1859c cmp w15, w17 / main+0x185a0 b.eq 0x181fc / main+0x18598 ldxr w17, [x10]</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#4 00:36.433–00:50.367 · 3D render + code / editor overlays (text labels, subtitles)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 62%, code / template render 27%, 2D animation 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): Nintendo built, own, system., Save progress?, G6N20V4A, nn::fs::Commit</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 32% flat colour blocks, 95% of pixels use only 59 colours, 39% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.06) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Black code stage; red Joy-Con is a 3D render, the phone shows Zelda gameplay footage, the code card (int Helper_MultiplyHighS32) and the &#x27;22,946 shaders - Tears of the Kingdom&#x27; stat card are flat recreations</li>
+<li>[spideyyy-agent review] iPhone teardown photo continues from shot 3; host: thumbs-up, hands together, hand on chin, facepalm/wiping sweat</li>
+<li>Picture: The explainer, part 2: &#x27;the controller: ... of tiny ... none of it.&#x27; The Joy-Con, the shader count (22,946), the MultiplyHighS32 helper — how the emulator translates the Switch&#x27;s work. Host facepalms at the difficulty.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): Save progress?</li>
+<li>Text track (subtitle/bottom): 06/27/2023 / RoomofAv</li>
+<li>Text track (subtitle/middle): Nintendo built / own / system. / is</li>
+<li>Text track (subtitle/middle): Save progress? / G6N20V4A / nn::fs::Commit / cf401761e4960859</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: The explainer, part 2: &#x27;the controller: ... of tiny ... none of it.&#x27; The Joy-Con, the shader count (22,946), the MultiplyHighS32 helper — how the emulator translates the Switch&#x27;s work. Host facepalms at the difficulty.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:50.367–00:52.333 · code / template render</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 78%, 3D render 7%, screen recording / screenshot 6%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 40% flat colour blocks, 95% of pixels use only 22 colours, 49% axis-aligned edges</li>
+<li>[spideyyy-agent review] White code stage; the phone with the GitHub repo card (seedds / nxnative) is a flat recreation; the star count ANIMATES 0 → 9.2k → 10.5k across the four frames — a live counter, not a screenshot</li>
+<li>[spideyyy-agent review] Host: both index fingers up in every frame — the &#x27;this is the one&#x27; pose</li>
+<li>Picture: The project reveal (2s bridge): &#x27;nxnative — nxnative fixes all — before&#x27; — the GitHub star count ticks up live from 0 to 10.5k. The proof number IS the scene.</li>
+<li>Text track (text in the picture/middle): seedds/nxnative / 7.9k / ★10.4k / ★10.5k</li>
+<li>Text track (text in the picture/middle): nn::fs::Commit / nn::audio::AppendAudioOutBuffer</li>
+<li>Text track (text in the picture/middle): nn::hid::GetNpadStates</li>
+<li>Text track (text in the picture/middle): all of that</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#6 00:52.333–01:04.333 · code / template render</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 79%, screen recording / screenshot 8%, 3D render 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 43% flat colour blocks, 95% of pixels use only 33 colours, 49% axis-aligned edges</li>
+<li>[spideyyy-agent review] White code stage; terminal window (nxnative - zsh, host_gate, hle_audio.c), MacBook with the green &#x27;M&#x27; grid (&#x27;16,266 of 16,268 Mario - nxnative docs&#x27;) and iPhone with cable are flat recreations</li>
+<li>[spideyyy-agent review] Kinetic captions &#x27;before you / with its / Apple&#x27;s / iPhone&#x27; — the build-it-yourself beat</li>
+<li>Picture: The build beat: &#x27;before you — with its — Apple&#x27;s — iPhone&#x27; — terminal commands, the 16,266-docs grid, the iPhone on a cable. The video teaches that you build it yourself.</li>
+<li>Text track (text in the picture/middle): nxnative-zsh / ~/nxnative / nxnative—zsh / dm/tools/patch_nso.py</li>
+<li>Text track (text in the picture/middle): % python3 scripts/build_ipa_from_nsp.py / main+0x1859c cmp w15, w17 / main+0x185b0 m0v x1，x8 / main+0x185b4 svc #0x21</li>
+<li>Text track (text in the picture/middle): main+0x185cc b.ne 0x185a8 / ma1n+Dx185d0 / SVC #0x21 / main+0x185d0 svc #0x21</li>
+<li>Text track (text in the picture/middle): main+0x185f0b.eq 0x18244 / main+0x185f4 svc #0x21 / main+0x185f0 b.eq 0x18244 / main+0x185f4 bhost_gate</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#7 01:04.333–01:14.267 · 3D render + code / editor overlays (text labels, subtitles, styled text, animated sticker / GIF)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 58%, code / template render 26%, AI-generated video 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.08) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] White code stage; iPhone with Zelda gameplay footage (touch controls visible), the 60/30 fps comparison cards and the game-cover mosaic counting 113 → 115 are flat/code compositions with embedded game footage</li>
+<li>[spideyyy-agent review] Host: pointing, FLEXING (both arms up — new pose), hand on chin, hands on cheeks (shock)</li>
+<li>Picture: The proof beat: &#x27;iPhone app. — runs it at 30, — of 115&#x27; — Zelda at 60 fps every vsync / 30 fps every 2nd vsync on Switch, and a mosaic of 115 game covers counting up. Host flexes, then holds his cheeks in shock.</li>
+<li>Camera / lighting: medium close-up; handheld; high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): 8</li>
+<li>Text track (subtitle/middle): A / B / 60fps(30ontheSwitch)·dm/games·Tearsofthe / 13</li>
+<li>Text track (subtitle/middle): 9:41 / 2D3D / ZL / ZR</li>
+<li>Text track (subtitle/middle): A / everyvsync</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: The proof beat: &#x27;iPhone app. — runs it at 30, — of 115&#x27; — Zelda at 60 fps every vsync / 30 fps every 2nd vsync on Switch, and a mosaic of 115 game covers counting up. Host flexes, then holds his cheeks in shock.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 01:14.267–01:19.467 · code / template render + code / editor overlays (animated sticker / GIF)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 77%, screen recording / screenshot 7%, 3D render 6%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 42% flat colour blocks, 95% of pixels use only 24 colours, 36% axis-aligned edges</li>
+<li>[spideyyy-agent review] White stage that DARKENS to grey in the last frame — a tonal shift for the bad news; the &#x27;115&#x27; mosaic, the Acknowledgements card (Ryujinx MIT, Yuzu) and the GitHub 404 cards (github.com/yuzu-emu/yuzu, 404, &#x27;This is not the web page you are looking for&#x27;) are flat recreations</li>
+<li>[spideyyy-agent review] Host: hands on cheeks, hand on chin, peace sign, hand over mouth</li>
+<li>Picture: The twist: &#x27;of 115 games. — comes from — the two — Nintendo shut down.&#x27; The 115-game mosaic, the Ryujinx/Yuzu credits, then the GitHub 404s — Nintendo killed the emulators this project builds on. The stage itself goes grey.</li>
+<li>Text track (text in the picture/middle): 115 / dm/third_party/ryujinx / Nintendo / Nintendo?</li>
+<li>Text track (text in the picture/middle): Acknowledgements / ItalsobuildsonRyujinx(MIT;itsshader / It alsobuildsonRyujinx(MIT;itsshader</li>
+<li>Text track (text in the picture/middle): translator...)...yuzu(Maxwell encodings, / cross-checks) / translator..)...yuzu(Maxwellencodings,ke / translator..)...yuzu(Maxwell encodings,k</li>
+<li>Text track (text in the picture/middle): github.com/Ryujinx/Ryujinx / 404 / This isnot thewebpageyou are looking for</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#9 01:19.467–01:31.767 · code / template render + code / editor overlays (animated sticker / GIF)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 75%, 3D render 8%, screen recording / screenshot 6%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 81.43s, 83.70s, 85.90s</li>
+<li>Rendered texture: 42% flat colour blocks, 95% of pixels use only 30 colours, 32% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.05) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Black code stage; MacNativeGames repo card (ly05010419, Star 6.7k), README with the highlighted line &#x27;an AI assistant is my one-click build option&#x27;, the install-zelda script and the &#x27;Tears of the Kingdom.ipa&#x27; + &#x27;00,000&#x27; counter are flat recreations</li>
+<li>[spideyyy-agent review] Host: open palm, pointing, waving, DRINKING FROM A MUG (new prop)</li>
+<li>Picture: The workaround: &#x27;A — on an iPhone — is the installer: — for you.&#x27; A one-click installer repo, an AI assistant as the build option, the .ipa file. Host drinks from a mug — the casual beat after the bad news.</li>
+<li>Text track (text in the picture/middle): ly05010 / Star / ly05010419/MacNativeGames / Star3.6k</li>
+<li>Text track (text in the picture/middle): ly05010419/MacNativeGames / Star6.6k / About / Star6.7k</li>
+<li>Text track (text in the picture/middle): onMetal.Bringyour owngame. / on Metal.Bring your own game. / Assets / Sourcecode(zip)</li>
+<li>Text track (text in the picture/middle): for / 14 / or newer. / yours</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#10 01:31.767–01:51.533 · code / template render; brings in real material (screen recording)</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 80%, screen recording / screenshot 6%, 3D render 5%（fused_agent）</li>
+<li>Material: mixed (includes real material): screen recording</li>
+<ul>
+<li>screen recording: a light UI panel holding 37 text items (37 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 97.93s, 100.13s</li>
+<li>Rendered texture: 39% flat colour blocks, 95% of pixels use only 31 colours, 40% axis-aligned edges</li>
+<li>[spideyyy-agent review] White stage darkening to grey; the GitHub star counter TICKS live (10,531 → 10,535 → 10,540) across the frames; the Zelda Breath of the Wild store page, iPhone 15, &#x27;Nothing from any game is in this repository&#x27; README and &#x27;shader split 60 min&#x27; / AltStore cards are flat recreations</li>
+<li>[spideyyy-agent review] Host: pointing, peace sign, pointing, hand-up stop</li>
+<li>Picture: The legitimacy beat (19.8s): &#x27;And — and a free — an iPhone 15 — from the App Store.&#x27; The star counter ticks live while the video stresses: free, your own iPhone 15, from the App Store, nothing from any game in the repo. The legal cover, told as a counter.</li>
+<li>Text track (text in the picture/middle): seedds/nxnative / seedds / nxnative / Public / 00,~98</li>
+<li>Text track (text in the picture/middle): 7,102 / 06,527 / 740 / 11</li>
+<li>Text track (text in the picture/middle): 18 / 19 / 20 / 21</li>
+<li>Text track (text in the picture/middle): seedds/nxnative / 00.010 / Public / seedds /nxnative</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: screen recording (part of the frame x8% y38% w84% h31%)</li>
+</ul>
+</details>
+<details><summary>#11 01:51.533–02:02.867 · code / template render</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 59%, 3D render 14%, screen recording / screenshot 13%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 44% flat colour blocks, 95% of pixels use only 48 colours, 35% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Black code stage + host as before, but the last frames embed a REAL Instagram DM screenshot (@speedy_devv, &#x27;Replied to your comment SWITCH&#x27;, &#x27;Here you go&#x27;, seedds/nxnative 10.5k, ly05010419/MacNativeGames 6.7k) — real app UI pixels</li>
+<li>[spideyyy-agent review] Switch + phone, Mario Kart gameplay on the phone, share sheet with avatars (mei.lin, daniel.zafar, lucas_r, sofia.m) are code compositions</li>
+<li>Picture: The CTA, shown not just spoken: &#x27;from your own Switch, ... Mario Kart rival. ... GitHub pages.&#x27; The final frame is the DM thread itself — &#x27;Replied to your comment SWITCH, Here you go&#x27; with both repo links. The comment-to-DM mechanic is demonstrated on screen as social proof. Host: shrug, holding keys, holding a game disc, thumbs-up.</li>
+<li>Text track (text in the picture/bottom): Add to story / Copy link / Messages / Share to</li>
+<li>Text track (text in the picture/bottom): A / S / K / F</li>
+<li>Text track (text in the picture/bottom): Z / X / M / C</li>
+<li>Text track (text in the picture/bottom): 123 / ace / return / space</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Lavf62.12.102</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

@@ -1,0 +1,26 @@
+name: local_content_strategy
+title: Content strategy
+description: Build the strategic foundation for The Wrapper Economy — brand profile, audience research, content pillars, and voice guide — before drafting content at scale, or when the feed starts feeling off.
+category: Writing
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_brand_profile:57200135ac75fea6db40c3325990736105c74aee1c1973ec3f807b546ac9a7c3
+  - load_evidence:skill_inventory:local_audience_research:c7f5599e53db4557a4c461d38946c222f1e211978a2c5b0e781184ea1f5a8caa
+  - load_evidence:skill_inventory:local_content_pillars:2e396b048e4a18218b3378741ef1225be3abbe79349176b784d3b32cb840f0b9
+  - load_evidence:skill_inventory:local_voice_builder:2ac519b8e2d189204788f0c7db00d638eb02debf8cfa2c23f9ca93db1ea221c3
+  - run_brief:learned_skills_consolidation:15_active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Content-drafting runs (wrapper-daily-draft, wrapper-evening-signal) keep their 7-day pre-merge success baseline across the window, and no run in the window invokes any of the four retired skill names.
+    window_days: 21
+  rationale: 'Four managed skills cover one sequential setup workflow for The Wrapper Economy: local_brand_profile (use-first brand context), local_audience_research (use after brand-profile, before pillars), local_content_pillars (the theme layer), and local_voice_builder (voice guide from samples). All four are discovery-visible with include_in_prompt: true, so a worker setting up or reviewing strategy faces four near-duplicate entries for what is one job. The merge preserves each method as its own section in local_content_strategy, retires the four superseded skills in the same batch, and repairs the cross-references in local_content_writing (which named all four, plus the already-retired hook-writer, platform-writing-engines, and short-form-video-script) under the same finding.'
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

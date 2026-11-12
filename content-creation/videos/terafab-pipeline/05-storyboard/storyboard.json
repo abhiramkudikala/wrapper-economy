@@ -1,0 +1,715 @@
+[
+  {
+    "beat": "HOOK",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 0.98,
+        "start": 0.0,
+        "text": "The whole world is stuck"
+      },
+      {
+        "end": 1.78,
+        "start": 0.98,
+        "text": "in line for chips."
+      }
+    ],
+    "credit": "Photo: Rob Bulmahn (CC BY 2.0)",
+    "end": 1.78,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 4.49,
+        "start": 0.0,
+        "text": "EVERYONE WAITS."
+      }
+    ],
+    "sfx": [],
+    "shot": "S01",
+    "start": 0.0,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a01",
+      "framing": "wafer macro centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "The whole world is stuck in line for chips."
+  },
+  {
+    "beat": "HOOK",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 3.44,
+        "start": 2.36,
+        "text": "The richest man alive"
+      },
+      {
+        "end": 4.34,
+        "start": 3.44,
+        "text": "refused to wait."
+      }
+    ],
+    "credit": "Photo: Debbie Rowe (CC BY-SA 3.0)",
+    "end": 4.49,
+    "evidence": {
+      "claim": "c1",
+      "end": 4.49,
+      "highlight": {
+        "start": 2.36,
+        "text": "richest man on Earth"
+      },
+      "source": "Forbes, Nov 6, 2026",
+      "start": 2.36,
+      "strip": "compact, bottom above captions"
+    },
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 4.49,
+        "start": 0.0,
+        "text": "EVERYONE WAITS."
+      }
+    ],
+    "sfx": [],
+    "shot": "S02",
+    "start": 1.78,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a02",
+      "framing": "portrait centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "The richest man alive refused to wait."
+  },
+  {
+    "beat": "BEAT 1",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 5.34,
+        "start": 4.74,
+        "text": "Two-year wait."
+      }
+    ],
+    "credit": "Photo: 4300streetcar (CC BY 4.0)",
+    "end": 6.18,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [],
+    "sfx": [],
+    "shot": "S03",
+    "start": 4.62,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a03",
+      "framing": "fab exterior centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "Two-year wait."
+  },
+  {
+    "beat": "BEAT 1",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 7.7,
+        "start": 6.18,
+        "text": "TSMC's 3-nanometre lines"
+      },
+      {
+        "end": 9.46,
+        "start": 7.7,
+        "text": "are booked through 2027."
+      }
+    ],
+    "credit": "Source: Tech Insider, Aug 7, 2026",
+    "end": 9.46,
+    "highlight": {
+      "claim": "c2",
+      "start": 6.18,
+      "text": "already full into 2028"
+    },
+    "motion": [
+      "card enter: scale 0.92 to 1 + fade, 0.35s"
+    ],
+    "on_screen": [
+      {
+        "asset": "a04",
+        "end": 14.71,
+        "start": 6.18,
+        "text": "TSMC logo card (white card, top)"
+      }
+    ],
+    "sfx": [],
+    "shot": "S04",
+    "start": 6.18,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "e2",
+      "framing": "evidence card, 900px wide, centred",
+      "type": "evidence"
+    },
+    "vo": "TSMC's 3-nanometre lines are booked through 2027."
+  },
+  {
+    "beat": "BEAT 1",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 12.36,
+        "start": 10.08,
+        "text": "The 2-nanometre lines, 2028."
+      },
+      {
+        "end": 13.72,
+        "start": 12.82,
+        "text": "Every tech giant,"
+      },
+      {
+        "end": 14.56,
+        "start": 13.72,
+        "text": "in the same queue."
+      }
+    ],
+    "credit": "Photo: 4300streetcar (CC BY 4.0)",
+    "end": 14.71,
+    "motion": [
+      "push-in 1.00 to 1.08, re-framed"
+    ],
+    "on_screen": [
+      {
+        "asset": "a04",
+        "end": 14.71,
+        "start": 6.18,
+        "text": "TSMC logo card (white card, top)"
+      },
+      {
+        "end": 14.71,
+        "start": 10.08,
+        "text": "BOOKED THROUGH 2028"
+      }
+    ],
+    "sfx": [],
+    "shot": "S05",
+    "start": 9.46,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a03",
+      "framing": "fab exterior, tighter crop than S03",
+      "type": "image"
+    },
+    "vo": "The 2-nanometre lines, 2028. Every tech giant, in the same queue."
+  },
+  {
+    "beat": "BEAT 2",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 16.16,
+        "start": 15.14,
+        "text": "Musk looked at the line"
+      },
+      {
+        "end": 16.78,
+        "start": 16.16,
+        "text": "and said no."
+      },
+      {
+        "end": 17.72,
+        "start": 17.08,
+        "text": "So he's building"
+      }
+    ],
+    "credit": "Photo: Larry D. Moore (CC BY 4.0)",
+    "end": 17.72,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [],
+    "sfx": [],
+    "shot": "S06",
+    "start": 15.02,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a05",
+      "framing": "building centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "Musk looked at the line and said no. So he's building"
+  },
+  {
+    "beat": "BEAT 2",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 18.86,
+        "start": 17.72,
+        "text": "his own chip factory."
+      },
+      {
+        "end": 19.86,
+        "start": 19.24,
+        "text": "Not to sell."
+      }
+    ],
+    "credit": "Source: vlsi.kr, Oct 23, 2026",
+    "end": 19.86,
+    "highlight": {
+      "claim": "c3",
+      "start": 17.72,
+      "text": "no external customers"
+    },
+    "motion": [
+      "card enter: scale 0.92 to 1 + fade, 0.35s"
+    ],
+    "on_screen": [],
+    "sfx": [],
+    "shot": "S07",
+    "start": 17.72,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "e3",
+      "framing": "evidence card, 900px wide, centred",
+      "type": "evidence"
+    },
+    "vo": "his own chip factory. Not to sell.",
+    "notes": "Hero text dropped at build: evidence card + caption carry the claim."
+  },
+  {
+    "beat": "BEAT 2",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 21.18,
+        "start": 20.16,
+        "text": "Just for his own companies."
+      },
+      {
+        "end": 24.22,
+        "start": 21.82,
+        "text": "Tesla. SpaceX. xAI."
+      }
+    ],
+    "credit": "Photo: Larry D. Moore (CC BY 4.0)",
+    "end": 24.37,
+    "motion": [
+      "push-in 1.00 to 1.08, re-framed"
+    ],
+    "on_screen": [
+      {
+        "end": 24.37,
+        "start": 20.16,
+        "text": "FOR HIM."
+      },
+      {
+        "asset": "a06",
+        "end": 22.6,
+        "start": 21.82,
+        "text": "Tesla logo card"
+      },
+      {
+        "asset": "a08",
+        "end": 23.64,
+        "start": 22.6,
+        "text": "SpaceX logo card (wide card)"
+      },
+      {
+        "asset": "a09",
+        "end": 24.37,
+        "start": 23.64,
+        "text": "xAI logo card"
+      }
+    ],
+    "sfx": [],
+    "shot": "S08",
+    "start": 19.86,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a05",
+      "framing": "building, tighter crop than S06",
+      "type": "image"
+    },
+    "vo": "Just for his own companies. Tesla. SpaceX. xAI."
+  },
+  {
+    "beat": "BEAT 3",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 25.7,
+        "start": 24.64,
+        "text": "Two and a half miles long."
+      },
+      {
+        "end": 27.12,
+        "start": 25.7,
+        "text": "Ten times the size"
+      },
+      {
+        "end": 28.38,
+        "start": 27.12,
+        "text": "of Giga Texas."
+      }
+    ],
+    "credit": "Aerial footage: Joe Tegtmeyer",
+    "end": 28.38,
+    "evidence": {
+      "claim": "c4",
+      "end": 28.38,
+      "highlight": {
+        "start": 24.64,
+        "text": "at least 2.5 miles long"
+      },
+      "source": "AustinIO, Oct 2026",
+      "start": 24.64,
+      "strip": "compact, bottom above captions"
+    },
+    "motion": [
+      "push-in 1.00 to 1.08",
+      "zoom punch at 24.52 (pattern interrupt, ~50% of film)"
+    ],
+    "on_screen": [
+      {
+        "end": 25.7,
+        "start": 24.64,
+        "text": "2.5 MILES LONG"
+      },
+      {
+        "end": 28.38,
+        "start": 25.7,
+        "text": "10\u00d7 GIGA TEXAS"
+      }
+    ],
+    "sfx": [
+      "impact@24.52"
+    ],
+    "shot": "S09",
+    "start": 24.52,
+    "state": "locked",
+    "transition_in": "zoom punch",
+    "visual": {
+      "asset": "a10",
+      "framing": "foundation pads centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "Two and a half miles long. Ten times the size of Giga Texas."
+  },
+  {
+    "beat": "BEAT 3",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 28.68,
+        "start": 28.38,
+        "text": "Up to a hundred and"
+      },
+      {
+        "end": 29.98,
+        "start": 28.68,
+        "text": "nineteen billion dollars."
+      }
+    ],
+    "credit": "Source: Realty Today, Oct 12, 2026",
+    "end": 30.86,
+    "highlight": {
+      "claim": "c5",
+      "start": 28.38,
+      "text": "more than $119 billion"
+    },
+    "motion": [
+      "card enter: scale 0.92 to 1 + fade, 0.35s"
+    ],
+    "on_screen": [
+      {
+        "end": 33.15,
+        "start": 28.38,
+        "text": "PROPOSED (pill)"
+      }
+    ],
+    "sfx": [],
+    "shot": "S10",
+    "start": 28.38,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "e5",
+      "framing": "evidence card, 900px wide, centred",
+      "type": "evidence"
+    },
+    "vo": "Up to a hundred and nineteen billion dollars.",
+    "notes": "Hero text dropped at build: evidence card + caption carry the claim."
+  },
+  {
+    "beat": "BEAT 3",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 32.16,
+        "start": 30.86,
+        "text": "Musk calls it the largest"
+      },
+      {
+        "end": 33.0,
+        "start": 32.16,
+        "text": "building on Earth."
+      }
+    ],
+    "credit": "Aerial footage: Joe Tegtmeyer",
+    "end": 33.15,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 33.15,
+        "start": 30.86,
+        "text": "LARGEST BUILDING ON EARTH"
+      },
+      {
+        "end": 33.15,
+        "start": 28.38,
+        "text": "PROPOSED (pill)"
+      }
+    ],
+    "sfx": [],
+    "shot": "S11",
+    "start": 30.86,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a11",
+      "framing": "site-plan overlay centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "Musk calls it the largest building on Earth."
+  },
+  {
+    "beat": "BEAT 4",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 34.24,
+        "start": 33.5,
+        "text": "The goal: a hundred"
+      },
+      {
+        "end": 35.84,
+        "start": 34.24,
+        "text": "thousand wafers a month."
+      }
+    ],
+    "credit": "Photo: Peellden (CC BY-SA 3.0)",
+    "end": 35.84,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "count_up": true,
+        "end": 35.84,
+        "start": 33.38,
+        "text": "100K WAFERS PER MONTH"
+      }
+    ],
+    "sfx": [
+      "tick@33.5 (count-up)",
+      "impact@35.0 (hero number)"
+    ],
+    "shot": "S12",
+    "start": 33.38,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a12",
+      "framing": "wafer centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "The goal: a hundred thousand wafers a month."
+  },
+  {
+    "beat": "BEAT 4",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 37.9,
+        "start": 36.38,
+        "text": "About what TSMC's entire"
+      },
+      {
+        "end": 39.06,
+        "start": 37.9,
+        "text": "2-nanometre line"
+      },
+      {
+        "end": 39.64,
+        "start": 39.06,
+        "text": "makes today \u2014"
+      }
+    ],
+    "credit": "Photo: Aileen Devlin / Jefferson Lab (public domain)",
+    "end": 39.64,
+    "evidence": {
+      "claim": "c7",
+      "end": 39.64,
+      "highlight": {
+        "start": 36.38,
+        "text": "reach 100,000 wafers"
+      },
+      "source": "Taiwan News, Oct 14, 2025",
+      "start": 36.38,
+      "strip": "compact, bottom above captions"
+    },
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 43.59,
+        "start": 36.38,
+        "text": "TSMC'S ENTIRE 2NM LINE"
+      }
+    ],
+    "sfx": [],
+    "shot": "S13",
+    "start": 35.84,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a13",
+      "framing": "cleanroom centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "About what TSMC's entire 2-nanometre line makes today \u2014"
+  },
+  {
+    "beat": "BEAT 4",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 41.64,
+        "start": 40.12,
+        "text": "a line it took TSMC"
+      }
+    ],
+    "credit": "Photo: Benjamin Ceci (public domain)",
+    "end": 41.64,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 43.59,
+        "start": 36.38,
+        "text": "TSMC'S ENTIRE 2NM LINE"
+      }
+    ],
+    "sfx": [],
+    "shot": "S14",
+    "start": 39.64,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a14",
+      "framing": "Optimus full body, 9:16 centre crop",
+      "type": "image"
+    },
+    "vo": "a line it took TSMC"
+  },
+  {
+    "beat": "BEAT 4",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 42.6,
+        "start": 41.64,
+        "text": "nearly forty years"
+      },
+      {
+        "end": 43.44,
+        "start": 42.6,
+        "text": "to be able to build."
+      }
+    ],
+    "credit": "Photo: Osunpokeh (CC BY-SA 4.0)",
+    "end": 43.59,
+    "motion": [
+      "push-in 1.00 to 1.08"
+    ],
+    "on_screen": [
+      {
+        "end": 43.59,
+        "start": 36.38,
+        "text": "TSMC'S ENTIRE 2NM LINE"
+      }
+    ],
+    "sfx": [],
+    "shot": "S15",
+    "start": 41.64,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a15",
+      "framing": "ascent centre, 9:16 centre crop",
+      "type": "image"
+    },
+    "vo": "nearly forty years to be able to build."
+  },
+  {
+    "beat": "CLOSER",
+    "caption_mode": "word-highlight",
+    "captions": [
+      {
+        "end": 45.1,
+        "start": 43.92,
+        "text": "Everyone else waits in line."
+      },
+      {
+        "end": 46.68,
+        "start": 45.68,
+        "text": "Musk builds a world"
+      },
+      {
+        "end": 47.56,
+        "start": 46.68,
+        "text": "where he never has to."
+      }
+    ],
+    "credit": "NASA / Harrison Schmitt, Apollo 17 (public domain)",
+    "end": 49.71,
+    "motion": [
+      "slow push-in 1.00 to 1.05"
+    ],
+    "on_screen": [
+      {
+        "end": 49.71,
+        "start": 43.8,
+        "text": "TERAFAB"
+      }
+    ],
+    "sfx": [],
+    "shot": "S16",
+    "start": 43.8,
+    "state": "locked",
+    "transition_in": "cut",
+    "visual": {
+      "asset": "a16",
+      "framing": "Earth centre, full-bleed",
+      "type": "image"
+    },
+    "vo": "Everyone else waits in line. Musk builds a world where he never has to."
+  }
+]

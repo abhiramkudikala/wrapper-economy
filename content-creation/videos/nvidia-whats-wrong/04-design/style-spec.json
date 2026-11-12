@@ -1,0 +1,58 @@
+{
+ "backgrounds": "static minimal solid colour per beat only \u2014 no shader, no Pixelfx, no moving wash",
+ "canvas": {
+  "fps": 30,
+  "height": 1920,
+  "width": 1080
+ },
+ "captions": {
+  "active": "bold white keyword inside blue corner-dotted selection box \u2014 #2E6BFF outline + 4 corner dots, dark-blue fill (v20/v23 grammar, upload-77, 2026-11-10); NO yellow flood",
+  "band": "y 1250-1450",
+  "font": "Inter 800",
+  "inactive": "#F5F5F2",
+  "maxLines": 2,
+  "size": 72
+ },
+ "colourCode": {
+  "accent": "key numbers + active caption word",
+  "accentBlue": "the against-case side / loop arrows",
+  "bad": "the falling numbers / stamps",
+  "good": "real revenue, real users"
+ },
+ "fonts": {
+  "captions": "Inter 800",
+  "data": "JetBrains Mono 700",
+  "hero": "Anton"
+ },
+ "patternInterrupt": "S04 flips the stage black at ~38%",
+ "project": "nvidia-whats-wrong",
+ "safeZones": {
+  "bottom": 380,
+  "left": 60,
+  "right": 120,
+  "top": 220
+ },
+ "stage": "dark solid #0B0D10; S04 pure black; NO animated background (upload-77)",
+ "tokens": {
+  "accent": "#FFD400",
+  "accentBlue": "#4D7CFE",
+  "bad": "#FF4D4D",
+  "bg": "#0B0D10",
+  "black": "#000000",
+  "good": "#3DDC97",
+  "muted": "#9AA0A6",
+  "paper": "#E9E7E2",
+  "paperInk": "#141414",
+  "selectionBlue": "#2E6BFF",
+  "text": "#F5F5F2"
+ },
+ "transitions": [
+  "cold open",
+  "slide",
+  "whip",
+  "black-cut",
+  "fade",
+  "punch",
+  "slide"
+ ]
+}

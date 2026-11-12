@@ -1,0 +1,8 @@
+:root{
+  --bg:#F4EBCE; --bg-ink:#12100C; --text:#12100C; --accent:#FF6416;
+  --astryx-blue:#1E5CFF; --good:#17855C; --muted:#9AA0A6;
+  --ease-out-expo:cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint:cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-quart:cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-in-expo:cubic-bezier(0.7, 0, 0.84, 0);
+}

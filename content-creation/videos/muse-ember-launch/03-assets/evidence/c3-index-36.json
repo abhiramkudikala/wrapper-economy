@@ -1,0 +1,21 @@
+{
+  "id": "c3-index-36",
+  "claim_id": "c3",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog (Artificial Analysis, Nov 9, 2026)",
+  "date": "Published 2026-11-09",
+  "highlight_text": "Artificial Analysis Index",
+  "bbox": [
+    176.60000610351562,
+    722.433349609375,
+    207.96664428710938,
+    15.7166748046875
+  ],
+  "clip": [
+    0,
+    422.433349609375,
+    1080,
+    700
+  ],
+  "label": "Benchmark table: Intelligence Index 36 = Haiku, Luna 28"
+}

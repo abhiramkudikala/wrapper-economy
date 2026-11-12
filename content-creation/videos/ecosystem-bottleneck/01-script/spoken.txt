@@ -1,0 +1,10 @@
+SpaceX owns the road to orbit.
+Google just paid the toll.
+The AI race is not about who has the best model. It is about who controls the power and the rockets.
+xAI built the biggest AI computer on Earth in 122 days. 100,000 GPUs. Doubled to 200,000 in 92 more days.
+The grid could not keep up. So xAI brought its own power, 14 gas turbines and Tesla batteries, while the utility took two years to catch up.
+Now it is 1.7 gigawatts of compute. The bottleneck is not GPUs. It is electricity and land.
+So the next data center is going to space. Solar panels in orbit make 8 times more power than on Earth. Google just put a TPU up there, and it wrote a haiku from orbit.
+But Google's satellite flew on a SpaceX Falcon 9. Every orbital AI attempt rides on SpaceX rockets. The bottleneck moved, from the power grid to the launch pad.
+Whoever owns the power owns the AI. Whoever owns the rockets owns the power in space.
+SpaceX. Follow for what happens next.

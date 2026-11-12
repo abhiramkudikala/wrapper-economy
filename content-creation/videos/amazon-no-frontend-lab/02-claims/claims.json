@@ -1,0 +1,18 @@
+{
+  "topic": "Why Amazon Doesn't Have a Singular Front-End AI Lab",
+  "verified": "2026-11-08, web search (Anthropic.com, PPC Land / Anthropic S-1, officechai, safeguard.sh, mozgii, perfsys, voiceflow)",
+  "claims": [
+    {"id": "C1", "claim": "Amazon invested $8B total in Anthropic ($4B in 2023-24 + $4B Nov 2024); minority investor. AWS became Anthropic's primary cloud provider (2023) and primary training partner (2024).", "source": "Anthropic.com (Nov 22, 2024 announcement)", "status": "verified"},
+    {"id": "C2", "claim": "Anthropic works with AWS Annapurna Labs on Trainium accelerators. Project Rainier (Indiana): ~500,000 Trainium2 chips; Anthropic uses over 1 million Trainium2 chips to train and serve Claude.", "source": "Anthropic.com; PPC Land (S-1); officechai", "status": "verified"},
+    {"id": "C3", "claim": "Anthropic committed $100B+ to AWS over 10 years (Apr 2026), up to 5 GW of Trainium capacity. Amazon added $5B equity (Apr 2026) + up to $20B financing; S-1 puts the AWS commitment at at least $110B through Apr 2036.", "source": "PPC Land (S-1); safeguard.sh; bitrss", "status": "verified"},
+    {"id": "C4", "claim": "AWS Bedrock: 100+ foundation models from 18-19 providers behind one API — Anthropic Claude, OpenAI, Meta Llama, Mistral, DeepSeek, Cohere, Amazon Nova, and more. Claude Opus 5.5 + Sonnet 5.5 arrived Sep 2026.", "source": "perfsys.com; voiceflow.com", "status": "verified"},
+    {"id": "C5", "claim": "UPDATE — Anthropic is NOT AWS-exclusive anymore. Nov 18, 2025: Anthropic committed $30B to Microsoft Azure (Claude on Azure, Nvidia Grace Blackwell + Vera Rubin). Nvidia investing up to $10B, Microsoft up to $5B in Anthropic. Valuation ~$350B.", "source": "mozgii (Nov 18, 2025 announcement)", "status": "verified"},
+    {"id": "C6", "claim": "Anthropic filed for a Nasdaq IPO (S-1). Compute commitments: at least $110B Amazon (to Apr 2036), $114.5B Google Cloud (to Jul 2033), $44.9B Microsoft — $269B+ minimum, $518B total reported, ~80% non-cancellable. Plus $161.2B Broadcom leases, up to $120.5B SpaceXAI capacity.", "source": "PPC Land (S-1); safeguard.sh", "status": "verified"},
+    {"id": "C7", "claim": "Amazon + Google marketplaces = 47% of Anthropic's 2025 revenue, 48% H1 2026. Amazon's post-IPO stake estimated 15-21%; Google ~10-15%. Both build competing models (Nova, Gemini) while selling Claude.", "source": "officechai (S-1); PPC Land", "status": "verified"}
+  ],
+  "thesis_corrections_for_abhiram": [
+    "Your $8B / AWS-primary / Trainium / Bedrock facts are all correct — and understated. Bedrock is 100+ models from 18-19 providers, not just 3.",
+    "The thesis got SHARPER since you framed it: Anthropic now also buys $30B of Azure (Nov 2025) and filed for an IPO. Amazon is simultaneously investor, landlord (compute), shop (Bedrock), AND competitor (Nova) — and Anthropic pays Amazon $110B while Amazon sells Claude to its own customers. That circle is the story.",
+    "One softening: Anthropic is no longer AWS-only — it runs on all three clouds now. The video should say Amazon is the BIGGEST landlord, not the only one."
+  ]
+}

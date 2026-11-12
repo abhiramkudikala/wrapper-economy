@@ -1,0 +1,687 @@
+[
+ {
+  "word": "Same",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "score",
+  "start": 0.24,
+  "end": 0.58
+ },
+ {
+  "word": "as",
+  "start": 0.58,
+  "end": 0.84
+ },
+ {
+  "word": "Claude",
+  "start": 0.84,
+  "end": 1.14
+ },
+ {
+  "word": "Haiku.",
+  "start": 1.14,
+  "end": 1.42
+ },
+ {
+  "word": "A",
+  "start": 2.06,
+  "end": 2.16
+ },
+ {
+  "word": "third",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "word": "of",
+  "start": 2.32,
+  "end": 2.42
+ },
+ {
+  "word": "the",
+  "start": 2.42,
+  "end": 2.5
+ },
+ {
+  "word": "price,",
+  "start": 2.5,
+  "end": 2.8
+ },
+ {
+  "word": "that's",
+  "start": 3.14,
+  "end": 3.42
+ },
+ {
+  "word": "Muse",
+  "start": 3.42,
+  "end": 3.58
+ },
+ {
+  "word": "Ember.",
+  "start": 3.58,
+  "end": 3.94
+ },
+ {
+  "word": "Muse",
+  "start": 4.34,
+  "end": 4.62
+ },
+ {
+  "word": "Ember",
+  "start": 4.62,
+  "end": 4.96
+ },
+ {
+  "word": "is",
+  "start": 4.96,
+  "end": 5.14
+ },
+ {
+  "word": "built",
+  "start": 5.14,
+  "end": 5.36
+ },
+ {
+  "word": "for",
+  "start": 5.36,
+  "end": 5.56
+ },
+ {
+  "word": "the",
+  "start": 5.56,
+  "end": 5.66
+ },
+ {
+  "word": "work",
+  "start": 5.66,
+  "end": 5.82
+ },
+ {
+  "word": "agent's",
+  "start": 5.82,
+  "end": 6.28
+ },
+ {
+  "word": "repeat",
+  "start": 6.28,
+  "end": 6.5
+ },
+ {
+  "word": "all",
+  "start": 6.5,
+  "end": 6.84
+ },
+ {
+  "word": "day.",
+  "start": 6.84,
+  "end": 7.1
+ },
+ {
+  "word": "Tool",
+  "start": 7.62,
+  "end": 7.78
+ },
+ {
+  "word": "calls,",
+  "start": 7.78,
+  "end": 8.1
+ },
+ {
+  "word": "coding",
+  "start": 8.68,
+  "end": 8.96
+ },
+ {
+  "word": "subtasks,",
+  "start": 8.96,
+  "end": 9.72
+ },
+ {
+  "word": "routing,",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "word": "extraction,",
+  "start": 10.86,
+  "end": 11.26
+ },
+ {
+  "word": "reading",
+  "start": 11.82,
+  "end": 12.02
+ },
+ {
+  "word": "long",
+  "start": 12.02,
+  "end": 12.3
+ },
+ {
+  "word": "documents,",
+  "start": 12.3,
+  "end": 12.82
+ },
+ {
+  "word": "not",
+  "start": 13.3,
+  "end": 13.46
+ },
+ {
+  "word": "the",
+  "start": 13.46,
+  "end": 13.62
+ },
+ {
+  "word": "hardest",
+  "start": 13.62,
+  "end": 13.86
+ },
+ {
+  "word": "problems,",
+  "start": 13.86,
+  "end": 14.4
+ },
+ {
+  "word": "the",
+  "start": 14.62,
+  "end": 14.66
+ },
+ {
+  "word": "hundreds",
+  "start": 14.66,
+  "end": 14.92
+ },
+ {
+  "word": "of",
+  "start": 14.92,
+  "end": 15.14
+ },
+ {
+  "word": "small",
+  "start": 15.14,
+  "end": 15.36
+ },
+ {
+  "word": "jobs",
+  "start": 15.36,
+  "end": 15.74
+ },
+ {
+  "word": "in",
+  "start": 15.74,
+  "end": 15.88
+ },
+ {
+  "word": "between.",
+  "start": 15.88,
+  "end": 16.12
+ },
+ {
+  "word": "On",
+  "start": 16.78,
+  "end": 16.9
+ },
+ {
+  "word": "the",
+  "start": 16.9,
+  "end": 17.0
+ },
+ {
+  "word": "benchmarks,",
+  "start": 17.0,
+  "end": 17.34
+ },
+ {
+  "word": "it",
+  "start": 17.72,
+  "end": 17.78
+ },
+ {
+  "word": "matches",
+  "start": 17.78,
+  "end": 18.04
+ },
+ {
+  "word": "Claude",
+  "start": 18.04,
+  "end": 18.4
+ },
+ {
+  "word": "Haiku's",
+  "start": 18.4,
+  "end": 18.88
+ },
+ {
+  "word": "best",
+  "start": 18.88,
+  "end": 19.04
+ },
+ {
+  "word": "score,",
+  "start": 19.04,
+  "end": 19.4
+ },
+ {
+  "word": "36,",
+  "start": 19.7,
+  "end": 20.08
+ },
+ {
+  "word": "at",
+  "start": 20.4,
+  "end": 20.52
+ },
+ {
+  "word": "about",
+  "start": 20.52,
+  "end": 20.66
+ },
+ {
+  "word": "a",
+  "start": 20.66,
+  "end": 20.82
+ },
+ {
+  "word": "third",
+  "start": 20.82,
+  "end": 20.96
+ },
+ {
+  "word": "of",
+  "start": 20.96,
+  "end": 21.1
+ },
+ {
+  "word": "the",
+  "start": 21.1,
+  "end": 21.18
+ },
+ {
+  "word": "cost.",
+  "start": 21.18,
+  "end": 21.48
+ },
+ {
+  "word": "On",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "word": "business",
+  "start": 22.24,
+  "end": 22.48
+ },
+ {
+  "word": "workflows,",
+  "start": 22.48,
+  "end": 22.98
+ },
+ {
+  "word": "it",
+  "start": 23.36,
+  "end": 23.48
+ },
+ {
+  "word": "scores",
+  "start": 23.48,
+  "end": 23.74
+ },
+ {
+  "word": "37",
+  "start": 23.74,
+  "end": 24.34
+ },
+ {
+  "word": ".8",
+  "start": 24.34,
+  "end": 24.94
+ },
+ {
+  "word": "against",
+  "start": 24.94,
+  "end": 25.18
+ },
+ {
+  "word": "Haiku's",
+  "start": 25.18,
+  "end": 25.84
+ },
+ {
+  "word": "13",
+  "start": 25.84,
+  "end": 26.22
+ },
+ {
+  "word": ".9.",
+  "start": 26.22,
+  "end": 26.86
+ },
+ {
+  "word": "It",
+  "start": 27.28,
+  "end": 27.4
+ },
+ {
+  "word": "doesn't",
+  "start": 27.4,
+  "end": 27.62
+ },
+ {
+  "word": "win",
+  "start": 27.62,
+  "end": 27.76
+ },
+ {
+  "word": "everything,",
+  "start": 27.76,
+  "end": 28.12
+ },
+ {
+  "word": "Haiku",
+  "start": 28.12,
+  "end": 28.64
+ },
+ {
+  "word": "still",
+  "start": 28.64,
+  "end": 28.9
+ },
+ {
+  "word": "leads",
+  "start": 28.9,
+  "end": 29.18
+ },
+ {
+  "word": "on",
+  "start": 29.18,
+  "end": 29.38
+ },
+ {
+  "word": "frontier",
+  "start": 29.38,
+  "end": 29.76
+ },
+ {
+  "word": "code,",
+  "start": 29.76,
+  "end": 30.22
+ },
+ {
+  "word": "but",
+  "start": 30.4,
+  "end": 30.52
+ },
+ {
+  "word": "on",
+  "start": 30.52,
+  "end": 30.64
+ },
+ {
+  "word": "the",
+  "start": 30.64,
+  "end": 30.74
+ },
+ {
+  "word": "work",
+  "start": 30.74,
+  "end": 30.92
+ },
+ {
+  "word": "agents",
+  "start": 30.92,
+  "end": 31.26
+ },
+ {
+  "word": "actually",
+  "start": 31.26,
+  "end": 31.78
+ },
+ {
+  "word": "repeat",
+  "start": 31.78,
+  "end": 32.18
+ },
+ {
+  "word": "Ember",
+  "start": 32.18,
+  "end": 32.56
+ },
+ {
+  "word": "wins.",
+  "start": 32.56,
+  "end": 32.82
+ },
+ {
+  "word": "The",
+  "start": 33.52,
+  "end": 33.6
+ },
+ {
+  "word": "price,",
+  "start": 33.6,
+  "end": 33.84
+ },
+ {
+  "word": "10",
+  "start": 34.32,
+  "end": 34.54
+ },
+ {
+  "word": "cents",
+  "start": 34.54,
+  "end": 34.78
+ },
+ {
+  "word": "in,",
+  "start": 34.78,
+  "end": 35.04
+ },
+ {
+  "word": "50",
+  "start": 35.26,
+  "end": 35.46
+ },
+ {
+  "word": "cents",
+  "start": 35.46,
+  "end": 35.66
+ },
+ {
+  "word": "out",
+  "start": 35.66,
+  "end": 35.9
+ },
+ {
+  "word": "per",
+  "start": 35.9,
+  "end": 36.08
+ },
+ {
+  "word": "million",
+  "start": 36.08,
+  "end": 36.36
+ },
+ {
+  "word": "tokens,",
+  "start": 36.36,
+  "end": 36.78
+ },
+ {
+  "word": "about",
+  "start": 37.44,
+  "end": 37.66
+ },
+ {
+  "word": "14",
+  "start": 37.66,
+  "end": 38.1
+ },
+ {
+  "word": "cents",
+  "start": 38.1,
+  "end": 38.36
+ },
+ {
+  "word": "per",
+  "start": 38.36,
+  "end": 38.6
+ },
+ {
+  "word": "task.",
+  "start": 38.6,
+  "end": 39.02
+ },
+ {
+  "word": "Muse",
+  "start": 39.6,
+  "end": 39.7
+ },
+ {
+  "word": "Spark",
+  "start": 39.7,
+  "end": 40.0
+ },
+ {
+  "word": "costs",
+  "start": 40.0,
+  "end": 40.46
+ },
+ {
+  "word": "$2",
+  "start": 40.46,
+  "end": 40.68
+ },
+ {
+  "word": ".39",
+  "start": 40.68,
+  "end": 41.34
+ },
+ {
+  "word": "for",
+  "start": 41.34,
+  "end": 41.82
+ },
+ {
+  "word": "the",
+  "start": 41.82,
+  "end": 41.94
+ },
+ {
+  "word": "same",
+  "start": 41.94,
+  "end": 42.18
+ },
+ {
+  "word": "task.",
+  "start": 42.18,
+  "end": 42.64
+ },
+ {
+  "word": "It's",
+  "start": 43.18,
+  "end": 43.32
+ },
+ {
+  "word": "live",
+  "start": 43.32,
+  "end": 43.5
+ },
+ {
+  "word": "today",
+  "start": 43.5,
+  "end": 43.74
+ },
+ {
+  "word": "on",
+  "start": 43.74,
+  "end": 43.98
+ },
+ {
+  "word": "Muse",
+  "start": 43.98,
+  "end": 44.14
+ },
+ {
+  "word": "Code",
+  "start": 44.14,
+  "end": 44.5
+ },
+ {
+  "word": "and",
+  "start": 44.5,
+  "end": 44.76
+ },
+ {
+  "word": "the",
+  "start": 44.76,
+  "end": 44.86
+ },
+ {
+  "word": "MetaModel",
+  "start": 44.86,
+  "end": 45.34
+ },
+ {
+  "word": "API",
+  "start": 45.34,
+  "end": 45.9
+ },
+ {
+  "word": "as",
+  "start": 45.9,
+  "end": 46.32
+ },
+ {
+  "word": "Muse",
+  "start": 46.32,
+  "end": 46.54
+ },
+ {
+  "word": "Ember",
+  "start": 46.54,
+  "end": 46.88
+ },
+ {
+  "word": "1",
+  "start": 46.88,
+  "end": 47.18
+ },
+ {
+  "word": ".0.",
+  "start": 47.18,
+  "end": 47.68
+ },
+ {
+  "word": "Wonder",
+  "start": 48.16,
+  "end": 48.42
+ },
+ {
+  "word": "Plans,",
+  "start": 48.42,
+  "end": 48.92
+ },
+ {
+  "word": "Ember",
+  "start": 49.2,
+  "end": 49.66
+ },
+ {
+  "word": "handles",
+  "start": 49.66,
+  "end": 49.98
+ },
+ {
+  "word": "the",
+  "start": 49.98,
+  "end": 50.22
+ },
+ {
+  "word": "volume.",
+  "start": 50.22,
+  "end": 50.58
+ }
+]

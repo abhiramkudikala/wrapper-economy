@@ -1,0 +1,2227 @@
+{
+ "schema": "rea-video/manual-fallback-1",
+ "manual_fallback": true,
+ "tool": {
+  "name": "rea-video",
+  "mode": "tools-only, no VLM",
+  "runs": [
+   {
+    "run": 1,
+    "started": "2026-11-08T11:44 IST",
+    "result": "silent death: exit 0 via tee pipe, no outputs"
+   },
+   {
+    "run": 2,
+    "started": "2026-11-08T13:46 IST",
+    "result": "17/17 shots + storyboard.jpg written, stalled ~18 min in finalize() tail (restyle_rendered VP9 seeks), killed 15:07 IST"
+   }
+  ]
+ },
+ "source": {
+  "filename": "reel-DfKkesFE0nF.mp4",
+  "instagram_url": "https://www.instagram.com/reel/DfKkesFE0nF/",
+  "creator": "@Jesse Rurka (jesserurka)",
+  "likes": 1218,
+  "comments": 21,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60.0,
+  "duration": 83.73,
+  "vcodec": "vp9"
+ },
+ "summary": {
+  "verdict": "Mixed production: 3D-rendered mascot stage + designed UI mockups animated in 3D + flat code-rendered graphics; not live action, not AI video (agent judgement; tool labels agree at low confidence).",
+  "production_mix": [
+   {
+    "label": "screen_capture",
+    "seconds": 53.62,
+    "ratio": 0.64
+   },
+   {
+    "label": "cg_3d",
+    "seconds": 20.82,
+    "ratio": 0.249
+   },
+   {
+    "label": "code_render",
+    "seconds": 9.3,
+    "ratio": 0.111
+   }
+  ],
+  "confidence_tool_weighted": 0.459,
+  "shots": 17,
+  "real_scenes": 14,
+  "cuts_per_min_real": 10.0,
+  "avg_scene_s": 6.0,
+  "strength": {
+   "pick": "storytelling",
+   "evidence": "Hook question 0.0-5.4s; thesis 'The real difference is what wakes it up' at 12.1s; Nicole morning story 14.3-45.9s; four-way trigger comparison 53.0-65.1s; payoff diagram restating the thesis 70.8-83.7s."
+  }
+ },
+ "transcript": {
+  "engine": "faster-whisper tiny (small was CPU-starved under load; tiny cross-checked against on-screen captions)",
+  "language": "en",
+  "words": 308,
+  "wpm": 221,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.38,
+    "text": "What's the actual difference between Claude Duet,",
+    "words": [
+     {
+      "w": " What's",
+      "s": 0.0,
+      "e": 0.38
+     },
+     {
+      "w": " the",
+      "s": 0.38,
+      "e": 0.62
+     },
+     {
+      "w": " actual",
+      "s": 0.62,
+      "e": 0.92
+     },
+     {
+      "w": " difference",
+      "s": 0.92,
+      "e": 1.32
+     },
+     {
+      "w": " between",
+      "s": 1.32,
+      "e": 1.68
+     },
+     {
+      "w": " Cloud",
+      "s": 1.68,
+      "e": 1.98
+     },
+     {
+      "w": " Duet,",
+      "s": 1.98,
+      "e": 2.38
+     }
+    ]
+   },
+   {
+    "start": 2.92,
+    "end": 3.7,
+    "text": "ChatGPT's dots,",
+    "words": [
+     {
+      "w": " ChatGPT's",
+      "s": 2.92,
+      "e": 3.36
+     },
+     {
+      "w": " dots,",
+      "s": 3.36,
+      "e": 3.7
+     }
+    ]
+   },
+   {
+    "start": 4.08,
+    "end": 5.4,
+    "text": "Grok Bot, and Meta's Muse?",
+    "words": [
+     {
+      "w": " Grok Bot,",
+      "s": 4.08,
+      "e": 4.44
+     },
+     {
+      "w": " and",
+      "s": 4.66,
+      "e": 4.78
+     },
+     {
+      "w": " Meta's",
+      "s": 4.78,
+      "e": 5.04
+     },
+     {
+      "w": " Muse?",
+      "s": 5.04,
+      "e": 5.4
+     }
+    ]
+   },
+   {
+    "start": 5.78,
+    "end": 7.52,
+    "text": "Under the hood, they're built the same way.",
+    "words": [
+     {
+      "w": " Under",
+      "s": 5.78,
+      "e": 5.9
+     },
+     {
+      "w": " the",
+      "s": 5.9,
+      "e": 6.08
+     },
+     {
+      "w": " hood,",
+      "s": 6.08,
+      "e": 6.34
+     },
+     {
+      "w": " they're",
+      "s": 6.54,
+      "e": 6.7
+     },
+     {
+      "w": " built",
+      "s": 6.7,
+      "e": 6.86
+     },
+     {
+      "w": " the",
+      "s": 6.86,
+      "e": 7.08
+     },
+     {
+      "w": " same",
+      "s": 7.08,
+      "e": 7.22
+     },
+     {
+      "w": " way.",
+      "s": 7.22,
+      "e": 7.52
+     }
+    ]
+   },
+   {
+    "start": 7.66,
+    "end": 10.08,
+    "text": "Each one is a chat model like the one you already use,",
+    "words": [
+     {
+      "w": " Each",
+      "s": 7.66,
+      "e": 7.84
+     },
+     {
+      "w": " one",
+      "s": 7.84,
+      "e": 8.04
+     },
+     {
+      "w": " is",
+      "s": 8.04,
+      "e": 8.22
+     },
+     {
+      "w": " a",
+      "s": 8.22,
+      "e": 8.38
+     },
+     {
+      "w": " chat",
+      "s": 8.38,
+      "e": 8.56
+     },
+     {
+      "w": " model",
+      "s": 8.56,
+      "e": 8.74
+     },
+     {
+      "w": " like",
+      "s": 8.74,
+      "e": 9.0
+     },
+     {
+      "w": " the",
+      "s": 9.0,
+      "e": 9.16
+     },
+     {
+      "w": " one",
+      "s": 9.16,
+      "e": 9.18
+     },
+     {
+      "w": " you",
+      "s": 9.18,
+      "e": 9.44
+     },
+     {
+      "w": " already",
+      "s": 9.44,
+      "e": 9.58
+     },
+     {
+      "w": " use,",
+      "s": 9.58,
+      "e": 10.08
+     }
+    ]
+   },
+   {
+    "start": 10.22,
+    "end": 11.9,
+    "text": "with its own computer and an alarm clock.",
+    "words": [
+     {
+      "w": " with",
+      "s": 10.22,
+      "e": 10.34
+     },
+     {
+      "w": " its",
+      "s": 10.34,
+      "e": 10.52
+     },
+     {
+      "w": " own",
+      "s": 10.52,
+      "e": 10.74
+     },
+     {
+      "w": " computer",
+      "s": 10.74,
+      "e": 11.02
+     },
+     {
+      "w": " and",
+      "s": 11.02,
+      "e": 11.3
+     },
+     {
+      "w": " an",
+      "s": 11.3,
+      "e": 11.44
+     },
+     {
+      "w": " alarm",
+      "s": 11.44,
+      "e": 11.66
+     },
+     {
+      "w": " clock.",
+      "s": 11.66,
+      "e": 11.9
+     }
+    ]
+   },
+   {
+    "start": 12.1,
+    "end": 13.98,
+    "text": "The real difference is what wakes it up.",
+    "words": [
+     {
+      "w": " The",
+      "s": 12.1,
+      "e": 12.28
+     },
+     {
+      "w": " real",
+      "s": 12.28,
+      "e": 12.5
+     },
+     {
+      "w": " difference",
+      "s": 12.5,
+      "e": 12.9
+     },
+     {
+      "w": " is",
+      "s": 12.9,
+      "e": 13.18
+     },
+     {
+      "w": " what",
+      "s": 13.18,
+      "e": 13.36
+     },
+     {
+      "w": " wakes",
+      "s": 13.36,
+      "e": 13.54
+     },
+     {
+      "w": " it",
+      "s": 13.54,
+      "e": 13.72
+     },
+     {
+      "w": " up.",
+      "s": 13.72,
+      "e": 13.98
+     }
+    ]
+   },
+   {
+    "start": 14.34,
+    "end": 16.92,
+    "text": "Imagine you wake up and Claude Duet has already messaged you.",
+    "words": [
+     {
+      "w": " Imagine",
+      "s": 14.34,
+      "e": 14.48
+     },
+     {
+      "w": " you",
+      "s": 14.48,
+      "e": 14.7
+     },
+     {
+      "w": " wake",
+      "s": 14.7,
+      "e": 14.84
+     },
+     {
+      "w": " up",
+      "s": 14.84,
+      "e": 15.08
+     },
+     {
+      "w": " and",
+      "s": 15.08,
+      "e": 15.32
+     },
+     {
+      "w": " Cloud",
+      "s": 15.32,
+      "e": 15.62
+     },
+     {
+      "w": " Duet",
+      "s": 15.62,
+      "e": 15.82
+     },
+     {
+      "w": " has",
+      "s": 15.82,
+      "e": 16.16
+     },
+     {
+      "w": " already",
+      "s": 16.16,
+      "e": 16.38
+     },
+     {
+      "w": " messaged",
+      "s": 16.38,
+      "e": 16.78
+     },
+     {
+      "w": " you.",
+      "s": 16.78,
+      "e": 16.92
+     }
+    ]
+   },
+   {
+    "start": 17.16,
+    "end": 19.48,
+    "text": "Three things need you today, and the replies are drafted.",
+    "words": [
+     {
+      "w": " Three",
+      "s": 17.16,
+      "e": 17.32
+     },
+     {
+      "w": " things",
+      "s": 17.32,
+      "e": 17.62
+     },
+     {
+      "w": " need",
+      "s": 17.62,
+      "e": 17.84
+     },
+     {
+      "w": " you",
+      "s": 17.84,
+      "e": 17.94
+     },
+     {
+      "w": " today,",
+      "s": 17.94,
+      "e": 18.22
+     },
+     {
+      "w": " and",
+      "s": 18.4,
+      "e": 18.5
+     },
+     {
+      "w": " the",
+      "s": 18.5,
+      "e": 18.66
+     },
+     {
+      "w": " replies",
+      "s": 18.66,
+      "e": 18.88
+     },
+     {
+      "w": " are",
+      "s": 18.88,
+      "e": 19.14
+     },
+     {
+      "w": " drafted.",
+      "s": 19.14,
+      "e": 19.48
+     }
+    ]
+   },
+   {
+    "start": 19.78,
+    "end": 21.68,
+    "text": "It did that on its own computer in the cloud,",
+    "words": [
+     {
+      "w": " It",
+      "s": 19.78,
+      "e": 19.94
+     },
+     {
+      "w": " did",
+      "s": 19.94,
+      "e": 20.06
+     },
+     {
+      "w": " that",
+      "s": 20.06,
+      "e": 20.24
+     },
+     {
+      "w": " on",
+      "s": 20.24,
+      "e": 20.38
+     },
+     {
+      "w": " its",
+      "s": 20.38,
+      "e": 20.6
+     },
+     {
+      "w": " own",
+      "s": 20.6,
+      "e": 20.78
+     },
+     {
+      "w": " computer",
+      "s": 20.78,
+      "e": 21.08
+     },
+     {
+      "w": " in",
+      "s": 21.08,
+      "e": 21.28
+     },
+     {
+      "w": " the",
+      "s": 21.28,
+      "e": 21.44
+     },
+     {
+      "w": " cloud,",
+      "s": 21.44,
+      "e": 21.68
+     }
+    ]
+   },
+   {
+    "start": 21.88,
+    "end": 23.0,
+    "text": "so your phone could stay off,",
+    "words": [
+     {
+      "w": " so",
+      "s": 21.88,
+      "e": 21.98
+     },
+     {
+      "w": " your",
+      "s": 21.98,
+      "e": 22.14
+     },
+     {
+      "w": " phone",
+      "s": 22.14,
+      "e": 22.34
+     },
+     {
+      "w": " could",
+      "s": 22.34,
+      "e": 22.5
+     },
+     {
+      "w": " stay",
+      "s": 22.5,
+      "e": 22.68
+     },
+     {
+      "w": " off,",
+      "s": 22.68,
+      "e": 23.0
+     }
+    ]
+   },
+   {
+    "start": 23.1,
+    "end": 24.48,
+    "text": "but it wasn't awake all night.",
+    "words": [
+     {
+      "w": " but",
+      "s": 23.1,
+      "e": 23.24
+     },
+     {
+      "w": " it",
+      "s": 23.24,
+      "e": 23.38
+     },
+     {
+      "w": " wasn't",
+      "s": 23.38,
+      "e": 23.56
+     },
+     {
+      "w": " awake",
+      "s": 23.56,
+      "e": 23.9
+     },
+     {
+      "w": " all",
+      "s": 23.9,
+      "e": 24.2
+     },
+     {
+      "w": " night.",
+      "s": 24.2,
+      "e": 24.48
+     }
+    ]
+   },
+   {
+    "start": 24.68,
+    "end": 26.6,
+    "text": "The model only runs when something wakes it.",
+    "words": [
+     {
+      "w": " The",
+      "s": 24.68,
+      "e": 24.8
+     },
+     {
+      "w": " model",
+      "s": 24.8,
+      "e": 25.04
+     },
+     {
+      "w": " only",
+      "s": 25.04,
+      "e": 25.38
+     },
+     {
+      "w": " runs",
+      "s": 25.38,
+      "e": 25.6
+     },
+     {
+      "w": " when",
+      "s": 25.6,
+      "e": 25.82
+     },
+     {
+      "w": " something",
+      "s": 25.82,
+      "e": 26.12
+     },
+     {
+      "w": " wakes",
+      "s": 26.12,
+      "e": 26.36
+     },
+     {
+      "w": " it.",
+      "s": 26.36,
+      "e": 26.6
+     }
+    ]
+   },
+   {
+    "start": 26.78,
+    "end": 27.74,
+    "text": "That's called a trigger.",
+    "words": [
+     {
+      "w": " That's",
+      "s": 26.78,
+      "e": 27.06
+     },
+     {
+      "w": " called",
+      "s": 27.06,
+      "e": 27.26
+     },
+     {
+      "w": " a",
+      "s": 27.26,
+      "e": 27.56
+     },
+     {
+      "w": " trigger.",
+      "s": 27.56,
+      "e": 27.74
+     }
+    ]
+   },
+   {
+    "start": 27.74,
+    "end": 29.94,
+    "text": "A clock, like every weekday at nine,",
+    "words": [
+     {
+      "w": " A",
+      "s": 27.74,
+      "e": 28.08
+     },
+     {
+      "w": " clock,",
+      "s": 28.08,
+      "e": 28.38
+     },
+     {
+      "w": " like",
+      "s": 28.68,
+      "e": 28.8
+     },
+     {
+      "w": " every",
+      "s": 28.8,
+      "e": 29.12
+     },
+     {
+      "w": " weekday",
+      "s": 29.12,
+      "e": 29.5
+     },
+     {
+      "w": " at",
+      "s": 29.5,
+      "e": 29.68
+     },
+     {
+      "w": " nine,",
+      "s": 29.68,
+      "e": 29.94
+     }
+    ]
+   },
+   {
+    "start": 30.12,
+    "end": 32.1,
+    "text": "or an event, like a new message in Slack.",
+    "words": [
+     {
+      "w": " or",
+      "s": 30.12,
+      "e": 30.26
+     },
+     {
+      "w": " an",
+      "s": 30.26,
+      "e": 30.42
+     },
+     {
+      "w": " event,",
+      "s": 30.42,
+      "e": 30.72
+     },
+     {
+      "w": " like",
+      "s": 30.92,
+      "e": 31.06
+     },
+     {
+      "w": " a",
+      "s": 31.06,
+      "e": 31.24
+     },
+     {
+      "w": " new",
+      "s": 31.24,
+      "e": 31.38
+     },
+     {
+      "w": " message",
+      "s": 31.38,
+      "e": 31.6
+     },
+     {
+      "w": " in",
+      "s": 31.6,
+      "e": 31.92
+     },
+     {
+      "w": " Slack.",
+      "s": 31.92,
+      "e": 32.1
+     }
+    ]
+   },
+   {
+    "start": 32.38,
+    "end": 34.88,
+    "text": "It wakes, reads what changed in your inbox and calendar,",
+    "words": [
+     {
+      "w": " It",
+      "s": 32.38,
+      "e": 32.52
+     },
+     {
+      "w": " wakes,",
+      "s": 32.52,
+      "e": 32.88
+     },
+     {
+      "w": " reads",
+      "s": 33.34,
+      "e": 33.42
+     },
+     {
+      "w": " what",
+      "s": 33.42,
+      "e": 33.6
+     },
+     {
+      "w": " changed",
+      "s": 33.6,
+      "e": 33.84
+     },
+     {
+      "w": " in",
+      "s": 33.84,
+      "e": 34.08
+     },
+     {
+      "w": " your",
+      "s": 34.08,
+      "e": 34.1
+     },
+     {
+      "w": " inbox",
+      "s": 34.1,
+      "e": 34.38
+     },
+     {
+      "w": " and",
+      "s": 34.38,
+      "e": 34.66
+     },
+     {
+      "w": " calendar,",
+      "s": 34.66,
+      "e": 34.88
+     }
+    ]
+   },
+   {
+    "start": 35.14,
+    "end": 36.26,
+    "text": "and asks one question.",
+    "words": [
+     {
+      "w": " and",
+      "s": 35.14,
+      "e": 35.34
+     },
+     {
+      "w": " asks",
+      "s": 35.34,
+      "e": 35.5
+     },
+     {
+      "w": " one",
+      "s": 35.5,
+      "e": 35.84
+     },
+     {
+      "w": " question.",
+      "s": 35.84,
+      "e": 36.26
+     }
+    ]
+   },
+   {
+    "start": 36.44,
+    "end": 37.32,
+    "text": "Does this need you?",
+    "words": [
+     {
+      "w": " Does",
+      "s": 36.44,
+      "e": 36.54
+     },
+     {
+      "w": " this",
+      "s": 36.54,
+      "e": 36.82
+     },
+     {
+      "w": " need",
+      "s": 36.82,
+      "e": 37.02
+     },
+     {
+      "w": " you?",
+      "s": 37.02,
+      "e": 37.32
+     }
+    ]
+   },
+   {
+    "start": 37.44,
+    "end": 39.44,
+    "text": "If not, it goes back to sleep without a word.",
+    "words": [
+     {
+      "w": " If",
+      "s": 37.44,
+      "e": 37.56
+     },
+     {
+      "w": " not,",
+      "s": 37.56,
+      "e": 37.82
+     },
+     {
+      "w": " it",
+      "s": 37.9,
+      "e": 38.08
+     },
+     {
+      "w": " goes",
+      "s": 38.08,
+      "e": 38.26
+     },
+     {
+      "w": " back",
+      "s": 38.26,
+      "e": 38.48
+     },
+     {
+      "w": " to",
+      "s": 38.48,
+      "e": 38.64
+     },
+     {
+      "w": " sleep",
+      "s": 38.64,
+      "e": 38.8
+     },
+     {
+      "w": " without",
+      "s": 38.8,
+      "e": 39.02
+     },
+     {
+      "w": " a",
+      "s": 39.02,
+      "e": 39.24
+     },
+     {
+      "w": " word.",
+      "s": 39.24,
+      "e": 39.44
+     }
+    ]
+   },
+   {
+    "start": 39.7,
+    "end": 41.4,
+    "text": "If it does, it drafts the work,",
+    "words": [
+     {
+      "w": " If",
+      "s": 39.7,
+      "e": 39.8
+     },
+     {
+      "w": " it",
+      "s": 39.8,
+      "e": 40.02
+     },
+     {
+      "w": " does,",
+      "s": 40.02,
+      "e": 40.28
+     },
+     {
+      "w": " it",
+      "s": 40.56,
+      "e": 40.72
+     },
+     {
+      "w": " drafts",
+      "s": 40.72,
+      "e": 41.06
+     },
+     {
+      "w": " the",
+      "s": 41.06,
+      "e": 41.18
+     },
+     {
+      "w": " work,",
+      "s": 41.18,
+      "e": 41.4
+     }
+    ]
+   },
+   {
+    "start": 41.56,
+    "end": 43.78,
+    "text": "and before it sends, pays, or deletes anything,",
+    "words": [
+     {
+      "w": " and",
+      "s": 41.56,
+      "e": 41.68
+     },
+     {
+      "w": " before",
+      "s": 41.68,
+      "e": 41.88
+     },
+     {
+      "w": " it",
+      "s": 41.88,
+      "e": 42.1
+     },
+     {
+      "w": " sends,",
+      "s": 42.1,
+      "e": 42.4
+     },
+     {
+      "w": " pays,",
+      "s": 42.64,
+      "e": 42.86
+     },
+     {
+      "w": " or",
+      "s": 42.98,
+      "e": 43.08
+     },
+     {
+      "w": " deletes",
+      "s": 43.08,
+      "e": 43.34
+     },
+     {
+      "w": " anything,",
+      "s": 43.34,
+      "e": 43.78
+     }
+    ]
+   },
+   {
+    "start": 43.98,
+    "end": 45.86,
+    "text": "it shows you exactly what it's about to do.",
+    "words": [
+     {
+      "w": " it",
+      "s": 43.98,
+      "e": 44.16
+     },
+     {
+      "w": " shows",
+      "s": 44.16,
+      "e": 44.32
+     },
+     {
+      "w": " you",
+      "s": 44.32,
+      "e": 44.58
+     },
+     {
+      "w": " exactly",
+      "s": 44.58,
+      "e": 44.98
+     },
+     {
+      "w": " what",
+      "s": 44.98,
+      "e": 45.14
+     },
+     {
+      "w": " it's",
+      "s": 45.14,
+      "e": 45.34
+     },
+     {
+      "w": " about",
+      "s": 45.34,
+      "e": 45.5
+     },
+     {
+      "w": " to",
+      "s": 45.5,
+      "e": 45.68
+     },
+     {
+      "w": " do.",
+      "s": 45.68,
+      "e": 45.86
+     }
+    ]
+   },
+   {
+    "start": 46.06,
+    "end": 47.74,
+    "text": "But every check uses up your plan.",
+    "words": [
+     {
+      "w": " But",
+      "s": 46.06,
+      "e": 46.24
+     },
+     {
+      "w": " every",
+      "s": 46.24,
+      "e": 46.58
+     },
+     {
+      "w": " check",
+      "s": 46.58,
+      "e": 46.86
+     },
+     {
+      "w": " uses",
+      "s": 46.86,
+      "e": 47.12
+     },
+     {
+      "w": " up",
+      "s": 47.12,
+      "e": 47.32
+     },
+     {
+      "w": " your",
+      "s": 47.32,
+      "e": 47.48
+     },
+     {
+      "w": " plan.",
+      "s": 47.48,
+      "e": 47.74
+     }
+    ]
+   },
+   {
+    "start": 47.92,
+    "end": 49.96,
+    "text": "That's why Duet only checks every few hours,",
+    "words": [
+     {
+      "w": " That's",
+      "s": 47.92,
+      "e": 48.18
+     },
+     {
+      "w": " why",
+      "s": 48.18,
+      "e": 48.24
+     },
+     {
+      "w": " Duet",
+      "s": 48.24,
+      "e": 48.54
+     },
+     {
+      "w": " only",
+      "s": 48.54,
+      "e": 48.86
+     },
+     {
+      "w": " checks",
+      "s": 48.86,
+      "e": 49.1
+     },
+     {
+      "w": " every",
+      "s": 49.1,
+      "e": 49.38
+     },
+     {
+      "w": " few",
+      "s": 49.38,
+      "e": 49.62
+     },
+     {
+      "w": " hours,",
+      "s": 49.62,
+      "e": 49.96
+     }
+    ]
+   },
+   {
+    "start": 50.16,
+    "end": 52.62,
+    "text": "so something urgent can land right after a check and wait.",
+    "words": [
+     {
+      "w": " so",
+      "s": 50.16,
+      "e": 50.3
+     },
+     {
+      "w": " something",
+      "s": 50.3,
+      "e": 50.56
+     },
+     {
+      "w": " urgent",
+      "s": 50.56,
+      "e": 50.92
+     },
+     {
+      "w": " can",
+      "s": 50.92,
+      "e": 51.14
+     },
+     {
+      "w": " land",
+      "s": 51.14,
+      "e": 51.36
+     },
+     {
+      "w": " right",
+      "s": 51.36,
+      "e": 51.6
+     },
+     {
+      "w": " after",
+      "s": 51.6,
+      "e": 51.84
+     },
+     {
+      "w": " a",
+      "s": 51.84,
+      "e": 51.96
+     },
+     {
+      "w": " check",
+      "s": 51.96,
+      "e": 52.18
+     },
+     {
+      "w": " and",
+      "s": 52.18,
+      "e": 52.4
+     },
+     {
+      "w": " wait.",
+      "s": 52.4,
+      "e": 52.62
+     }
+    ]
+   },
+   {
+    "start": 53.0,
+    "end": 54.24,
+    "text": "So here's what wakes each one.",
+    "words": [
+     {
+      "w": " So",
+      "s": 53.0,
+      "e": 53.12
+     },
+     {
+      "w": " here's",
+      "s": 53.12,
+      "e": 53.36
+     },
+     {
+      "w": " what",
+      "s": 53.36,
+      "e": 53.5
+     },
+     {
+      "w": " wakes",
+      "s": 53.5,
+      "e": 53.72
+     },
+     {
+      "w": " each",
+      "s": 53.72,
+      "e": 54.02
+     },
+     {
+      "w": " one.",
+      "s": 54.02,
+      "e": 54.24
+     }
+    ]
+   },
+   {
+    "start": 54.42,
+    "end": 55.58,
+    "text": "Duet runs on the clock.",
+    "words": [
+     {
+      "w": " Duet",
+      "s": 54.42,
+      "e": 54.78
+     },
+     {
+      "w": " runs",
+      "s": 54.78,
+      "e": 55.02
+     },
+     {
+      "w": " on",
+      "s": 55.02,
+      "e": 55.2
+     },
+     {
+      "w": " the",
+      "s": 55.2,
+      "e": 55.3
+     },
+     {
+      "w": " clock.",
+      "s": 55.3,
+      "e": 55.58
+     }
+    ]
+   },
+   {
+    "start": 55.58,
+    "end": 58.72,
+    "text": "Dots also wakes on events and can set its own next alarm.",
+    "words": [
+     {
+      "w": " Dots",
+      "s": 55.58,
+      "e": 56.12
+     },
+     {
+      "w": " also",
+      "s": 56.12,
+      "e": 56.5
+     },
+     {
+      "w": " wakes",
+      "s": 56.5,
+      "e": 56.68
+     },
+     {
+      "w": " on",
+      "s": 56.68,
+      "e": 56.86
+     },
+     {
+      "w": " events",
+      "s": 56.86,
+      "e": 57.24
+     },
+     {
+      "w": " and",
+      "s": 57.24,
+      "e": 57.54
+     },
+     {
+      "w": " can",
+      "s": 57.54,
+      "e": 57.62
+     },
+     {
+      "w": " set",
+      "s": 57.62,
+      "e": 57.74
+     },
+     {
+      "w": " its",
+      "s": 57.74,
+      "e": 57.98
+     },
+     {
+      "w": " own",
+      "s": 57.98,
+      "e": 58.12
+     },
+     {
+      "w": " next",
+      "s": 58.12,
+      "e": 58.38
+     },
+     {
+      "w": " alarm.",
+      "s": 58.38,
+      "e": 58.72
+     }
+    ]
+   },
+   {
+    "start": 59.0,
+    "end": 60.96,
+    "text": "Grok Bot lets you run up to about 50 bots",
+    "words": [
+     {
+      "w": " Grok Bot",
+      "s": 59.0,
+      "e": 59.36
+     },
+     {
+      "w": " lets",
+      "s": 59.36,
+      "e": 59.56
+     },
+     {
+      "w": " you",
+      "s": 59.56,
+      "e": 59.68
+     },
+     {
+      "w": " run",
+      "s": 59.68,
+      "e": 59.8
+     },
+     {
+      "w": " up",
+      "s": 59.8,
+      "e": 59.94
+     },
+     {
+      "w": " to",
+      "s": 59.94,
+      "e": 60.06
+     },
+     {
+      "w": " about",
+      "s": 60.06,
+      "e": 60.36
+     },
+     {
+      "w": " 50",
+      "s": 60.36,
+      "e": 60.64
+     },
+     {
+      "w": " bots",
+      "s": 60.64,
+      "e": 60.96
+     }
+    ]
+   },
+   {
+    "start": 60.96,
+    "end": 62.04,
+    "text": "that can wake each other up,",
+    "words": [
+     {
+      "w": " that",
+      "s": 60.96,
+      "e": 61.12
+     },
+     {
+      "w": " can",
+      "s": 61.12,
+      "e": 61.26
+     },
+     {
+      "w": " wake",
+      "s": 61.26,
+      "e": 61.36
+     },
+     {
+      "w": " each",
+      "s": 61.36,
+      "e": 61.6
+     },
+     {
+      "w": " other",
+      "s": 61.6,
+      "e": 61.76
+     },
+     {
+      "w": " up,",
+      "s": 61.76,
+      "e": 62.04
+     }
+    ]
+   },
+   {
+    "start": 62.2,
+    "end": 63.74,
+    "text": "and Muse lives in WhatsApp too,",
+    "words": [
+     {
+      "w": " and",
+      "s": 62.2,
+      "e": 62.32
+     },
+     {
+      "w": " Muse",
+      "s": 62.32,
+      "e": 62.58
+     },
+     {
+      "w": " lives",
+      "s": 62.58,
+      "e": 62.86
+     },
+     {
+      "w": " in",
+      "s": 62.86,
+      "e": 63.0
+     },
+     {
+      "w": " WhatsApp",
+      "s": 63.0,
+      "e": 63.28
+     },
+     {
+      "w": " too,",
+      "s": 63.28,
+      "e": 63.74
+     }
+    ]
+   },
+   {
+    "start": 63.84,
+    "end": 65.1,
+    "text": "and wakes when your calendar changes.",
+    "words": [
+     {
+      "w": " and",
+      "s": 63.84,
+      "e": 63.96
+     },
+     {
+      "w": " wakes",
+      "s": 63.96,
+      "e": 64.08
+     },
+     {
+      "w": " when",
+      "s": 64.08,
+      "e": 64.28
+     },
+     {
+      "w": " your",
+      "s": 64.28,
+      "e": 64.42
+     },
+     {
+      "w": " calendar",
+      "s": 64.42,
+      "e": 64.64
+     },
+     {
+      "w": " changes.",
+      "s": 64.64,
+      "e": 65.1
+     }
+    ]
+   },
+   {
+    "start": 65.54,
+    "end": 66.58,
+    "text": "Muse is free to start.",
+    "words": [
+     {
+      "w": " Muse",
+      "s": 65.54,
+      "e": 65.74
+     },
+     {
+      "w": " is",
+      "s": 65.74,
+      "e": 66.02
+     },
+     {
+      "w": " free",
+      "s": 66.02,
+      "e": 66.14
+     },
+     {
+      "w": " to",
+      "s": 66.14,
+      "e": 66.32
+     },
+     {
+      "w": " start.",
+      "s": 66.32,
+      "e": 66.58
+     }
+    ]
+   },
+   {
+    "start": 66.88,
+    "end": 69.88,
+    "text": "Duet comes with Claude's $20 plan by waitlist in the US.",
+    "words": [
+     {
+      "w": " Duet",
+      "s": 66.88,
+      "e": 67.18
+     },
+     {
+      "w": " comes",
+      "s": 67.18,
+      "e": 67.38
+     },
+     {
+      "w": " with",
+      "s": 67.38,
+      "e": 67.6
+     },
+     {
+      "w": " clouds",
+      "s": 67.6,
+      "e": 67.82
+     },
+     {
+      "w": " $20",
+      "s": 67.82,
+      "e": 68.26
+     },
+     {
+      "w": " plan",
+      "s": 68.26,
+      "e": 68.64
+     },
+     {
+      "w": " by",
+      "s": 68.64,
+      "e": 68.88
+     },
+     {
+      "w": " waitlist",
+      "s": 68.88,
+      "e": 69.22
+     },
+     {
+      "w": " in",
+      "s": 69.22,
+      "e": 69.4
+     },
+     {
+      "w": " the",
+      "s": 69.4,
+      "e": 69.5
+     },
+     {
+      "w": " US.",
+      "s": 69.5,
+      "e": 69.88
+     }
+    ]
+   },
+   {
+    "start": 70.2,
+    "end": 71.96,
+    "text": "Grok Bot with X's $30 Premium,",
+    "words": [
+     {
+      "w": " Grok Bot",
+      "s": 70.2,
+      "e": 70.56
+     },
+     {
+      "w": " with",
+      "s": 70.56,
+      "e": 70.8
+     },
+     {
+      "w": " excess",
+      "s": 70.8,
+      "e": 71.08
+     },
+     {
+      "w": " $30",
+      "s": 71.08,
+      "e": 71.48
+     },
+     {
+      "w": " premium,",
+      "s": 71.48,
+      "e": 71.96
+     }
+    ]
+   },
+   {
+    "start": 72.28,
+    "end": 74.5,
+    "text": "and dots with ChatGPT Pro from $100.",
+    "words": [
+     {
+      "w": " and",
+      "s": 72.28,
+      "e": 72.44
+     },
+     {
+      "w": " dots",
+      "s": 72.44,
+      "e": 72.68
+     },
+     {
+      "w": " with",
+      "s": 72.68,
+      "e": 72.96
+     },
+     {
+      "w": " ChatGPT Pro",
+      "s": 72.96,
+      "e": 73.88
+     },
+     {
+      "w": " from",
+      "s": 73.88,
+      "e": 74.22
+     },
+     {
+      "w": " 100.",
+      "s": 74.22,
+      "e": 74.5
+     }
+    ]
+   },
+   {
+    "start": 74.96,
+    "end": 76.42,
+    "text": "So what's the actual difference?",
+    "words": [
+     {
+      "w": " So",
+      "s": 74.96,
+      "e": 75.04
+     },
+     {
+      "w": " what's",
+      "s": 75.04,
+      "e": 75.5
+     },
+     {
+      "w": " the",
+      "s": 75.5,
+      "e": 75.6
+     },
+     {
+      "w": " actual",
+      "s": 75.6,
+      "e": 75.86
+     },
+     {
+      "w": " difference?",
+      "s": 75.86,
+      "e": 76.42
+     }
+    ]
+   },
+   {
+    "start": 76.66,
+    "end": 77.34,
+    "text": "Not the AI.",
+    "words": [
+     {
+      "w": " Not",
+      "s": 76.66,
+      "e": 76.8
+     },
+     {
+      "w": " the",
+      "s": 76.8,
+      "e": 76.98
+     },
+     {
+      "w": " AI.",
+      "s": 76.98,
+      "e": 77.34
+     }
+    ]
+   },
+   {
+    "start": 77.56,
+    "end": 78.7,
+    "text": "It's what wakes it up.",
+    "words": [
+     {
+      "w": " It's",
+      "s": 77.56,
+      "e": 77.82
+     },
+     {
+      "w": " what",
+      "s": 77.82,
+      "e": 77.92
+     },
+     {
+      "w": " wakes",
+      "s": 77.92,
+      "e": 78.14
+     },
+     {
+      "w": " it",
+      "s": 78.14,
+      "e": 78.38
+     },
+     {
+      "w": " up.",
+      "s": 78.38,
+      "e": 78.7
+     }
+    ]
+   },
+   {
+    "start": 79.0,
+    "end": 80.92,
+    "text": "Send this to the friends, still trying to pick one,",
+    "words": [
+     {
+      "w": " Send",
+      "s": 79.0,
+      "e": 79.14
+     },
+     {
+      "w": " this",
+      "s": 79.14,
+      "e": 79.3
+     },
+     {
+      "w": " to",
+      "s": 79.3,
+      "e": 79.46
+     },
+     {
+      "w": " the",
+      "s": 79.46,
+      "e": 79.56
+     },
+     {
+      "w": " friends,",
+      "s": 79.56,
+      "e": 79.82
+     },
+     {
+      "w": " still",
+      "s": 79.98,
+      "e": 80.12
+     },
+     {
+      "w": " trying",
+      "s": 80.12,
+      "e": 80.34
+     },
+     {
+      "w": " to",
+      "s": 80.34,
+      "e": 80.5
+     },
+     {
+      "w": " pick",
+      "s": 80.5,
+      "e": 80.62
+     },
+     {
+      "w": " one,",
+      "s": 80.62,
+      "e": 80.92
+     }
+    ]
+   },
+   {
+    "start": 81.08,
+    "end": 83.62,
+    "text": "and follow if you want AI to finally make sense.",
+    "words": [
+     {
+      "w": " and",
+      "s": 81.08,
+      "e": 81.24
+     },
+     {
+      "w": " follow",
+      "s": 81.24,
+      "e": 81.54
+     },
+     {
+      "w": " if",
+      "s": 81.54,
+      "e": 81.76
+     },
+     {
+      "w": " you",
+      "s": 81.76,
+      "e": 81.86
+     },
+     {
+      "w": " want",
+      "s": 81.86,
+      "e": 82.02
+     },
+     {
+      "w": " AI",
+      "s": 82.02,
+      "e": 82.4
+     },
+     {
+      "w": " to",
+      "s": 82.4,
+      "e": 82.68
+     },
+     {
+      "w": " finally",
+      "s": 82.68,
+      "e": 82.98
+     },
+     {
+      "w": " make",
+      "s": 82.98,
+      "e": 83.3
+     },
+     {
+      "w": " sense.",
+      "s": 83.3,
+      "e": 83.62
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "voice_present": true,
+  "voice_ratio": 0.621,
+  "f0_median_hz": 164.6,
+  "music_present": true,
+  "music_ratio": 0.645,
+  "tempo_bpm": 79.5,
+  "tempo_alternatives": [
+   39.8,
+   159.0
+  ],
+  "key": {
+   "tonic": "C",
+   "mode": "major",
+   "confidence": 0.823
+  },
+  "music_start": 4.5,
+  "music_end": 74.5,
+  "section_changes": [
+   7.5,
+   56.0,
+   75.5
+  ],
+  "beat_synced_edit": false,
+  "sfx_detected_low_confidence": {
+   "present": false,
+   "method": "salient transients in voice gaps (low confidence; VLM adds the full list)",
+   "count": 2,
+   "per_minute": 1.4,
+   "types": {
+    "hit": 1,
+    "ding": 1
+   },
+   "types_zh": {
+    "\u6253\u70b9/\u6572\u51fb": 1,
+    "\u53ee/\u63d0\u793a\u97f3": 1
+   },
+   "sync_ratio": null,
+   "events": [
+    {
+     "t": 0.476,
+     "type": "hit",
+     "dur": 1.509,
+     "centroid_hz": 1414,
+     "hf_ratio": 0.025,
+     "strength": 3.8,
+     "source": "deterministic",
+     "confidence": "low"
+    },
+    {
+     "t": 54.37,
+     "type": "ding",
+     "dur": 1.509,
+     "centroid_hz": 2381,
+     "hf_ratio": 0.226,
+     "strength": 3.4,
+     "source": "deterministic",
+     "confidence": "low"
+    }
+   ]
+  },
+  "rms_dbfs": -16.8,
+  "peak_dbfs": -0.7
+ },
+ "captions": {
+  "system": "karaoke word-by-word, top-center, first line top 17% of frame height",
+  "font_size_px_at_1080": 80,
+  "cap_height_pct_of_frame_height": 2.9,
+  "line_height_px_at_1080": 66,
+  "max_lines": 2,
+  "base": "grey",
+  "active_word": "white bold",
+  "keyword": "lime bold + underline (~6px)",
+  "background": "none"
+ },
+ "mascots": {
+  "claude_duet": "white app-icon tile, orange/red scribble",
+  "chatgpt_dots": "yellow triangle, round glasses, black bow tie",
+  "grok_bot": "glossy black sphere, two white oval eyes",
+  "meta_muse": "white fluffy hooded ghost",
+  "system": "cast row on stage; mini legend row above UI; active mascot leaves the row and appears inside the UI as the agent avatar; payoff diagram lines all four over parallel wake timelines"
+ },
+ "shots": [
+  {
+   "id": "shot_001",
+   "index": 1,
+   "start": 0.0,
+   "end": 10.317,
+   "duration": 10.317,
+   "tool_label": "cg_3d",
+   "tool_confidence": 0.33,
+   "description": "Hook. Four mascots on the dark stage; caption builds the question. Slow push-in.",
+   "assets": {
+    "sheet": "shots/shot_001.jpg"
+   }
+  },
+  {
+   "id": "shot_002",
+   "index": 2,
+   "start": 10.317,
+   "end": 11.117,
+   "duration": 0.8,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.45,
+   "description": "Flash transition: stacked chat windows fly in. Over-segmentation: merge into shot 3.",
+   "assets": {
+    "sheet": "shots/shot_002.jpg"
+   }
+  },
+  {
+   "id": "shot_003",
+   "index": 3,
+   "start": 11.117,
+   "end": 13.983,
+   "duration": 2.866,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.47,
+   "description": "'Each one is a chat model \u2026 with its own computer' \u2014 stacked UI mockup cards.",
+   "assets": {
+    "sheet": "shots/shot_003.jpg"
+   }
+  },
+  {
+   "id": "shot_004",
+   "index": 4,
+   "start": 13.983,
+   "end": 14.617,
+   "duration": 0.634,
+   "tool_label": "cg_3d",
+   "tool_confidence": 0.58,
+   "description": "Rack-focus blur transition to the clock. Over-segmentation: merge into shot 5.",
+   "assets": {
+    "sheet": "shots/shot_004.jpg"
+   }
+  },
+  {
+   "id": "shot_005",
+   "index": 5,
+   "start": 14.617,
+   "end": 19.617,
+   "duration": 5.0,
+   "tool_label": "cg_3d",
+   "tool_confidence": 0.49,
+   "description": "'Imagine you wake up' \u2014 giant blurred clock 9:40 \u2192 9:41, laptop.",
+   "assets": {
+    "sheet": "shots/shot_005.jpg"
+   }
+  },
+  {
+   "id": "shot_006",
+   "index": 6,
+   "start": 19.617,
+   "end": 29.617,
+   "duration": 10.0,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.46,
+   "description": "Duet's message to Nicole: three things, replies drafted; on its own computer in the cloud.",
+   "assets": {
+    "sheet": "shots/shot_006.jpg"
+   }
+  },
+  {
+   "id": "shot_007",
+   "index": 7,
+   "start": 29.617,
+   "end": 32.2,
+   "duration": 2.583,
+   "tool_label": "cg_3d",
+   "tool_confidence": 0.49,
+   "description": "Trigger intro; Grok Bot morning-briefing card + Slack event list.",
+   "assets": {
+    "sheet": "shots/shot_007.jpg"
+   }
+  },
+  {
+   "id": "shot_008",
+   "index": 8,
+   "start": 32.2,
+   "end": 45.9,
+   "duration": 13.7,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.46,
+   "description": "Trigger mechanics; inbox/calendar; 'Does this need you?'; $640 Approve/Not now card.",
+   "assets": {
+    "sheet": "shots/shot_008.jpg"
+   }
+  },
+  {
+   "id": "shot_009",
+   "index": 9,
+   "start": 45.9,
+   "end": 52.65,
+   "duration": 6.75,
+   "tool_label": "code_render",
+   "tool_confidence": 0.81,
+   "description": "Usage-limits dashboard + wake/sleep timeline graph; checks use up your plan.",
+   "assets": {
+    "sheet": "shots/shot_009.jpg"
+   }
+  },
+  {
+   "id": "shot_010",
+   "index": 10,
+   "start": 52.65,
+   "end": 59.617,
+   "duration": 6.967,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.4,
+   "description": "'Duet runs on the clock'; Dots/Alfred Slack wake; GPT-6 Astra.",
+   "assets": {
+    "sheet": "shots/shot_010.jpg"
+   }
+  },
+  {
+   "id": "shot_011",
+   "index": 11,
+   "start": 59.617,
+   "end": 60.05,
+   "duration": 0.433,
+   "tool_label": "code_render",
+   "tool_confidence": 0.41,
+   "description": "Flash into the 50-bot grid. Over-segmentation: merge into shot 12.",
+   "assets": {
+    "sheet": "shots/shot_011.jpg"
+   }
+  },
+  {
+   "id": "shot_012",
+   "index": 12,
+   "start": 60.05,
+   "end": 62.583,
+   "duration": 2.533,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.34,
+   "description": "'Up to about 50 bots that can wake each other' \u2014 grid of ~50 bot icons.",
+   "assets": {
+    "sheet": "shots/shot_012.jpg"
+   }
+  },
+  {
+   "id": "shot_013",
+   "index": 13,
+   "start": 62.583,
+   "end": 65.25,
+   "duration": 2.667,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.52,
+   "description": "Muse in WhatsApp vs Muse app, side by side.",
+   "assets": {
+    "sheet": "shots/shot_013.jpg"
+   }
+  },
+  {
+   "id": "shot_014",
+   "index": 14,
+   "start": 65.25,
+   "end": 67.533,
+   "duration": 2.283,
+   "tool_label": "cg_3d",
+   "tool_confidence": 0.35,
+   "description": "'Muse is free to start' \u2014 subscriptions page.",
+   "assets": {
+    "sheet": "shots/shot_014.jpg"
+   }
+  },
+  {
+   "id": "shot_015",
+   "index": 15,
+   "start": 67.533,
+   "end": 69.65,
+   "duration": 2.117,
+   "tool_label": "code_render",
+   "tool_confidence": 0.58,
+   "description": "Pricing cards: Pro $17 / Max $100, '$20 if billed monthly'.",
+   "assets": {
+    "sheet": "shots/shot_015.jpg"
+   }
+  },
+  {
+   "id": "shot_016",
+   "index": 16,
+   "start": 69.65,
+   "end": 70.817,
+   "duration": 1.167,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.41,
+   "description": "'Grok Bot with X's $30 Premium' card.",
+   "assets": {
+    "sheet": "shots/shot_016.jpg"
+   }
+  },
+  {
+   "id": "shot_017",
+   "index": 17,
+   "start": 70.817,
+   "end": 83.733,
+   "duration": 12.916,
+   "tool_label": "screen_capture",
+   "tool_confidence": 0.4,
+   "description": "Payoff: four mascots over four wake-timeline strips; CTA \u2014 profile jesserurka, DM to Ethan, Send.",
+   "assets": {
+    "sheet": "shots/shot_017.jpg"
+   }
+  }
+ ],
+ "assets": {
+  "storyboard": "storyboard.jpg",
+  "shots_dir": "shots/",
+  "stems": {
+   "original": "stems/original.wav"
+  },
+  "packaging": {
+   "timeline": "packaging/timeline.json",
+   "ass": "packaging/overlays.ass"
+  },
+  "manual_evidence": "manual/"
+ },
+ "uncertainty": [
+  "UI mockups vs screen recordings: agent judges mockups, tool says screen_capture at 34-52%.",
+  "Mascots 3D vs AI video: agent judges 3D render; formally undecidable from recompressed download.",
+  "Exact lime hex sampled from compressed frames \u2014 approximate.",
+  "Music source (library vs AI-generated): to confirm \u2014 classifier never ran.",
+  "SFX count: 2 detected, low confidence; true count to confirm by listening."
+ ]
+}

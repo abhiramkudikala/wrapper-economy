@@ -1,0 +1,136 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,38,&H00EAE9E8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,35,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,40,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,35,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,42,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,34,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,40,&H00E9E7E6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_8,Sans,22,&H00F3F2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,44,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_10,Sans,18,&H00403D3C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_11,Sans,42,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_12,Sans,26,&H00F2F0EF,&H0000FFFF,&H000C0A09,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_13,Sans,18,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_14,Sans,19,&H00726B6A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: subtitle_15,Sans,14,&H00201C19,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_16,Sans,38,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,20,&H00D4D0CE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,18,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_19,Sans,40,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_20,Sans,19,&H00F7F5F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_21,Sans,17,&H0025201F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,36,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_23,Sans,37,&H005B81D9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,36,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,69,&H00EDEDED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,24,&H00EAE9E8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,22,&H00F3F2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,35,&H00EEEEEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_29,Sans,24,&H00F3F2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,20,&H002C292A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_31,Sans,38,&H00EFEFEF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_32,Sans,37,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_33,Sans,35,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_34,Sans,37,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,24,&H00F3F2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_36,Sans,22,&H00F8F6F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_37,Sans,47,&H00EEEEEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,38,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_39,Sans,22,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_40,Sans,41,&H00F6F4F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_41,Sans,23,&H00F3F2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,17,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_43,Sans,21,&H00120D0E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,16,&H00474444,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_45,Sans,17,&H00EFEDEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_46,Sans,39,&H00D1CFCE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_47,Sans,37,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_48,Sans,17,&H007F7B7C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_49,Sans,19,&H00363233,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_50,Sans,37,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_51,Sans,18,&H00573D32,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_52,Sans,16,&H005D595A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_53,Sans,23,&H0043578D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,40,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,39,&H00EFEFEF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_56,Sans,35,&H00EFEFEF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_57,Sans,41,&H00F4F3F2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_58,Sans,34,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_59,Sans,37,&H00F0EEED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_60,Sans,40,&H00F2F0EF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_61,Sans,38,&H00F9F7F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_62,Sans,40,&H00EFEDEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_63,Sans,40,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:04.40,subtitle_1,,0,0,0,,{\pos(359,921)}You won't find one.
+Dialogue: 0,0:00:05.00,0:00:05.10,subtitle_2,,0,0,0,,{\pos(359,921)}Here's the trick:
+Dialogue: 0,0:00:05.50,0:00:06.90,subtitle_3,,0,0,0,,{\pos(362,928)}every frame grows out
+Dialogue: 0,0:00:06.90,0:00:08.00,subtitle_4,,0,0,0,,{\pos(359,921)}of the last one.
+Dialogue: 0,0:00:08.50,0:00:09.30,subtitle_5,,0,0,0,,{\pos(362,922)}That dot became a
+Dialogue: 0,0:00:09.30,0:00:10.20,subtitle_6,,0,0,0,,{\pos(361,924)}cursor.
+Dialogue: 0,0:00:10.40,0:00:11.00,subtitle_7,,0,0,0,,{\pos(360,923)}The cursor typed a
+Dialogue: 0,0:00:11.00,0:00:12.50,subtitle_8,,0,0,0,,{\pos(285,548)}make a launch film for my appl
+Dialogue: 0,0:00:11.00,0:00:12.10,subtitle_9,,0,0,0,,{\pos(359,926)}prompt.
+Dialogue: 0,0:00:12.50,0:00:15.10,subtitle_10,,0,0,0,,{\pos(285,325)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}make a launchfilmformyappl
+Dialogue: 0,0:00:12.50,0:00:12.60,subtitle_11,,0,0,0,,{\pos(361,923)}The prompt opened into
+Dialogue: 0,0:00:13.00,0:00:15.10,subtitle_12,,0,0,0,,{\pos(216,377)}Overview
+Dialogue: 0,0:00:13.00,0:00:15.10,subtitle_13,,0,0,0,,{\pos(227,403)}Launch week·day3
+Dialogue: 0,0:00:13.00,0:00:15.10,subtitle_14,,0,0,0,,{\pos(345,439)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Rating
+Dialogue: 0,0:00:13.00,0:00:15.10,subtitle_15,,0,0,0,,{\pos(501,439)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Retention
+Dialogue: 0,0:00:13.00,0:00:14.50,subtitle_16,,0,0,0,,{\pos(359,924)}an entire app.
+Dialogue: 0,0:00:13.00,0:00:15.10,subtitle_17,,0,0,0,,{\pos(232,528)\fad(200,200)}Weeklyactive
+Dialogue: 0,0:00:14.50,0:00:14.90,subtitle_18,,0,0,0,,{\pos(529,474)}Retention\N+6%
+Dialogue: 0,0:00:15.30,0:00:16.00,subtitle_19,,0,0,0,,{\pos(362,923)}And the app's chart
+Dialogue: 0,0:00:15.50,0:00:16.10,subtitle_20,,0,0,0,,{\pos(181,420)}Weekly active
+Dialogue: 0,0:00:15.50,0:00:15.60,subtitle_21,,0,0,0,,{\pos(561,427)}last7days
+Dialogue: 0,0:00:16.00,0:00:16.10,subtitle_22,,0,0,0,,{\pos(361,922)}just poured itself
+Dialogue: 0,0:00:16.50,0:00:18.50,subtitle_23,,0,0,0,,{\pos(357,924)}into... OneTake.
+Dialogue: 0,0:00:19.00,0:00:20.30,subtitle_24,,0,0,0,,{\pos(362,923)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}A GitHub skill that
+Dialogue: 0,0:00:19.40,0:00:19.60,subtitle_25,,0,0,0,,{\pos(420,546)}TAKE
+Dialogue: 0,0:00:19.50,0:00:29.60,subtitle_26,,0,0,0,,{\pos(256,332)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}* Welcome to Claude Code
+Dialogue: 0,0:00:19.90,0:00:20.60,subtitle_27,,0,0,0,,{\pos(284,439)}>\Nonetake makea launch f
+Dialogue: 0,0:00:20.40,0:00:21.40,subtitle_28,,0,0,0,,{\pos(361,921)}teaches Claude to make
+Dialogue: 0,0:00:21.00,0:00:29.60,subtitle_29,,0,0,0,,{\pos(358,411)\fad(200,200)}\Nonetake make a launch film for my app
+Dialogue: 0,0:00:21.00,0:00:23.60,subtitle_30,,0,0,0,,{\pos(303,486)}Lmotion graphics·camera·sound
+Dialogue: 0,0:00:21.40,0:00:22.40,subtitle_31,,0,0,0,,{\pos(361,924)}motion graphics like
+Dialogue: 0,0:00:22.40,0:00:23.20,subtitle_32,,0,0,0,,{\pos(359,921)}this.
+Dialogue: 0,0:00:23.40,0:00:24.00,subtitle_33,,0,0,0,,{\pos(360,922)}Give it an idea,
+Dialogue: 0,0:00:24.00,0:00:25.30,subtitle_34,,0,0,0,,{\pos(360,923)}or screenshots of your
+Dialogue: 0,0:00:25.00,0:00:29.10,subtitle_35,,0,0,0,,{\pos(219,441)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Skill(onetake)
+Dialogue: 0,0:00:25.00,0:00:29.60,subtitle_36,,0,0,0,,{\pos(289,471)}Lmotion graphics·camera·sound\NBuilding comp.html
+Dialogue: 0,0:00:25.30,0:00:26.00,subtitle_37,,0,0,0,,{\pos(360,928)}app.
+Dialogue: 0,0:00:26.00,0:00:27.90,subtitle_38,,0,0,0,,{\pos(361,925)}animation, the camera
+Dialogue: 0,0:00:26.50,0:00:29.60,subtitle_39,,0,0,0,,{\pos(206,556)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}animations
+Dialogue: 0,0:00:28.00,0:00:29.70,subtitle_40,,0,0,0,,{\pos(358,923)}moves, even the sound.
+Dialogue: 0,0:00:30.00,0:00:30.60,subtitle_41,,0,0,0,,{\pos(199,414)}Trytospot
+Dialogue: 0,0:00:30.40,0:00:30.80,subtitle_42,,0,0,0,,{\pos(202,464)\fad(200,200)}in thisvideo.
+Dialogue: 0,0:00:30.50,0:00:30.90,subtitle_43,,0,0,0,,{\pos(376,409)}1080×1920.30fps
+Dialogue: 0,0:00:30.50,0:00:30.60,subtitle_44,,0,0,0,,{\pos(318,436)}cuts
+Dialogue: 0,0:00:30.50,0:00:30.60,subtitle_45,,0,0,0,,{\pos(202,441)}a single cut
+Dialogue: 0,0:00:30.50,0:00:30.60,subtitle_46,,0,0,0,,{\pos(362,920)}Then it checks that
+Dialogue: 0,0:00:30.60,0:00:32.00,subtitle_47,,0,0,0,,{\pos(360,926)}every transition
+Dialogue: 0,0:00:31.00,0:00:32.60,subtitle_48,,0,0,0,,{\pos(314,392)}cuts
+Dialogue: 0,0:00:32.00,0:00:34.10,subtitle_49,,0,0,0,,{\pos(379,362)\fad(200,200)}1080×1920.30fps\Ncuts
+Dialogue: 0,0:00:32.00,0:00:33.60,subtitle_50,,0,0,0,,{\pos(358,923)}actually connects.
+Dialogue: 0,0:00:32.50,0:00:34.50,subtitle_51,,0,0,0,,{\pos(373,453)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}continuity1.00√
+Dialogue: 0,0:00:34.00,0:00:34.10,subtitle_52,,0,0,0,,{\pos(314,391)}cuts
+Dialogue: 0,0:00:34.00,0:00:34.10,subtitle_53,,0,0,0,,{\pos(196,397)}ONETAKE
+Dialogue: 0,0:00:34.00,0:00:34.10,subtitle_54,,0,0,0,,{\pos(360,922)}So your next launch
+Dialogue: 0,0:00:34.50,0:00:35.80,subtitle_55,,0,0,0,,{\pos(360,921)}video doesn't have to
+Dialogue: 0,0:00:35.90,0:00:36.30,subtitle_56,,0,0,0,,{\pos(359,921)}look like a
+Dialogue: 0,0:00:36.30,0:00:37.40,subtitle_57,,0,0,0,,{\pos(359,921)}PowerPoint.
+Dialogue: 0,0:00:37.50,0:00:38.50,subtitle_58,,0,0,0,,{\pos(361,920)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}It can feel like one
+Dialogue: 0,0:00:38.50,0:00:40.00,subtitle_59,,0,0,0,,{\pos(360,921)}continuous shot.
+Dialogue: 0,0:00:40.50,0:00:40.60,subtitle_60,,0,0,0,,{\pos(362,924)}And that cut you were
+Dialogue: 0,0:00:41.00,0:00:42.30,subtitle_61,,0,0,0,,{\pos(361,926)}looking for?
+Dialogue: 0,0:00:42.50,0:00:43.50,subtitle_62,,0,0,0,,{\pos(361,923)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}We're right back where
+Dialogue: 0,0:00:43.50,0:00:44.50,subtitle_63,,0,0,0,,{\pos(359,922)}we started.

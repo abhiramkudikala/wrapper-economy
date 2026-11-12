@@ -1,0 +1,706 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.00",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.15,
+    "live_action": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Extreme close-up of glowing white starburst/pain flash over red muscle tissue; hard radial light streaks, no deformation across the 1s flash"
+   ],
+   "description": "Hook flash: extreme close-up of a glowing white pain starburst over red muscle fibres; caption 'Why' top-left. One second, then cuts to the uterus.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "1.00-2.17",
+   "label_probs": {
+    "cg_3d": 0.85,
+    "ai_video": 0.1,
+    "live_action": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same 3D uterus model as shots 3/6/13/14/16: identical shape, fallopian tubes, ovaries, pink ribbed shading; white radiating pain lines pulse from its centre; title text overlaid"
+   ],
+   "description": "Title shot: 3D uterus model centre-frame with pulsing white pain lines radiating out; on-screen title 'Why do period cramps hurt so much?' with 'cramps' keyword-highlighted.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "2.17-6.93",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.07,
+    "live_action": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same uterus model, continuous camera move from shot 2 (no cut in the model, only a reframing); pain lines keep pulsing with stable geometry; muscle surface shading consistent"
+   ],
+   "description": "Same uterus scene, slow push-in: 'It's not your stomach. It's a muscle choking itself!' The pain lines pulse in time with the words.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "6.93-12.07",
+   "label_probs": {
+    "cg_3d": 0.85,
+    "ai_video": 0.1,
+    "live_action": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Camera glides along the uterus wall into the lining; layered tissue strata move with smooth parallax, no warping; same pink/red palette as the rest"
+   ],
+   "description": "Camera travels into the uterus wall: 'Every month, your uterus builds a soft, thick lining, ready for a baby.' Layered lining strata slide past with smooth parallax.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "12.07-21.70",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Uterus cross-section: lining visibly peels/shedds in a clean animated wipe; golden prostaglandin particles flood in as discrete glowing dots with stable trajectories; geometry of the cavity is identical at 12.1s and 21.6s — no AI morphing, only scripted motion. Tool said ai_video 53%: I disagree, the cross-shot model consistency and particle behaviour read as a 3D particle system, but smooth gradients leave residual doubt, hence 0.25 ai_video"
+   ],
+   "description": "Cross-section payoff: the lining peels away ('No baby? Then out.') and golden glowing prostaglandin particles flood the cavity ('tiny messengers called prostaglandins... one order: squeeze!'). Longest shot, 9.6s.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "21.70-25.13",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.07,
+    "live_action": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Full uterus model contracts visibly (scale/squash motion); counter '120' + label 'mmHg' appear bottom-centre as flat overlay graphics; same model as shots 2/3"
+   ],
+   "description": "The whole uterus squeezes: 'The uterus squeezes as hard as a heart pumps blood.' Counter graphic '120 mmHg' pops in bottom-centre — the pressure number made visible.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "25.13-32.30",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Procedural muscle-fibre wall: parallel fibres contract and pinch the central blood vessel shut, red blood cells stall above the pinch; fibres then shift red-to-purple (oxygen starvation) as a clean colour grade change, not a texture morph. Fibre geometry is identical across all four frames in the sheet — no flicker or boiling. Tool said ai_video 50%: I disagree for the same consistency reasons as shot 5, keeping 0.25 ai_video for the residual recompression doubt"
+   ],
+   "description": "Mechanism close-up: muscle fibres pinch their own blood vessel shut, blood cells stop flowing, fibres turn purple. 'So it pinches its own blood vessels shut. No blood means no oxygen, and a muscle without oxygen hurts.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "32.30-33.33",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "1.03s flash frame: same uterus model with radiating pain lines as shots 2/3 — a transition beat, not new material; geometry matches shot 3 exactly. Tool said ai_video 67% but this is the same asset reused, so 3D; ai_video share kept only because the frame is short and heavily graded"
+   ],
+   "description": "Flash/transition beat: the uterus-with-pain-lines image flashes back for ~1s as the narration pivots to the fist analogy.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "33.33-37.50",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.07,
+    "live_action": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Stylised 3D fist: four fingers + thumb with clean toon shading; thumb presses in, a flat '1:00' timer chip appears, fist reddens progressively (scripted colour ramp); fingers keep exact shape/count across all four frames — no AI hand deformation, which is the classic AI failure and is absent here"
+   ],
+   "description": "The analogy demo: a 3D fist squeezes and holds while a '1:00' timer counts; the fist slowly turns red. 'Squeeze your fist... hold it... it starts to burn.' The viewer feels the mechanism in their own hand.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "37.50-40.00",
+   "label_probs": {
+    "cg_3d": 0.85,
+    "ai_video": 0.1,
+    "live_action": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Flat neon-outline human body, uterus glowing in the pelvis; same uterus asset miniaturised; clean vector-like 3D outline, no texture noise"
+   ],
+   "description": "Scale-up: a neon body outline with the uterus glowing in the pelvis. 'Now imagine that deep in your belly, again and again, for days.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "40.00-41.13",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.12,
+    "live_action": 0.08
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same body-outline scene as shot 10, camera pushing in on the pelvis; uterus asset identical; low tool confidence (31%) is a framing artefact of the dark background, not a different production method"
+   ],
+   "description": "Continuation of the body-outline shot: slow push-in on the glowing uterus as 'again and again' repeats.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "41.13-42.73",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.12,
+    "live_action": 0.08
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same scene as 10/11, now the uterus fills the frame; 'DAY 3' label appears; stable geometry throughout"
+   ],
+   "description": "Same push-in ends on the uterus filling the frame; 'DAY 3' label lands — the multi-day duration made concrete.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "42.73-49.10",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.07,
+    "live_action": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Two identical uterus models stacked vertically for comparison; huge yellow '×10' graphic mid-frame; same asset duplicated, which is a 3D-scene operation, not a generated image"
+   ],
+   "description": "Comparison: two uterus models stacked, giant yellow '×10' between them. 'Some bodies make about 10× more prostaglandins, so their cramps are way worse.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "49.10-57.40",
+   "label_probs": {
+    "cg_3d": 0.9,
+    "ai_video": 0.07,
+    "live_action": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "White ibuprofen pill in a glowing ring over the uterus, golden particles rising; a stomach model appears as the 'not your stomach' callback; all assets match the earlier shots' style and palette"
+   ],
+   "description": "The fix: an ibuprofen pill glows in a ring above the uterus, particles rising. 'That's why ibuprofen helps: it stops the messengers before the squeeze.' A stomach model flashes as the callback to 'not your stomach'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "57.40-58.00",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.15,
+    "live_action": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Uterus squeeze close-up, same model and pain-line treatment as the hook (shots 1-3) — a deliberate bookend; short 0.6s beat, low tool confidence is a duration artefact"
+   ],
+   "description": "Bookend: the squeezing uterus returns for the closing line — 'So cramps aren't your stomach. They're your uterus squeezing...'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "58.00-59.27",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Final squeeze flash, same uterus asset with radiating pain lines as the opening; geometry matches shots 2/3/8. Tool said ai_video 53%; same reuse argument as shot 8, residual 0.30 ai_video for the heavy grade + short duration"
+   ],
+   "description": "Final beat: the uterus squeeze flash holds under '...so hard it chokes itself.' End of reel.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism",
+    "video_prompt": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s",
+    "video_prompt_en": "Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No real camera: all virtual. Virtual camera does slow push-ins / pull-outs and lateral glides through the 3D scene; no handheld shake. One continuous 3D scene re-framed across the tool's 16 'shots' — real edit pace is ~7 distinct scenes, not 16 cuts.",
+   "gear_guess": "3D animation package (Blender / Cinema 4D style medical animation); no camera gear"
+  },
+  "lighting": {
+   "lighting_overall": "In-picture lighting is soft frontal key with a warm glow from the model itself (uterus/pain lines emit light); deep red/pink palette on near-black background throughout; the purple shift in shot 7 is a scripted colour change, not a lighting change"
+  },
+  "grade": {
+   "grade_overall": "High saturation, deep reds/pinks/magentas on near-black; consistent grade across all shots (same scene); captions white with dark outline so they read on any frame"
+  },
+  "editing": {
+   "editing": "16 tool shots but only ~7 real scenes (hook 0-7s, lining 7-12s, prostaglandins 12-22s, squeeze+pressure 22-25s, vessel pinch 25-33s, fist analogy 33-37s, body/day-3 37-43s, 10x comparison 43-49s, ibuprofen + callback 49-59s). Real cuts ~10 + 3 dissolves + 2 jump cuts; average real scene ~6-7s, much slower than the 3.7s tool average. Cuts land on narration beats, not on a music beat (there is no music)."
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30fps, 59.3s; captions top-anchored (median y ~17% of frame height); single continuous voice-over, no music bed"
+  }
+ },
+ "cast": {
+  "style": "Faceless 3D medical explainer: no human on screen, one narrator voice, one hero 3D asset (the uterus) plus supporting models (muscle fibres, blood vessel, fist, body outline, stomach, pill)",
+  "characters": [
+   {
+    "id": "A",
+    "name": "The uterus (hero 3D model)",
+    "kind": "3D model",
+    "look": "Stylised pink/red ribbed 3D uterus with fallopian tubes and ovaries; glows and pulses; radiating white pain lines when it squeezes",
+    "role": "Protagonist: the thing the whole explanation is about; shown in every act",
+    "voice": "None (narrated over)",
+    "shots": [
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_008",
+     "shot_010",
+     "shot_011",
+     "shot_012",
+     "shot_013",
+     "shot_014",
+     "shot_015",
+     "shot_016"
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Narrator",
+    "kind": "voice-over",
+    "look": "Never seen",
+    "role": "Explains the mechanism in plain second-person language; TTS-leaning female voice (f0 median 225 Hz), calm and steady",
+    "voice": "Female voice-over, present 71% of duration, TTS-leaning per tool (0.64 TTS vs 0.27 human)",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_007",
+     "shot_009",
+     "shot_010",
+     "shot_013",
+     "shot_014",
+     "shot_015",
+     "shot_016"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Abstract dark-red 3D space (the uterus)",
+    "when": "Throughout",
+    "look": "Near-black background, deep red/pink models, glowing accents",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_008",
+     "shot_013",
+     "shot_014",
+     "shot_015",
+     "shot_016"
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Muscle-fibre wall with blood vessel (microscopic view)",
+    "when": "25-33s",
+    "look": "Parallel red fibres, central vessel with red blood cells, shift to purple",
+    "shots": [
+     "shot_007"
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Fist analogy (stylised hand on dark background)",
+    "when": "33-37s",
+    "look": "Toon-shaded 3D fist, timer chip 1:00, reddening ramp",
+    "shots": [
+     "shot_009"
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Neon body outline",
+    "when": "37-43s",
+    "look": "Glowing pink outline of a human figure, uterus glowing in pelvis",
+    "shots": [
+     "shot_010",
+     "shot_011",
+     "shot_012"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Prostaglandin particles (golden glowing dots)",
+    "note": "Flood the uterus cavity in shot 5; rise from the pill in shot 14 — the visual shorthand for the chemical messengers",
+    "shots": [
+     "shot_005",
+     "shot_014"
+    ]
+   },
+   {
+    "name": "Counter graphics: '120 mmHg', timers '0:13 / 0:44 / 1:00', 'DAY 3', '×10'",
+    "note": "Flat overlay numbers that turn abstract claims into visible quantities — pressure, duration, days, multiplier",
+    "shots": [
+     "shot_006",
+     "shot_009",
+     "shot_012",
+     "shot_013"
+    ]
+   },
+   {
+    "name": "Ibuprofen pill",
+    "note": "White pill in a glowing ring above the uterus — the payoff visual for the solution",
+    "shots": [
+     "shot_014"
+    ]
+   },
+   {
+    "name": "Stomach model",
+    "note": "Appears once as the callback to the opening correction ('not your stomach')",
+    "shots": [
+     "shot_014"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": false,
+    "what": "Not a sticker: a crop of the 3D uterus model's pink ribbed surface — part of the picture, not a composited overlay"
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_011",
+    "kind": "label"
+   },
+   {
+    "id": "text_013",
+    "kind": "label"
+   },
+   {
+    "id": "text_014",
+    "kind": "label"
+   },
+   {
+    "id": "text_017",
+    "kind": "label"
+   },
+   {
+    "id": "text_016",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_025",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_031",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_034",
+    "kind": "counter"
+   },
+   {
+    "id": "text_035",
+    "kind": "label"
+   },
+   {
+    "id": "text_036",
+    "kind": "counter"
+   },
+   {
+    "id": "text_041",
+    "kind": "label"
+   },
+   {
+    "id": "text_043",
+    "kind": "label"
+   },
+   {
+    "id": "text_044",
+    "kind": "label"
+   },
+   {
+    "id": "text_046",
+    "kind": "counter"
+   },
+   {
+    "id": "text_047",
+    "kind": "counter"
+   },
+   {
+    "id": "text_048",
+    "kind": "counter"
+   },
+   {
+    "id": "text_050",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_051",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_052",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_053",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_055",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_061",
+    "kind": "label"
+   },
+   {
+    "id": "text_065",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_066",
+    "kind": "huazi"
+   }
+  ],
+  "missed": []
+ }
+}

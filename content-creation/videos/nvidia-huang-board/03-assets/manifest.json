@@ -1,0 +1,58 @@
+{
+  "assets": [
+    {
+      "credit": "Peter Dasilva / European Union, 2024, via Wikimedia Commons, CC BY 4.0",
+      "file": "images/jensen-huang-2024.jpg",
+      "license": "CC BY 4.0 (attribution required)",
+      "notes": "Real press-style portrait, 1129x1678, taken 13 May 2024. Nvidia newsroom executive-bio page was unreachable (404 on the URL tried Nov 12, 2026), so this verified Commons photo is the substitute. Not generated.",
+      "source": "Wikimedia Commons, File:Jensen_Huang_(cropped)_(2024).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped)_(2024).jpg",
+      "type": "photo"
+    },
+    {
+      "credit": "SiliconANGLE theCUBE, via Wikimedia Commons, CC BY 3.0",
+      "file": "images/colette-kress.jpg",
+      "license": "CC BY 3.0 Unported (attribution required)",
+      "notes": "Real portrait, 394x523, Kress at a 2017 event; the live Wikipedia infobox image for Colette Kress. Downloaded as PNG from upload.wikimedia.org and converted to JPG (quality 92). Licence verified 2026-11-12 21:21 IST on the Commons file page: CC BY 3.0 Unported, author SiliconANGLE theCUBE, source https://www.youtube.com/watch?v=37BDzlW-1Ug at 3:12, dated 1 May 2017. Licence reviewed 12 Nov 2026 by reviewer Sikander, confirmed available under the stated licence. Attribution required: credit SiliconANGLE theCUBE and link to the CC BY 3.0 licence. Nvidia newsroom executive-bio page 404s. Not generated. Licence verified, safe to publish with attribution.",
+      "source": "Wikimedia Commons, File:Colette_Kress.png; original source YouTube https://www.youtube.com/watch?v=37BDzlW-1Ug at 3:12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colette_Kress.png",
+      "type": "photo"
+    },
+    {
+      "credit": "NVIDIA Corporation, via simple-icons (CC0)",
+      "file": "logos/nvidia-eye.svg",
+      "license": "CC0 1.0 (simple-icons package); the Nvidia mark itself is a trademark of NVIDIA Corporation",
+      "notes": "Original simple-icons Nvidia eye logo file, monochrome (no fill). Kept as the untouched source file.",
+      "source": "simple-icons 16.32.0, via jsDelivr",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@16.32.0/icons/nvidia.svg",
+      "type": "logo"
+    },
+    {
+      "credit": "NVIDIA Corporation, via simple-icons (CC0), recoloured to Nvidia brand green #76B900",
+      "file": "logos/nvidia-eye-green.svg",
+      "license": "CC0 1.0 (simple-icons package); the Nvidia mark itself is a trademark of NVIDIA Corporation",
+      "notes": "Derived from logos/nvidia-eye.svg by adding fill #76B900 to the path. Only the colour was changed.",
+      "source": "Derived from logos/nvidia-eye.svg",
+      "type": "logo"
+    },
+    {
+      "credit": "NVIDIA Corporation, via simple-icons (CC0), recoloured to Nvidia brand green #76B900",
+      "file": "logos/nvidia-eye-green.png",
+      "license": "CC0 1.0 (simple-icons package); the Nvidia mark itself is a trademark of NVIDIA Corporation",
+      "notes": "1024x1024 PNG render of logos/nvidia-eye-green.svg, transparent background, for video use.",
+      "source": "Rendered from logos/nvidia-eye-green.svg with cairosvg",
+      "type": "logo"
+    },
+    {
+      "credit": "Data: Finnhub / Nasdaq",
+      "file": "evidence/nvda-chart.png",
+      "license": "Chart plotted from real market data; data source Finnhub / Nasdaq",
+      "notes": "1600x900 chart of NVDA daily closes, Oct 5 to Nov 11, 2026, plus the Nov 11 after-hours point ($158.81, down 8.6%). Plotted with matplotlib from real Finnhub daily candle data and the Finnhub extended-hours quote (Nov 11, 2026, 20:00 ET). Not a screenshot, not fabricated. Daily closes: Oct 6 $239.24, Nov 3 $206.69, Nov 10 $168.89, Nov 11 $173.73. After-hours: $158.81.",
+      "source": "Finnhub / Nasdaq market data, Nov 11, 2026",
+      "type": "chart"
+    }
+  ],
+  "generated_media": false,
+  "notes": "No AI-generated media. No screenshots of articles. No personal photos beyond the verified Huang portrait. All files verified by reading them after download. Kress photo licence verified 2026-11-12 21:21 IST: CC BY 3.0, author SiliconANGLE theCUBE.",
+  "video": "nvidia-huang-board"
+}

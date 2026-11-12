@@ -1,0 +1,126 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: huazi_1,Sans,240,&H001C2C48,&H0000FFFF,&H00244571,&H00000000,0,0,0,0,100,100,0,-4,1,3,0,5,0,0,0,1
+Style: label_2,Sans,40,&H00DEE7F5,&H0000FFFF,&H00818FA4,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_3,Sans,48,&H004FE9F7,&H0000FFFF,&H003199C7,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_4,Sans,82,&H0050EEFB,&H0000FFFF,&H0042B5E0,&H00000000,0,0,0,0,100,100,0,-3,1,2,0,5,0,0,0,1
+Style: label_5,Sans,38,&H00E1E8F5,&H0000FFFF,&H008692A7,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_6,Sans,101,&H001B1C95,&H0000FFFF,&H002423C7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_7,Sans,75,&H002423CB,&H0000FFFF,&H001F2194,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: title_8,Sans,135,&H00F5F7F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_9,Sans,45,&H00252221,&H0000FFFF,&H00FAFAFA,&H00FAFAFA,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_10,Sans,50,&H00ECECEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: subtitle_11,Sans,44,&H00F7F5F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: subtitle_12,Sans,40,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: subtitle_13,Sans,34,&H00F8F8F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_14,Sans,37,&H001F1E1E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_15,Sans,141,&H004B67AF,&H0000FFFF,&H006E8EDC,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_16,Sans,42,&H00F6F6F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,30,&H00F3F3F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,37,&H002B2998,&H0000FFFF,&H003A36C4,&H003A36C4,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_19,Sans,38,&H003937B0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_20,Sans,32,&H00504DEB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_21,Sans,38,&H00171E66,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,44,&H002E309D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_23,Sans,41,&H003D3EB4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,40,&H0010175A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,41,&H00212068,&H0000FFFF,&H004545E1,&H004545E1,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: subtitle_26,Sans,39,&H003635AB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,33,&H004744C6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,33,&H0024268D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_29,Sans,34,&H002B2B9D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: title_30,Sans,50,&H00E6E6E6,&H0000FFFF,&H009E9E9E,&H00000000,0,0,0,0,100,100,0,-6,1,1,0,5,0,0,0,1
+Style: title_31,Sans,38,&H00FCF8F8,&H0000FFFF,&H00686766,&H00000000,-1,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: title_32,Sans,45,&H00F8E951,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: title_33,Sans,54,&H005046F3,&H0000FFFF,&H00423C71,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: title_34,Sans,50,&H0050F6F8,&H0000FFFF,&H00346493,&H00000000,-1,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: title_35,Sans,67,&H0043EC4D,&H0000FFFF,&H002E7948,&H00000000,-1,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: title_36,Sans,43,&H00E2EDEA,&H0000FFFF,&H00415348,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: subtitle_37,Sans,95,&H00473C35,&H0000FFFF,&H00746D6E,&H00000000,0,0,0,0,100,100,0,-8,1,2,0,5,0,0,0,1
+Style: subtitle_38,Sans,97,&H004B4546,&H0000FFFF,&H00312A22,&H00000000,0,0,0,0,100,100,0,-8,1,1,0,5,0,0,0,1
+Style: subtitle_39,Sans,46,&H00F0EEED,&H0000FFFF,&H008F8989,&H00000000,0,0,0,0,100,100,0,-5,1,1,0,5,0,0,0,1
+Style: subtitle_40,Sans,63,&H00F4F3F2,&H0000FFFF,&H008F8686,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_41,Sans,23,&H00100A00,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-15,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,43,&H00090402,&H0000FFFF,&H00C9C4BE,&H00C9C4BE,0,0,0,0,100,100,0,3,3,8,0,5,0,0,0,1
+Style: subtitle_43,Sans,34,&H000D0505,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,51,&H00AEA9A6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_45,Sans,49,&H00D7D4D2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_46,Sans,47,&H00CAC6C7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_47,Sans,33,&H00191515,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_48,Sans,53,&H0024201F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_49,Sans,47,&H00CAC6C5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_50,Sans,42,&H0067635E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: subtitle_51,Sans,36,&H00181818,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_52,Sans,33,&H001F1E1D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_53,Sans,37,&H00F9F8F4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,34,&H00F8F7F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,41,&H00212121,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_56,Sans,34,&H00F3F3F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: subtitle_57,Sans,32,&H00E0E0E0,&H0000FFFF,&H006C6C6C,&H00000000,-1,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_58,Sans,22,&H004E4E4E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.30,huazi_1,,0,0,0,,{\pos(487,902)}TO
+Dialogue: 1,0:00:01.00,0:00:02.10,label_2,,0,0,0,,{\pos(305,189)\fad(200,200)}Most Greal
+Dialogue: 1,0:00:01.00,0:00:02.10,label_3,,0,0,0,,{\pos(354,239)\fad(200,200)}noentions
+Dialogue: 1,0:00:01.50,0:00:02.10,label_4,,0,0,0,,{\pos(258,286)}Labs.
+Dialogue: 1,0:00:02.00,0:00:02.30,label_5,,0,0,0,,{\pos(454,256)}come fron
+Dialogue: 1,0:00:03.00,0:00:03.10,label_6,,0,0,0,,{\pos(364,717)}THIS ONE
+Dialogue: 1,0:00:03.50,0:00:03.60,label_7,,0,0,0,,{\pos(362,574)}THIS ONE
+Dialogue: 1,0:00:05.50,0:00:06.70,title_8,,0,0,0,,{\pos(380,625)}1780
+Dialogue: 1,0:00:07.00,0:00:08.60,label_9,,0,0,0,,{\pos(395,793)\fad(200,200)}William Addis
+Dialogue: 1,0:00:12.00,0:00:12.10,label_10,,0,0,0,,{\pos(361,842)}he
+Dialogue: 0,0:00:12.40,0:00:12.60,subtitle_11,,0,0,0,,{\pos(359,844)}small
+Dialogue: 0,0:00:12.90,0:00:13.50,subtitle_12,,0,0,0,,{\pos(361,842)}bone,
+Dialogue: 0,0:00:13.50,0:00:13.80,subtitle_13,,0,0,0,,{\pos(360,842)}drilled
+Dialogue: 0,0:00:14.30,0:00:15.10,subtitle_14,,0,0,0,,{\pos(360,841)}inserted
+Dialogue: 0,0:00:14.40,0:00:14.60,subtitle_15,,0,0,0,,{\pos(578,493)}V
+Dialogue: 0,0:00:15.50,0:00:15.80,subtitle_16,,0,0,0,,{\pos(359,844)}animal
+Dialogue: 0,0:00:15.80,0:00:16.40,subtitle_17,,0,0,0,,{\pos(360,842)}bristles.
+Dialogue: 0,0:00:18.00,0:00:18.10,subtitle_18,,0,0,0,,{\pos(694,266)}he
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_19,,0,0,0,,{\pos(476,250)}improved
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_20,,0,0,0,,{\pos(345,249)}he
+Dialogue: 0,0:00:19.00,0:00:19.10,subtitle_21,,0,0,0,,{\pos(256,249)}inproved
+Dialogue: 0,0:00:19.00,0:00:19.10,subtitle_22,,0,0,0,,{\pos(472,256)}thedesign
+Dialogue: 0,0:00:19.50,0:00:19.60,subtitle_23,,0,0,0,,{\pos(301,250)}design and
+Dialogue: 0,0:00:19.50,0:00:19.60,subtitle_24,,0,0,0,,{\pos(555,254)}began prudai
+Dialogue: 0,0:00:20.00,0:00:20.10,subtitle_25,,0,0,0,,{\pos(453,248)}producingtoodraste
+Dialogue: 0,0:00:20.00,0:00:20.10,subtitle_26,,0,0,0,,{\pos(195,250)}began
+Dialogue: 0,0:00:20.50,0:00:20.60,subtitle_27,,0,0,0,,{\pos(309,243)}toothbrushes
+Dialogue: 0,0:00:20.50,0:00:20.60,subtitle_28,,0,0,0,,{\pos(538,249)}conmercua
+Dialogue: 1,0:00:20.50,0:00:20.60,label_29,,0,0,0,,{\pos(92,262)}pendheong
+Dialogue: 1,0:00:22.00,0:00:22.10,title_30,,0,0,0,,{\pos(290,666)}HIS SIMO
+Dialogue: 1,0:00:22.50,0:00:25.40,title_31,,0,0,0,,{\pos(358,510)\fad(200,200)}HIS SIMPLE IDEA
+Dialogue: 1,0:00:23.00,0:00:25.60,title_32,,0,0,0,,{\pos(359,559)\fad(200,200)}EVENTUALLY
+Dialogue: 1,0:00:23.50,0:00:25.60,title_33,,0,0,0,,{\pos(362,609)\fad(200,200)}BECAME
+Dialogue: 1,0:00:23.50,0:00:25.60,title_34,,0,0,0,,{\pos(358,651)\fad(200,200)}SOMETHING
+Dialogue: 1,0:00:24.00,0:00:25.60,title_35,,0,0,0,,{\pos(357,696)\fad(200,200)}BILLIONS
+Dialogue: 1,0:00:24.50,0:00:25.60,title_36,,0,0,0,,{\pos(352,739)}USE EVERY DAY
+Dialogue: 0,0:00:26.00,0:00:26.60,subtitle_37,,0,0,0,,{\pos(197,411)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}And
+Dialogue: 0,0:00:26.00,0:00:26.60,subtitle_38,,0,0,0,,{\pos(526,648)}the
+Dialogue: 0,0:00:26.50,0:00:26.60,subtitle_39,,0,0,0,,{\pos(515,324)}strangest
+Dialogue: 0,0:00:26.50,0:00:26.60,subtitle_40,,0,0,0,,{\pos(225,806)}part
+Dialogue: 0,0:00:29.50,0:00:29.60,subtitle_41,,0,0,0,,{\pos(659,749)}William Ai
+Dialogue: 0,0:00:30.00,0:00:31.70,subtitle_42,,0,0,0,,{\pos(381,804)\fad(200,200)}William Addis
+Dialogue: 0,0:00:32.00,0:00:32.10,subtitle_43,,0,0,0,,{\pos(209,817)}William Addis
+Dialogue: 0,0:00:32.50,0:00:32.60,subtitle_44,,0,0,0,,{\pos(518,466)}Then\Nhas
+Dialogue: 0,0:00:33.00,0:00:33.10,subtitle_45,,0,0,0,,{\pos(246,463)}There\Nhas
+Dialogue: 0,0:00:33.00,0:00:33.10,subtitle_46,,0,0,0,,{\pos(410,612)}to\Nbe
+Dialogue: 0,0:00:33.00,0:00:33.60,subtitle_47,,0,0,0,,{\pos(483,716)}a
+Dialogue: 0,0:00:33.00,0:00:33.60,subtitle_48,,0,0,0,,{\pos(557,792)}better
+Dialogue: 0,0:00:33.50,0:00:33.70,subtitle_49,,0,0,0,,{\pos(253,535)}There\Nhas\Nto\Nbe
+Dialogue: 0,0:00:33.50,0:00:33.60,subtitle_50,,0,0,0,,{\pos(599,858)}zoav
+Dialogue: 0,0:00:34.00,0:00:34.10,subtitle_51,,0,0,0,,{\pos(359,489)}techniques
+Dialogue: 0,0:00:34.50,0:00:34.60,subtitle_52,,0,0,0,,{\pos(359,279)}easier
+Dialogue: 0,0:00:35.00,0:00:35.80,subtitle_53,,0,0,0,,{\pos(362,239)}understand
+Dialogue: 0,0:00:35.90,0:00:36.10,subtitle_54,,0,0,0,,{\pos(355,237)}can
+Dialogue: 0,0:00:36.50,0:00:36.80,subtitle_55,,0,0,0,,{\pos(356,239)}the
+Dialogue: 0,0:00:36.80,0:00:37.30,subtitle_56,,0,0,0,,{\pos(357,231)}actual
+Dialogue: 0,0:00:38.40,0:00:38.80,subtitle_57,,0,0,0,,{\pos(477,232)}a
+Dialogue: 0,0:00:38.40,0:00:39.10,subtitle_58,,0,0,0,,{\pos(302,236)}EarnEdits.com

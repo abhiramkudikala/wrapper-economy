@@ -1,0 +1,17 @@
+f001.jpg caption Nvidia: 189px@540 = 35.0%H
+f002.jpg caption 86X: 45px@540 = 8.3%H
+f006.jpg offer number: 71px@540 = 13.1%H
+f008.jpg offer $12.9B: 135px@540 = 25.0%H
+f010.jpg card Started in: 59px@540 = 10.9%H
+f011.jpg display 2016.: 313px@540 = 58.0%H
+f018.jpg card phrase: 38px@540 = 7.0%H
+f020.jpg display 2023: 288px@540 = 53.3%H
+f021.jpg Verge headline: 101px@540 = 18.7%H
+f028.jpg caption said.: 135px@540 = 25.0%H
+f030.jpg clipboard $500m/$7b: 91px@540 = 16.9%H
+f037.jpg highlight $12.9 billion.: 189px@540 = 35.0%H
+f044.jpg card Right now,: 67px@540 = 12.4%H
+f051.jpg caption Face,: 135px@540 = 25.0%H
+f058.jpg clipboard cheap.: 189px@540 = 35.0%H
+f066.jpg display billion.: 189px@540 = 35.0%H
+f067.jpg caption Question is: 135px@540 = 25.0%H

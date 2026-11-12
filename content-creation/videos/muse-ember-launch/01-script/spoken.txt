@@ -1,0 +1,12 @@
+Same score as Claude Haiku. A third of the price. That's Muse Ember.
+Muse Ember is built for the work agents repeat all day.
+Tool calls. Coding subtasks. Routing. Extraction. Reading long documents.
+Not the hardest problems, the hundreds of small jobs in between.
+On the benchmarks, it matches Claude Haiku's best score, thirty-six, at about a third of the cost.
+On business workflows, it scores thirty-seven point eight against Haiku's thirteen point nine.
+It doesn't win everything, Haiku still leads on FrontierCode,
+but on the work agents actually repeat, Ember wins.
+The price: ten cents in, fifty cents out per million tokens.
+About fourteen cents per task. Muse Spark costs two dollars thirty-nine for the same task.
+It's live today on Muse Code and the Meta Model API as muse-ember-1.0.
+Wonder plans. Ember handles the volume.

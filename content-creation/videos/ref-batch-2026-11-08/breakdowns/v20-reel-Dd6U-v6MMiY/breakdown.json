@@ -1,0 +1,128 @@
+{
+  "video": "reel-Dd6U-v6MMiY.mp4",
+  "source": "~/workspace/content-creation/references/reel-Dd6U-v6MMiY.mp4",
+  "creator": "@speedy_devv",
+  "likes": 13795,
+  "comments": 241,
+  "duration_s": 110.7,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "codec": "VP9 + AAC",
+  "size_mb": 14.8,
+  "method": "MANUAL FALLBACK — rea-video decompose OOM-killed twice (exit 137): full-res run died after shot detection; 540x960 downscale run died in packaging stage after ~66 min. No tool breakdown.json was produced. See report.md 'How this report was made'.",
+  "rea_video_shots_detected": 10,
+  "stage_flips_s": [4, 24, 50, 65, 93],
+  "strength": {
+    "single_biggest": "visuals",
+    "evidence": [
+      "39-42s: word-chip arc diagram (7 chips, 6 coloured arcs, 'thicker line = matters more') explains attention with zero equations",
+      "56-60s: training-run bars animate step 1 to 11, teach 5.3% to 82.5% green — learning shown, not told",
+      "65-79s: hidden-states cube inside coral Claude/API device + padlock + per-layer bars (layer 24 practice 78% vs layer 28 practice 31%) — the thesis as one object",
+      "0-3s: particle-burst asterisk + counter rolling to 151,000,000 EXCHANGES"
+    ]
+  },
+  "verdict": {
+    "summary": "Code/template motion graphics + 3D render. No live action, no AI video (manual judgement, high confidence).",
+    "mix": {"code_template": "~70%", "3d_render": "~25%", "still_screenshot_hold": "~5%"},
+    "ai_vs_real": "Zero flicker/morphing/geometry drift across 111 frames; device holds perfect perspective; real layer is screenshots of real pages (Anthropic report, Hugging Face model card), not generated images."
+  },
+  "structure": [
+    {"act": "Hook", "start_s": 0, "end_s": 3, "stage": "black", "content": "How do Chinese AI companies copy Anthropic models? Counter rolls 1,074,238 to 151,000,000 EXCHANGES, particle burst."},
+    {"act": "Proof", "start_s": 4, "end_s": 23, "stage": "white", "content": "Anthropic report Sep 2026 GTG 16005, 151M exchanges May-July, Distillation app UI (Collect/Filter/Train, Claude Opus 4.7, loss 2.63 to 0.19)."},
+    {"act": "How a model learns", "start_s": 24, "end_s": 49, "stage": "black", "content": "Weights 235,000,000,000; tokens to numbers; layer 1 of 28; numbers x weights; attention arcs; next-token bars, picks practice 31.3%."},
+    {"act": "Distillation loop", "start_s": 50, "end_s": 64, "stage": "white", "content": "Teacher answer 'The best way to learn is to teach.'; low-probability pick adjusts weights; steps 1 to 11, teach 5.3% to 82.5% green."},
+    {"act": "The catch", "start_s": 65, "end_s": 92, "stage": "black", "content": "Hidden states stay inside; coral Claude/API device, padlock, 151,036 possible next tokens; layer 24/26/27/28 bars; how-it-got-there branches; chain-of-thought card; only a summary shown."},
+    {"act": "Overfitting + test + CTA", "start_s": 93, "end_s": 110, "stage": "white", "content": "HF Qwen3-0.6B model card; Eval 3/3 training, new problem never seen = overfitting; held-out test 'Actions speak louder than wo?'; follow CTA."}
+  ],
+  "typography": {
+    "caption_font": "bold geometric sans (Inter/Poppins ~700)",
+    "caption_size_pct_frame_height": "2.8-2.9%",
+    "caption_placement": "top ~15-20%, centred, 1-4 words per phrase, max ~30 chars",
+    "key_word_device": "bold white/black inside blue-outlined selection box with corner handle dots (dark-blue fill on black, light-blue fill on white)",
+    "chip_font": "monospace bold ~2.6%H text in rounded rectangles ~4-4.3%H tall, coloured outline + glow, dot before word",
+    "hero_counter_pct_frame_height": "~5-6% (59px@540 incl. glow; digit cap ~5.2%H)",
+    "hero_number_235B_pct_frame_height": "~4.5% (visual estimate, to confirm)",
+    "bar_label_pct_frame_height": "2.3%",
+    "output_strip_pct_frame_height": "4.3%",
+    "source_footer": "measured on an open model · Qwen3 0.6B, 1.4%H, grey sans, centred ~71% down",
+    "quote_font": "serif (teacher quote card — only serif in the video)",
+    "emoji": "one per beat max (brain, graduation cap)"
+  },
+  "captions": {
+    "type": "word-by-word kinetic captions, caption IS the narration",
+    "max_words_per_phrase": 4,
+    "max_chars_per_phrase": "~30",
+    "separate_subtitle_track": false
+  },
+  "b_roll": {
+    "real_sourced": [
+      "Anthropic report page screenshot (Detecting and countering misuse of AI: September 2026, GTG 16005)",
+      "Hugging Face model card (huggingface.co/Qwen/Qwen3-0.6B, 596,049,920 params; Qwen3-235B-A22B 235,000,000,000)",
+      "Claude coral asterisk and Qwen purple cube brand marks"
+    ],
+    "rendered_3d": [
+      "Coral Claude/API device (bevelled frame, Claude pill, API slot)",
+      "Hidden-states cube (stacked translucent layers, pink/blue number cells)",
+      "Asterisk particle burst (metallic spheres)",
+      "Qwen logo glow treatment"
+    ],
+    "vector_2d": [
+      "Word-chip / arc diagram",
+      "Probability bars",
+      "Weights matrix, layer slab, hidden-states card"
+    ],
+    "honesty_labels": [
+      "measured on an open model · Qwen3 0.6B (persistent footer, black act)",
+      "real training run · Qwen3 0.6B · step N of 11 (animated bars)",
+      "illustration (thinking card)"
+    ]
+  },
+  "cut_pacing": {
+    "shots_detected_by_rea_video": 10,
+    "scenes": 6,
+    "scene_cuts_per_min": 2.7,
+    "avg_scene_length_s": 18.5,
+    "note": "5 flips: 4 hard cuts + 1 cross-dissolve (~63-65s). Within-scene visual swaps every ~2-5s are not cuts (frame diffs <=23 vs 181-228 at flips). Caption phrases change every ~0.5-0.8s."
+  },
+  "audio": {
+    "voice": "present throughout, single male narrator, continuous (4.7% windows below -45 dBFS; silent windows at 5 stage flips + sentence breaks)",
+    "peak": 0.926,
+    "rms": 0.141,
+    "loudness_profile_10s_blocks": [0.144, 0.129, 0.139, 0.134, 0.129, 0.135, 0.139, 0.135, 0.144, 0.131, 0.144],
+    "voice_band_energy_share_300_3400hz": 0.49,
+    "bass_share_below_300hz": "~0.50 below 200Hz (deep male voice fundamentals + low bed)",
+    "spectral_centroid_hz": 1344,
+    "strong_onsets": 168,
+    "music_bpm": "to confirm — no periodic beat found by onset autocorrelation (top candidate 170.5 BPM at acf 0.014, unreliable); low underscore bed under narration",
+    "music_key": "to confirm — chroma flat across pitch classes (0.62-1.00), voice-dominated; best fit B major 0.439, weak",
+    "sfx_count": "to confirm — estimated ~45-55 keyword pops + 5 stage-flip whooshes + counter tick + bar sweeps; needs separated stems"
+  },
+  "colour": {
+    "stages": "near-black (mean lum 23-33) vs pure white (241-245), alternating per act; faint graph-paper grid on black stages",
+    "grade": "no grade drift; stage flip IS the colour change",
+    "accents": {
+      "claude_coral": "~#E86A4E (sampled medians #B05943-#CF715B, to confirm)",
+      "qwen_purple": "~#6253C9 sampled",
+      "selection_blue": "~#2E6BFF-ish (sampled #5579AF mixed with glow)",
+      "green_learned": "step-11 teach bar + checkmarks",
+      "amber_failure": "never-seen row + overfitting underline",
+      "caption_grey": "#8A8A8A-ish on black, #9A9A9A-ish on white"
+    }
+  },
+  "ai_account_target_style": {
+    "typography_system": "Two fonts only: bold geometric sans (captions/headings, 2.8-2.9%H) + monospace bold (all data: chips, counters, bars, API, layers). Serif only for quoted words. Key word in blue selection box with corner dots, ~1 per phrase.",
+    "diagram_grammar": "Word chips (mono bold, ~4-4.3%H, coloured outline+glow, dot before word, one colour per token) + curved arcs (thickness = importance, legend inside diagram: 'thicker line = matters more') + probability bars that MUST re-render across steps/layers (5 rows, picked bar fills accent) + one 3D hero device per video (~30%H, brand colour, labelled screen, output strip '...is to [token]' 4.3%H below it).",
+    "evidence_handling": "Real screenshots, legible, source visible (report page, HF model card). One persistent source footer for the whole act ('measured on an open model · Qwen3 0.6B', 1.4%H). Mockups labelled in-scene ('real training run', 'illustration'). Numbers are hook + proof; no unsupported number."
+  },
+  "uncertainty": [
+    "Music BPM/key/section changes — no periodic beat; chroma flat",
+    "Exact SFX count and what each hit lands on — needs separated stems",
+    "Whisper word timings / exact narration wording — transcription still running at time of writing (PID 47691); narration reconstructed from on-screen captions",
+    "Exact fonts — Inter/Poppins-weight and monospace bold, not identified from pixels",
+    "Exact hex values — sampled medians from compressed frames",
+    "235,000,000,000 size — pixel run merged with weights matrix; ~4.5%H visual estimate",
+    "Selection-box sub-second behaviour — travels word-to-word vs marks phrase key word",
+    "Factual claims (151M exchanges, GTG 16005, Qwen3 0.6B eval numbers, layer probabilities) — video's claims, not verified; claim-verifier pass needed",
+    "Shot boundaries — tool said 10 shots, manual analysis says 6 scenes"
+  ]
+}

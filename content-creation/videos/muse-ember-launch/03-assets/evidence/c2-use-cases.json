@@ -1,0 +1,21 @@
+{
+  "id": "c2-use-cases",
+  "claim_id": "c2",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog",
+  "date": "Published 2026-11-09",
+  "highlight_text": "tool calls, coding subtasks, routing, extraction, and long document parsing",
+  "bbox": [
+    100,
+    1068,
+    880,
+    96
+  ],
+  "clip": [
+    0,
+    768,
+    1080,
+    700
+  ],
+  "label": "Blog intro: the repeatable agent work"
+}

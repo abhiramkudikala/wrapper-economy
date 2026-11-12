@@ -1,0 +1,456 @@
+{
+ "text_cues": [
+  {
+   "t": 0.0,
+   "end": 0.46,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 1.14,
+   "end": 1.8,
+   "word": "86",
+   "kind": "caption_word"
+  },
+  {
+   "t": 2.3,
+   "end": 2.64,
+   "word": "revenue",
+   "kind": "caption_word"
+  },
+  {
+   "t": 3.36,
+   "end": 3.54,
+   "word": "that",
+   "kind": "caption_word"
+  },
+  {
+   "t": 4.36,
+   "end": 4.72,
+   "word": "chips.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 8.08,
+   "end": 8.56,
+   "word": "Hugging",
+   "kind": "caption_word"
+  },
+  {
+   "t": 8.56,
+   "end": 9.0,
+   "word": "Face",
+   "kind": "caption_word"
+  },
+  {
+   "t": 9.0,
+   "end": 9.48,
+   "word": "started",
+   "kind": "caption_word"
+  },
+  {
+   "t": 9.72,
+   "end": 10.48,
+   "word": "2016.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 12.78,
+   "end": 13.3,
+   "word": "models,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 17.46,
+   "end": 17.7,
+   "word": "this",
+   "kind": "caption_word"
+  },
+  {
+   "t": 18.1,
+   "end": 18.42,
+   "word": "insane.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 18.78,
+   "end": 19.32,
+   "word": "2023,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 21.08,
+   "end": 21.62,
+   "word": "billion.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 23.7,
+   "end": 24.02,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 24.42,
+   "end": 24.72,
+   "word": "invested.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 26.18,
+   "end": 26.34,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 27.18,
+   "end": 27.74,
+   "word": "$500",
+   "kind": "caption_word"
+  },
+  {
+   "t": 28.98,
+   "end": 29.26,
+   "word": "$7",
+   "kind": "caption_word"
+  },
+  {
+   "t": 30.86,
+   "end": 31.18,
+   "word": "Hugging",
+   "kind": "caption_word"
+  },
+  {
+   "t": 31.18,
+   "end": 31.46,
+   "word": "Face",
+   "kind": "caption_word"
+  },
+  {
+   "t": 31.46,
+   "end": 31.86,
+   "word": "said,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 32.42,
+   "end": 32.42,
+   "word": "no.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 32.9,
+   "end": 33.22,
+   "word": "Now,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 34.34,
+   "end": 34.6,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 35.24,
+   "end": 35.58,
+   "word": "offering",
+   "kind": "caption_word"
+  },
+  {
+   "t": 36.58,
+   "end": 37.14,
+   "word": "billion.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 37.94,
+   "end": 38.32,
+   "word": "double.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 39.26,
+   "end": 39.58,
+   "word": "that?",
+   "kind": "caption_word"
+  },
+  {
+   "t": 39.98,
+   "end": 40.24,
+   "word": "this",
+   "kind": "caption_word"
+  },
+  {
+   "t": 40.84,
+   "end": 41.22,
+   "word": "website.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 41.98,
+   "end": 42.46,
+   "word": "survival.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 47.44,
+   "end": 47.74,
+   "word": "chips",
+   "kind": "caption_word"
+  },
+  {
+   "t": 49.34,
+   "end": 49.72,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 50.04,
+   "end": 50.42,
+   "word": "Hugging",
+   "kind": "caption_word"
+  },
+  {
+   "t": 52.44,
+   "end": 52.96,
+   "word": "Nvidia",
+   "kind": "caption_word"
+  },
+  {
+   "t": 53.38,
+   "end": 53.8,
+   "word": "wins.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 54.7,
+   "end": 55.06,
+   "word": "acquisition.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 55.78,
+   "end": 56.1,
+   "word": "insurance.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 57.6,
+   "end": 57.88,
+   "word": "cheap,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 58.26,
+   "end": 58.78,
+   "word": "rejected.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 59.18,
+   "end": 59.38,
+   "word": "Now,",
+   "kind": "caption_word"
+  },
+  {
+   "t": 59.6,
+   "end": 59.86,
+   "word": "forced",
+   "kind": "caption_word"
+  },
+  {
+   "t": 61.96,
+   "end": 62.46,
+   "word": "ecosystem",
+   "kind": "caption_word"
+  },
+  {
+   "t": 63.76,
+   "end": 64.34,
+   "word": "billion.",
+   "kind": "caption_word"
+  },
+  {
+   "t": 64.82,
+   "end": 65.24,
+   "word": "Question",
+   "kind": "caption_word"
+  },
+  {
+   "t": 66.0,
+   "end": 66.4,
+   "word": "Hugging",
+   "kind": "caption_word"
+  },
+  {
+   "t": 66.4,
+   "end": 66.66,
+   "word": "Face",
+   "kind": "caption_word"
+  },
+  {
+   "t": 66.94,
+   "end": 67.14,
+   "word": "no",
+   "kind": "caption_word"
+  },
+  {
+   "t": 67.14,
+   "end": 67.58,
+   "word": "again?",
+   "kind": "caption_word"
+  },
+  {
+   "t": 68.54,
+   "end": 68.84,
+   "word": "accepted",
+   "kind": "caption_word"
+  },
+  {
+   "t": 69.62,
+   "end": 69.92,
+   "word": "this",
+   "kind": "caption_word"
+  },
+  {
+   "t": 70.52,
+   "end": 70.72,
+   "word": "Proving",
+   "kind": "caption_word"
+  },
+  {
+   "t": 71.6,
+   "end": 71.84,
+   "word": "chips",
+   "kind": "caption_word"
+  },
+  {
+   "t": 72.6,
+   "end": 72.92,
+   "word": "things",
+   "kind": "caption_word"
+  },
+  {
+   "t": 73.56,
+   "end": 73.76,
+   "word": "light",
+   "kind": "caption_word"
+  },
+  {
+   "t": 73.76,
+   "end": 74.14,
+   "word": "speed.",
+   "kind": "caption_word"
+  }
+ ],
+ "cards": [
+  {
+   "t": 5.7,
+   "end": 9.1,
+   "text": "$12,90,00,00,000 count-up on acquisition document",
+   "kind": "document_countup"
+  },
+  {
+   "t": 9.1,
+   "end": 10.8,
+   "text": "Started in",
+   "kind": "card"
+  },
+  {
+   "t": 10.8,
+   "end": 11.8,
+   "text": "in 2016.",
+   "kind": "display_year"
+  },
+  {
+   "t": 16.9,
+   "end": 18.4,
+   "text": "And here's why this deal is insane.",
+   "kind": "card"
+  },
+  {
+   "t": 19.7,
+   "end": 22.0,
+   "text": "in 2023",
+   "kind": "display_year"
+  },
+  {
+   "t": 25.3,
+   "end": 26.0,
+   "text": "Then last year,",
+   "kind": "card"
+  },
+  {
+   "t": 32.8,
+   "end": 34.1,
+   "text": "Now, months",
+   "kind": "card"
+  },
+  {
+   "t": 37.6,
+   "end": 39.7,
+   "text": "Why would they do that?",
+   "kind": "card"
+  },
+  {
+   "t": 42.8,
+   "end": 43.6,
+   "text": "Right now,",
+   "kind": "card"
+  },
+  {
+   "t": 62.6,
+   "end": 64.9,
+   "text": "billion.",
+   "kind": "display_word"
+  }
+ ],
+ "clipboard_highlights": [
+  {
+   "t": 27.9,
+   "end": 31.2,
+   "text": "INVESTMENT PROPOSAL $500 million / $7 billion",
+   "kind": "clipboard"
+  },
+  {
+   "t": 35.4,
+   "end": 37.6,
+   "text": "NVIDIA is back offering $12.9 billion. (yellow highlight)",
+   "kind": "clipboard"
+  },
+  {
+   "t": 56.6,
+   "end": 58.0,
+   "text": "INVESTMENT PROPOSAL $500 million / $7 billion \u2014 caption 'cheap,'",
+   "kind": "clipboard"
+  }
+ ],
+ "caption_system": "white high-contrast serif italic, one content word at a time, centred mid-frame, cap height ~16-19%H; display type black same serif on white, ~50-55%H, cropped + panning",
+ "source": "manual: whisper-tiny word timings; on-screen words verified for the subset visible in 1fps frames (Nvidia, 86X, revenue, chips, said., No., wins., not an, insurance., cheap,, rejected., forced, ecosystem, accepted, this, proving, chips, things, light, Question is, Right now,); remainder inferred from the word-by-word caption system \u2014 to confirm",
+ "verified_caption_words": [
+  "Nvidia",
+  "86X",
+  "revenue",
+  "that",
+  "chips",
+  "said.",
+  "No.",
+  "wins.",
+  "not an",
+  "it's",
+  "insurance.",
+  "cheap,",
+  "rejected.",
+  "forced",
+  "entire",
+  "ecosystem",
+  "accepted",
+  "this",
+  "proving",
+  "chips",
+  "things",
+  "light",
+  "Question is",
+  "Right now,"
+ ]
+}

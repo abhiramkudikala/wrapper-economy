@@ -1,0 +1,7 @@
+[0.0-5.2] Marketing's secret you must never ignore is that people don't read, they scan.
+[5.7-8.3] Most people read in the F and Z shaped pattern.
+[8.6-13.1] Your eyes go from one to two to three to four and finally to five.
+[13.5-17.1] The words in your text don't have to be spelled correctly to be understood.
+[17.7-22.3] Therefore, while building a website or an ad, make it scannable, not just readable.
+[22.8-24.5] Follow us for more marketing tricks.
+LANG: en prob: 1

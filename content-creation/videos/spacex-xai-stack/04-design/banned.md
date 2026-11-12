@@ -1,0 +1,11 @@
+# Banned (live list — grows after every render)
+- "The Wrapper Economy" as on-screen text or in VO
+- Source/credit text on any frame (credits in publish pack only)
+- Black-on-#FFD400 flood box behind the active caption word (speedy_devv selection-box only)
+- Any moving/animated background (ShaderBackground, Pixelfx backdrop, animated gradient, particles)
+- Same transition twice in a row; parked camera in any shot
+- Code-drawn vector/emoji/SVG standing in for a hero object (real photo/PNG only)
+- Orbital data centres shown as existing/operational infrastructure
+- "link in description" / "comment X and I'll DM you" promises
+- $24B Starbase project shown as built/running (it is PROPOSED)
+- 35 turbines / 748 MW figures (unverified — dropped)

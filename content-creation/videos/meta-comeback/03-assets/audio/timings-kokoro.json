@@ -1,0 +1,1048 @@
+{
+ "duration_s": 70.16,
+ "vo_end_s": 68.76,
+ "shots": [
+  {
+   "shot": "S01",
+   "start": 0.0,
+   "end": 5.29,
+   "first_word_start": 0.0,
+   "last_word_end": 4.78
+  },
+  {
+   "shot": "S02",
+   "start": 5.29,
+   "end": 12.37,
+   "first_word_start": 5.44,
+   "last_word_end": 12.1
+  },
+  {
+   "shot": "S03",
+   "start": 12.37,
+   "end": 20.61,
+   "first_word_start": 12.52,
+   "last_word_end": 20.26
+  },
+  {
+   "shot": "S04",
+   "start": 20.61,
+   "end": 27.55,
+   "first_word_start": 20.76,
+   "last_word_end": 27.02
+  },
+  {
+   "shot": "S05",
+   "start": 27.55,
+   "end": 36.31,
+   "first_word_start": 27.7,
+   "last_word_end": 35.88
+  },
+  {
+   "shot": "S06",
+   "start": 36.31,
+   "end": 45.41,
+   "first_word_start": 36.46,
+   "last_word_end": 45.56
+  },
+  {
+   "shot": "S07",
+   "start": 45.41,
+   "end": 54.69,
+   "first_word_start": 45.56,
+   "last_word_end": 54.44
+  },
+  {
+   "shot": "S08",
+   "start": 54.69,
+   "end": 64.11,
+   "first_word_start": 54.84,
+   "last_word_end": 63.64
+  },
+  {
+   "shot": "S09",
+   "start": 64.11,
+   "end": 70.16,
+   "first_word_start": 64.26,
+   "last_word_end": 68.76
+  }
+ ],
+ "events": {
+  "S01_hook_at": 0.0,
+  "S01_game_at": 4.46,
+  "S02_photo_at": 0.0,
+  "S02_llama_at": 1.63,
+  "S03_diagram_at": 0.0,
+  "S03_dap_at": 3.15,
+  "S04_mark_at": 3.47,
+  "S04_ohio_at": 6.03,
+  "S05_card_at": 0.0,
+  "S05_revenue_at": 0.15,
+  "S05_adprice_at": 4.47,
+  "S06_card_at": 0.0,
+  "S06_capex_at": 1.73,
+  "S06_fcf_at": 7.81,
+  "S07_card_at": 0.0,
+  "S07_charge_at": 3.43,
+  "S07_rose_at": 8.63,
+  "S08_question_at": 0.0,
+  "S09_close_at": 0.0,
+  "S09_mark_at": 0.15
+ },
+ "words": [
+  {
+   "text": "Everyone",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "text": "thought",
+   "start": 0.3,
+   "end": 0.62
+  },
+  {
+   "text": "Meta",
+   "start": 0.62,
+   "end": 0.98
+  },
+  {
+   "text": "had",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "text": "fallen",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "text": "behind",
+   "start": 1.46,
+   "end": 1.9
+  },
+  {
+   "text": "in",
+   "start": 1.9,
+   "end": 2.2
+  },
+  {
+   "text": "AI.",
+   "start": 2.2,
+   "end": 2.44
+  },
+  {
+   "text": "Then",
+   "start": 3.12,
+   "end": 3.34
+  },
+  {
+   "text": "it",
+   "start": 3.34,
+   "end": 3.5
+  },
+  {
+   "text": "started",
+   "start": 3.5,
+   "end": 3.76
+  },
+  {
+   "text": "playing",
+   "start": 3.76,
+   "end": 4.08
+  },
+  {
+   "text": "a",
+   "start": 4.08,
+   "end": 4.3
+  },
+  {
+   "text": "different",
+   "start": 4.3,
+   "end": 4.46
+  },
+  {
+   "text": "game.",
+   "start": 4.46,
+   "end": 4.78
+  },
+  {
+   "text": "Its",
+   "start": 5.44,
+   "end": 5.56
+  },
+  {
+   "text": "last",
+   "start": 5.56,
+   "end": 5.84
+  },
+  {
+   "text": "open",
+   "start": 5.84,
+   "end": 6.24
+  },
+  {
+   "text": "model,",
+   "start": 6.24,
+   "end": 6.62
+  },
+  {
+   "text": "Llama",
+   "start": 6.92,
+   "end": 7.08
+  },
+  {
+   "text": "4,",
+   "start": 7.08,
+   "end": 7.4
+  },
+  {
+   "text": "landed",
+   "start": 7.72,
+   "end": 8.06
+  },
+  {
+   "text": "in",
+   "start": 8.06,
+   "end": 8.3
+  },
+  {
+   "text": "April",
+   "start": 8.3,
+   "end": 8.56
+  },
+  {
+   "text": "2025.",
+   "start": 8.56,
+   "end": 9.38
+  },
+  {
+   "text": "And",
+   "start": 10.2,
+   "end": 10.46
+  },
+  {
+   "text": "the",
+   "start": 10.46,
+   "end": 10.56
+  },
+  {
+   "text": "frontier",
+   "start": 10.56,
+   "end": 10.9
+  },
+  {
+   "text": "moved",
+   "start": 10.9,
+   "end": 11.32
+  },
+  {
+   "text": "on",
+   "start": 11.32,
+   "end": 11.54
+  },
+  {
+   "text": "without",
+   "start": 11.54,
+   "end": 11.78
+  },
+  {
+   "text": "it.",
+   "start": 11.78,
+   "end": 12.1
+  },
+  {
+   "text": "But",
+   "start": 12.52,
+   "end": 12.68
+  },
+  {
+   "text": "Meta",
+   "start": 12.68,
+   "end": 13.0
+  },
+  {
+   "text": "already",
+   "start": 13.0,
+   "end": 13.32
+  },
+  {
+   "text": "owned",
+   "start": 13.32,
+   "end": 13.64
+  },
+  {
+   "text": "something",
+   "start": 13.64,
+   "end": 13.9
+  },
+  {
+   "text": "its",
+   "start": 13.9,
+   "end": 14.14
+  },
+  {
+   "text": "rivals",
+   "start": 14.14,
+   "end": 14.42
+  },
+  {
+   "text": "didn't.",
+   "start": 14.42,
+   "end": 14.92
+  },
+  {
+   "text": "Three",
+   "start": 15.52,
+   "end": 15.74
+  },
+  {
+   "text": "point",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "text": "six",
+   "start": 15.96,
+   "end": 16.18
+  },
+  {
+   "text": "four",
+   "start": 16.18,
+   "end": 16.4
+  },
+  {
+   "text": "billion",
+   "start": 16.4,
+   "end": 17.0
+  },
+  {
+   "text": "people,",
+   "start": 17.0,
+   "end": 17.42
+  },
+  {
+   "text": "every",
+   "start": 17.42,
+   "end": 17.86
+  },
+  {
+   "text": "day.",
+   "start": 17.86,
+   "end": 18.2
+  },
+  {
+   "text": "And",
+   "start": 18.56,
+   "end": 18.78
+  },
+  {
+   "text": "the",
+   "start": 18.78,
+   "end": 18.88
+  },
+  {
+   "text": "ads",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "text": "that",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "text": "pay",
+   "start": 19.42,
+   "end": 19.66
+  },
+  {
+   "text": "for",
+   "start": 19.66,
+   "end": 19.82
+  },
+  {
+   "text": "everything.",
+   "start": 19.82,
+   "end": 20.26
+  },
+  {
+   "text": "It",
+   "start": 20.76,
+   "end": 20.94
+  },
+  {
+   "text": "rebuilt.",
+   "start": 20.94,
+   "end": 21.16
+  },
+  {
+   "text": "A",
+   "start": 21.76,
+   "end": 21.9
+  },
+  {
+   "text": "new",
+   "start": 21.9,
+   "end": 22.06
+  },
+  {
+   "text": "lab.",
+   "start": 22.06,
+   "end": 22.32
+  },
+  {
+   "text": "A",
+   "start": 22.84,
+   "end": 22.94
+  },
+  {
+   "text": "new",
+   "start": 22.94,
+   "end": 23.08
+  },
+  {
+   "text": "frontier",
+   "start": 23.08,
+   "end": 23.42
+  },
+  {
+   "text": "model,",
+   "start": 23.42,
+   "end": 23.84
+  },
+  {
+   "text": "Muse",
+   "start": 24.08,
+   "end": 24.24
+  },
+  {
+   "text": "Wonder.",
+   "start": 24.24,
+   "end": 24.52
+  },
+  {
+   "text": "And",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "text": "a",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "text": "gigawatt-scale",
+   "start": 25.12,
+   "end": 25.76
+  },
+  {
+   "text": "data",
+   "start": 25.76,
+   "end": 26.02
+  },
+  {
+   "text": "centre",
+   "start": 26.02,
+   "end": 26.4
+  },
+  {
+   "text": "in",
+   "start": 26.4,
+   "end": 26.64
+  },
+  {
+   "text": "Ohio.",
+   "start": 26.64,
+   "end": 27.02
+  },
+  {
+   "text": "Revenue,",
+   "start": 27.7,
+   "end": 28.14
+  },
+  {
+   "text": "sixty-four",
+   "start": 28.36,
+   "end": 28.77
+  },
+  {
+   "text": "point",
+   "start": 28.77,
+   "end": 29.19
+  },
+  {
+   "text": "six",
+   "start": 29.19,
+   "end": 29.6
+  },
+  {
+   "text": "billion",
+   "start": 29.6,
+   "end": 29.92
+  },
+  {
+   "text": "dollars.",
+   "start": 29.92,
+   "end": 30.42
+  },
+  {
+   "text": "Up",
+   "start": 30.7,
+   "end": 30.86
+  },
+  {
+   "text": "twenty-six",
+   "start": 30.86,
+   "end": 32.02
+  },
+  {
+   "text": "percent.",
+   "start": 32.02,
+   "end": 32.22
+  },
+  {
+   "text": "Ad",
+   "start": 32.02,
+   "end": 32.6
+  },
+  {
+   "text": "prices",
+   "start": 32.6,
+   "end": 32.96
+  },
+  {
+   "text": "up",
+   "start": 32.96,
+   "end": 33.18
+  },
+  {
+   "text": "fourteen",
+   "start": 33.18,
+   "end": 34.14
+  },
+  {
+   "text": "percent.",
+   "start": 34.14,
+   "end": 34.34
+  },
+  {
+   "text": "The",
+   "start": 34.14,
+   "end": 34.54
+  },
+  {
+   "text": "ads",
+   "start": 34.54,
+   "end": 34.82
+  },
+  {
+   "text": "are",
+   "start": 34.82,
+   "end": 34.94
+  },
+  {
+   "text": "paying",
+   "start": 34.94,
+   "end": 35.26
+  },
+  {
+   "text": "for",
+   "start": 35.26,
+   "end": 35.5
+  },
+  {
+   "text": "the",
+   "start": 35.5,
+   "end": 35.62
+  },
+  {
+   "text": "AI.",
+   "start": 35.62,
+   "end": 35.88
+  },
+  {
+   "text": "But",
+   "start": 36.46,
+   "end": 36.6
+  },
+  {
+   "text": "the",
+   "start": 36.6,
+   "end": 36.72
+  },
+  {
+   "text": "bill",
+   "start": 36.72,
+   "end": 36.94
+  },
+  {
+   "text": "is",
+   "start": 36.94,
+   "end": 37.14
+  },
+  {
+   "text": "brutal.",
+   "start": 37.14,
+   "end": 37.46
+  },
+  {
+   "text": "Thirty-four",
+   "start": 38.04,
+   "end": 38.43
+  },
+  {
+   "text": "point",
+   "start": 38.43,
+   "end": 38.81
+  },
+  {
+   "text": "nine",
+   "start": 38.81,
+   "end": 39.2
+  },
+  {
+   "text": "billion",
+   "start": 39.2,
+   "end": 39.54
+  },
+  {
+   "text": "dollars",
+   "start": 39.54,
+   "end": 40.02
+  },
+  {
+   "text": "of",
+   "start": 40.02,
+   "end": 40.2
+  },
+  {
+   "text": "spending",
+   "start": 40.2,
+   "end": 40.52
+  },
+  {
+   "text": "in",
+   "start": 40.52,
+   "end": 40.74
+  },
+  {
+   "text": "one",
+   "start": 40.74,
+   "end": 40.9
+  },
+  {
+   "text": "quarter.",
+   "start": 40.9,
+   "end": 41.26
+  },
+  {
+   "text": "More",
+   "start": 41.78,
+   "end": 41.96
+  },
+  {
+   "text": "than",
+   "start": 41.96,
+   "end": 42.12
+  },
+  {
+   "text": "the",
+   "start": 42.12,
+   "end": 42.22
+  },
+  {
+   "text": "cash",
+   "start": 42.22,
+   "end": 42.54
+  },
+  {
+   "text": "the",
+   "start": 42.54,
+   "end": 42.74
+  },
+  {
+   "text": "business",
+   "start": 42.74,
+   "end": 43.02
+  },
+  {
+   "text": "brought",
+   "start": 43.02,
+   "end": 43.34
+  },
+  {
+   "text": "in.",
+   "start": 43.34,
+   "end": 43.56
+  },
+  {
+   "text": "Free",
+   "start": 44.12,
+   "end": 44.34
+  },
+  {
+   "text": "cash",
+   "start": 44.34,
+   "end": 44.66
+  },
+  {
+   "text": "flow",
+   "start": 44.66,
+   "end": 44.94
+  },
+  {
+   "text": "went",
+   "start": 44.94,
+   "end": 45.18
+  },
+  {
+   "text": "negative.",
+   "start": 45.18,
+   "end": 45.56
+  },
+  {
+   "text": "And",
+   "start": 45.56,
+   "end": 46.18
+  },
+  {
+   "text": "costs",
+   "start": 46.18,
+   "end": 46.56
+  },
+  {
+   "text": "jumped",
+   "start": 46.56,
+   "end": 46.94
+  },
+  {
+   "text": "sixty-eight",
+   "start": 46.94,
+   "end": 47.86
+  },
+  {
+   "text": "percent.",
+   "start": 48.08,
+   "end": 48.28
+  },
+  {
+   "text": "But",
+   "start": 48.29,
+   "end": 48.6
+  },
+  {
+   "text": "nearly",
+   "start": 48.6,
+   "end": 48.84
+  },
+  {
+   "text": "ten",
+   "start": 48.84,
+   "end": 49.18
+  },
+  {
+   "text": "billion",
+   "start": 49.18,
+   "end": 49.46
+  },
+  {
+   "text": "of",
+   "start": 49.46,
+   "end": 49.66
+  },
+  {
+   "text": "that",
+   "start": 49.66,
+   "end": 49.84
+  },
+  {
+   "text": "was",
+   "start": 49.84,
+   "end": 50.06
+  },
+  {
+   "text": "a",
+   "start": 50.06,
+   "end": 50.18
+  },
+  {
+   "text": "one-off",
+   "start": 50.18,
+   "end": 50.58
+  },
+  {
+   "text": "legal",
+   "start": 50.58,
+   "end": 50.84
+  },
+  {
+   "text": "charge.",
+   "start": 50.84,
+   "end": 51.34
+  },
+  {
+   "text": "Without",
+   "start": 51.92,
+   "end": 52.22
+  },
+  {
+   "text": "it,",
+   "start": 52.22,
+   "end": 52.46
+  },
+  {
+   "text": "operating",
+   "start": 52.74,
+   "end": 53.04
+  },
+  {
+   "text": "profit",
+   "start": 53.04,
+   "end": 53.48
+  },
+  {
+   "text": "actually",
+   "start": 53.48,
+   "end": 54.04
+  },
+  {
+   "text": "rose.",
+   "start": 54.04,
+   "end": 54.44
+  },
+  {
+   "text": "So",
+   "start": 54.84,
+   "end": 55.1
+  },
+  {
+   "text": "is",
+   "start": 55.1,
+   "end": 55.24
+  },
+  {
+   "text": "this",
+   "start": 55.24,
+   "end": 55.38
+  },
+  {
+   "text": "a",
+   "start": 55.38,
+   "end": 55.48
+  },
+  {
+   "text": "comeback?",
+   "start": 55.48,
+   "end": 55.78
+  },
+  {
+   "text": "Or",
+   "start": 56.24,
+   "end": 56.38
+  },
+  {
+   "text": "just",
+   "start": 56.38,
+   "end": 56.64
+  },
+  {
+   "text": "the",
+   "start": 56.64,
+   "end": 56.78
+  },
+  {
+   "text": "richest",
+   "start": 56.78,
+   "end": 57.0
+  },
+  {
+   "text": "player",
+   "start": 57.0,
+   "end": 57.46
+  },
+  {
+   "text": "buying",
+   "start": 57.46,
+   "end": 57.78
+  },
+  {
+   "text": "its",
+   "start": 57.78,
+   "end": 57.96
+  },
+  {
+   "text": "way",
+   "start": 57.96,
+   "end": 58.12
+  },
+  {
+   "text": "back",
+   "start": 58.12,
+   "end": 58.38
+  },
+  {
+   "text": "in?",
+   "start": 58.38,
+   "end": 58.58
+  },
+  {
+   "text": "The",
+   "start": 58.96,
+   "end": 59.08
+  },
+  {
+   "text": "answer",
+   "start": 59.08,
+   "end": 59.42
+  },
+  {
+   "text": "depends",
+   "start": 59.42,
+   "end": 59.74
+  },
+  {
+   "text": "on",
+   "start": 59.74,
+   "end": 60.0
+  },
+  {
+   "text": "one",
+   "start": 60.0,
+   "end": 60.18
+  },
+  {
+   "text": "thing.",
+   "start": 60.18,
+   "end": 60.42
+  },
+  {
+   "text": "Whether",
+   "start": 60.9,
+   "end": 60.98
+  },
+  {
+   "text": "all",
+   "start": 60.98,
+   "end": 61.3
+  },
+  {
+   "text": "this",
+   "start": 61.3,
+   "end": 61.46
+  },
+  {
+   "text": "spending",
+   "start": 61.46,
+   "end": 61.8
+  },
+  {
+   "text": "turns",
+   "start": 61.8,
+   "end": 62.12
+  },
+  {
+   "text": "into",
+   "start": 62.12,
+   "end": 62.38
+  },
+  {
+   "text": "products",
+   "start": 62.38,
+   "end": 62.68
+  },
+  {
+   "text": "people",
+   "start": 62.68,
+   "end": 63.06
+  },
+  {
+   "text": "pay",
+   "start": 63.06,
+   "end": 63.38
+  },
+  {
+   "text": "for.",
+   "start": 63.38,
+   "end": 63.64
+  },
+  {
+   "text": "Meta",
+   "start": 64.26,
+   "end": 64.62
+  },
+  {
+   "text": "isn't",
+   "start": 64.62,
+   "end": 64.9
+  },
+  {
+   "text": "trying",
+   "start": 64.9,
+   "end": 65.1
+  },
+  {
+   "text": "to",
+   "start": 65.1,
+   "end": 65.24
+  },
+  {
+   "text": "win",
+   "start": 65.24,
+   "end": 65.4
+  },
+  {
+   "text": "the",
+   "start": 65.4,
+   "end": 65.52
+  },
+  {
+   "text": "model",
+   "start": 65.52,
+   "end": 65.78
+  },
+  {
+   "text": "race.",
+   "start": 65.78,
+   "end": 66.1
+  },
+  {
+   "text": "It's",
+   "start": 66.66,
+   "end": 66.8
+  },
+  {
+   "text": "trying",
+   "start": 66.8,
+   "end": 67.02
+  },
+  {
+   "text": "to",
+   "start": 67.02,
+   "end": 67.16
+  },
+  {
+   "text": "own",
+   "start": 67.16,
+   "end": 67.44
+  },
+  {
+   "text": "where",
+   "start": 67.44,
+   "end": 67.7
+  },
+  {
+   "text": "AI",
+   "start": 67.7,
+   "end": 68.0
+  },
+  {
+   "text": "gets",
+   "start": 68.0,
+   "end": 68.42
+  },
+  {
+   "text": "used.",
+   "start": 68.42,
+   "end": 68.76
+  }
+ ]
+}

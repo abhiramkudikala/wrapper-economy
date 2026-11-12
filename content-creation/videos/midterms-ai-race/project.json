@@ -1,0 +1,28 @@
+{
+  "assumptions": [
+    "Script is FINAL (Gate A approved by his 'make this video first' + 'pick anyone of that and make a video on that'). Not rewritten.",
+    "VO is Kokoro af_heart placeholder; his own voice is the plan for finals.",
+    "No source/credit text on any frame (his permanent rule) \u2014 credits live in the publish pack.",
+    "Video runs ~69s (VO 68.79s, slower than the 62s beats.py estimate) \u2014 flagged as Gate B question 1."
+  ],
+  "decisions": [
+    "Style: v20 speedy_devv AI-explainer + v30 Tenb\u014d Labs national-security grammar.",
+    "Colour code: USA blue #2563EB, Singapore gold #F59E0B, China red #E8442A, Malaysia/Thailand grey; accent yellow #FFD400 for punchlines only.",
+    "Active-word treatment: selection box with corner dots (v20), one treatment for the whole video.",
+    "Captions top band y 240-420, fixed.",
+    "Pattern interrupt at S10 (35.34s, 51%): stage flip + zoom punch + hit on 'The ban backfired.'",
+    "Recurring objects: chip-route diagram (hook -> full route -> payoff gap); Capitol photo (S02 -> S13).",
+    "Huawei photo is the 2019 Ascend 910 launch \u2014 used for the Ascend line as a whole; never captioned 910C.",
+    "No real video/B-roll \u2014 all motion is code-rendered (v20 style, 70% code/template)."
+  ],
+  "slug": "midterms-ai-race",
+  "stage": "done",
+  "stage_history": [
+    "2026-11-08 script + claims done (Gate A draft)",
+    "2026-11-08 Gate A approved (voice note upload-31: 'make this video first'; 23:50 'pick anyone of that and make a video on that')",
+    "2026-11-08 VO rendered (Kokoro af_heart, 68.79s) + word timings locked (whisper small, transcript exact 170/170)",
+    "2026-11-08 assets hunted (6 real images verified) + design spec + storyboard locked (16 shots)",
+    "STOPPED at Gate B \u2014 awaiting Abhiram's storyboard approval before build"
+  ],
+  "topic": "US midterm elections 2026 and the AI race"
+}

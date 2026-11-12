@@ -1,0 +1,248 @@
+{
+ "film": {
+  "title": "DeepSeek architecture, explained simply",
+  "duration_s": 83.72,
+  "aspect": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "style": "explainer-video (cream #F4EBCE, heavy black titles, orange #FF6416 active-word captions, orange wipe transitions)",
+  "vo": "Kokoro af_heart placeholder (his voice for finals)",
+  "vo_file": "03-assets/audio/vo_full.wav",
+  "words_file": "03-assets/audio/words.json",
+  "rules": [
+   "No photos, no B-roll \u2014 every visual is a code-drawn motion graphic that explains the concept",
+   "Minimalistic typography: one title per scene, one caption line at a time",
+   "SFX on every entrance, every transition (whoosh) and every moving diagram part",
+   "First 3 seconds carry the standout image: DEEPSEEK + a mostly-dark brain + one orange cluster"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "beat": 1,
+   "name": "Hook \u2014 the mostly-asleep brain",
+   "start": 0.0,
+   "end": 4.8,
+   "title": "DEEPSEEK",
+   "subtitle": "A GIANT BRAIN THAT ONLY WAKES UP A LITTLE.",
+   "graphic": "BrainDots: a brain outline made of dim tan dots (16x16 grid, brain-shaped mask); one small orange cluster lights up",
+   "moves": [
+    "0.00 DEEPSEEK wordmark scale-pop in (pop SFX)",
+    "0.30 brain dots build, staggered pop-in (soft pops)",
+    "3.06 on 'tiny': one cluster lights orange (pop + chime SFX)",
+    "2.50 title line appears (pop)"
+   ],
+   "sfx": [
+    "pop (wordmark)",
+    "soft pops (dots)",
+    "pop + chime (cluster lights)",
+    "pop (title)"
+   ],
+   "transition": "orange wipe out"
+  },
+  {
+   "id": "S02",
+   "beat": 2,
+   "name": "Problem \u2014 one big brain, all awake",
+   "start": 5.22,
+   "end": 14.56,
+   "title": "ONE BIG BRAIN",
+   "subtitle": "ALL OF IT, EVERY TIME",
+   "graphic": "Same brain, ALL dots lit orange + question card '2 + 2 = ?' + EffortBar filling to full",
+   "moves": [
+    "5.22 brain fully lights (whoosh)",
+    "6.00 question card slides in (pop)",
+    "7.00 effort bar fills to full as the voice says 'a lot of work' (rising tick SFX)",
+    "14.00 bar hits full with a dull thud"
+   ],
+   "sfx": [
+    "whoosh (brain lights)",
+    "pop (question card)",
+    "rising tick (bar fill)",
+    "thud (bar full)"
+   ],
+   "transition": "hard cut"
+  },
+  {
+   "id": "S03",
+   "beat": 3,
+   "name": "Naive way fails \u2014 671 billion parts",
+   "start": 15.36,
+   "end": 24.2,
+   "title": "671 BILLION PARTS",
+   "subtitle": "ALL AWAKE, EVERY TIME",
+   "graphic": "BigNumber count-up 0 -> 671B (orange, 284px) + whole brain lit + CostBar growing red",
+   "moves": [
+    "15.36 count-up starts (tick SFX per 100B)",
+    "16.04 on '671': count-up lands on 671B (ding)",
+    "17.00 cost bar grows red (rising tick)",
+    "24.00 orange wipe out (whoosh)"
+   ],
+   "sfx": [
+    "ticks (count-up)",
+    "ding (671B lands)",
+    "rising tick (cost bar)",
+    "whoosh (wipe)"
+   ],
+   "transition": "orange wipe out"
+  },
+  {
+   "id": "S04",
+   "beat": 4,
+   "name": "Pivot \u2014 one brain becomes a team",
+   "start": 24.9,
+   "end": 33.86,
+   "title": "NOT ONE BRAIN.",
+   "subtitle": "A TEAM OF SPECIALISTS.",
+   "graphic": "BrainSplit: the brain's dots fly out into a 16x16 grid of 256 expert dots + 1 helper dot (always lit, green)",
+   "moves": [
+    "24.90 dots split from brain shape into a grid (whoosh)",
+    "28.92 on '256': '256 EXPERTS' pops in (pop)",
+    "30.00 helper dot lights green (chime)",
+    "33.00 grid settles"
+   ],
+   "sfx": [
+    "whoosh (split)",
+    "pop (256 EXPERTS)",
+    "chime (helper dot)"
+   ],
+   "transition": "hard cut"
+  },
+  {
+   "id": "S05a",
+   "beat": 5,
+   "name": "Technique 1 \u2014 the router picks 8",
+   "start": 34.52,
+   "end": 45.92,
+   "title": "THE ROUTER PICKS 8",
+   "subtitle": "ONLY 37 BILLION WORK",
+   "graphic": "Router: question card + a pointer arrow sweeping the expert grid, lighting 8 dots blue one by one + CompareBar (tiny blue 37B segment vs huge grey 671B bar)",
+   "moves": [
+    "34.52 question card 'What is 2 + 2?' slides in (pop)",
+    "37.20 on 'eight': the 8 dots light blue one by one (8 pops)",
+    "41.56 on '671': compare bar appears, grey 671B segment (pop)",
+    "44.02 on '37': blue 37B segment fills (tick)"
+   ],
+   "sfx": [
+    "pop (question card)",
+    "8 pops (experts light)",
+    "pop (compare bar)",
+    "tick (37B fills)"
+   ],
+   "transition": "hard cut"
+  },
+  {
+   "id": "S05b",
+   "beat": 5,
+   "name": "Technique 1 \u2014 the hospital analogy",
+   "start": 45.92,
+   "end": 49.1,
+   "title": "LIKE A HOSPITAL",
+   "subtitle": "YOU CALL THE RIGHT SPECIALIST.",
+   "graphic": "HospitalCard: one doctor awake (lit, flat icon) + the rest asleep (dim, 'Zzz')",
+   "moves": [
+    "45.92 on 'Like': hospital card pops in (pop)",
+    "46.20 one doctor lights up (chime)",
+    "47.00 the rest stay dim with 'Zzz' (soft pop)"
+   ],
+   "sfx": [
+    "pop (card)",
+    "chime (doctor lights)",
+    "soft pop (Zzz)"
+   ],
+   "transition": "orange wipe out"
+  },
+  {
+   "id": "S06",
+   "beat": 6,
+   "name": "Technique 2 \u2014 the tiny notebook",
+   "start": 49.58,
+   "end": 63.24,
+   "title": "A TINY NOTEBOOK",
+   "subtitle": "REMEMBERS EVERYTHING",
+   "graphic": "NotebookShrink: a big notebook (many page lines, 'EVERY WORD') shrinking into a small notebook (few lines, 'A SHORT SUMMARY')",
+   "moves": [
+    "49.58 big notebook appears (pop)",
+    "51.00 pages fill line by line (ticks)",
+    "55.00 notebook shrinks to small (whoosh)",
+    "62.82 on 'MLA': 'MLA' label pops in (pop)"
+   ],
+   "sfx": [
+    "pop (notebook)",
+    "ticks (pages fill)",
+    "whoosh (shrink)",
+    "pop (MLA)"
+   ],
+   "transition": "hard cut"
+  },
+  {
+   "id": "S07",
+   "beat": 7,
+   "name": "Technique 3 \u2014 learning to think",
+   "start": 63.86,
+   "end": 73.76,
+   "title": "IT PRACTISES",
+   "subtitle": "THINK, CHECK, TRY AGAIN",
+   "graphic": "PracticeLoop: a sum '17 x 3 = ?' types on -> thinking steps appear one by one -> wrong answer '49' gets a red X stamp -> steps adjust -> right answer '51' gets a green check; TriesCounter 1 -> 2",
+   "moves": [
+    "63.86 sum types on (typing ticks)",
+    "65.00 thinking steps appear one by one (pops)",
+    "68.00 wrong answer '49' appears, red X stamp (buzz)",
+    "70.00 steps adjust, one step highlights (pop)",
+    "71.00 right answer '51' appears, green check (ding)",
+    "72.00 tries counter ticks 1 -> 2 (tick)"
+   ],
+   "sfx": [
+    "typing ticks",
+    "pops (steps)",
+    "buzz (wrong)",
+    "pop (steps adjust)",
+    "ding (right)",
+    "tick (counter)"
+   ],
+   "transition": "hard cut"
+  },
+  {
+   "id": "S08",
+   "beat": 8,
+   "name": "Payoff \u2014 a smarter team",
+   "start": 74.12,
+   "end": 80.46,
+   "title": "NOT A BIGGER BRAIN.",
+   "subtitle": "A SMARTER TEAM.",
+   "graphic": "ThreeCards: '8 EXPERTS' / 'TINY NOTEBOOK' / 'PRACTICE' pop in side by side, then slide together into the DeepSeek wordmark; the brain lights efficiently (only 8 dots)",
+   "moves": [
+    "74.12 three cards pop in one by one (3 pops)",
+    "77.00 cards slide together (whoosh)",
+    "78.00 DeepSeek wordmark appears (chime)",
+    "79.00 brain shows only 8 dots lit (pop)"
+   ],
+   "sfx": [
+    "3 pops (cards)",
+    "whoosh (combine)",
+    "chime (wordmark)",
+    "pop (brain)"
+   ],
+   "transition": "orange wipe out"
+  },
+  {
+   "id": "S09",
+   "beat": 9,
+   "name": "CTA",
+   "start": 81.12,
+   "end": 83.46,
+   "title": "LIKE SAVE SHARE",
+   "subtitle": "Follow for more AI, explained simply.",
+   "graphic": "Like / save / share icons pop in + the brand mark, big",
+   "moves": [
+    "81.12 icons pop in one by one (3 pops)",
+    "82.50 brand mark scales up (pop)"
+   ],
+   "sfx": [
+    "3 pops (icons)",
+    "pop (brand mark)"
+   ],
+   "transition": "end card (orange wipe)"
+  }
+ ]
+}

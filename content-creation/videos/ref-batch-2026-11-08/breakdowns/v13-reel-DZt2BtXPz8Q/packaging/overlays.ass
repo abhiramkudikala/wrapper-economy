@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,40,&H00444243,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,29,&H00FFFDFC,&H0000FFFF,&H002A2928,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_3,Sans,56,&H0031302F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_4,Sans,66,&H00050302,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_5,Sans,70,&H000D0B0A,&H0000FFFF,&H006A6968,&H00000000,0,0,0,0,100,100,0,2,1,1,0,5,0,0,0,1
+Style: label_6,Sans,33,&H00C4C4C4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_7,Sans,35,&H00FDFDFD,&H0000FFFF,&H00070706,&H00000000,-1,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_8,Sans,46,&H00201ED3,&H0000FFFF,&H000A0B38,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: subtitle_9,Sans,24,&H00FFFDFC,&H0000FFFF,&H002A2928,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_10,Sans,58,&H00121212,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_11,Sans,46,&H00060606,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_12,Sans,32,&H00FEFEFE,&H0000FFFF,&H00313131,&H00000000,0,0,0,0,100,100,0,-4,1,1,0,5,0,0,0,1
+Style: subtitle_13,Sans,27,&H00FFFDFC,&H0000FFFF,&H002A2928,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_14,Sans,59,&H00FDFDFD,&H0000FFFF,&H005F5F5F,&H00000000,0,0,0,0,100,100,0,2,1,2,0,5,0,0,0,1
+Style: label_15,Sans,54,&H00040404,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_16,Sans,59,&H00030303,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_17,Sans,158,&H00FEFEFE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-5,1,0,0,5,0,0,0,1
+Style: huazi_18,Sans,13,&H00929292,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_19,Sans,23,&H00000000,&H0000FFFF,&H00F7F6F2,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_20,Sans,12,&H00080602,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.10,label_1,,0,0,0,,{\pos(173,119)}here's
+Dialogue: 0,0:00:00.50,0:00:02.50,subtitle_2,,0,0,0,,{\pos(353,209)}here's the branding secret
+Dialogue: 1,0:00:01.00,0:00:01.20,label_3,,0,0,0,,{\pos(164,288)}no
+Dialogue: 1,0:00:01.50,0:00:02.10,label_4,,0,0,0,,{\pos(365,287)}no one tells you
+Dialogue: 1,0:00:02.50,0:00:02.60,label_5,,0,0,0,,{\pos(59,296)}no\N
+Dialogue: 1,0:00:02.50,0:00:02.60,label_6,,0,0,0,,{\pos(553,287)}The highesi-status
+Dialogue: 1,0:00:03.00,0:00:04.70,label_7,,0,0,0,,{\pos(377,286)}The highest-status brands
+Dialogue: 1,0:00:05.00,0:00:05.80,label_8,,0,0,0,,{\pos(360,631)}They set standards
+Dialogue: 0,0:00:06.00,0:00:08.70,subtitle_9,,0,0,0,,{\pos(366,216)}When a brand is clear about
+Dialogue: 0,0:00:07.50,0:00:08.70,subtitle_10,,0,0,0,,{\pos(141,663)}and
+Dialogue: 1,0:00:07.90,0:00:08.70,label_11,,0,0,0,,{\pos(283,1063)}who it
+Dialogue: 1,0:00:11.50,0:00:11.60,huazi_12,,0,0,0,,{\pos(206,139)}Constantly trying
+Dialogue: 0,0:00:12.00,0:00:13.60,subtitle_13,,0,0,0,,{\pos(361,215)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Constantly trying to please everyone
+Dialogue: 1,0:00:12.70,0:00:13.20,label_14,,0,0,0,,{\pos(526,291)\fad(200,200)}perception
+Dialogue: 1,0:00:12.90,0:00:13.40,label_15,,0,0,0,,{\pos(210,288)\fad(200,200)}weakens
+Dialogue: 1,0:00:13.10,0:00:14.20,label_16,,0,0,0,,{\pos(360,295)}weakens perception
+Dialogue: 1,0:00:14.00,0:00:15.60,huazi_17,,0,0,0,,{\pos(372,615)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}kayn.
+Dialogue: 1,0:00:14.00,0:00:15.10,huazi_18,,0,0,0,,{\pos(559,562)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}TM
+Dialogue: 1,0:00:14.50,0:00:16.00,label_19,,0,0,0,,{\pos(360,709)}Followfor more branding secrets
+Dialogue: 1,0:00:15.50,0:00:15.60,label_20,,0,0,0,,{\pos(546,568)}1M

@@ -1,0 +1,10 @@
+# Raw input — SpaceX and xAI (Abhiram's direction, 2026-11-10)
+Central question: What happens when one corporate ecosystem connects rockets, satellites, AI models, data centres and energy?
+Story angle: NOT a video about Elon Musk owning multiple companies. The real story is vertical integration: whether control over multiple infrastructure layers creates an advantage competitors cannot easily replicate.
+Key development: SpaceX's SEC filings state that xAI became a wholly owned subsidiary following a February 2026 merger.
+Reuters reported on November 9, 2026 that SpaceX is planning an estimated $24 billion gas-fired power plant and supercomputing facility in Starbase, Texas. PROPOSED project, not operational — never present as built or running.
+Hooks (first = default): "What if the next AI giant doesn't just own AI models, but the infrastructure beneath them?" / "Rockets. Satellites. AI. Energy. Is SpaceX building something much bigger?" / "Most AI companies rent infrastructure. What if your competitor owns more of it?"
+Story flow: 0-5s unusual combination; 5-18s SpaceX-xAI corporate connection; 18-35s ecosystem map (launch, connectivity, compute, energy); 35-50s Starbase proposal; 50-65s advantage + constraints; 65-77s moat or expensive bet?
+Production: single animated ecosystem map, four layers — Launch, Connectivity, Compute+energy, AI products. Conceptual map, NOT a claim every layer is operational/fully integrated. Official SpaceX launch footage, real Starlink imagery, xAI infrastructure imagery, actual public project documents. Avoid speculative visuals of orbital data centres as existing infrastructure.
+Research question: Which synergies are already real, which are planned, which are still speculation?
+Sources: SEC 10-Q https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm ; merger agreement https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/exhibit21-sx1.htm ; Reuters Nov 9 2026 https://www.reuters.com/legal/transactional/spacex-plans-24-billion-gas-power-plant-data-center-project-texas-2026-11-09/

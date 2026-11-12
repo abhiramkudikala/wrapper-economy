@@ -1,0 +1,1035 @@
+{
+ "duration_s": 70.92,
+ "vo_end_s": 69.52,
+ "shots": [
+  {
+   "shot": "S01",
+   "start": 0.0,
+   "end": 5.21,
+   "first_word_start": 0.0,
+   "last_word_end": 4.52
+  },
+  {
+   "shot": "S02",
+   "start": 5.21,
+   "end": 11.25,
+   "first_word_start": 5.36,
+   "last_word_end": 10.78
+  },
+  {
+   "shot": "S03",
+   "start": 11.25,
+   "end": 24.05,
+   "first_word_start": 11.4,
+   "last_word_end": 23.62
+  },
+  {
+   "shot": "S04",
+   "start": 24.05,
+   "end": 36.53,
+   "first_word_start": 24.2,
+   "last_word_end": 36.26
+  },
+  {
+   "shot": "S05",
+   "start": 36.53,
+   "end": 45.77,
+   "first_word_start": 36.68,
+   "last_word_end": 45.18
+  },
+  {
+   "shot": "S06",
+   "start": 45.77,
+   "end": 55.22,
+   "first_word_start": 45.92,
+   "last_word_end": 54.94
+  },
+  {
+   "shot": "S07",
+   "start": 55.22,
+   "end": 64.97,
+   "first_word_start": 55.37,
+   "last_word_end": 64.6
+  },
+  {
+   "shot": "S08",
+   "start": 64.97,
+   "end": 70.92,
+   "first_word_start": 65.12,
+   "last_word_end": 69.52
+  }
+ ],
+ "events": {
+  "S01_expensive_at": 2.36,
+  "S01_harder_at": 3.6,
+  "S02_two_at": 0.87,
+  "S02_squeezing_at": 3.89,
+  "S03_nexperia_at": 0.15,
+  "S03_totally_at": 7.27,
+  "S03_suppliers_at": 9.15,
+  "S04_st_at": 1.01,
+  "S04_bottlenecks_at": 11.53,
+  "S05_twist_at": 0.55,
+  "S05_diodes_at": 6.25,
+  "S06_factories_at": 1.17,
+  "S06_highermargin_at": 4.51,
+  "S06_lagged_at": 8.15,
+  "S07_suffering_at": 1.48,
+  "S07_not_at": 3.68,
+  "S07_no_at": 5.14,
+  "S07_warning_at": 7.38,
+  "S08_reaching_at": 3.71
+ },
+ "words": [
+  {
+   "text": "What",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "if",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "text": "the",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "text": "AI",
+   "start": 0.34,
+   "end": 0.62
+  },
+  {
+   "text": "race",
+   "start": 0.62,
+   "end": 0.98
+  },
+  {
+   "text": "starts",
+   "start": 0.98,
+   "end": 1.18
+  },
+  {
+   "text": "making",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "text": "your",
+   "start": 1.44,
+   "end": 1.64
+  },
+  {
+   "text": "next",
+   "start": 1.64,
+   "end": 1.84
+  },
+  {
+   "text": "car",
+   "start": 1.84,
+   "end": 2.14
+  },
+  {
+   "text": "more",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "text": "expensive",
+   "start": 2.36,
+   "end": 2.9
+  },
+  {
+   "text": "\u2014",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "text": "or",
+   "start": 2.9,
+   "end": 3.6
+  },
+  {
+   "text": "harder",
+   "start": 3.6,
+   "end": 3.98
+  },
+  {
+   "text": "to",
+   "start": 3.98,
+   "end": 4.14
+  },
+  {
+   "text": "manufacture?",
+   "start": 4.14,
+   "end": 4.52
+  },
+  {
+   "text": "This",
+   "start": 5.36,
+   "end": 5.56
+  },
+  {
+   "text": "week,",
+   "start": 5.56,
+   "end": 5.82
+  },
+  {
+   "text": "two",
+   "start": 6.08,
+   "end": 6.22
+  },
+  {
+   "text": "chip",
+   "start": 6.22,
+   "end": 6.46
+  },
+  {
+   "text": "bosses",
+   "start": 6.46,
+   "end": 6.82
+  },
+  {
+   "text": "said",
+   "start": 6.82,
+   "end": 7.08
+  },
+  {
+   "text": "it",
+   "start": 7.08,
+   "end": 7.18
+  },
+  {
+   "text": "out",
+   "start": 7.18,
+   "end": 7.3
+  },
+  {
+   "text": "loud.",
+   "start": 7.3,
+   "end": 7.6
+  },
+  {
+   "text": "The",
+   "start": 8.16,
+   "end": 8.28
+  },
+  {
+   "text": "AI",
+   "start": 8.28,
+   "end": 8.58
+  },
+  {
+   "text": "boom",
+   "start": 8.58,
+   "end": 8.88
+  },
+  {
+   "text": "is",
+   "start": 8.88,
+   "end": 9.1
+  },
+  {
+   "text": "squeezing",
+   "start": 9.1,
+   "end": 9.4
+  },
+  {
+   "text": "the",
+   "start": 9.4,
+   "end": 9.66
+  },
+  {
+   "text": "chips",
+   "start": 9.66,
+   "end": 9.86
+  },
+  {
+   "text": "your",
+   "start": 9.86,
+   "end": 10.02
+  },
+  {
+   "text": "car",
+   "start": 10.02,
+   "end": 10.28
+  },
+  {
+   "text": "runs",
+   "start": 10.28,
+   "end": 10.56
+  },
+  {
+   "text": "on.",
+   "start": 10.56,
+   "end": 10.78
+  },
+  {
+   "text": "Nexperia",
+   "start": 11.4,
+   "end": 11.96
+  },
+  {
+   "text": "makes",
+   "start": 11.96,
+   "end": 12.18
+  },
+  {
+   "text": "the",
+   "start": 12.18,
+   "end": 12.38
+  },
+  {
+   "text": "cheap,",
+   "start": 12.38,
+   "end": 12.68
+  },
+  {
+   "text": "high-volume",
+   "start": 12.98,
+   "end": 13.56
+  },
+  {
+   "text": "chips",
+   "start": 13.56,
+   "end": 13.82
+  },
+  {
+   "text": "cars",
+   "start": 13.82,
+   "end": 14.18
+  },
+  {
+   "text": "run",
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "text": "on.",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "text": "Its",
+   "start": 15.24,
+   "end": 15.38
+  },
+  {
+   "text": "interim",
+   "start": 15.38,
+   "end": 15.68
+  },
+  {
+   "text": "boss,",
+   "start": 15.68,
+   "end": 16.04
+  },
+  {
+   "text": "Stefan",
+   "start": 16.5,
+   "end": 16.7
+  },
+  {
+   "text": "Tilger,",
+   "start": 16.7,
+   "end": 17.14
+  },
+  {
+   "text": "says",
+   "start": 17.62,
+   "end": 17.76
+  },
+  {
+   "text": "the",
+   "start": 17.76,
+   "end": 17.94
+  },
+  {
+   "text": "company",
+   "start": 17.94,
+   "end": 18.26
+  },
+  {
+   "text": "is",
+   "start": 18.26,
+   "end": 18.52
+  },
+  {
+   "text": "totally",
+   "start": 18.52,
+   "end": 18.94
+  },
+  {
+   "text": "oversubscribed",
+   "start": 18.94,
+   "end": 19.88
+  },
+  {
+   "text": "\u2014",
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "text": "suppliers",
+   "start": 20.4,
+   "end": 20.88
+  },
+  {
+   "text": "are",
+   "start": 20.88,
+   "end": 21.2
+  },
+  {
+   "text": "diverting",
+   "start": 21.2,
+   "end": 21.66
+  },
+  {
+   "text": "capacity",
+   "start": 21.66,
+   "end": 22.22
+  },
+  {
+   "text": "to",
+   "start": 22.22,
+   "end": 22.58
+  },
+  {
+   "text": "AI",
+   "start": 22.58,
+   "end": 22.98
+  },
+  {
+   "text": "data",
+   "start": 22.98,
+   "end": 23.26
+  },
+  {
+   "text": "centres.",
+   "start": 23.26,
+   "end": 23.62
+  },
+  {
+   "text": "A",
+   "start": 24.2,
+   "end": 24.32
+  },
+  {
+   "text": "day",
+   "start": 24.32,
+   "end": 24.42
+  },
+  {
+   "text": "earlier,",
+   "start": 24.42,
+   "end": 24.76
+  },
+  {
+   "text": "STMicroelectronics",
+   "start": 25.06,
+   "end": 26.36
+  },
+  {
+   "text": "warned",
+   "start": 26.36,
+   "end": 26.66
+  },
+  {
+   "text": "the",
+   "start": 26.66,
+   "end": 26.84
+  },
+  {
+   "text": "same",
+   "start": 26.84,
+   "end": 27.08
+  },
+  {
+   "text": "thing.",
+   "start": 27.08,
+   "end": 27.3
+  },
+  {
+   "text": "Its",
+   "start": 27.72,
+   "end": 28.04
+  },
+  {
+   "text": "CEO,",
+   "start": 28.04,
+   "end": 28.52
+  },
+  {
+   "text": "Jean-Marc",
+   "start": 28.96,
+   "end": 29.4
+  },
+  {
+   "text": "Chery,",
+   "start": 29.4,
+   "end": 29.6
+  },
+  {
+   "text": "says",
+   "start": 29.96,
+   "end": 30.06
+  },
+  {
+   "text": "foundries",
+   "start": 30.06,
+   "end": 30.62
+  },
+  {
+   "text": "and",
+   "start": 30.62,
+   "end": 30.76
+  },
+  {
+   "text": "packaging",
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "text": "firms",
+   "start": 31.08,
+   "end": 31.54
+  },
+  {
+   "text": "are",
+   "start": 31.54,
+   "end": 31.72
+  },
+  {
+   "text": "shifting",
+   "start": 31.72,
+   "end": 32.06
+  },
+  {
+   "text": "resources",
+   "start": 32.06,
+   "end": 32.6
+  },
+  {
+   "text": "away",
+   "start": 32.6,
+   "end": 32.9
+  },
+  {
+   "text": "from",
+   "start": 32.9,
+   "end": 33.16
+  },
+  {
+   "text": "car",
+   "start": 33.16,
+   "end": 33.48
+  },
+  {
+   "text": "and",
+   "start": 33.48,
+   "end": 33.74
+  },
+  {
+   "text": "industrial",
+   "start": 33.74,
+   "end": 34.16
+  },
+  {
+   "text": "chips.",
+   "start": 34.16,
+   "end": 34.56
+  },
+  {
+   "text": "We",
+   "start": 35.12,
+   "end": 35.26
+  },
+  {
+   "text": "see",
+   "start": 35.26,
+   "end": 35.42
+  },
+  {
+   "text": "many",
+   "start": 35.42,
+   "end": 35.58
+  },
+  {
+   "text": "bottlenecks.",
+   "start": 35.58,
+   "end": 36.26
+  },
+  {
+   "text": "Here's",
+   "start": 36.68,
+   "end": 36.96
+  },
+  {
+   "text": "the",
+   "start": 36.96,
+   "end": 37.08
+  },
+  {
+   "text": "twist.",
+   "start": 37.08,
+   "end": 37.34
+  },
+  {
+   "text": "AI",
+   "start": 38.02,
+   "end": 38.26
+  },
+  {
+   "text": "chips",
+   "start": 38.26,
+   "end": 38.64
+  },
+  {
+   "text": "and",
+   "start": 38.64,
+   "end": 38.88
+  },
+  {
+   "text": "car",
+   "start": 38.88,
+   "end": 39.12
+  },
+  {
+   "text": "chips",
+   "start": 39.12,
+   "end": 39.42
+  },
+  {
+   "text": "are",
+   "start": 39.42,
+   "end": 39.6
+  },
+  {
+   "text": "not",
+   "start": 39.6,
+   "end": 39.74
+  },
+  {
+   "text": "the",
+   "start": 39.74,
+   "end": 39.9
+  },
+  {
+   "text": "same",
+   "start": 39.9,
+   "end": 40.14
+  },
+  {
+   "text": "chip.",
+   "start": 40.14,
+   "end": 40.42
+  },
+  {
+   "text": "Cars",
+   "start": 40.98,
+   "end": 41.28
+  },
+  {
+   "text": "run",
+   "start": 41.28,
+   "end": 41.62
+  },
+  {
+   "text": "on",
+   "start": 41.62,
+   "end": 41.76
+  },
+  {
+   "text": "mature",
+   "start": 41.76,
+   "end": 42.06
+  },
+  {
+   "text": "parts",
+   "start": 42.06,
+   "end": 42.44
+  },
+  {
+   "text": "\u2014",
+   "start": 42.61,
+   "end": 42.81
+  },
+  {
+   "text": "diodes,",
+   "start": 42.78,
+   "end": 43.18
+  },
+  {
+   "text": "transistors,",
+   "start": 43.54,
+   "end": 44.1
+  },
+  {
+   "text": "basic",
+   "start": 44.4,
+   "end": 44.66
+  },
+  {
+   "text": "components.",
+   "start": 44.66,
+   "end": 45.18
+  },
+  {
+   "text": "The",
+   "start": 45.92,
+   "end": 46.02
+  },
+  {
+   "text": "squeeze",
+   "start": 46.02,
+   "end": 46.28
+  },
+  {
+   "text": "is",
+   "start": 46.28,
+   "end": 46.66
+  },
+  {
+   "text": "on",
+   "start": 46.66,
+   "end": 46.84
+  },
+  {
+   "text": "the",
+   "start": 46.84,
+   "end": 46.94
+  },
+  {
+   "text": "factories.",
+   "start": 46.94,
+   "end": 47.3
+  },
+  {
+   "text": "Lines",
+   "start": 47.96,
+   "end": 48.26
+  },
+  {
+   "text": "that",
+   "start": 48.26,
+   "end": 48.5
+  },
+  {
+   "text": "used",
+   "start": 48.5,
+   "end": 48.7
+  },
+  {
+   "text": "to",
+   "start": 48.7,
+   "end": 48.88
+  },
+  {
+   "text": "build",
+   "start": 48.88,
+   "end": 49.02
+  },
+  {
+   "text": "car",
+   "start": 49.02,
+   "end": 49.34
+  },
+  {
+   "text": "chips",
+   "start": 49.34,
+   "end": 49.64
+  },
+  {
+   "text": "now",
+   "start": 49.64,
+   "end": 49.92
+  },
+  {
+   "text": "chase",
+   "start": 49.92,
+   "end": 50.28
+  },
+  {
+   "text": "higher-margin",
+   "start": 50.28,
+   "end": 51.06
+  },
+  {
+   "text": "AI",
+   "start": 51.06,
+   "end": 51.42
+  },
+  {
+   "text": "work",
+   "start": 51.42,
+   "end": 51.9
+  },
+  {
+   "text": "\u2014",
+   "start": 51.9,
+   "end": 52.1
+  },
+  {
+   "text": "and",
+   "start": 51.9,
+   "end": 52.46
+  },
+  {
+   "text": "investment",
+   "start": 52.46,
+   "end": 52.94
+  },
+  {
+   "text": "in",
+   "start": 52.94,
+   "end": 53.16
+  },
+  {
+   "text": "that",
+   "start": 53.16,
+   "end": 53.28
+  },
+  {
+   "text": "mature",
+   "start": 53.28,
+   "end": 53.6
+  },
+  {
+   "text": "tech",
+   "start": 53.6,
+   "end": 53.92
+  },
+  {
+   "text": "lagged",
+   "start": 53.92,
+   "end": 54.48
+  },
+  {
+   "text": "for",
+   "start": 54.48,
+   "end": 54.6
+  },
+  {
+   "text": "years.",
+   "start": 54.6,
+   "end": 54.94
+  },
+  {
+   "text": "So",
+   "start": 55.37,
+   "end": 55.66
+  },
+  {
+   "text": "the",
+   "start": 55.66,
+   "end": 55.78
+  },
+  {
+   "text": "car",
+   "start": 55.78,
+   "end": 56.02
+  },
+  {
+   "text": "industry",
+   "start": 56.02,
+   "end": 56.4
+  },
+  {
+   "text": "is",
+   "start": 56.4,
+   "end": 56.7
+  },
+  {
+   "text": "suffering",
+   "start": 56.7,
+   "end": 57.04
+  },
+  {
+   "text": "quite",
+   "start": 57.04,
+   "end": 57.36
+  },
+  {
+   "text": "heavily",
+   "start": 57.36,
+   "end": 57.76
+  },
+  {
+   "text": "right",
+   "start": 57.76,
+   "end": 58.08
+  },
+  {
+   "text": "now.",
+   "start": 58.08,
+   "end": 58.34
+  },
+  {
+   "text": "Not",
+   "start": 58.9,
+   "end": 59.04
+  },
+  {
+   "text": "a",
+   "start": 59.04,
+   "end": 59.18
+  },
+  {
+   "text": "full",
+   "start": 59.18,
+   "end": 59.38
+  },
+  {
+   "text": "shortage.",
+   "start": 59.38,
+   "end": 59.76
+  },
+  {
+   "text": "No",
+   "start": 60.36,
+   "end": 60.5
+  },
+  {
+   "text": "proven",
+   "start": 60.5,
+   "end": 60.84
+  },
+  {
+   "text": "price",
+   "start": 60.84,
+   "end": 61.24
+  },
+  {
+   "text": "rise",
+   "start": 61.24,
+   "end": 61.58
+  },
+  {
+   "text": "yet.",
+   "start": 61.58,
+   "end": 61.92
+  },
+  {
+   "text": "But",
+   "start": 62.3,
+   "end": 62.5
+  },
+  {
+   "text": "a",
+   "start": 62.5,
+   "end": 62.6
+  },
+  {
+   "text": "warning",
+   "start": 62.6,
+   "end": 62.88
+  },
+  {
+   "text": "\u2014",
+   "start": 62.88,
+   "end": 63.08
+  },
+  {
+   "text": "from",
+   "start": 62.88,
+   "end": 63.4
+  },
+  {
+   "text": "the",
+   "start": 63.4,
+   "end": 63.54
+  },
+  {
+   "text": "people",
+   "start": 63.54,
+   "end": 63.78
+  },
+  {
+   "text": "who",
+   "start": 63.78,
+   "end": 63.98
+  },
+  {
+   "text": "make",
+   "start": 63.98,
+   "end": 64.16
+  },
+  {
+   "text": "the",
+   "start": 64.16,
+   "end": 64.3
+  },
+  {
+   "text": "chips.",
+   "start": 64.3,
+   "end": 64.6
+  },
+  {
+   "text": "The",
+   "start": 65.12,
+   "end": 65.24
+  },
+  {
+   "text": "AI",
+   "start": 65.24,
+   "end": 65.6
+  },
+  {
+   "text": "race",
+   "start": 65.6,
+   "end": 66.0
+  },
+  {
+   "text": "isn't",
+   "start": 66.0,
+   "end": 66.34
+  },
+  {
+   "text": "just",
+   "start": 66.34,
+   "end": 66.48
+  },
+  {
+   "text": "about",
+   "start": 66.48,
+   "end": 66.76
+  },
+  {
+   "text": "data",
+   "start": 66.76,
+   "end": 67.04
+  },
+  {
+   "text": "centres",
+   "start": 67.04,
+   "end": 67.5
+  },
+  {
+   "text": "anymore.",
+   "start": 67.5,
+   "end": 67.76
+  },
+  {
+   "text": "It's",
+   "start": 68.42,
+   "end": 68.68
+  },
+  {
+   "text": "reaching",
+   "start": 68.68,
+   "end": 68.96
+  },
+  {
+   "text": "your",
+   "start": 68.96,
+   "end": 69.14
+  },
+  {
+   "text": "driveway.",
+   "start": 69.14,
+   "end": 69.52
+  }
+ ]
+}

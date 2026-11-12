@@ -1,0 +1,37 @@
+# Whisper transcript — RECONSTRUCTED, not a Whisper run (read the note at the bottom)
+
+Two Whisper-small attempts failed on this machine (1st died silently, 2nd
+CPU-starved by parallel sibling jobs: ~3s CPU in 110s wall). The transcript
+below is reconstructed from the tool's OCR'd on-screen text timeline
+(`packaging/timeline.json`, 56 text items) — the on-screen words ARE the
+voiceover words, appearing word-by-word in sync — cross-checked against the
+tool's voice-activity segments. Words in [brackets] are inferred from
+context/OCR fragments and are NOT certain.
+
+Voice segments (tool audio forensics): 0.0-2.0, 5.5-6.5, 8.0-11.5,
+13.0-18.5, 21.0-28.5, 30.5-31.5, 32.5-39.0. Voice present 68% of runtime.
+TTS-style male voiceover, f0 median ~199 Hz.
+
+[0.0-2.1]  "Most great inventions come from labs."
+[2.7-4.0]  "THIS ONE [came from a jail cell]."
+[5.5-6.7]  "1780."
+[7.0-8.6]  "William Addis."
+[8.0-11.5] [He was in prison in England — narration over the jail scene;
+           exact wording not recoverable from OCR — to confirm.]
+[12.0-16.4] "He [took a] small bone, drilled [holes in it] and inserted
+           animal bristles."
+[18.0-20.6] "He improved the design and began producing toothbrushes
+           [commercially]."
+[22.0-25.6] "His simple idea eventually became something billions
+           use every day."
+[26.0-26.6] "And the strangest part —"
+[27.3-29.3] [no voiceover; punchline stock clip plays under music/SFX]
+[30.0-31.7] "William Addis."
+[32.5-33.7] "There has to be a better way."
+[34.0-38.8] "[There are] techniques [to make it] easier [to] understand,
+           [you] can [learn] the actual [method/technique] — [a ...]"
+           TO CONFIRM: the closing line (34-39s) is only fragmentary in
+           OCR ('techniques / easier / understand / can / the / actual /
+           a'); the exact sentence needs a real transcription. The
+           source audio is saved at stems/original.wav (16 kHz mono) —
+           re-run ~/workspace/.whisper_vn.py on it when the machine is quiet.

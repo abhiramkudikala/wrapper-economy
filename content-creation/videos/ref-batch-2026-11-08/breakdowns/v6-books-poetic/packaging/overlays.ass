@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,85,&H005F341F,&H0000FFFF,&H00785849,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: huazi_2,Sans,55,&H001C0617,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: huazi_3,Sans,63,&H00AD8977,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: huazi_4,Sans,58,&H00EBF1E9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: title_5,Sans,67,&H0012030F,&H0000FFFF,&H00979B9C,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: title_6,Sans,65,&H00100310,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_7,Sans,52,&H000D0413,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_8,Sans,56,&H000F020D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: huazi_9,Sans,79,&H00A9ABA6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: huazi_10,Sans,46,&H000A0517,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_11,Sans,56,&H00F0F0E7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: huazi_12,Sans,52,&H00CECCC9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: counter_13,Sans,264,&H00060200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-6,1,0,0,5,0,0,0,1
+Style: huazi_14,Sans,167,&H00E7E6E2,&H0000FFFF,&H0085706B,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: huazi_15,Sans,49,&H0018061C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: huazi_16,Sans,57,&H00140218,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: huazi_17,Sans,65,&H00824435,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: huazi_18,Sans,25,&H00BBB8BE,&H0000FFFF,&H00E5E3E2,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: huazi_19,Sans,61,&H008C8B8A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: huazi_20,Sans,83,&H00A9ACA7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: huazi_21,Sans,86,&H003F2117,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: huazi_22,Sans,58,&H0098B4B3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_23,Sans,67,&H0095ACAC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.10,label_1,,0,0,0,,{\pos(118,507)}2
+Dialogue: 1,0:00:00.00,0:00:00.70,huazi_2,,0,0,0,,{\pos(283,603)}you ever
+Dialogue: 1,0:00:00.00,0:00:00.60,huazi_3,,0,0,0,,{\pos(361,641)}thinks
+Dialogue: 1,0:00:01.00,0:00:01.20,huazi_4,,0,0,0,,{\pos(394,642)}why should be
+Dialogue: 1,0:00:01.50,0:00:01.60,title_5,,0,0,0,,{\pos(372,747)}Read book
+Dialogue: 1,0:00:02.00,0:00:02.10,title_6,,0,0,0,,{\pos(373,549)}Read book
+Dialogue: 1,0:00:02.50,0:00:03.10,huazi_7,,0,0,0,,{\pos(298,647)}nstead of other
+Dialogue: 1,0:00:03.50,0:00:04.10,huazi_8,,0,0,0,,{\pos(359,443)}instead of other\Nsource of
+Dialogue: 1,0:00:03.50,0:00:03.60,huazi_9,,0,0,0,,{\pos(362,926)}hnowledge
+Dialogue: 1,0:00:04.00,0:00:04.20,huazi_10,,0,0,0,,{\pos(349,457)}source of
+Dialogue: 0,0:00:04.50,0:00:05.80,subtitle_11,,0,0,0,,{\pos(327,574)}cuza_resonable
+Dialogue: 1,0:00:08.40,0:00:09.60,huazi_12,,0,0,0,,{\pos(251,426)\fad(200,200)}thousand
+Dialogue: 1,0:00:08.90,0:00:09.10,counter_13,,0,0,0,,{\pos(259,734)}25F
+Dialogue: 1,0:00:09.00,0:00:09.10,huazi_14,,0,0,0,,{\pos(364,520)}hours
+Dialogue: 1,0:00:14.00,0:00:15.90,huazi_15,,0,0,0,,{\pos(343,616)}aren't\Njust
+Dialogue: 1,0:00:14.00,0:00:15.60,huazi_16,,0,0,0,,{\pos(384,636)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}just
+Dialogue: 1,0:00:14.50,0:00:15.60,huazi_17,,0,0,0,,{\pos(408,698)\fad(200,200)}paper
+Dialogue: 1,0:00:14.50,0:00:15.80,huazi_18,,0,0,0,,{\pos(365,747)}with written letter
+Dialogue: 1,0:00:16.00,0:00:18.60,huazi_19,,0,0,0,,{\pos(151,237)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}it's.
+Dialogue: 1,0:00:16.40,0:00:18.60,huazi_20,,0,0,0,,{\pos(392,310)}companion
+Dialogue: 1,0:00:17.00,0:00:18.10,huazi_21,,0,0,0,,{\pos(364,403)}of your
+Dialogue: 1,0:00:17.30,0:00:18.60,huazi_22,,0,0,0,,{\pos(359,500)}ouney
+Dialogue: 1,0:00:17.50,0:00:18.60,huazi_23,,0,0,0,,{\pos(498,863)}Of life

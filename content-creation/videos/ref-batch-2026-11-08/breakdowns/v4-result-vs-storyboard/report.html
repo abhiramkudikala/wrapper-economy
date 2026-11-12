@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: 39415c00cad10eda755a02c19b9e6da5ad526307137b822811444d07eed8f935.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: 39415c00cad10eda755a02c19b9e6da5ad526307137b822811444d07eed8f935.mp4</h1>
+<p><b>Verdict</b>: code / template render 100%; audio: voice + 3 sound effects; packaging: 10 subtitle lines, 2 sound effects land on text / sticker pops</p>
+<ul>
+<li>6.067s · 720×1280 · 30.0fps · 9:16; 1 shots, 6.07s average; transitions: —</li>
+<li>Confidence (duration-weighted) 88%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 1/1 shots by eye; merged into the verdict</li>
+<li>Remake: code render / screen capture 1 shot → 1 code project (see “Remake plan”)</li>
+<li>⚠️ 1 open questions, see “Open questions” first: voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:1.0;background:rgb(245,158,11)' title='code / template render'>code / template render 100%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<ul>
+<li>No cast extracted (needs the VLM whole-video pass, or an agent filling top-level <code>cast</code> in <code>review_answers.json</code>)</li>
+</ul>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Result card (top) + Storyboard card (bottom), grey studio ground</td><td>0.0-2.6s</td><td>Giant &#x27;your br[brain]in&#x27; wordmark; Result in grey-to-black sans with real brain photo, Storyboard as black hand-drawn sketch with &#x27;brain image&#x27; annotation</td><td>—</td></tr><tr><td>S2</td><td>Same two cards, same ground</td><td>2.6-6.07s</td><td>Brain diagram: Result = photo brain, three sections fill dusty-rose pink one by one with leader-line labels; Storyboard = line sketch of the same divided brain</td><td>—</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>brain photograph: Still asset; grey in beat 1, pink-sectioned in beat 2. Origin to confirm (stock / 3D / AI image).</li>
+<li>hand-drawn storyboard sketch: Static reference drawing; specifies layout, copy and sectioning, not timing or colour.</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -16.5 dBFS, peak -0.8 dBFS</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>49% of the duration; pitch about 117.3Hz (male-leaning)</li>
+<li>Source: to confirm (tts 43%, human_recording 43%, ai_video_native 14%)</li>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (3)</p>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>2.08s</td><td>ding</td><td>text label &quot;addicted&quot; appears</td><td>text label &quot;addicted&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.19s</td><td>pop</td><td>—</td><td>text label &quot;endless scrolls&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>5.31s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Flat motion-graphics process demo; no people, no faces, no live footage. Serif labels + giant sans wordmark + hand-drawn sketch vs photographic result.</li>
+<li>Editing: 0.0 cuts per minute, 6.07s average shot; no live-action shots</li>
+</ul>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>10 subtitle lines (bottom/middle, up to 2 rows): white text, line height 2.0%; entrance: type-on×3</li>
+<li>title ×1: &quot;Result&quot;</li>
+<li>text label ×8: &quot;in&quot;, &quot;br&quot;, &quot;Storyboard&quot;, &quot;in&quot;, &quot;br&quot;, &quot;addicted&quot; …</li>
+<li>SFX hits on: text label in ×2</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–2.50s</td><td>subtitle</td><td>your</td><td>white text, line height 2.0% (about 26px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–2.50s</td><td>subtitle</td><td>your</td><td>white text, line height 2.0% (about 26px)</td><td>—</td><td>—</td></tr><tr><td>0.00–2.50s</td><td>subtitle</td><td>brainimage</td><td>white text, keywords highlighted in grey, line height 2.0% (about 26px)</td><td>—</td><td>—</td></tr><tr><td>0.00–2.50s</td><td>subtitle</td><td>is notbrokenit&#x27;s just</td><td>white text, line height 2.0% (about 26px)</td><td>—</td><td>—</td></tr><tr><td>0.50–2.10s</td><td>subtitle · follows an object</td><td>is not broken. it&#x27;s just</td><td>black text, line height 2.0% (about 26px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>quick hits</td><td>white text, line height 2.4% (about 31px)</td><td>—</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>endless ⏎ scrolls</td><td>white text, line height 2.0% (about 25px)</td><td>—</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>noise</td><td>white text, line height 1.9% (about 24px)</td><td>—</td><td>—</td></tr><tr><td>3.00–6.10s</td><td>subtitle</td><td>quick hits</td><td>black text, line height 2.6% (about 33px)</td><td>type-on</td><td>—</td></tr><tr><td>5.00–6.10s</td><td>subtitle</td><td>noise</td><td>black text, line height 2.0% (about 25px)</td><td>type-on</td><td>—</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>code render / screen capture 1 shot → 1 code project</b></p>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #1 (0.0–6.1s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>kinetic type: Word-by-word spring() entrances (offset + scale + opacity), highlight boxes on key words; match font, size and leading from the frame</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#1</td><td>0.0–6.1s</td><td>kinetic type</td><td>One continuous static 9:16 shot, split-screen comparison. TOP card labelled &#x27;Result&#x27; (serif), BOTTOM card labelled &#x27;Storyboard&#x27; (serif), both cream cards on a light-grey ground. Beat 1 (0.0-2.6s): wordmark &#x27;your br[brain photo]in&#x27; — the brain photo replaces the letter &#x27;a&#x27; in &#x27;brain&#x27;; subline &#x27;is not broken, it&#x27;s just&#x27; types on, then &#x27;addicted&#x27; pops in. The Storyboard card shows the same layout as a hand-drawn sketch, with &#x27;brain image&#x27; written inside the sketched brain outline. Beat 2 (2.6-6.07s): hard swap to a brain diagram — Result shows a photo brain divided into three sections that colour in dusty-rose pink one by one with leader-line labels &#x27;quick hits&#x27; (left), &#x27;endless scrolls&#x27; (right), &#x27;noise&#x27; (below); Storyboard shows the same diagram as a line sketch with the same three labels. Voiceover throughout: &#x27;Your brain&#x27;s not broken. It&#x27;s just addicted. Addicted to quick hits, endless scrolls, and noise.&#x27;</td><td>static</td><td>ground #ccc9ca · #dedfe0 #fdfcf0</td><td>Storyboard / Result</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #1 0.0–6.1s · 1 events</summary>
+<img class='sb' src="shots/shot_001_strip.jpg" alt="#1 0.0–6.1s" loading="lazy">
+<ul>
+<li>Ground #ccc9ca; other main colours #dedfe0 #fdfcf0</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_001_elements.jpg" alt="#1 0.0–6.1s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 24%–31%, y 31%–36% · #fffdef · text “br” · <a href="shots/shot_001_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 38%–51%, y 31%–37% · #fffdef · text “is not broken. it&#x27;s just” · <a href="shots/shot_001_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 29%–33%, y 62%–66% · #fffdef · text “br / quick hits” · <a href="shots/shot_001_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 51%–56%, y 65%–66% · #fffdef · text “brainimage” · <a href="shots/shot_001_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 58%–62%, y 68%–69% · #fffdef · <a href="shots/shot_001_st_05.jpg">crop</a></li>
+<li>2.60–2.67s · middle (x 24%–78%, y 57%–75%) · disappears, instant · #afaca4 · text “your / br / in” · <a href="shots/shot_001_el_01.jpg">crop</a></li>
+</ul>
+</details>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>6.07s</td><td>code / template render 88%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>One continuous static 9:16 shot, split-s…</td><td>code render · Part 1</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:06.067 · code / template render</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 79%, 3D render 7%, screen recording / screenshot 6%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>90% of adjacent frames are exact duplicates, only local elements move (typical of template / motion-graphics animation, or a hold with local motion)</li>
+<li>Rendered texture: 84% flat colour blocks, 95% of pixels use only 5 colours, 46% axis-aligned edges</li>
+<li>100% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+<li>[spideyyy-agent review] Split-screen 2D motion-graphics composition: two flat cream cards on a static grey ground; 90% of adjacent frames are exact duplicates and 100% of background pixels never change, only local elements move</li>
+<li>[spideyyy-agent review] Typography is the picture: giant &#x27;br/in&#x27; wordmark, serif &#x27;Result&#x27;/&#x27;Storyboard&#x27; labels, type-on subline — all axis-aligned flat vector type, 95% of pixels use only 5 colours</li>
+<li>[spideyyy-agent review] The brain in the Result card is a STILL photo asset, not video: geometry perfectly stable across all frames, zero flicker/deformation, it only changes by colour-mask fills (grey -&gt; pink sections); no camera motion, no Ken Burns, no motion blur</li>
+<li>[spideyyy-agent review] The Storyboard card is a hand-drawn sketch that never moves for the full 6.07s — it is the static reference, the Result card does all the moving</li>
+<li>[spideyyy-agent review] No sensor noise, no handheld shake, no depth-of-field breathing: nothing filmed; no AI-video artefacts (no boiling texture, no morphing) in the moving parts</li>
+<li>Picture: One continuous static 9:16 shot, split-screen comparison. TOP card labelled &#x27;Result&#x27; (serif), BOTTOM card labelled &#x27;Storyboard&#x27; (serif), both cream cards on a light-grey ground. Beat 1 (0.0-2.6s): wordmark &#x27;your br[brain photo]in&#x27; — the brain photo replaces the letter &#x27;a&#x27; in &#x27;brain&#x27;; subline &#x27;is not broken, it&#x27;s just&#x27; types on, then &#x27;addicted&#x27; pops in. The Storyboard card shows the same layout as a hand-drawn sketch, with &#x27;brain image&#x27; written inside the sketched brain outline. Beat 2 (2.6-6.07s): hard swap to a brain diagram — Result shows a photo brain divided into three sections that colour in dusty-rose pink one by one with leader-line labels &#x27;quick hits&#x27; (left), &#x27;endless scrolls&#x27; (right), &#x27;noise&#x27; (below); Storyboard shows the same diagram as a line sketch with the same three labels. Voiceover throughout: &#x27;Your brain&#x27;s not broken. It&#x27;s just addicted. Addicted to quick hits, endless scrolls, and noise.&#x27;</li>
+<li>Text track (text in the picture/bottom): addicted / noise</li>
+<li>Text track (text in the picture/middle): your / br / in / quick</li>
+<li>Text track (text in the picture/middle): Storyboard</li>
+<li>Text track (text in the picture/middle): your / br / in / brainimage</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+<hr>
+<section><h2>Agent visual review — spideyyy-agent</h2>
+<p><strong>SINGLE BIGGEST STRENGTH: storytelling.</strong> The split-screen storyboard-vs-result comparison IS the story: in 6 seconds, with zero explanation, it shows the production method twice — sketch → polished frame for the wordmark (0.0–2.6s), then sketch → polished frame for the brain diagram (2.6–6.07s). The Storyboard card never moves (the "before"); the Result card animates (the "after"). The voiceover's two sentences map 1:1 onto the two beats.</p>
+<p><strong>Voiceover (Whisper transcript):</strong> "Your brain's not broken. It's just addicted. Addicted to quick hits, endless scrolls, and noise." (0.0–5.7s, male-leaning, 117.3 Hz; TTS vs human — to confirm.)</p>
+<p><strong>Sync:</strong> beat 1 is word-timed ("addicted" pops + ding at 2.08s on the spoken word; beat swap at ~2.6s on "Addicted"). Beat 2 labels lead the voice by 0.2–0.7s ("quick hits" by 3.03s vs spoken 3.20s; "endless scrolls" by ~3.54s vs spoken 4.20s; "noise" complete by ~5.06s vs spoken 5.42s) — the SFX (pop 4.19s on "endless", pop 5.31s just before "noise") are the on-beat anchors, not the labels.</p>
+<p><strong>Storyboard vs Result:</strong> the sketch locks layout, copy, the brain-as-"a" trick, the three labelled sections and the "brain image" asset note; the result adds the photo asset, colour (dusty-rose pink #d2a3a8–#e5bec1 fills), motion/timing and sound (VO + 1 ding + 2 pops).</p>
+<p><strong>Typography (% of frame height):</strong> "Result"/"Storyboard" serif labels 3.5–3.6%; giant wordmark "br"/"in" 9.8–10.2%; "your" 2.0%; "is not broken, it's just" 2.0%; "addicted" 4.1–4.2%; diagram labels 1.9–2.6%. No caption layer — all text IS the picture.</p>
+<p><strong>Pacing:</strong> 0 cuts, 1 continuous shot, 6.07s, 2 beats + 1 hard internal swap at ~2.6s. <strong>Music:</strong> none. <strong>SFX:</strong> 3 (ding 2.08s, pop 4.19s, pop 5.31s). <strong>Grade:</strong> near-monochrome, luma ~231, saturation 0.03; grey ground #dedfe0, cream cards #fdfcf0, black type, single pink accent.</p>
+<p><strong>Verdict (agent judgement, agrees with tool):</strong> code / template render, 100%, confidence 0.88. A 2D motion-graphics composition (Remotion/HTML+GSAP/AE template) from flat vector cards + type + two still assets. The brain is a still photo asset (geometry perfectly stable, changes only by colour-mask fills); its origin (stock vs 3D vs AI image) is undecidable from pixels — to confirm; remake should source a real brain photo.</p>
+<p><strong>Run note:</strong> full decompose needed <code>--no-stems</code> — the voice-separation step died silently twice (no output, exit 0) after "separating stems", likely the ONNX model step under memory pressure; <code>stems/</code> therefore holds only <code>original.wav</code>. Voice/SFX analysis was done from the original audio (Whisper transcript + word timings + tool forensics) instead.</p>
+</section>
+</main></body></html>

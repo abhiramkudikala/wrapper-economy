@@ -1,0 +1,21 @@
+name: local_short_form_video_script
+title: Local short form video script
+description: Recovered local skill; review its instructions before reuse.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - load_evidence:skill_inventory:local_short_form_video_script:530a92b8953146745ff6653b392ff7b47fc1a2a9fe55271f9c55fea2cc2fc128
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the 21-day window references local_short_form_video_script; reel-script quality shows no regression versus the pre-merge baseline.
+    window_days: 21
+  rationale: Retirement of local_short_form_video_script, superseded by the merged local_short_video above under the same finding. Its WATCH framework and honest-scope rules are preserved in the merged skill; the recovered note stays on disk for history.
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce

@@ -1,0 +1,69 @@
+{
+ "assets": [
+  {
+   "claim_id": "c5",
+   "credit": "Wikimedia Commons, CC BY-SA 4.0 \u2014 KUKA industrial robotic arm (Roy Nachum 'The Beach' installation)",
+   "height": 1440,
+   "id": "a02",
+   "license": "CC-BY-SA-4.0",
+   "notes": "Real industrial robot arm photo; used as the physical hero for the factory-floor beat. Not a Chinese factory \u2014 no licensed Chinese factory robot photo found on Commons; the VO claim is about installation counts, not this specific factory.",
+   "path": "03-assets/images/a02-robot.jpg",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg",
+   "type": "image",
+   "width": 1920
+  },
+  {
+   "claim_id": "c7",
+   "credit": "Wikimedia Commons, CC BY 4.0 \u2014 Panda Solar Power Plant, Datong, China (Copernicus Sentinel-2 data, processed by Antti Lipponen)",
+   "height": 1230,
+   "id": "a04",
+   "license": "CC-BY-4.0",
+   "notes": "Satellite view of the panda-shaped solar farm, caption bar cropped off. Used for the energy/infrastructure beat (green power).",
+   "path": "03-assets/images/a04-solar.jpg",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Panda_Solar_Power_Plant_Datong_2017_09_08_(37246736875).jpg",
+   "type": "image",
+   "width": 1920
+  },
+  {
+   "claim_id": "c1",
+   "credit": "Stanford HAI AI Index 2026 (rebuilt component; source screenshot not shown)",
+   "height": 0,
+   "id": "e01",
+   "license": "fair-use-commentary",
+   "notes": "Rebuilt gap chart: 17.5-31.6 pts (May 2023) -> 2.7% (Mar 2026). Never zoom the source screenshot.",
+   "path": "03-assets/evidence/e01-gap-chart (rebuilt in Remotion)",
+   "publisher": "Stanford HAI",
+   "source_url": "https://aiindex.stanford.edu/report/",
+   "type": "evidence",
+   "width": 0
+  },
+  {
+   "claim_id": "c8",
+   "credit": "Stanford HAI AI Index 2026 (rebuilt component)",
+   "height": 0,
+   "id": "e05",
+   "license": "fair-use-commentary",
+   "notes": "Rebuilt investment bars: $285.9B US vs $12.4B China, 2025 private AI investment.",
+   "path": "03-assets/evidence/e05-investment-bars (rebuilt in Remotion)",
+   "publisher": "Stanford HAI",
+   "source_url": "https://aiindex.stanford.edu/report/",
+   "type": "evidence",
+   "width": 0
+  },
+  {
+   "claim_id": null,
+   "credit": "Kokoro TTS af_heart (placeholder VO; Abhiram's own voice is the plan for finals)",
+   "height": 0,
+   "id": "vo",
+   "license": "local",
+   "notes": "VO rendered from 01-script/spoken.txt verbatim.",
+   "path": "03-assets/audio/vo_full.wav",
+   "publisher": "Kokoro (local)",
+   "source_url": "",
+   "type": "audio",
+   "width": 0
+  }
+ ]
+}

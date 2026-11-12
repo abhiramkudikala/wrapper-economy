@@ -1,0 +1,792 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-3.10",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Title card 'FREE / AI Video Editor / set up in 60 seconds' on cream paper; red theatre curtain opens to reveal a film-strip editing room; the orange fox walks in from the left. Camera is a slow virtual push-in. On-screen caption: 'Everyone edits videos with Claude now'."
+   ],
+   "description": "Title card 'FREE / AI Video Editor / set up in 60 seconds' on cream paper; red theatre curtain opens to reveal a film-strip editing room; the orange fox walks in from the left. Camera is a slow virtual push-in. On-screen caption: 'Everyone edits videos with Claude now'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "3.10-5.47",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Same illustrated room; a padlocked chest labelled 'THE COURSE' with a '$97' price tag, cage bars close in around it; fox looks up at it. Caption: 'but most people lock the setup behind a course'."
+   ],
+   "description": "Same illustrated room; a padlocked chest labelled 'THE COURSE' with a '$97' price tag, cage bars close in around it; fox looks up at it. Caption: 'but most people lock the setup behind a course'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "5.47-7.33",
+   "label_probs": {
+    "anim_2d": 0.85,
+    "code_render": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Wipe to an open book on a desk under a starry dome; a folder icon on the left page connects by a dotted path to a film-reel icon on the right page; numbered chips II/III/IV appear. Fox sits at the bottom of the frame. Caption: 'Here's the whole thing in 60 seconds'."
+   ],
+   "description": "Wipe to an open book on a desk under a starry dome; a folder icon on the left page connects by a dotted path to a film-reel icon on the right page; numbered chips II/III/IV appear. Fox sits at the bottom of the frame. Caption: 'Here's the whole thing in 60 seconds'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "7.33-14.10",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Slow virtual pan right across a wide illustrated room: arched window, bookshelf, and a large 'Claude Code' window showing '> new chat - local / > folder - AI video editor'. Header chip 'I Setup'. Fox walks across the floor. Captions: 'First download the Claude desktop app', 'Make a folder called AI video editor', 'with three subfolders'."
+   ],
+   "description": "Slow virtual pan right across a wide illustrated room: arched window, bookshelf, and a large 'Claude Code' window showing '> new chat - local / > folder - AI video editor'. Header chip 'I Setup'. Fox walks across the floor. Captions: 'First download the Claude desktop app', 'Make a folder called AI video editor', 'with three subfolders'.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "Claude Code window / Remotion / HyperFrames / FFmpeg / Whisper / yt-dlp icons (drawn, not real logos)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "14.10-35.30",
+   "label_probs": {
+    "anim_2d": 0.7,
+    "code_render": 0.2,
+    "still_motion": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: THE BLUEPRINT: a large blue blueprint sheet titled 'THE KIT - FIVE TOOLS' with five circular icons in a row — REMOTION (builds the video), HYPERFRAMES (motion graphics), FFMPEG (cuts and exports), WHISPER (writes captions), YT-DLP (grabs references) — each with a small line icon and a one-line job description; a 'PROMPT — build the motion graphics' paper note and 'ONE PASTE - NOTHING TO INSTALL' strip below. Virtual camera pans/zooms across the static diagram while labels pop in one by one; the fox stands at the bottom edge. Longest shot (21.2s)."
+   ],
+   "description": "THE BLUEPRINT: a large blue blueprint sheet titled 'THE KIT - FIVE TOOLS' with five circular icons in a row — REMOTION (builds the video), HYPERFRAMES (motion graphics), FFMPEG (cuts and exports), WHISPER (writes captions), YT-DLP (grabs references) — each with a small line icon and a one-line job description; a 'PROMPT — build the motion graphics' paper note and 'ONE PASTE - NOTHING TO INSTALL' strip below. Virtual camera pans/zooms across the static diagram while labels pop in one by one; the fox stands at the bottom edge. Longest shot (21.2s).",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "Claude Code window / Remotion / HyperFrames / FFmpeg / Whisper / yt-dlp icons (drawn, not real logos)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "35.30-37.97",
+   "label_probs": {
+    "anim_2d": 0.85,
+    "code_render": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Same blueprint pinned on a wall above a wooden floor; a hanging 'PROMPT — install everything' paper; a checklist paper ticks off 'install Node by hand / install FFmpeg / set up Whisper / install yt-dlp / fix the PATH / read the errors / try again'. Fox stands centre frame. Caption: 'Just paste this prompt to install everything'."
+   ],
+   "description": "Same blueprint pinned on a wall above a wooden floor; a hanging 'PROMPT — install everything' paper; a checklist paper ticks off 'install Node by hand / install FFmpeg / set up Whisper / install yt-dlp / fix the PATH / read the errors / try again'. Fox stands centre frame. Caption: 'Just paste this prompt to install everything'.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "name": "Claude Code window / Remotion / HyperFrames / FFmpeg / Whisper / yt-dlp icons (drawn, not real logos)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "37.97-46.33",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Night-sky scene: film strips orbit a central 'PROMPT — 5 films, inspired by them, not a copy' paper; fox with a telescope at the bottom. Header chip 'III Taste'. Captions: 'Now teach it your taste', 'Paste three to five videos you love', 'The key line is — not a copy'."
+   ],
+   "description": "Night-sky scene: film strips orbit a central 'PROMPT — 5 films, inspired by them, not a copy' paper; fox with a telescope at the bottom. Header chip 'III Taste'. Captions: 'Now teach it your taste', 'Paste three to five videos you love', 'The key line is — not a copy'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "46.33-48.53",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: A film-strip frame holding the fox, centred in the starry sky, with 'same' labels on the outer strips and 'yours' on the centre one; a magnifying glass circles the fox. Caption: 'That makes your edit in your style'."
+   ],
+   "description": "A film-strip frame holding the fox, centred in the starry sky, with 'same' labels on the outer strips and 'yours' on the centre one; a magnifying glass circles the fox. Caption: 'That makes your edit in your style'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "48.53-61.50",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Slow virtual pan across a wide illustrated edit workshop: shelves of film cans, scissors, clocks, film strips on the wall; two foxes face each other. Header chip 'IV Edit'. Captions: 'Last step', 'in your raw footage folder', 'like make the hook bigger'."
+   ],
+   "description": "Slow virtual pan across a wide illustrated edit workshop: shelves of film cans, scissors, clocks, film strips on the wall; two foxes face each other. Header chip 'IV Edit'. Captions: 'Last step', 'in your raw footage folder', 'like make the hook bigger'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "61.50-67.90",
+   "label_probs": {
+    "anim_2d": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat 2D vector illustration, vintage storybook style: stable ink linework, flat muted colour blocks (cream paper, dusty blue, brick red, fox orange), zero deformation/flicker/line-boil across frames, perfectly legible stable text, same fox character design in every frame. NOT 3D (no modelled geometry, shading or perspective-consistent light), NOT live action (no camera, no sensor noise, no real light), NOT AI video (no morphing, no garbled text, character and props perfectly consistent for 68s).",
+    "Shot-specific: Finale: red theatre curtain, two papers 'THE TOOLS do the cutting' / 'YOUR TASTE does the rest', then a big card 'comment EDIT for the setup guide' with an envelope icon; two foxes below. Caption: 'The tools cut. Comment edit for the setup guide'."
+   ],
+   "description": "Finale: red theatre curtain, two papers 'THE TOOLS do the cutting' / 'YOUR TASTE does the rest', then a big card 'comment EDIT for the setup guide' with an envelope icon; two foxes below. Caption: 'The tools cut. Comment edit for the setup guide'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No real camera: one continuous virtual camera panning/zooming across wide illustrated diorama scenes; 10 scene cuts, average shot 6.8s",
+   "gear_guess": "2D animation (After Effects / Toon Boom-style vector animation) — flat illustration composited and camera-moved in post; no camera, no lens"
+  },
+  "lighting": {
+   "lighting_overall": "No real lighting: flat illustration with painted soft shadows and a glowing halo behind the blueprint and the fox frame; high-key cream paper throughout"
+  },
+  "grade": {
+   "grade_overall": "Warm vintage storybook: cream #F2EAD8 paper, dusty blueprint blue #2E4A6B, brick red #A33B2E, fox orange #D97B3F; low saturation, lifted blacks, serif type"
+  },
+  "editing": {
+   "editing": "10 cuts in 67.9s = 8.8 cuts/min; long holds (shot_005 is 21.2s) carried by slow virtual pans/zooms and label pops, not by cutting; captions land on the spoken line"
+  },
+  "format": {
+   "format": "Faceless narrated 2D animated explainer, 9:16, 1080x1920, 30fps; mascot-led, diagram-led; anti-course pitch with a comment CTA"
+  }
+ },
+ "cast": {
+  "style": "Vintage storybook 2D illustration: cream paper background, dusty blueprints, brick-red curtains, flat muted palette, serif title type, hand-lettered captions; warm, quiet, anti-hype tone.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Fox mascot",
+    "kind": "cartoon",
+    "look": "Small orange fox, flat vector illustration, white chest and muzzle, black-tipped ears and tail, a small white circular mark on its hip; simple dot eye, thin ink outlines; walks, sits, looks up at objects, carries no props except a telescope in shot_007",
+    "role": "Silent mascot/guide who walks through every scene and reacts to each step",
+    "voice": "Silent (no voice); the narrator speaks over it",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Title-card room / red-curtain editing-room stage",
+    "when": "0-5.5s",
+    "look": "Cream paper, red curtains, film strips on the wall",
+    "shots": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Open book / starry desk",
+    "when": "5.5-7.3s",
+    "look": "Dark blue star dome, open book with folder-to-reel dotted path",
+    "shots": [
+     3
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Illustrated room with Claude Code window",
+    "when": "7.3-14.1s",
+    "look": "Cream walls, arched window, rug, bookshelf",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Blueprint wall",
+    "when": "14.1-38.0s",
+    "look": "Blue blueprint sheet with five tool icons, wooden floor, PROMPT papers",
+    "shots": [
+     5,
+     6
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "Night sky with orbiting film strips",
+    "when": "38.0-48.5s",
+    "look": "Dark navy starfield, glowing film strips, telescope",
+    "shots": [
+     7,
+     8
+    ]
+   },
+   {
+    "id": "S6",
+    "where": "Edit workshop",
+    "when": "48.5-61.5s",
+    "look": "Cream workshop, shelves of film cans, scissors, clocks",
+    "shots": [
+     9
+    ]
+   },
+   {
+    "id": "S7",
+    "where": "Red-curtain finale stage",
+    "when": "61.5-67.9s",
+    "look": "Red curtains, big EDIT comment card",
+    "shots": [
+     10
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Padlocked '$97 THE COURSE' chest",
+    "note": "The villain: paid courses gatekeeping the setup",
+    "shots": [
+     1,
+     2
+    ]
+   },
+   {
+    "name": "Blueprint 'THE KIT - FIVE TOOLS'",
+    "note": "Remotion / HyperFrames / FFmpeg / Whisper / yt-dlp with one-line jobs",
+    "shots": [
+     5,
+     6
+    ]
+   },
+   {
+    "name": "Claude Code window",
+    "note": "Drawn UI, '> new chat - local / > folder - AI video editor'",
+    "shots": [
+     4
+    ]
+   },
+   {
+    "name": "PROMPT papers",
+    "note": "'install everything', '5 films inspired by them, not a copy', 'build the motion graphics'",
+    "shots": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Film strips / film cans / telescope",
+    "note": "Recurring props; telescope only in shot_007",
+    "shots": [
+     7,
+     8,
+     9
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   },
+   {
+    "id": "text_092",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_101",
+    "kind": ""
+   },
+   {
+    "id": "text_102",
+    "kind": ""
+   },
+   {
+    "id": "text_105",
+    "kind": ""
+   },
+   {
+    "id": "text_106",
+    "kind": ""
+   },
+   {
+    "id": "text_108",
+    "kind": ""
+   },
+   {
+    "id": "text_109",
+    "kind": ""
+   },
+   {
+    "id": "text_115",
+    "kind": ""
+   },
+   {
+    "id": "text_116",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   },
+   {
+    "id": "text_118",
+    "kind": ""
+   },
+   {
+    "id": "text_119",
+    "kind": ""
+   },
+   {
+    "id": "text_120",
+    "kind": ""
+   },
+   {
+    "id": "text_121",
+    "kind": ""
+   },
+   {
+    "id": "text_122",
+    "kind": ""
+   },
+   {
+    "id": "text_125",
+    "kind": ""
+   },
+   {
+    "id": "text_123",
+    "kind": ""
+   },
+   {
+    "id": "text_124",
+    "kind": ""
+   },
+   {
+    "id": "text_127",
+    "kind": ""
+   },
+   {
+    "id": "text_128",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

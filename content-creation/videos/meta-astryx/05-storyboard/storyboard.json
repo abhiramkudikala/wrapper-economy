@@ -1,0 +1,407 @@
+{
+  "brief": {
+    "accent": "#FF6416",
+    "assets": "03-assets/manifest.json",
+    "banned": "04-design/banned.md",
+    "camera": "movement in every shot, never parked",
+    "goal": "Viewer learns Meta open-sourced its 8-year internal design system Astryx \u2014 and built it for AI agents first \u2014 and remembers the one question: can an agent use it?",
+    "identity_lock": "Real Astryx homepage wordmark, real screenshots, real numbers only. Astryx blue #1E5CFF only inside real screenshots, never as a stage colour.",
+    "look": "cream #F4EBCE stage, ink #12100C, orange #FF6416 accent; Anton hero, Inter 800 captions, JetBrains Mono tags",
+    "model_camera": "2D code-built diagrams + real screenshot cards; push-in 1.00-1.08 per shot",
+    "motion": "ease-out-expo enters, ease-in-expo exits (40-50 percent shorter), words 60-120ms apart, list items 40-80ms apart",
+    "output": "Remotion 4.0.541, 1080x1920, 30fps, 1863 frames (62.10s)",
+    "qa": "stills at frames 0, 90, 180, 360, 540, 720, 900, 1080, 1260, 1440, 1620, 1800 + contact sheet, scorecard before full render",
+    "sync": "word timings from 03-assets/audio/words.json (whisper small, 151/151). Every display lands exactly on its word start, never before. One display per spoken phrase.",
+    "time": "62.10s x 30fps = 1863 frames"
+  },
+  "shots": [
+    {
+      "beat": "HOOK",
+      "caption_mode": "word-highlight",
+      "end": 5.38,
+      "highlight": {
+        "claim": "c1",
+        "start": 0.14,
+        "text": "8 YEARS"
+      },
+      "motion": [
+        "push-in 1.00-1.06",
+        "kinetic pop"
+      ],
+      "on_screen": [
+        "8 YEARS. (at 0.14, word 'eight')",
+        "ONE SYSTEM. (at 3.98, word 'secret')",
+        "FACEBOOK pill (at 1.46, word 'Facebook')",
+        "INSTAGRAM pill (at 2.38, word 'Instagram')",
+        "THREADS pill (at 3.16, word 'Threads')"
+      ],
+      "sfx": [
+        "pop@0.14",
+        "pop@1.46",
+        "pop@2.38",
+        "pop@3.16",
+        "pop@3.98"
+      ],
+      "shot": "S01",
+      "start": 0,
+      "state": "locked",
+      "transition_in": "cut",
+      "visual": {
+        "asset": "a08",
+        "framing": "real wordmark top, rebuilt tagline below, app pills popping on their words",
+        "type": "image + rebuilt text"
+      },
+      "vo": "For eight years, Meta built Facebook, Instagram and Threads on one secret system."
+    },
+    {
+      "beat": "BEAT 1 - THE GIVEAWAY",
+      "caption_mode": "word-highlight",
+      "end": 9.96,
+      "highlight": {
+        "claim": "c3",
+        "start": 6.7,
+        "text": "GIVEN AWAY"
+      },
+      "motion": [
+        "push-in 1.00-1.06",
+        "kinetic pop"
+      ],
+      "on_screen": [
+        "GIVEN AWAY. (at 6.70, word 'away')",
+        "TO AGENTS. (at 8.50, word 'agents')"
+      ],
+      "sfx": [
+        "whoosh@5.38",
+        "pop@6.70",
+        "pop@8.50"
+      ],
+      "shot": "S02",
+      "start": 5.38,
+      "state": "locked",
+      "transition_in": "orange wipe",
+      "visual": {
+        "asset": "a05 (rebuilt)",
+        "framing": "announcement text rebuilt as our own card: title, Astryx team, Jun 18 2026",
+        "type": "rebuilt evidence"
+      },
+      "vo": "Now it's giving the whole thing away \u2014 and it built it for AI agents first."
+    },
+    {
+      "beat": "BEAT 2 - WHAT IT IS",
+      "caption_mode": "word-highlight",
+      "end": 17.24,
+      "highlight": {
+        "claim": "c5",
+        "start": 11.6,
+        "text": "180+"
+      },
+      "motion": [
+        "count-up 0.9s",
+        "chip pops"
+      ],
+      "on_screen": [
+        "180+ count-up (at 11.60, word '180')",
+        "REACT 19 chip (at 14.12, word 'React')",
+        "StyleX chip (at 15.96, word 'Style')"
+      ],
+      "sfx": [
+        "tick@11.60",
+        "pop@14.12",
+        "pop@15.96"
+      ],
+      "shot": "S03",
+      "start": 9.96,
+      "state": "locked",
+      "transition_in": "cut",
+      "visual": {
+        "asset": "a02",
+        "framing": "180 components card, full width",
+        "type": "evidence"
+      },
+      "vo": "It's called Astryx. A hundred and eighty accessible components, on React nineteen, styled with StyleX."
+    },
+    {
+      "beat": "BEAT 3 - SCALE",
+      "caption_mode": "word-highlight",
+      "end": 21.2,
+      "highlight": {
+        "claim": "c2",
+        "start": 18.62,
+        "text": "13,000+"
+      },
+      "motion": [
+        "count-up 0.9s",
+        "tiles pop staggered"
+      ],
+      "on_screen": [
+        "FACEBOOK / INSTAGRAM / THREADS tiles (first tile at 17.49, stagger 0.25s, word 'same')",
+        "13,000+ count-up (at 18.62, word '13')"
+      ],
+      "sfx": [
+        "pop@17.24",
+        "tick@18.62"
+      ],
+      "shot": "S04",
+      "start": 17.24,
+      "state": "locked",
+      "transition_in": "slide",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "one Astryx core node feeding three app tiles",
+        "type": "diagram"
+      },
+      "vo": "The same kit that powers thirteen thousand apps inside Meta."
+    },
+    {
+      "beat": "BEAT 4 - THEMES",
+      "caption_mode": "word-highlight",
+      "end": 27.22,
+      "highlight": {
+        "claim": "c7",
+        "start": 21.2,
+        "text": "SEVEN THEMES"
+      },
+      "motion": [
+        "chips pop staggered 40ms",
+        "tag pops"
+      ],
+      "on_screen": [
+        "NEUTRAL BUTTER CHOCOLATE MATCHA STONE GOTHIC Y2K chips (pop from 21.20, word 'Seven')",
+        "DARK MODE tag (at 22.40, word 'dark')",
+        "NO BUILD PLUGIN tag (at 23.92, word 'no')"
+      ],
+      "sfx": "pop x7 chips (staggered), whoosh on video flip @22.40, pop on NO BUILD PLUGIN @23.92",
+      "shot": "S05",
+      "start": 21.2,
+      "state": "locked",
+      "transition_in": "cut",
+      "visual": "Real theme-switch video plate (a10): the actual Astryx docs homepage flips light -> dark, the flip starting exactly on the word 'dark' (22.40). Seven theme chips below in one row (NEUTRAL/BUTTER/CHOCOLATE/MATCHA/STONE/GOTHIC/Y2K). 'DARK MODE' tag @22.40, 'NO BUILD PLUGIN' tag @23.92.",
+      "vo": "Seven themes. Dark mode built in. No build plugin. No styling library to adopt."
+    },
+    {
+      "beat": "BEAT 5 - THE TWIST (pattern interrupt)",
+      "caption_mode": "word-highlight",
+      "end": 32.2,
+      "highlight": {
+        "claim": "c8",
+        "start": 29.72,
+        "text": "CLI + MCP"
+      },
+      "motion": [
+        "stage flip cream to ink",
+        "zoom punch 1.12-1.00",
+        "terminal typing"
+      ],
+      "on_screen": [
+        "THE TWIST. (at 27.84, word 'twist')",
+        "CLI + MCP (at 29.72, word 'CLI')",
+        "name: AlertDialog / import: @astryxdesign/core/AlertDialog - real CLI output (at 29.72, word 'CLI')",
+        "SCAFFOLD \u00b7 BROWSE \u00b7 DOCUMENT tag (at 30.78, word 'MCP')"
+      ],
+      "sfx": [
+        "thud@27.22",
+        "pop@27.84",
+        "pop@29.72",
+        "pop@30.78"
+      ],
+      "shot": "S06",
+      "start": 27.22,
+      "state": "locked",
+      "transition_in": "whip",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "dark terminal card, real astryx component --list output (AlertDialog record, CLI v0.7.11); capability tag below",
+        "type": "diagram"
+      },
+      "vo": "But here's the twist. Astryx ships with a CLI \u2014 and an MCP server."
+    },
+    {
+      "beat": "BEAT 6 - HOW AGENTS USE IT",
+      "caption_mode": "word-highlight",
+      "end": 38.46,
+      "highlight": {
+        "claim": "c9",
+        "start": 37.26,
+        "text": "manifest"
+      },
+      "motion": [
+        "nodes pop in sequence",
+        "arrow draws left to right"
+      ],
+      "on_screen": [
+        "THE CLI IS THE DOCS (at 35.42, word 'CLI')",
+        "astryx manifest --json code card (at 37.26, word 'manifest')"
+      ],
+      "sfx": [
+        "whoosh@32.20",
+        "pop@35.42",
+        "pop@37.26"
+      ],
+      "shot": "S07",
+      "start": 32.2,
+      "state": "locked",
+      "transition_in": "orange wipe",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "AGENT -> CLI -> JSON manifest, three nodes with arrows",
+        "type": "diagram"
+      },
+      "vo": "An agent doesn't read the docs and guess. It asks the CLI \u2014 and gets a machine-readable manifest."
+    },
+    {
+      "beat": "BEAT 7 - NO HALLUCINATED PROPS",
+      "caption_mode": "word-highlight",
+      "end": 44.54,
+      "highlight": {
+        "claim": "c9",
+        "start": 40.32,
+        "text": "JSON"
+      },
+      "motion": [
+        "JSON lines fill one by one",
+        "stamp slam"
+      ],
+      "on_screen": [
+        "JSON. (at 40.32, word 'JSON')",
+        "NO HALLUCINATED PROPS stamp (at 41.52, word 'hallucinated')"
+      ],
+      "sfx": [
+        "pop@40.32",
+        "thud@41.52"
+      ],
+      "shot": "S08",
+      "start": 38.46,
+      "state": "locked",
+      "transition_in": "cut",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "JSON manifest card, mono lines filling",
+        "type": "diagram"
+      },
+      "vo": "Commands, props, flags \u2014 in JSON. No hallucinated props. No broken buttons."
+    },
+    {
+      "beat": "BEAT 8 - RECEPTION",
+      "caption_mode": "word-highlight",
+      "end": 49.46,
+      "highlight": {
+        "claim": "c10",
+        "start": 46.06,
+        "text": "17,000+"
+      },
+      "motion": [
+        "count-up 0.9s",
+        "push-in 1.00-1.06"
+      ],
+      "on_screen": [
+        "17,000+ count-up (at 46.06, word '17')",
+        "STARS label"
+      ],
+      "sfx": [
+        "tick@46.06"
+      ],
+      "shot": "S09",
+      "start": 44.54,
+      "state": "locked",
+      "transition_in": "slide",
+      "visual": {
+        "asset": "a04 (rebuilt)",
+        "framing": "repo identity rebuilt as our own card: meta/astryx, MIT, 1.4k forks; stars are the count-up",
+        "type": "rebuilt evidence"
+      },
+      "vo": "Developers noticed. Seventeen thousand stars on GitHub \u2014 and counting."
+    },
+    {
+      "beat": "BEAT 9 - THE QUESTION",
+      "caption_mode": "word-highlight",
+      "end": 53.6,
+      "highlight": {
+        "claim": "c8",
+        "start": 52.6,
+        "text": "ONE QUESTION"
+      },
+      "motion": [
+        "push-in 1.00-1.05",
+        "kinetic pop"
+      ],
+      "on_screen": [
+        "ONE QUESTION (at 52.60, word 'question')"
+      ],
+      "sfx": [
+        "pop@52.60"
+      ],
+      "shot": "S10",
+      "start": 49.46,
+      "state": "locked",
+      "transition_in": "cut",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "minimal question card, one line only",
+        "type": "diagram"
+      },
+      "vo": "Every design system after this one gets judged by one question."
+    },
+    {
+      "beat": "BEAT 10 - ANSWER",
+      "caption_mode": "word-highlight",
+      "end": 57.02,
+      "highlight": {
+        "claim": "c8",
+        "start": 54.0,
+        "text": "CAN AN AGENT USE IT?"
+      },
+      "motion": [
+        "stage flip cream to ink",
+        "kinetic pop"
+      ],
+      "on_screen": [
+        "CAN AN AGENT USE IT? (at 54.00, word 'agent')"
+      ],
+      "sfx": [
+        "whoosh@53.60",
+        "pop@54.00"
+      ],
+      "shot": "S11",
+      "start": 53.6,
+      "state": "locked",
+      "transition_in": "whip",
+      "visual": {
+        "asset": "none - code diagram",
+        "framing": "ink stage, hero question only",
+        "type": "diagram"
+      },
+      "vo": "Can an agent use it? Meta just answered first."
+    },
+    {
+      "beat": "CLOSER",
+      "caption_mode": "word-highlight",
+      "end": 62.07,
+      "highlight": {
+        "claim": "c8",
+        "start": 60.74,
+        "text": "THE KEYS TO THE INTERFACE"
+      },
+      "motion": [
+        "push-in 1.00-1.06",
+        "kinetic pop"
+      ],
+      "on_screen": [
+        "THE KEYS TO THE INTERFACE. (at 60.74, word 'keys')"
+      ],
+      "sfx": [
+        "whoosh@57.02",
+        "pop@60.74"
+      ],
+      "shot": "S12",
+      "start": 57.02,
+      "state": "locked",
+      "transition_in": "orange wipe",
+      "visual": {
+        "asset": "a08",
+        "framing": "real wordmark returns, loop-friendly echo of S01",
+        "type": "image"
+      },
+      "vo": "Meta didn't open-source a UI kit. It handed agents the keys to the interface."
+    }
+  ]
+}

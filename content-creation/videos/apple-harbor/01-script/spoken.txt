@@ -1,0 +1,6 @@
+Your Mac is about to become an AI server. And Apple hasn't announced it.
+It's called Harbor — leaked this week. An app that turns your Mac into a private AI inference server. Your data never leaves your hardware. Nothing reaches the cloud. And if one Mac isn't enough, you plug in another over Thunderbolt 5, and they pool their memory into one machine.
+Here's why the Mac is accidentally the best box for this. A normal PC gives its graphics card a small slice of memory. A Mac shares one pool. A Mac Studio with 512 gigabytes gives all of it to the model. And AI doesn't care about raw speed — it cares about memory bandwidth. Every single token means reading the entire model. So bandwidth is everything.
+But here's the part Apple won't tell you. This already exists. Free. A tool called Exo already clusters Macs. Ollama already runs local models. Harbor's only trick is making it easy — no command line, no config.
+And one more thing. Apple announced nothing. This is a leak, sitting under Claris — their business subsidiary. It might never reach you.
+So the real question isn't whether your Mac can be an AI server. It's whether Apple will let you have it.

@@ -1,0 +1,118 @@
+{
+ "shots": [
+  {
+   "beat": "HOOK",
+   "end": 5.84,
+   "on_screen": [
+    "A DIFFERENT (at 0.0)",
+    "LEVEL (at 4.88, word 'level')"
+   ],
+   "shot": "S01",
+   "start": 0.0,
+   "vo": "America has the biggest AI companies. But China might be competing on a completely different level."
+  },
+  {
+   "beat": "LAYERS",
+   "end": 9.24,
+   "on_screen": [
+    "FOUR LAYERS. NOT ONE RACE. (at 0.0)",
+    "LAYER 1 \u2014 MODELS lit (at 3.4, word 'gap')"
+   ],
+   "shot": "S02",
+   "start": 5.84,
+   "vo": "Stanford's 2026 AI Index says the gap"
+  },
+  {
+   "beat": "GAP",
+   "end": 18.12,
+   "on_screen": [
+    "STANFORD AI INDEX 2026 (at 0.0)",
+    "2023 BAR 17.5-31.6 PTS (at 0.0)",
+    "2026 BAR 2.7% (at 3.3)",
+    "2.7% hero number (at 4.01, word '2.7')"
+   ],
+   "shot": "S03",
+   "start": 9.24,
+   "vo": "between the best American and Chinese models is down to just 2.7 percent. In 2023, it was over 17 points."
+  },
+  {
+   "beat": "OPEN",
+   "end": 24.6,
+   "on_screen": [
+    "DEEPSEEK R1 (at 0.0)",
+    "QWEN (at 3.0)",
+    "OPEN WEIGHTS stamp (at 4.94, word 'open')"
+   ],
+   "shot": "S04",
+   "start": 18.12,
+   "vo": "And China isn't locking its models away. DeepSeek gave its reasoning model away, open weights, free."
+  },
+  {
+   "beat": "QWEN",
+   "end": 28.88,
+   "on_screen": [
+    "1.0B+ counter (at 0.88, word 'passed')",
+    "OVERTAKING META'S LLAMA (at 2.18, word 'overtaking')"
+   ],
+   "shot": "S05",
+   "start": 24.6,
+   "vo": "Alibaba's Qwen passed a billion downloads, overtaking Meta's Llama."
+  },
+  {
+   "beat": "ROBOTS",
+   "end": 43.1,
+   "on_screen": [
+    "295,000 count-up (at 1.66, word '295,000')",
+    "AMERICA \u2014 34,000 (at 6.32, word 'America')",
+    "9x stamp (at 8.46, word 'Nearly')",
+    "FACTORY FLOOR (at 13.0, word 'factory')"
+   ],
+   "shot": "S06",
+   "start": 28.88,
+   "vo": "Then it gets physical. China installed 295,000 industrial robots in one year. America, 34,000. Nearly nine times as many. AI isn't just in the cloud. It's on the factory floor."
+  },
+  {
+   "beat": "PLAN",
+   "end": 48.78,
+   "on_screen": [
+    "52 count-up (at 4.14, word '52')"
+   ],
+   "shot": "S07",
+   "start": 43.1,
+   "vo": "And behind it, a plan. China's five-year plan mentions AI 52 times."
+  },
+  {
+   "beat": "ENERGY",
+   "end": 56.84,
+   "on_screen": [
+    "90% count-up (at 1.44, word '90')",
+    "DATA CENTRES MOVE WEST (at 5.01, word 'Data')"
+   ],
+   "shot": "S08",
+   "start": 48.78,
+   "vo": "Its AI Plus push targets 90 percent of industry on AI by 2030. Data centres move west, to the cheap green power."
+  },
+  {
+   "beat": "US LEADS",
+   "end": 64.42,
+   "on_screen": [
+    "$285.9B bar (at 2.32, word 'Twenty-three')",
+    "$12.4B bar (at 2.32)",
+    "50 count-up (at 5.28, word 'Fifty')"
+   ],
+   "shot": "S09",
+   "start": 56.84,
+   "vo": "America still leads where it counts for it. Twenty-three times the private AI investment. Fifty top models to China's thirty."
+  },
+  {
+   "beat": "CLOSER",
+   "end": 74.0,
+   "on_screen": [
+    "FOUR LAYERS DEEP (at 7.32, word 'race')"
+   ],
+   "shot": "S10",
+   "start": 64.42,
+   "vo": "So what does winning mean? The best model? Or the country that puts AI everywhere fastest? The gap is 2.7 percent. The race is four layers deep."
+  }
+ ]
+}

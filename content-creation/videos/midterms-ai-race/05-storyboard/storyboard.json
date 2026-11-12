@@ -1,0 +1,557 @@
+{
+ "format": "9:16, 1080x1920, 30fps",
+ "project": "midterms-ai-race",
+ "runtime_s": 68.79,
+ "shots": [
+  {
+   "beat": "HOOK",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C8",
+    "C12"
+   ],
+   "credit": null,
+   "end": 2.14,
+   "motion": [
+    "slow push-in 1.00->1.05",
+    "route line draws in over 0.0-1.5s"
+   ],
+   "on_screen": [
+    "NOT CHINA. (at 0.26, word 'China')",
+    "SINGAPORE. (at 1.84, word 'Singapore')"
+   ],
+   "sfx": [
+    "pop@0.26",
+    "ding@1.84"
+   ],
+   "shot": "S01",
+   "stage": "black",
+   "start": 0.0,
+   "state": "locked",
+   "transition_in": "first frame (no transition)",
+   "visual": {
+    "asset": "a07 (code-rendered)",
+    "framing": "gold chip centre-frame; route line USA (blue dot) -> bends -> Singapore (gold dot) -> China (red dot); the line is already drawing at 0.0s",
+    "type": "code-rendered"
+   },
+   "vo": "You think China beat America. It was Singapore."
+  },
+  {
+   "beat": "STAKE",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C1",
+    "C3"
+   ],
+   "credit": "Photo: Mike Peel, CC BY-SA 4.0 (publish pack only)",
+   "end": 6.5,
+   "motion": [
+    "push-in 1.00->1.08 on the Capitol card"
+   ],
+   "on_screen": [
+    "NOV 3 (mono date stamp, at 3.02, word 'November')",
+    "NEW REFEREE (selection-box treatment at 6.18, word 'referee')"
+   ],
+   "sfx": [
+    "pop@3.02",
+    "ding@6.18"
+   ],
+   "shot": "S02",
+   "stage": "white",
+   "start": 2.88,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (black->white)",
+   "visual": {
+    "asset": "a01 capitol-2012.jpg",
+    "framing": "portrait Capitol card centre, slow push-in",
+    "type": "image"
+   },
+   "vo": "On November 3rd, America voted, and the AI race just got a new referee."
+  },
+  {
+   "beat": "BEAT 1",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C1",
+    "C2"
+   ],
+   "credit": "Wikimedia Commons, public domain (publish pack only)",
+   "end": 10.92,
+   "motion": [
+    "push-in 1.00->1.06 on the chamber card",
+    "count-up 0->228, 0.9s, from 9.84"
+   ],
+   "on_screen": [
+    "HOUSE 228 (count-up starts at 9.84, word '228')"
+   ],
+   "sfx": [
+    "ding@9.84"
+   ],
+   "shot": "S03",
+   "stage": "white",
+   "start": 7.12,
+   "state": "locked",
+   "transition_in": "hard cut",
+   "visual": {
+    "asset": "a06 house-chamber.jpg",
+    "framing": "landscape chamber card, upper half of frame; count-up below it",
+    "type": "image"
+   },
+   "vo": "Democrats took both chambers. House: 228 seats."
+  },
+  {
+   "beat": "BEAT 1",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C1",
+    "C2"
+   ],
+   "credit": null,
+   "end": 15.44,
+   "motion": [
+    "count-up 0->54, 0.9s, from 12.20",
+    "7 seat icons flip red->blue one per word, 13.14-14.72",
+    "slow push-in"
+   ],
+   "on_screen": [
+    "SENATE 54 (count-up at 12.20, word '54')",
+    "7 SEATS FLIPPED (seat flips land on 'Seven Republican seats flipped', 13.14-14.72)"
+   ],
+   "sfx": [
+    "ding@12.20",
+    "tick x7 @13.14-14.72"
+   ],
+   "shot": "S04",
+   "stage": "black",
+   "start": 10.92,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (white->black)",
+   "visual": {
+    "asset": "code-rendered",
+    "framing": "mono '54' hero number centre; row of 7 seat glyphs below, flipping red->blue",
+    "type": "code-rendered"
+   },
+   "vo": "Senate: 54. Seven Republican seats flipped in one night."
+  },
+  {
+   "beat": "BEAT 2",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C6"
+   ],
+   "credit": "Wikimedia Commons, CC BY-SA 4.0 (publish pack only)",
+   "end": 19.56,
+   "motion": [
+    "push-in 1.00->1.06 on the data-center card",
+    "word chips pop one per grievance"
+   ],
+   "on_screen": [
+    "PRICES (chip pops at 17.22)",
+    "TARIFFS (chip pops at 17.96)",
+    "AI DATA CENTERS (chip pops at 18.62)",
+    "IRAN WAR (chip pops at 20.10 \u2014 carries into S06)"
+   ],
+   "sfx": [
+    "pop@17.22",
+    "pop@17.96",
+    "pop@18.62"
+   ],
+   "shot": "S05",
+   "stage": "white",
+   "start": 16.08,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (black->white)",
+   "visual": {
+    "asset": "a03 datacenter-baltic.jpg",
+    "framing": "landscape data-center card centre; four word-chips stack below it, one per grievance",
+    "type": "image"
+   },
+   "vo": "Voters were angry about prices, tariffs, AI data centers, and the Iran war."
+  },
+  {
+   "beat": "BEAT 2",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C6"
+   ],
+   "credit": null,
+   "end": 22.5,
+   "motion": [
+    "ballot slip slides in, 'AI' checkbox ticks at 21.22",
+    "slow push-in"
+   ],
+   "on_screen": [
+    "AI WAS ON THE BALLOT (hero, 'AI' in accent yellow, at 21.22, word 'AI')"
+   ],
+   "sfx": [
+    "pop@20.10 (IRAN WAR chip from S05)",
+    "ding@21.22"
+   ],
+   "shot": "S06",
+   "stage": "black",
+   "start": 19.56,
+   "state": "locked",
+   "transition_in": "quick slide/whip 0.2s (contrast \u2014 first whip)",
+   "visual": {
+    "asset": "code-rendered",
+    "framing": "ballot slip centre-frame, 'AI' checkbox ticks; hero line below",
+    "type": "code-rendered"
+   },
+   "vo": "AI was on the ballot."
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C7"
+   ],
+   "credit": null,
+   "end": 26.8,
+   "motion": [
+    "chip push-in 1.00->1.06",
+    "red BANNED stamp slams at 25.24"
+   ],
+   "on_screen": [
+    "2022 (mono, at 23.16)",
+    "BANNED (red stamp, at 25.24, word 'banned')"
+   ],
+   "sfx": [
+    "pop@23.16",
+    "hit@25.24"
+   ],
+   "shot": "S07",
+   "stage": "black",
+   "start": 22.98,
+   "state": "locked",
+   "transition_in": "hard cut",
+   "visual": {
+    "asset": "a07 (code-rendered chip)",
+    "framing": "gold chip centre-frame (recurring object, state 1); red stamp over it",
+    "type": "code-rendered"
+   },
+   "vo": "Since 2022, America has banned its best chips from China."
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C7",
+    "C8"
+   ],
+   "credit": null,
+   "end": 29.14,
+   "motion": [
+    "camera tracks along the route line",
+    "straight dashed line visibly BENDS at 27.84-28.34"
+   ],
+   "on_screen": [],
+   "sfx": [
+    "whoosh@27.84 (the bend)"
+   ],
+   "shot": "S08",
+   "stage": "white",
+   "start": 26.8,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (black->white)",
+   "visual": {
+    "asset": "a07 (code-rendered route diagram)",
+    "framing": "route diagram: USA blue dot -> straight dashed line to Beijing red dot; the line bends away on 'don't fly straight'",
+    "type": "code-rendered"
+   },
+   "vo": "But the chips don't fly straight to Beijing."
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C8"
+   ],
+   "credit": null,
+   "end": 32.2,
+   "motion": [
+    "route nodes light up one per word",
+    "arcs draw in, thickness = importance (v20 grammar)"
+   ],
+   "on_screen": [
+    "SINGAPORE (gold node lights at 30.28)",
+    "MALAYSIA (grey node lights at 31.08)",
+    "THAILAND (grey node lights at 31.90)"
+   ],
+   "sfx": [
+    "ding@30.28",
+    "ding@31.08",
+    "ding@31.90"
+   ],
+   "shot": "S09a",
+   "stage": "white",
+   "start": 29.14,
+   "state": "locked",
+   "transition_in": "hard cut (same stage, diagram gains labels)",
+   "visual": {
+    "asset": "a07 (code-rendered route diagram)",
+    "framing": "full route: USA -> Singapore (gold, largest) -> Malaysia -> Thailand -> Beijing; arcs between nodes",
+    "type": "code-rendered"
+   },
+   "vo": "They go through Singapore, Malaysia, Thailand,"
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C8"
+   ],
+   "credit": "Wikimedia Commons, CC BY-SA 4.0 (publish pack only)",
+   "end": 34.58,
+   "motion": [
+    "push-in 1.00->1.08 on the port card"
+   ],
+   "on_screen": [
+    "NO US RULES HERE (at 32.46, word 'Singapore')"
+   ],
+   "sfx": [
+    "pop@32.46"
+   ],
+   "shot": "S09b",
+   "stage": "white",
+   "start": 32.2,
+   "state": "locked",
+   "transition_in": "hard cut",
+   "visual": {
+    "asset": "a02 singapore-port-panorama.jpg (9:16 crop of the Pasir Panjang terminal section)",
+    "framing": "port panorama card, push-in; gold Singapore node badge over it",
+    "type": "image"
+   },
+   "vo": "and Singapore doesn't enforce American rules."
+  },
+  {
+   "beat": "BEAT 4",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C10"
+   ],
+   "credit": "Image: NVIDIA (publish pack only)",
+   "end": 41.06,
+   "motion": [
+    "zoom punch 1.00->1.12 on 'backfired' (35.62)",
+    "count-up 0->4.5, 1.0s, from 38.94",
+    "slow push-in on the H200 card"
+   ],
+   "on_screen": [
+    "$4.5B WRITE-OFF (count-up at 38.94, word '$4'; 'WRITE-OFF' lands at 40.52)"
+   ],
+   "sfx": [
+    "hit@35.62 (pattern interrupt)",
+    "ding@38.94"
+   ],
+   "shot": "S10",
+   "stage": "black",
+   "start": 35.34,
+   "state": "locked",
+   "transition_in": "PATTERN INTERRUPT: stage flip (white->black) + zoom punch + hit (51% of runtime)",
+   "visual": {
+    "asset": "a04 nvidia-h200-official.jpg",
+    "framing": "HGX H200 board render on a black card, centre; hero number below",
+    "type": "image"
+   },
+   "vo": "The ban backfired. Nvidia lost the China market, a $4.5 billion write-off."
+  },
+  {
+   "beat": "BEAT 4",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C10"
+   ],
+   "credit": "Image: NVIDIA (publish pack only)",
+   "end": 45.98,
+   "motion": [
+    "count-up 0->600,000, 1.2s, from 41.76",
+    "chip glyphs stack into a wall as the counter runs",
+    "slow zoom-out revealing the wall"
+   ],
+   "on_screen": [
+    "600,000 CHIPS STUCK (count-up at 41.76)",
+    "HONG KONG (tag at 44.54)",
+    "UNSOLD. (stamp at 45.48)"
+   ],
+   "sfx": [
+    "ding@41.76",
+    "tick as chips stack",
+    "hit@45.48"
+   ],
+   "shot": "S11",
+   "stage": "black",
+   "start": 41.06,
+   "state": "locked",
+   "transition_in": "hard cut (same stage, same card, internal change)",
+   "visual": {
+    "asset": "a04 nvidia-h200-official.jpg (small, corner) + code-rendered chip wall",
+    "framing": "counter centre; wall of chip glyphs builds below it; H200 card small in corner",
+    "type": "image + code-rendered"
+   },
+   "vo": "Six hundred thousand H200 chips are sitting in Hong Kong, unsold."
+  },
+  {
+   "beat": "BEAT 4",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C11"
+   ],
+   "credit": "Photo: Huawei, via Sixth Tone (publish pack only)",
+   "end": 50.06,
+   "motion": [
+    "push-in 1.00->1.08 on the Ascend photo card",
+    "count-up 0->812,000, 1.0s, from 47.16"
+   ],
+   "on_screen": [
+    "HUAWEI 812,000 (count-up at 47.16, word '812')"
+   ],
+   "sfx": [
+    "ding@47.16"
+   ],
+   "shot": "S12",
+   "stage": "white",
+   "start": 45.98,
+   "state": "locked",
+   "transition_in": "quick slide/whip 0.2s (contrast \u2014 second whip)",
+   "visual": {
+    "asset": "a05 sixthtone-879.jpg",
+    "framing": "Ascend 910 launch photo card centre; count-up below. NOTE: photo is the 2019 Ascend 910 launch \u2014 the visual for Huawei's Ascend line. Do NOT caption it 910C.",
+    "type": "image"
+   },
+   "vo": "Huawei shipped 812,000 of its own Ascend cards last year."
+  },
+  {
+   "beat": "BEAT 5",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C9"
+   ],
+   "credit": "Photo: Mike Peel, CC BY-SA 4.0 (publish pack only)",
+   "end": 54.66,
+   "motion": [
+    "push-in on the Capitol card",
+    "two bill document cards slide in at 53.12"
+   ],
+   "on_screen": [
+    "BIPARTISAN (at 54.20, word 'bipartisan')"
+   ],
+   "sfx": [
+    "whoosh@53.12 (bill cards slide in)",
+    "pop@54.20"
+   ],
+   "shot": "S13",
+   "stage": "white",
+   "start": 50.54,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (black->white)",
+   "visual": {
+    "asset": "a01 capitol-2012.jpg (small, top) + a08 bill cards (code-rendered)",
+    "framing": "Capitol card top; two document cards below: 'AI OVERWATCH ACT' and 'CHIP SECURITY ACT'. Both labelled BILL \u2014 neither is law.",
+    "type": "image + code-rendered"
+   },
+   "vo": "Now the new Congress writes the next rules. The two big bills are bipartisan,"
+  },
+  {
+   "beat": "BEAT 5",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C9",
+    "C12"
+   ],
+   "credit": null,
+   "end": 59.72,
+   "motion": [
+    "REPUBLICAN (red) and DEMOCRAT (blue) chips converge into one TOGETHER chip at 56.68",
+    "two generation bars render: H200 vs Rubin, 2 generations apart, at 58.40",
+    "slow push-in"
+   ],
+   "on_screen": [
+    "TOGETHER (chips converge at 56.68, word 'together')",
+    "2 GENERATIONS BEHIND (at 58.40, word 'two')"
+   ],
+   "sfx": [
+    "ding@55.38",
+    "ding@56.32",
+    "pop@56.68",
+    "ding@58.40"
+   ],
+   "shot": "S14",
+   "stage": "black",
+   "start": 54.66,
+   "state": "locked",
+   "transition_in": "hard cut + stage flip (white->black)",
+   "visual": {
+    "asset": "code-rendered (word chips + generation bars)",
+    "framing": "two word-chips converge centre-frame; generation bars below",
+    "type": "code-rendered"
+   },
+   "vo": "a Republican and a Democrat, together. Keeping China two generations behind."
+  },
+  {
+   "beat": "PAYOFF",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C8",
+    "C12"
+   ],
+   "credit": null,
+   "end": 65.66,
+   "motion": [
+    "route diagram returns (recurring object, state 3)",
+    "a visible GAP opens in the line at 62.98",
+    "gold fills the gap at 64.58",
+    "slow push-in on the gap"
+   ],
+   "on_screen": [
+    "THE GAP IS THE STORY (at 62.98, word 'gap')"
+   ],
+   "sfx": [
+    "hit@62.98",
+    "whoosh@64.58 (gold fills the gap)"
+   ],
+   "shot": "S15",
+   "stage": "black",
+   "start": 60.34,
+   "state": "locked",
+   "transition_in": "hard cut",
+   "visual": {
+    "asset": "a07 (code-rendered route diagram)",
+    "framing": "the same route as S08/S09a \u2014 now with a broken segment between USA and China; the gap fills gold as 'Asia is filling it' is spoken",
+    "type": "code-rendered"
+   },
+   "vo": "America didn't lose to China. It lost to the gap in its own rules. And Asia is filling it."
+  },
+  {
+   "beat": "LOOP",
+   "caption_mode": "word-highlight",
+   "claim": [
+    "C8"
+   ],
+   "credit": null,
+   "end": 68.58,
+   "motion": [
+    "static hold with slow 1.05x push",
+    "no transition out (loop-friendly last frame)"
+   ],
+   "on_screen": [
+    "SINGAPORE. (hero, at 66.24, word 'Singapore')"
+   ],
+   "sfx": [
+    "pop@66.24"
+   ],
+   "shot": "S16",
+   "stage": "black",
+   "start": 66.24,
+   "state": "locked",
+   "transition_in": "hard cut",
+   "visual": {
+    "asset": "a07 (code-rendered chip + route)",
+    "framing": "echo of S01 frame 1: gold chip + route, Singapore node glowing gold \u2014 the same composition as the first frame, so the loop is seamless",
+    "type": "code-rendered"
+   },
+   "vo": "Singapore. Follow for what happens next."
+  }
+ ],
+ "state": "locked",
+ "timing_source": "03-assets/audio/words.json (whisper small, word_timestamps=True; transcript exact 170/170; VO 68.79s)"
+}

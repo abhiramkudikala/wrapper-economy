@@ -1,0 +1,138 @@
+{
+ "duration_s": 67.17,
+ "fps": 30,
+ "hook": "Number one in the world. And $26.54 a task. The most expensive win in AI.",
+ "project": "claude-fable-5-2",
+ "shots": [
+  {
+   "duration": 12.1,
+   "end": 12.1,
+   "enter": "none",
+   "layout": "Giant equation centred, white on black. Big Anton 1637 top; KineticText 'A PUZZLE IN A BOOK MARGIN.'; equation builds part by part on its words; 'n > 2' below.",
+   "on_screen": [
+    "1637 big tag (at 0.00, shot start)",
+    "1637 underline draws (at 0.00, shot start)",
+    "A PUZZLE IN A BOOK MARGIN. line (at 2.76, word 'a')",
+    "Equation a^n (at 6.54, word 'a')",
+    "Equation + b^n (at 7.54, word 'plus')",
+    "Equation = c^n (at 8.78, word 'equals')",
+    "n > 2 (at 10.28, word 'N')"
+   ],
+   "shot": "S01",
+   "stage": "dark",
+   "start": 0.0,
+   "title": "FERMAT",
+   "vo": "In sixteen thirty-seven, a mathematician scribbled a puzzle in a book margin. No three whole numbers can satisfy a to the n, plus b to the n, equals c to the n, when n is bigger than two."
+  },
+  {
+   "duration": 6.06,
+   "end": 18.16,
+   "enter": "slide",
+   "layout": "Timeline left (1637 -> 1994), big 357 YEARS count-up centre.",
+   "on_screen": [
+    "Timeline 1637 dot (at 0.00, shot start)",
+    "357 YEARS count-up LANDS (at 0.60, word '357')",
+    "WILES \u00b7 1994 tag (at 3.14, word 'Andrew')",
+    "Timeline 1994 dot (at 4.56, word '1994.')"
+   ],
+   "shot": "S02",
+   "stage": "dark",
+   "start": 12.1,
+   "title": "357 YEARS",
+   "vo": "Humans took three hundred fifty-seven years to prove it. Andrew Wiles finished it in nineteen ninety-four."
+  },
+  {
+   "duration": 8.88,
+   "end": 27.04,
+   "enter": "whip",
+   "layout": "Giant 30 HOURS count-up; NOT A NEW PROOF chip; paper card EVERY STEP VERIFIED / FORMALISED IN LEAN.",
+   "on_screen": [
+    "30 HOURS count-up LANDS (at 2.98, word '30')",
+    "30 HOURS underline draws (at 2.98, word '30')",
+    "NOT A NEW PROOF chip (at 4.14, word 'Not')",
+    "EVERY STEP VERIFIED card (at 7.04, word 'every')"
+   ],
+   "shot": "S03",
+   "stage": "dark",
+   "start": 18.16,
+   "title": "30 HOURS",
+   "vo": "Last week, an AI formalised that proof in thirty hours. Not a new proof \u2014 a computer-checked formalisation, every step verified in Lean."
+  },
+  {
+   "duration": 9.06,
+   "end": 36.1,
+   "enter": "black-cut",
+   "layout": "Pure black stage. 'THAT AI IS' opens the shot (VO words); FABLE 5.2 hero; price row $8 IN / $40 OUT per 1M tokens; 30% FASTER / 20% CHEAPER chips; 13 OF 15 count-up; source tag.",
+   "on_screen": [
+    "THAT AI IS line (at 0.00, word 'That')",
+    "THAT AI IS underline draws (at 0.00, shot start)",
+    "FABLE 5.2 reveal (at 1.08, word 'Fable')",
+    "Price row $8 IN / $40 OUT (at 2.68, word '30')",
+    "30% FASTER chip (at 2.68, word '30')",
+    "20% CHEAPER chip (at 4.08, word '20')",
+    "ANTHROPIC'S OWN BENCHMARKS tag (at 5.62, word 'Anthropic's')",
+    "13 OF 15 count-up LANDS (at 7.46, word '13')"
+   ],
+   "shot": "S04",
+   "stage": "black",
+   "start": 27.04,
+   "title": "THE REVEAL",
+   "vo": "That AI is Fable five point two. Thirty percent faster, twenty percent cheaper. And on Anthropic's own benchmarks, it wins thirteen of fifteen."
+  },
+  {
+   "duration": 9.32,
+   "end": 45.42,
+   "enter": "fade",
+   "layout": "Horizontal bar chart, Fable bars yellow, rival bar blue. Source tag on top.",
+   "on_screen": [
+    "ANTHROPIC'S OWN BENCHMARKS tag (at 0.00, shot start)",
+    "CODING 49.1% bar (at 0.56, word '49')",
+    "SCIENCE 74.6% bar (at 3.30, word '74')",
+    "ROBOTICS 64.9% bar (at 5.94, word '64')",
+    "FABLE 5.1 \u00b7 27.6% rival bar (at 7.10, word 'against')"
+   ],
+   "shot": "S05",
+   "stage": "dark",
+   "start": 36.1,
+   "title": "THE BENCHMARKS",
+   "vo": "Coding, forty-nine point one percent. Science, seventy-four point six. Robotics, sixty-four point nine, against twenty-seven point six."
+  },
+  {
+   "duration": 8.02,
+   "end": 53.44,
+   "enter": "punch",
+   "layout": "Two-column split \u2014 Gemini card left, Opus card right. BUT NOT EVERYTHING. hero line.",
+   "on_screen": [
+    "BUT NOT EVERYTHING. line (at 0.00, word 'but')",
+    "GEMINI card (at 1.56, word 'Gemini')",
+    "OPUS card (at 3.96, word 'Opus')"
+   ],
+   "shot": "S06",
+   "stage": "dark",
+   "start": 45.42,
+   "title": "THE HONEST LOSSES",
+   "vo": "But not everything. Gemini wins AutomationBench. And Opus still leads knowledge-work Elo, eighteen hundred to seventeen eighty-five."
+  },
+  {
+   "duration": 13.73,
+   "end": 67.17,
+   "enter": "slide",
+   "layout": "Full-screen 65 count-up (the dealt moment), then $26.54 in red. Artificial Analysis, independent.",
+   "on_screen": [
+    "THE INDEPENDENT VERDICT tag (at 1.10, word 'independent')",
+    "65 count-up LANDS (at 5.82, word '65.'), counting from shot start",
+    "5 CLEAR OF CARBON \u00b7 60 chip (at 7.20, word 'Five')",
+    "$26.54 reveal (at 9.12, word '$26')",
+    "PER TASK tag (at 9.12, word '$26')",
+    "MOST EXPENSIVE WIN IN AI chip (at 11.70, word 'most')"
+   ],
+   "shot": "S07",
+   "stage": "dark",
+   "start": 53.44,
+   "title": "THE INDEPENDENT VERDICT",
+   "vo": "And the independent verdict? Artificial Analysis ranks Fable number one in the world, at sixty-five. Five clear of Carbon. But at twenty-six dollars fifty-four a task, it's the most expensive win in AI."
+  }
+ ],
+ "title": "Number One. And the Priciest Win in AI.",
+ "total_frames": 2015
+}

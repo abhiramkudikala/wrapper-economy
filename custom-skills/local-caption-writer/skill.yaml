@@ -1,0 +1,21 @@
+name: local_caption_writer
+title: Local caption writer
+description: Write working captions for The Wrapper Economy — first line wins the tap, one goal per caption, voice-native, mechanics correct per platform. Use for Instagram captions, LinkedIn post bodies, and any caption-length text. Deliver 2–3 distinct options, recommend one.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_caption_writer:9b2399a6e87ebeedd205b086e692cd80a286d06ce15fcfc44c0792b71ca2b594
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window fails or stalls on a hook-writer reference; caption drafts keep succeeding at the pre-change baseline.
+    window_days: 21
+  rationale: 'Reference repair under the same finding: local_caption_writer''s Step 3 pointed workers at the retired `hook-writer` name. Updated to the merged hooks skill so the retirement does not orphan the reference.'
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce
+  status: active

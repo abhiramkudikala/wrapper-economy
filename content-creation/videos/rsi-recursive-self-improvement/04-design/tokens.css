@@ -1,0 +1,24 @@
+/* RSI — Recursive Self-Improvement — design tokens
+   Dark neural stage. 9:16, 1080x1920, 30fps. Captions Inter 800, active word on solid orange. */
+:root {
+  --bg: #0A0E1A;
+  --bg-alt: #0B0D10;
+  --text: #F5F5F2;
+  --muted: #9AA0A6;
+  --accent: #FF6416;      /* explainer orange — active-word boxes, CTAs */
+  --accent-blue: #4D7CFE; /* Gemini blue — secondary, data */
+  --good: #3DDC97;        /* progress / done */
+  --bad: #FF4D4D;         /* fear / catch — rationed */
+  --highlighter: #FFD400; /* marker-sweep on paper titles + key phrases */
+  --paper: #E9E7E2;       /* paper evidence cards */
+  --paper-ink: #141414;
+  --font-hero: "Anton", "Archivo Black", sans-serif;
+  --font-caption: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-paper: "Fraunces", "Playfair Display", serif;
+  --safe-top: 220px;
+  --safe-bottom: 380px;
+  --safe-left: 60px;
+  --safe-right: 120px;
+  --caption-y: 1250px;
+}

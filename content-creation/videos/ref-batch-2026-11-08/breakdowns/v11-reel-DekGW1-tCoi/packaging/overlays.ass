@@ -1,0 +1,100 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,59,&H006E4A36,&H0000FFFF,&H00BBC2CE,&H00000000,0,0,0,0,100,100,0,-3,1,1,0,5,0,0,0,1
+Style: subtitle_2,Sans,84,&H00575053,&H0000FFFF,&H00A09C9D,&H00000000,0,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+Style: label_3,Sans,39,&H00B6B4B5,&H0000FFFF,&H00BCB6B6,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_4,Sans,169,&H00975F39,&H0000FFFF,&H00302C30,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_5,Sans,14,&H00BCCCE4,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_6,Sans,14,&H00BEACA4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_7,Sans,18,&H00CEC8C8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_8,Sans,16,&H008A8993,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: huazi_9,Sans,223,&H00EEEFEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-12,1,0,0,5,0,0,0,1
+Style: label_10,Sans,12,&H00D6D2D3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_11,Sans,113,&H003E3939,&H0000FFFF,&H0087858F,&H00000000,0,0,0,0,100,100,0,2,1,1,0,5,0,0,0,1
+Style: subtitle_12,Sans,33,&H002F3039,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_13,Sans,21,&H00A2A3AC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_14,Sans,129,&H00302F4D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_15,Sans,145,&H00605A62,&H0000FFFF,&H002E2D3E,&H00000000,0,0,0,0,100,100,0,1,1,2,0,5,0,0,0,1
+Style: label_16,Sans,139,&H0057545F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_17,Sans,19,&H00A0949C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,28,&H00D1AD9C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_19,Sans,59,&H00575053,&H0000FFFF,&H00A09C9D,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_20,Sans,19,&H00FDEEDD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_21,Sans,137,&H002B2B45,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_22,Sans,154,&H002C2930,&H0000FFFF,&H00403F55,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: label_23,Sans,19,&H00828493,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,66,&H00575053,&H0000FFFF,&H00A09C9D,&H00000000,0,0,0,0,100,100,0,2,1,1,0,5,0,0,0,1
+Style: subtitle_25,Sans,17,&H002F3039,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_26,Sans,21,&H009A969C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_27,Sans,18,&H00DBE0E5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_28,Sans,18,&H00B4B0B7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_29,Sans,15,&H009B979E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,51,&H00E4E4E4,&H0000FFFF,&H009A9291,&H00000000,0,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+Style: subtitle_31,Sans,62,&H00575053,&H0000FFFF,&H00A09C9D,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_32,Sans,41,&H004C4651,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_33,Sans,64,&H00484142,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_34,Sans,14,&H00746361,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,16,&H002F3039,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: label_36,Sans,15,&H00ACAAB1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_37,Sans,17,&H009A9CA7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,14,&H002F3039,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_39,Sans,15,&H00BAB5B8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_40,Sans,20,&H00787476,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_41,Sans,14,&H0087848A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: huazi_42,Sans,61,&H005E5555,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: label_43,Sans,73,&H00050362,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,50,&H00575053,&H0000FFFF,&H00A09C9D,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: huazi_45,Sans,53,&H00737484,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:02.20,subtitle_1,,0,0,0,,{\pos(220,438)}Your
+Dialogue: 0,0:00:00.50,0:00:01.80,subtitle_2,,0,0,0,,{\pos(357,510)\fad(200,200)}content
+Dialogue: 1,0:00:00.50,0:00:02.10,label_3,,0,0,0,,{\pos(511,621)}iS
+Dialogue: 1,0:00:01.00,0:00:01.10,label_4,,0,0,0,,{\pos(616,210)}H
+Dialogue: 1,0:00:01.00,0:00:01.10,label_5,,0,0,0,,{\pos(350,169)}ntontotheccitngprocot
+Dialogue: 1,0:00:01.00,0:00:01.10,label_6,,0,0,0,,{\pos(357,186)}tunaranaton
+Dialogue: 1,0:00:01.00,0:00:01.60,label_7,,0,0,0,,{\pos(358,312)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}ROCEL
+Dialogue: 1,0:00:01.00,0:00:01.10,label_8,,0,0,0,,{\pos(672,564)}XZ
+Dialogue: 1,0:00:01.00,0:00:01.10,huazi_9,,0,0,0,,{\pos(118,1073)}出
+Dialogue: 1,0:00:01.50,0:00:01.60,label_10,,0,0,0,,{\pos(308,313)}DAI
+Dialogue: 1,0:00:02.00,0:00:02.10,label_11,,0,0,0,,{\pos(300,657)}content\NIADIOIDLE
+Dialogue: 0,0:00:02.40,0:00:03.60,subtitle_12,,0,0,0,,{\pos(339,808)}VideoEditing-
+Dialogue: 1,0:00:02.40,0:00:03.10,label_13,,0,0,0,,{\pos(437,873)}Videoediting isthecreativeprocessof\Nselecting,arranging,andrefining\Nfootage to craft coherent,engaging\Nvisualnarrativesforaudiences
+Dialogue: 1,0:00:02.50,0:00:02.60,label_14,,0,0,0,,{\pos(247,168)}MIQIDLE
+Dialogue: 1,0:00:02.50,0:00:02.60,label_15,,0,0,0,,{\pos(250,286)}HDIDLL
+Dialogue: 1,0:00:02.90,0:00:03.20,label_16,,0,0,0,,{\pos(240,223)}JOIDIE\NDIDLL
+Dialogue: 1,0:00:02.90,0:00:03.20,label_17,,0,0,0,,{\pos(388,912)}visualnarrativesforaudiences
+Dialogue: 0,0:00:03.00,0:00:03.60,subtitle_18,,0,0,0,,{\pos(613,246)}X4
+Dialogue: 0,0:00:03.00,0:00:03.60,subtitle_19,,0,0,0,,{\pos(430,612)}not ag Editing
+Dialogue: 1,0:00:03.00,0:00:03.10,label_20,,0,0,0,,{\pos(411,887)}footage to craftcoherent,engaging
+Dialogue: 1,0:00:03.40,0:00:03.60,label_21,,0,0,0,,{\pos(248,168)}QIDLE
+Dialogue: 1,0:00:03.40,0:00:03.60,label_22,,0,0,0,,{\pos(231,282)}OIDLE
+Dialogue: 1,0:00:03.40,0:00:04.00,label_23,,0,0,0,,{\pos(390,886)}selecting,arranging,andreiing\Nfootage to craft coherent,ehgaging\NVisualnarrativesforaudiences
+Dialogue: 0,0:00:03.50,0:00:03.60,subtitle_24,,0,0,0,,{\pos(346,661)}problem
+Dialogue: 0,0:00:03.50,0:00:03.60,subtitle_25,,0,0,0,,{\pos(404,836)}Video editing is the creative process of
+Dialogue: 1,0:00:05.00,0:00:05.70,label_26,,0,0,0,,{\pos(154,880)}fe\Nbity,alowingsystemsto
+Dialogue: 1,0:00:05.00,0:00:05.10,label_27,,0,0,0,,{\pos(152,918)}topreaure.gowth,andchange
+Dialogue: 1,0:00:05.00,0:00:05.10,label_28,,0,0,0,,{\pos(141,935)}agopsdyersecontextsand
+Dialogue: 1,0:00:05.90,0:00:06.20,label_29,,0,0,0,,{\pos(216,915)}felbityalowingsyetemsto\Nopeatecoherentiy whileadapting\Ntopresure.growth.andchange\Nacos.diversecontextsand\Neaofelstencs.
+Dialogue: 0,0:00:07.00,0:00:08.70,subtitle_30,,0,0,0,,{\pos(325,500)}jfyour script is
+Dialogue: 0,0:00:07.50,0:00:08.80,subtitle_31,,0,0,0,,{\pos(348,635)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Weak
+Dialogue: 1,0:00:10.90,0:00:11.10,label_32,,0,0,0,,{\pos(288,724)}lnidesthe
+Dialogue: 1,0:00:11.00,0:00:12.30,label_33,,0,0,0,,{\pos(348,763)}hides the\NProblem
+Dialogue: 1,0:00:13.30,0:00:13.60,label_34,,0,0,0,,{\pos(180,737)}Structure-\NStructureistheorganized\Nanangementofparts withina\Nandmeaningitprovidesa\Nframeworkthatguideshow\Neemetsreate,nractandendure\Novertime.Fourdinarchitecture,\Nstructurebalancesorderand
+Dialogue: 0,0:00:13.40,0:00:13.70,subtitle_35,,0,0,0,,{\pos(160,811)}aggebogyandidea\Nferbiyalowingaytemsto
+Dialogue: 1,0:00:13.40,0:00:13.70,label_36,,0,0,0,,{\pos(170,863)}topresre.gowth,andchange\Nacrossdiyersscontextsand
+Dialogue: 1,0:00:13.40,0:00:13.70,label_37,,0,0,0,,{\pos(135,884)}sreacfelsencs
+Dialogue: 0,0:00:13.70,0:00:14.50,subtitle_38,,0,0,0,,{\pos(190,792)}Structureistheorganized\Narrangementofpartswithina\Nwholeapnstabity,funtn\Nandmeaning ltprovidesa\Nelementrelatenteractandendure\Noverfime.Foundinarchitecture,\Nstructurebalancesorder and\Nferbity.alowngoystemsto\Ntopresure.gowth,andchange\Nsvaeaofelcaence.
+Dialogue: 1,0:00:13.80,0:00:14.20,label_39,,0,0,0,,{\pos(168,753)}frameworkthatguideshow
+Dialogue: 1,0:00:13.80,0:00:14.20,label_40,,0,0,0,,{\pos(168,799)}laggebiogyanddas,
+Dialogue: 1,0:00:13.80,0:00:14.20,label_41,,0,0,0,,{\pos(172,876)}acrossdiyersecontexisand
+Dialogue: 1,0:00:15.00,0:00:18.20,huazi_42,,0,0,0,,{\pos(359,194)\fad(200,200)}Want my
+Dialogue: 1,0:00:15.00,0:00:18.60,label_43,,0,0,0,,{\pos(359,504)}SCRIPT
+Dialogue: 0,0:00:15.00,0:00:18.60,subtitle_44,,0,0,0,,{\pos(362,594)}framework
+Dialogue: 1,0:00:17.00,0:00:18.60,huazi_45,,0,0,0,,{\pos(359,983)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}structure

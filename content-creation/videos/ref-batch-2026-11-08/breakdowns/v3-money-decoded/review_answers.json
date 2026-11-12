@@ -1,0 +1,549 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-6.77",
+   "label_probs": {
+    "code_render": 0.5,
+    "anim_2d": 0.35,
+    "ai_video": 0.1,
+    "cg_3d": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Same static cream-paper background (#F4E9DF) in every frame; 89% of adjacent frames are exact duplicates, only local elements move (tool evidence, matches what I see).",
+    "Two flat 2D illustrated characters with stable linework: no deformation, flicker or texture boiling across the shot; poses change by hard swap, not by continuous motion (arms crossed -> open palm -> hand on head).",
+    "Icons pop in/out above the characters with hard cuts: money-desk pictogram with $ signs (0-3.6s), then red crossed-out face icon (3.6-5.5s).",
+    "Word-by-word black captions centred mid-frame (y~40%): 'Victor / how people building real online income without showing face / possible'.",
+    "Character stills may be AI-generated images (consistent branded character, detailed sneakers) but the motion is puppet/rig pose-swapping, not AI video: no temporal flicker. Undecidable from pixels alone."
+   ],
+   "description": "Static cream-paper scene, locked-off. Two white faceless cartoon characters stand side by side: left, varsity-jacket character (black backwards cap, gold MD logo, black/cream jacket, black cargo pants, black-gold sneakers) arms crossed; right, beige-hoodie character (same sneakers) gesturing with an open palm, then touching his head. Above them a flat black icon pops in: a person at a desk with a phone, money bag and floating $ signs (0-3.6s), replaced by a red circle-slash over a masked face (3.6-5.5s). One black word at a time appears centred mid-frame, synced to the voice-over. No camera movement.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "6.77-13.73",
+   "label_probs": {
+    "code_render": 0.5,
+    "anim_2d": 0.35,
+    "ai_video": 0.1,
+    "cg_3d": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "85% duplicate adjacent frames; static cream background; flat colour blocks, 95% of pixels in only 6 colours (tool).",
+    "Only the varsity-jacket character on screen for most of the shot, pointing right; at 13.6s a hard swap to the hoodie character alone, both hands on his head (mind-blown pose). Pose changes are instant swaps of the same illustration, not animated movement.",
+    "No icon above the characters in this segment; captions continue word by word: 'more / possible / biggest digital brands completely faceless / what'.",
+    "Linework perfectly stable frame to frame; no AI-video flicker or deformation."
+   ],
+   "description": "Same static cream scene, now a solo shot: the varsity-jacket character alone, centre-left, pointing right with his left hand while his right hand stays in his pocket (7.3-12.2s). At ~13.6s a hard swap to the beige-hoodie character alone, both hands on his head. No icon graphic in this segment. Word captions continue mid-frame ('biggest digital brands completely faceless'). No camera movement.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "13.73-33.37",
+   "label_probs": {
+    "code_render": 0.5,
+    "anim_2d": 0.35,
+    "ai_video": 0.1,
+    "cg_3d": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "87% duplicate adjacent frames; static background; flat vector icons pop in/out with hard cuts.",
+    "Icons in sequence: 'DIGITAL PRODUCT' chip with a cube (13.8s), red crossed-out face (20.3s), 'TT' text-tool icon in a corner-bracket frame (26.8s), green money stacks + coins + big red question mark (31.7-33.3s).",
+    "Captions word by word: 'digital products run affiliate systems / build content channels / value information not personality / camera no talking head / exactly voice overs text screen footage or AI tools / audience never sees behind / how it money'.",
+    "Characters swap poses by hard cut (pointing, open palm, arms crossed, hand on head); linework stable, no flicker."
+   ],
+   "description": "Both characters back in frame on the same static cream background. A sequence of flat vector icons pops in above them, one per idea: a 'DIGITAL PRODUCT' chip icon, a red prohibition sign over a face, a 'TT' text-tool icon, and green money stacks with a big red question mark (the 'how does it make money' beat, 31.7-33.3s). The varsity character points and gestures; the hoodie character listens arms-crossed. Word captions continue mid-frame. No camera movement.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "33.37-78.20",
+   "label_probs": {
+    "code_render": 0.5,
+    "anim_2d": 0.35,
+    "ai_video": 0.1,
+    "cg_3d": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "86% duplicate adjacent frames; static cream background; icons pop in/out: red crossed-out location pin (48.6s), money + rising-chart monitor (52.8s), 5-star review card, gear + money bag + shush-hand icon (54.7s), famous person on a stage with a crowd (61.2s).",
+    "At 70.5-78.2s a real Instagram profile screenshot is shown as a white card above the characters: 'Money Decoded', 14 posts, 12.7K followers, 5 following, bio 'FOLLOW TO BE A BILLIONAIRE / Wealth - Buisness - Online Income / Explore The system', link thefacelesspagemethod.com/go/ref-eb164ae1fd... (OCR of the card; 'Buisness' is spelled that way on the card).",
+    "Captions word by word through the whole 44.8s: 'systems create guide template a membership product review site traffic and algorithms rest / no face lower risk higher scalability / personal brand attacks location leaks no privacy issues / pure systems work 24/7 / building wealth quietly everyone else fighting attention / the edge most you famous make online / smart build machines don't face / visibility optional flow not setup system personality / if serious building faceless online business linked complete system bio / if to learning'.",
+    "Characters keep swapping the same small set of poses (pointing, thinking hand-on-chin, arms crossed); no continuous animation, no flicker."
+   ],
+   "description": "Longest segment, same static cream scene, both characters. Icon beats above them: crossed-out location pin, money with a rising bar-chart on a monitor, a 5-star review card, a gear with a money bag plus a shushing hand, and a famous person on stage before a crowd. The varsity character points and gestures; the hoodie character thinks (hand on chin) and listens. Final 8 seconds: a screenshot of the Money Decoded Instagram profile (12.7K followers) is displayed as a white card while the caption words finish and the varsity character points at the viewer. No camera movement.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "is_real_material": true,
+     "note": "Instagram profile card for 'Money Decoded' (14 posts, 12.7K followers, 5 following; bio 'FOLLOW TO BE A BILLIONAIRE'; link thefacelesspagemethod.com/go/ref-eb164ae1fd...) shown 70.5-78.2s as the CTA"
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera at all: locked-off 2D template composition, zero pan/tilt/zoom (tool: camera=static, kenburns_score=0). The only 'cuts' are layer toggles - hoodie character exits at 6.8s, returns at 13.7s; icon set changes at 33.4s.",
+   "gear_guess": "Not filmed. Built in a motion-graphics/template editor (CapCut / After Effects style): illustrated character stills + vector icons + word captions."
+  },
+  "lighting": {
+   "lighting_overall": "No lighting: flat 2D illustration on a solid cream paper background (#F4E9DF). Even flat colours, no shadows, no shading except simple cel-style folds on clothing."
+  },
+  "grade": {
+   "grade_overall": "Warm cream ground #F4E9DF; palette is black + white + gold (brand) with red prohibition-circle accents and small green/red icon colour pops (money green, red '?'). Low saturation overall; high-contrast black word captions."
+  },
+  "editing": {
+   "editing": "One continuous static composition for 78.2s - the tool's 4 'shots' (2.3 cuts/min, 19.55s avg) are layout toggles, not edits. Real pace comes from the captions: 124 caption words, one at a time, median 0.50s apart (~1.6 words/s); icon pops every ~5-10s; pose swaps on idea changes. 90 SFX hits (54 pop, 23 ding, 8 whoosh, 5 hit) land on word/icon pops. Hard cuts only, no transitions, no camera moves."
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30fps, 78.2s. Voice-over (male-leaning TTS per tool, ~122.5Hz, 74% of duration) + music bed 94 BPM, F major + 90 SFX. Ends on a profile-screenshot CTA card."
+  }
+ },
+ "cast": {
+  "style": "Flat 2D faceless-character explainer: cream paper background, black/white/gold branded streetwear characters, one-word-at-a-time black captions, flat vector icons popping in above the characters.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "MD (the teacher/host)",
+    "kind": "cartoon",
+    "look": "White faceless round head (two black dot eyes), black baseball cap worn backwards with a gold 'MD' logo, black-and-cream varsity jacket with 'MD MONEY DECODED' on the chest, black cargo pants with a small gold MD, black/gold/white high-top sneakers. Poses: arms crossed, pointing right, open palm, hand in pocket.",
+    "role": "Explainer/host - does almost all the gesturing and pointing; the only character on screen 6.8-13.7s.",
+    "voice": "Male-leaning TTS voice-over, ~122.5 Hz (tool measurement; to confirm by listening whether TTS or human).",
+    "shots": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Victor (to confirm - the word 'Victor' appears on screen at 0.0s; may be this character's name or the person being addressed)",
+    "kind": "cartoon",
+    "look": "White faceless round head (two black dot eyes), beige/cream hoodie with 'MD MONEY DECODED' on the chest, black joggers with a small gold MD, same black/gold/white sneakers as character A. Poses: open-palm gesture, hand on head, both hands on head, arms crossed, thinking hand-on-chin.",
+    "role": "Listener/student - reacts to the host (gestures, holds his head, thinks); absent during the 6.8-13.7s solo-host segment.",
+    "voice": "Same voice-over; this character does not speak on screen.",
+    "shots": [
+     1,
+     3,
+     4
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Nowhere - a plain cream paper background (#F4E9DF) with no location, no set, no depth",
+    "when": "Entire video",
+    "look": "Solid warm-cream background; characters stand full-body in the lower half, icons appear in the upper third, one caption word sits mid-frame at ~40% height.",
+    "shots": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "MD MONEY DECODED brand logo",
+    "note": "Gold 'MD' + 'MONEY DECODED' text on the cap, jacket chest, hoodie chest and pant legs of both characters.",
+    "shots": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "name": "Flat vector icons (pop in above the characters)",
+    "note": "Money-desk pictogram with $ signs; red prohibition circle over a face; DIGITAL PRODUCT chip; TT text-tool icon; money stacks + red '?'; crossed-out location pin; money + rising-chart monitor; 5-star review card; gear + money bag + shush hand; famous person on stage; 24/7 hand.",
+    "shots": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "name": "Money Decoded Instagram profile screenshot",
+    "note": "White profile card: 14 posts, 12.7K followers, 5 following; bio 'FOLLOW TO BE A BILLIONAIRE / Wealth - Buisness - Online Income'; link thefacelesspagemethod.com/go/ref-eb164ae1fd... Shown 70.5-78.2s as the CTA.",
+    "shots": [
+     4
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": true,
+    "what": "Money stacks + coins + big red question-mark icon - the 'how does it make money' visual. Pops in above the characters at 31.7-33.3s, same flat-vector icon system as the rest of the video (not a meme sticker)."
+   }
+  ],
+  "text": [
+   {
+    "id": "text_002",
+    "kind": "label"
+   },
+   {
+    "id": "text_003",
+    "kind": "label"
+   },
+   {
+    "id": "text_004",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_006",
+    "kind": "label"
+   },
+   {
+    "id": "text_007",
+    "kind": "label"
+   },
+   {
+    "id": "text_009",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_010",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_011",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_013",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_014",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_015",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_016",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_017",
+    "kind": "label"
+   },
+   {
+    "id": "text_018",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_019",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_022",
+    "kind": "label"
+   },
+   {
+    "id": "text_023",
+    "kind": "label"
+   },
+   {
+    "id": "text_020",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_024",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_025",
+    "kind": "label"
+   },
+   {
+    "id": "text_026",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_027",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_028",
+    "kind": "label"
+   },
+   {
+    "id": "text_029",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_030",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_031",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_032",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_034",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_035",
+    "kind": "label"
+   },
+   {
+    "id": "text_037",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_038",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_040",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_041",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_042",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_043",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_044",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_045",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_046",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_047",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_048",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_049",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_050",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_051",
+    "kind": "label"
+   },
+   {
+    "id": "text_052",
+    "kind": "label"
+   },
+   {
+    "id": "text_053",
+    "kind": "label"
+   },
+   {
+    "id": "text_054",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_055",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_056",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_057",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_058",
+    "kind": "label"
+   },
+   {
+    "id": "text_059",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_060",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_061",
+    "kind": "label"
+   },
+   {
+    "id": "text_062",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_063",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_064",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_065",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_066",
+    "kind": "label"
+   },
+   {
+    "id": "text_067",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_069",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_070",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_071",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_072",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_073",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_074",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_075",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_076",
+    "kind": "label"
+   },
+   {
+    "id": "text_078",
+    "kind": "label"
+   },
+   {
+    "id": "text_077",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_079",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_080",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_081",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_082",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_083",
+    "kind": "label"
+   },
+   {
+    "id": "text_084",
+    "kind": "label"
+   },
+   {
+    "id": "text_086",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_087",
+    "kind": "label"
+   },
+   {
+    "id": "text_088",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_089",
+    "kind": "subtitle"
+   },
+   {
+    "id": "text_090",
+    "kind": "subtitle"
+   }
+  ],
+  "missed": [
+   {
+    "t0": 70.5,
+    "t1": 78.2,
+    "what": "Instagram profile screenshot card (Money Decoded, 12.7K followers) shown as the end CTA - the tool read its text as subtitle lines but it is one embedded screenshot, not captions.",
+    "where": "Upper half of frame, white card"
+   },
+   {
+    "t0": 0.0,
+    "t1": 78.2,
+    "what": "The word-by-word caption track (124 words, one word at a time, black rounded sans, centred mid-frame) - the tool's 'subtitle' list mostly caught clothing-logo OCR instead; the real captions are the y~0.34-0.44 labels.",
+    "where": "Mid-frame, ~40% height"
+   }
+  ]
+ }
+}

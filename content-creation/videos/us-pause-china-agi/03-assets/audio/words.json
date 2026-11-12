@@ -1,0 +1,802 @@
+[
+ {
+  "word": "20",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "years",
+  "start": 0.26,
+  "end": 0.56
+ },
+ {
+  "word": "in",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "word": "prison",
+  "start": 0.8,
+  "end": 1.08
+ },
+ {
+  "word": "for",
+  "start": 1.08,
+  "end": 1.34
+ },
+ {
+  "word": "building",
+  "start": 1.34,
+  "end": 1.68
+ },
+ {
+  "word": "AI,",
+  "start": 1.68,
+  "end": 2.02
+ },
+ {
+  "word": "that",
+  "start": 2.66,
+  "end": 2.9
+ },
+ {
+  "word": "bill",
+  "start": 2.9,
+  "end": 3.14
+ },
+ {
+  "word": "is",
+  "start": 3.14,
+  "end": 3.4
+ },
+ {
+  "word": "real.",
+  "start": 3.4,
+  "end": 3.7
+ },
+ {
+  "word": "America",
+  "start": 4.3,
+  "end": 4.64
+ },
+ {
+  "word": "is",
+  "start": 4.64,
+  "end": 5.04
+ },
+ {
+  "word": "about",
+  "start": 5.04,
+  "end": 5.26
+ },
+ {
+  "word": "to",
+  "start": 5.26,
+  "end": 5.48
+ },
+ {
+  "word": "debate",
+  "start": 5.48,
+  "end": 5.76
+ },
+ {
+  "word": "pausing",
+  "start": 5.76,
+  "end": 6.22
+ },
+ {
+  "word": "the",
+  "start": 6.22,
+  "end": 6.38
+ },
+ {
+  "word": "future.",
+  "start": 6.38,
+  "end": 6.68
+ },
+ {
+  "word": "China",
+  "start": 7.3,
+  "end": 7.7
+ },
+ {
+  "word": "is",
+  "start": 7.7,
+  "end": 8.0
+ },
+ {
+  "word": "already",
+  "start": 8.0,
+  "end": 8.32
+ },
+ {
+  "word": "building",
+  "start": 8.32,
+  "end": 8.62
+ },
+ {
+  "word": "it.",
+  "start": 8.62,
+  "end": 8.86
+ },
+ {
+  "word": "The",
+  "start": 9.32,
+  "end": 9.44
+ },
+ {
+  "word": "Ban",
+  "start": 9.44,
+  "end": 9.68
+ },
+ {
+  "word": "Artificial",
+  "start": 9.68,
+  "end": 10.28
+ },
+ {
+  "word": "Superintelligence",
+  "start": 10.28,
+  "end": 11.08
+ },
+ {
+  "word": "Act,",
+  "start": 11.08,
+  "end": 11.48
+ },
+ {
+  "word": "introduced",
+  "start": 11.92,
+  "end": 12.32
+ },
+ {
+  "word": "in",
+  "start": 12.32,
+  "end": 12.76
+ },
+ {
+  "word": "September.",
+  "start": 12.76,
+  "end": 13.14
+ },
+ {
+  "word": "It",
+  "start": 13.84,
+  "end": 13.94
+ },
+ {
+  "word": "pauses",
+  "start": 13.94,
+  "end": 14.32
+ },
+ {
+  "word": "any",
+  "start": 14.32,
+  "end": 14.58
+ },
+ {
+  "word": "AI",
+  "start": 14.58,
+  "end": 14.96
+ },
+ {
+  "word": "trained",
+  "start": 14.96,
+  "end": 15.4
+ },
+ {
+  "word": "on",
+  "start": 15.4,
+  "end": 15.66
+ },
+ {
+  "word": "10",
+  "start": 15.66,
+  "end": 15.94
+ },
+ {
+  "word": "to",
+  "start": 15.94,
+  "end": 16.1
+ },
+ {
+  "word": "the",
+  "start": 16.1,
+  "end": 16.2
+ },
+ {
+  "word": "25th",
+  "start": 16.2,
+  "end": 16.76
+ },
+ {
+  "word": "operations",
+  "start": 16.76,
+  "end": 17.32
+ },
+ {
+  "word": "until",
+  "start": 17.32,
+  "end": 18.04
+ },
+ {
+  "word": "a",
+  "start": 18.04,
+  "end": 18.22
+ },
+ {
+  "word": "new",
+  "start": 18.22,
+  "end": 18.42
+ },
+ {
+  "word": "department",
+  "start": 18.42,
+  "end": 18.82
+ },
+ {
+  "word": "of",
+  "start": 18.82,
+  "end": 19.04
+ },
+ {
+  "word": "artificial",
+  "start": 19.04,
+  "end": 19.44
+ },
+ {
+  "word": "intelligence",
+  "start": 19.44,
+  "end": 20.22
+ },
+ {
+  "word": "says",
+  "start": 20.22,
+  "end": 20.5
+ },
+ {
+  "word": "go,",
+  "start": 20.5,
+  "end": 20.8
+ },
+ {
+  "word": "and",
+  "start": 21.3,
+  "end": 21.52
+ },
+ {
+  "word": "it",
+  "start": 21.52,
+  "end": 21.66
+ },
+ {
+  "word": "is",
+  "start": 21.66,
+  "end": 21.78
+ },
+ {
+  "word": "not",
+  "start": 21.78,
+  "end": 21.98
+ },
+ {
+  "word": "alone.",
+  "start": 21.98,
+  "end": 22.26
+ },
+ {
+  "word": "Democrats",
+  "start": 22.86,
+  "end": 23.2
+ },
+ {
+  "word": "take",
+  "start": 23.2,
+  "end": 23.56
+ },
+ {
+  "word": "Congress",
+  "start": 23.56,
+  "end": 23.94
+ },
+ {
+  "word": "in",
+  "start": 23.94,
+  "end": 24.18
+ },
+ {
+  "word": "January",
+  "start": 24.18,
+  "end": 24.56
+ },
+ {
+  "word": "with",
+  "start": 24.56,
+  "end": 24.88
+ },
+ {
+  "word": "a",
+  "start": 24.88,
+  "end": 25.0
+ },
+ {
+  "word": "flood",
+  "start": 25.0,
+  "end": 25.24
+ },
+ {
+  "word": "of",
+  "start": 25.24,
+  "end": 25.44
+ },
+ {
+  "word": "AI",
+  "start": 25.44,
+  "end": 25.74
+ },
+ {
+  "word": "bills,",
+  "start": 25.74,
+  "end": 26.18
+ },
+ {
+  "word": "power",
+  "start": 26.8,
+  "end": 27.06
+ },
+ {
+  "word": "bills,",
+  "start": 27.06,
+  "end": 27.4
+ },
+ {
+  "word": "independent",
+  "start": 27.4,
+  "end": 28.04
+ },
+ {
+  "word": "testing,",
+  "start": 28.04,
+  "end": 28.7
+ },
+ {
+  "word": "liability",
+  "start": 29.16,
+  "end": 29.5
+ },
+ {
+  "word": "for",
+  "start": 29.5,
+  "end": 29.98
+ },
+ {
+  "word": "harm,",
+  "start": 29.98,
+  "end": 30.34
+ },
+ {
+  "word": "but",
+  "start": 30.7,
+  "end": 30.8
+ },
+ {
+  "word": "nothing",
+  "start": 30.8,
+  "end": 31.12
+ },
+ {
+  "word": "bans",
+  "start": 31.12,
+  "end": 31.54
+ },
+ {
+  "word": "AI",
+  "start": 31.54,
+  "end": 31.82
+ },
+ {
+  "word": "today.",
+  "start": 31.82,
+  "end": 32.24
+ },
+ {
+  "word": "Trump",
+  "start": 32.88,
+  "end": 33.0
+ },
+ {
+  "word": "holds",
+  "start": 33.0,
+  "end": 33.38
+ },
+ {
+  "word": "the",
+  "start": 33.38,
+  "end": 33.56
+ },
+ {
+  "word": "veto.",
+  "start": 33.56,
+  "end": 33.76
+ },
+ {
+  "word": "Overriding,",
+  "start": 34.34,
+  "end": 34.92
+ },
+ {
+  "word": "it",
+  "start": 35.1,
+  "end": 35.1
+ },
+ {
+  "word": "takes",
+  "start": 35.1,
+  "end": 35.34
+ },
+ {
+  "word": "two",
+  "start": 35.34,
+  "end": 35.58
+ },
+ {
+  "word": "thirds",
+  "start": 35.58,
+  "end": 35.84
+ },
+ {
+  "word": "of",
+  "start": 35.84,
+  "end": 36.04
+ },
+ {
+  "word": "both",
+  "start": 36.04,
+  "end": 36.24
+ },
+ {
+  "word": "chambers.",
+  "start": 36.24,
+  "end": 36.72
+ },
+ {
+  "word": "Hearings",
+  "start": 37.36,
+  "end": 37.76
+ },
+ {
+  "word": "are",
+  "start": 37.76,
+  "end": 37.9
+ },
+ {
+  "word": "more",
+  "start": 37.9,
+  "end": 38.06
+ },
+ {
+  "word": "likely",
+  "start": 38.06,
+  "end": 38.4
+ },
+ {
+  "word": "than",
+  "start": 38.4,
+  "end": 38.66
+ },
+ {
+  "word": "laws.",
+  "start": 38.66,
+  "end": 38.94
+ },
+ {
+  "word": "Meanwhile,",
+  "start": 39.5,
+  "end": 39.92
+ },
+ {
+  "word": "the",
+  "start": 40.16,
+  "end": 40.24
+ },
+ {
+  "word": "labs",
+  "start": 40.24,
+  "end": 40.54
+ },
+ {
+  "word": "disagree",
+  "start": 40.54,
+  "end": 40.98
+ },
+ {
+  "word": "on",
+  "start": 40.98,
+  "end": 41.28
+ },
+ {
+  "word": "the",
+  "start": 41.28,
+  "end": 41.38
+ },
+ {
+  "word": "year,",
+  "start": 41.38,
+  "end": 41.64
+ },
+ {
+  "word": "not",
+  "start": 41.88,
+  "end": 42.02
+ },
+ {
+  "word": "the",
+  "start": 42.02,
+  "end": 42.16
+ },
+ {
+  "word": "direction.",
+  "start": 42.16,
+  "end": 42.48
+ },
+ {
+  "word": "Altman",
+  "start": 43.24,
+  "end": 43.54
+ },
+ {
+  "word": "says",
+  "start": 43.54,
+  "end": 43.78
+ },
+ {
+  "word": "we",
+  "start": 43.78,
+  "end": 43.98
+ },
+ {
+  "word": "know",
+  "start": 43.98,
+  "end": 44.16
+ },
+ {
+  "word": "how",
+  "start": 44.16,
+  "end": 44.38
+ },
+ {
+  "word": "to",
+  "start": 44.38,
+  "end": 44.5
+ },
+ {
+  "word": "build",
+  "start": 44.5,
+  "end": 44.74
+ },
+ {
+  "word": "AGI.",
+  "start": 44.74,
+  "end": 45.34
+ },
+ {
+  "word": "Amodai",
+  "start": 45.98,
+  "end": 46.5
+ },
+ {
+  "word": "says",
+  "start": 46.5,
+  "end": 46.72
+ },
+ {
+  "word": "powerful",
+  "start": 46.72,
+  "end": 47.14
+ },
+ {
+  "word": "AI,",
+  "start": 47.14,
+  "end": 47.66
+ },
+ {
+  "word": "2026,",
+  "start": 48.18,
+  "end": 49.14
+ },
+ {
+  "word": "2027.",
+  "start": 49.58,
+  "end": 50.56
+ },
+ {
+  "word": "Hacibus",
+  "start": 51.36,
+  "end": 51.76
+ },
+ {
+  "word": "says",
+  "start": 51.76,
+  "end": 51.98
+ },
+ {
+  "word": "2030.",
+  "start": 51.98,
+  "end": 52.82
+ },
+ {
+  "word": "China",
+  "start": 53.44,
+  "end": 53.78
+ },
+ {
+  "word": "has",
+  "start": 53.78,
+  "end": 54.04
+ },
+ {
+  "word": "no",
+  "start": 54.04,
+  "end": 54.26
+ },
+ {
+  "word": "pause",
+  "start": 54.26,
+  "end": 54.62
+ },
+ {
+  "word": "debate.",
+  "start": 54.62,
+  "end": 54.98
+ },
+ {
+  "word": "Its",
+  "start": 55.32,
+  "end": 55.68
+ },
+ {
+  "word": "plan",
+  "start": 55.68,
+  "end": 56.04
+ },
+ {
+  "word": "is",
+  "start": 56.04,
+  "end": 56.28
+ },
+ {
+  "word": "AI",
+  "start": 56.28,
+  "end": 56.66
+ },
+ {
+  "word": "everywhere,",
+  "start": 56.66,
+  "end": 57.18
+ },
+ {
+  "word": "70",
+  "start": 57.7,
+  "end": 58.08
+ },
+ {
+  "word": "%",
+  "start": 58.08,
+  "end": 58.44
+ },
+ {
+  "word": "adoption",
+  "start": 58.44,
+  "end": 58.9
+ },
+ {
+  "word": "by",
+  "start": 58.9,
+  "end": 59.24
+ },
+ {
+  "word": "2027.",
+  "start": 59.24,
+  "end": 60.36
+ },
+ {
+  "word": "It",
+  "start": 60.94,
+  "end": 61.02
+ },
+ {
+  "word": "builds",
+  "start": 61.02,
+  "end": 61.32
+ },
+ {
+  "word": "while",
+  "start": 61.32,
+  "end": 61.58
+ },
+ {
+  "word": "America",
+  "start": 61.58,
+  "end": 62.0
+ },
+ {
+  "word": "argues.",
+  "start": 62.0,
+  "end": 62.52
+ },
+ {
+  "word": "One",
+  "start": 63.12,
+  "end": 63.36
+ },
+ {
+  "word": "country",
+  "start": 63.36,
+  "end": 63.68
+ },
+ {
+  "word": "is",
+  "start": 63.68,
+  "end": 63.86
+ },
+ {
+  "word": "arguing",
+  "start": 63.86,
+  "end": 64.24
+ },
+ {
+  "word": "about",
+  "start": 64.24,
+  "end": 64.52
+ },
+ {
+  "word": "whether",
+  "start": 64.52,
+  "end": 64.8
+ },
+ {
+  "word": "to",
+  "start": 64.8,
+  "end": 65.0
+ },
+ {
+  "word": "slow",
+  "start": 65.0,
+  "end": 65.24
+ },
+ {
+  "word": "down.",
+  "start": 65.24,
+  "end": 65.62
+ },
+ {
+  "word": "The",
+  "start": 66.04,
+  "end": 66.14
+ },
+ {
+  "word": "other",
+  "start": 66.14,
+  "end": 66.34
+ },
+ {
+  "word": "already",
+  "start": 66.34,
+  "end": 66.74
+ },
+ {
+  "word": "answered.",
+  "start": 66.74,
+  "end": 67.12
+ },
+ {
+  "word": "The",
+  "start": 67.74,
+  "end": 67.84
+ },
+ {
+  "word": "pause.",
+  "start": 67.84,
+  "end": 68.12
+ }
+]

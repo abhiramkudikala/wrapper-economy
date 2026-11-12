@@ -1,0 +1,19 @@
+{
+  "topic": "The Ecosystem Bottleneck: Compute and Orbital Launch",
+  "verified": "2026-11-08, web search (themodelpress.com, Gemral, Pebblous, TechCrunch/NPR via Mundo IA, Zeniteq, Shashi, myindustrynews)",
+  "claims": [
+    {"id": "C1", "claim": "xAI Colossus, Memphis (former Electrolux factory): first 100,000 Nvidia H100 GPUs built in 122 days; doubled to 200,000 in 92 more days.", "source": "themodelpress.com (xAI + Greater Memphis Chamber)", "status": "verified"},
+    {"id": "C2", "claim": "Colossus power: 150 MW grid (TVA approved 150 MW Nov 2024 + 150 MW Feb 2026 = 300 MW total); 14-18 mobile natural-gas turbines as bridge; Tesla Megapack batteries as backup.", "source": "themodelpress.com (MLGW, TVA filings); Gemral", "status": "verified"},
+    {"id": "C3", "claim": "xAI merged into SpaceX; SpaceX's Super Intelligence (SI) segment reported 1.7 GW nameplate compute as of Sep 30, 2026 (SEC filing Oct 20, 2026), up from 1.4 GW June 30 and 0.6 GW a year earlier.", "source": "themodelpress.com (SpaceX Q3 2026 SEC filing)", "status": "verified"},
+    {"id": "C4", "claim": "Google Project Suncatcher prototype launched Oct 1, 2026 on a SpaceX Falcon 9 (Transporter-18 rideshare, Vandenberg). Google announced Oct 30, 2026: first AI response from a data-center-class TPU in orbit — Gemma 4 wrote a haiku, downlinked over Svalbard, Norway.", "source": "Pebblous; Mundo IA (TechCrunch); Zeniteq; Shashi", "status": "verified"},
+    {"id": "C5", "claim": "Suncatcher prototype: 4 TPUs on board, only 1 on at a time, ~20 min max per session, ~1 kW solar power. Next milestone: two interconnected satellites in early 2027 (with Planet Labs), testing optical/laser links.", "source": "Mundo IA; Zeniteq", "status": "verified"},
+    {"id": "C6", "claim": "Suncatcher vision: solar panels up to 8x more productive in orbit; near-constant sunlight; constellation example of 81 satellites in a 1km radius (Google design doc).", "source": "Mundo IA (Google Research design doc)", "status": "verified"},
+    {"id": "C7", "claim": "Suncatcher caveats: this was INFERENCE from a pre-loaded model, not training; vendor announcement with no independent benchmarks; useful operational capability is years away (Google's own researchers).", "source": "myindustrynews; Pebblous", "status": "verified"},
+    {"id": "C8", "claim": "CORRECTION — Colossus is xAI's OWN training cluster for Grok, NOT a rental facility. Other labs rent from AWS/Azure/Google Cloud, not from xAI. The monopoly point is power, not rental: xAI solved power first (gas turbines while the grid caught up).", "source": "themodelpress.com", "status": "verified — thesis correction"}
+  ],
+  "thesis_corrections_for_abhiram": [
+    "'Labs rent Colossus' is wrong — Colossus is xAI's own cluster for Grok. The bottleneck point stands, but the mechanism is power: xAI built 100k GPUs in 122 days because it brought its own gas turbines while the grid took 2 years. Fix the framing to 'power is the bottleneck, not GPUs'.",
+    "Suncatcher is a haiku demo, not a data center — 1 TPU on at a time, 20 minutes max, ~1 kW. The story is the DIRECTION (orbit = free solar + no land), not the scale. Say so plainly.",
+    "The SpaceX dependency is verified and is the sharpest point: Google's satellite flew on a Falcon 9. Every orbital AI attempt rides on SpaceX's rockets."
+  ]
+}

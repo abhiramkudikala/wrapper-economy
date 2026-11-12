@@ -1,0 +1,8269 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 17.1,
+      "text": "AI INTERVIEW PREP",
+      "bbox": [
+        0.0722,
+        0.1172,
+        0.3417,
+        0.0188
+      ],
+      "style": {
+        "fill": "#747372",
+        "fill_name": "grey",
+        "stroke": "#e3e5e2",
+        "stroke_name": "white",
+        "stroke_ratio": 0.015,
+        "weight": 0.053
+      },
+      "style_zh": "grey text, white outline, line height 1.8% (about 35px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 17.1,
+      "text": "What is Vector Database?",
+      "bbox": [
+        0.075,
+        0.1422,
+        0.7139,
+        0.0352
+      ],
+      "style": {
+        "fill": "#14130f",
+        "fill_name": "black",
+        "weight": 0.114
+      },
+      "style_zh": "black text, line height 3.3% (about 63px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 17.1,
+      "text": "How it works?",
+      "bbox": [
+        0.0722,
+        0.1828,
+        0.3069,
+        0.0305
+      ],
+      "style": {
+        "fill": "#656562",
+        "fill_name": "grey",
+        "weight": 0.032
+      },
+      "style_zh": "grey text, line height 3.0% (about 59px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 17.1,
+      "text": "RESUME",
+      "bbox": [
+        0.1875,
+        0.4047,
+        0.0958,
+        0.0164
+      ],
+      "style": {
+        "fill": "#a39d97",
+        "fill_name": "grey",
+        "stroke": "#e7e2dd",
+        "stroke_name": "white",
+        "stroke_ratio": 0.025,
+        "weight": 0.062
+      },
+      "style_zh": "grey text, white outline, line height 1.6% (about 31px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 17.1,
+      "text": "API Engineer",
+      "bbox": [
+        0.1931,
+        0.4328,
+        0.3583,
+        0.0375
+      ],
+      "style": {
+        "fill": "#5a5654",
+        "fill_name": "grey",
+        "weight": 0.106
+      },
+      "style_zh": "grey text, line height 3.7% (about 70px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.7,
+      "t1": 17.1,
+      "text": "CTRL+F",
+      "bbox": [
+        0.1056,
+        0.2664,
+        0.125,
+        0.025
+      ],
+      "style": {
+        "fill": "#34312d",
+        "fill_name": "black",
+        "weight": 0.04
+      },
+      "style_zh": "black text, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.7,
+      "t1": 5.0,
+      "text": "Find...",
+      "bbox": [
+        0.7417,
+        0.2703,
+        0.0736,
+        0.0196
+      ],
+      "style": {
+        "fill": "#9e9991",
+        "fill_name": "grey",
+        "weight": 0.05
+      },
+      "style_zh": "grey text, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.0,
+      "t1": 17.1,
+      "text": "BackendDeveloper",
+      "bbox": [
+        0.25,
+        0.2688,
+        0.2861,
+        0.0241
+      ],
+      "style": {
+        "fill": "#726f6b",
+        "fill_name": "grey",
+        "weight": 0.042
+      },
+      "style_zh": "grey text, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.3,
+      "t1": 16.6,
+      "text": "0results",
+      "bbox": [
+        0.6875,
+        0.2711,
+        0.1319,
+        0.0203
+      ],
+      "style": {
+        "fill": "#9a9590",
+        "fill_name": "grey",
+        "weight": 0.049
+      },
+      "style_zh": "grey text, line height 1.6% (about 31px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.3,
+      "t1": 17.1,
+      "text": "No results found!",
+      "bbox": [
+        0.0736,
+        0.3273,
+        0.3431,
+        0.0281
+      ],
+      "style": {
+        "fill": "#161512",
+        "fill_name": "black",
+        "weight": 0.086
+      },
+      "style_zh": "black text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.7,
+      "t1": 17.1,
+      "text": "REJECTED",
+      "bbox": [
+        0.3153,
+        0.5133,
+        0.307,
+        0.0406
+      ],
+      "style": {
+        "fill": "#1b1612",
+        "fill_name": "black",
+        "stroke": "#cfcbc4",
+        "stroke_name": "white",
+        "stroke_ratio": 0.016,
+        "weight": 0.073
+      },
+      "style_zh": "black text, white outline, line height 4.1% (about 78px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.1,
+      "t1": 17.9,
+      "text": "mb",
+      "bbox": [
+        0.2722,
+        0.1859,
+        0.1056,
+        0.043
+      ],
+      "style": {
+        "fill": "#2a251f",
+        "fill_name": "black",
+        "weight": 0.069
+      },
+      "style_zh": "black text, line height 4.3% (about 83px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.1,
+      "t1": 21.1,
+      "text": "CTRL+F",
+      "bbox": [
+        0.1569,
+        0.5172,
+        0.1417,
+        0.0234
+      ],
+      "style": {
+        "fill": "#e5e1da",
+        "fill_name": "white",
+        "stroke": "#302e2c",
+        "stroke_name": "black",
+        "stroke_ratio": 0.014,
+        "box": true,
+        "box_color": "#161512",
+        "box_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "white text, black outline, black box, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 18.9,
+      "t1": 21.1,
+      "text": "Ja...?",
+      "bbox": [
+        0.2792,
+        0.1867,
+        0.3778,
+        0.0461
+      ],
+      "style": {
+        "fill": "#181410",
+        "fill_name": "black",
+        "weight": 0.065
+      },
+      "style_zh": "black text, line height 4.6% (about 89px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 21.1,
+      "t1": 29.3,
+      "text": "CUTTO:",
+      "bbox": [
+        0.1444,
+        0.1344,
+        0.1681,
+        0.0273
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#1e1914",
+        "fill_name": "black",
+        "stroke": "#d0cdc5",
+        "stroke_name": "white",
+        "stroke_ratio": 0.011,
+        "weight": 0.073
+      },
+      "style_zh": "black text, white outline, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.5,
+      "t1": 28.5,
+      "text": "AI FRESHER",
+      "bbox": [
+        0.0944,
+        0.2312,
+        0.2264,
+        0.0196
+      ],
+      "style": {
+        "fill": "#eeeeee",
+        "fill_name": "white",
+        "stroke": "#2b2a29",
+        "stroke_name": "black",
+        "stroke_ratio": 0.018,
+        "weight": 0.101
+      },
+      "style_zh": "white text, black outline, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.5,
+      "t1": 28.5,
+      "text": "HR SHORTLIST",
+      "bbox": [
+        0.0944,
+        0.2539,
+        0.2139,
+        0.0164
+      ],
+      "style": {
+        "fill": "#777675",
+        "fill_name": "grey",
+        "weight": 0.062
+      },
+      "style_zh": "grey text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.5,
+      "t1": 29.3,
+      "text": "JOINED YESTERDAY",
+      "bbox": [
+        0.0792,
+        0.2977,
+        0.2208,
+        0.0156
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#7d7e7a",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#282623",
+        "highlight_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 23.8,
+      "t1": 28.5,
+      "text": "RESUME",
+      "bbox": [
+        0.5389,
+        0.2211,
+        0.1,
+        0.018
+      ],
+      "style": {
+        "fill": "#aaa89d",
+        "fill_name": "grey",
+        "weight": 0.055
+      },
+      "style_zh": "grey text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 23.8,
+      "t1": 29.3,
+      "text": "API Engineer",
+      "bbox": [
+        0.5417,
+        0.2477,
+        0.1972,
+        0.0242
+      ],
+      "style": {
+        "fill": "#1a1610",
+        "fill_name": "black",
+        "stroke": "#c4c1ba",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.012,
+        "weight": 0.081
+      },
+      "style_zh": "black text, grey outline, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 24.4,
+      "t1": 29.3,
+      "text": "1SEC",
+      "bbox": [
+        0.5458,
+        0.4117,
+        0.125,
+        0.025
+      ],
+      "style": {
+        "fill": "#18160f",
+        "fill_name": "black",
+        "stroke": "#ccc8c1",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.057
+      },
+      "style_zh": "black text, white outline, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 25.5,
+      "t1": 29.3,
+      "text": "SHORTLISTED",
+      "bbox": [
+        0.4833,
+        0.4492,
+        0.2695,
+        0.0312
+      ],
+      "style": {
+        "fill": "#9b9a98",
+        "fill_name": "grey",
+        "stroke": "#e8e7e5",
+        "stroke_name": "white",
+        "stroke_ratio": 0.011,
+        "weight": 0.064
+      },
+      "style_zh": "grey text, white outline, line height 3.0% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 27.1,
+      "t1": 28.5,
+      "text": "BOT",
+      "bbox": [
+        0.0944,
+        0.2562,
+        0.0444,
+        0.0133
+      ],
+      "style": {
+        "fill": "#aeaca9",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 27.7,
+      "t1": 28.5,
+      "text": "Vector",
+      "bbox": [
+        0.0681,
+        0.5422,
+        0.3736,
+        0.0789
+      ],
+      "style": {
+        "fill": "#4b4a47",
+        "fill_name": "grey",
+        "weight": 0.101
+      },
+      "style_zh": "grey text, line height 7.3% (about 140px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.1,
+      "t1": 29.2,
+      "text": "RESUME",
+      "bbox": [
+        0.2125,
+        0.2219,
+        0.0903,
+        0.0156
+      ],
+      "style": {
+        "fill": "#f5f6f4",
+        "fill_name": "white",
+        "weight": 0.091
+      },
+      "style_zh": "white text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.1,
+      "t1": 29.2,
+      "text": "API Engineer",
+      "bbox": [
+        0.2111,
+        0.2477,
+        0.1958,
+        0.0242
+      ],
+      "style": {
+        "fill": "#acadab",
+        "fill_name": "grey",
+        "weight": 0.041
+      },
+      "style_zh": "grey text, line height 2.4% (about 46px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.1,
+      "t1": 29.2,
+      "text": "1SEC",
+      "bbox": [
+        0.2181,
+        0.4125,
+        0.1208,
+        0.0234
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#aba9a6",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 28.1,
+      "t1": 29.3,
+      "text": "SHORTLISTED",
+      "bbox": [
+        0.1528,
+        0.4492,
+        0.2708,
+        0.0312
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#aaaba7",
+        "weight": 0.048
+      },
+      "style_zh": "grey text, line height 3.1% (about 60px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_032",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 28.8,
+      "t1": 29.3,
+      "text": "or",
+      "bbox": [
+        0.0,
+        0.5578,
+        0.1111,
+        0.0492
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#131210",
+        "weight": 0.152
+      },
+      "style_zh": "black text, line height 4.9% (about 94px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_033",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.6,
+      "t1": 35.9,
+      "text": "* AI INTERVIEWS",
+      "bbox": [
+        0.0722,
+        0.1289,
+        0.2208,
+        0.0156
+      ],
+      "style": {
+        "fill": "#888683",
+        "fill_name": "grey",
+        "weight": 0.155
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.7,
+      "t1": 35.1,
+      "text": "RAG√/LAST VIDE0",
+      "bbox": [
+        0.0708,
+        0.3516,
+        0.1195,
+        0.0351
+      ],
+      "style": {
+        "fill": "#201f1c",
+        "fill_name": "black",
+        "weight": 0.041
+      },
+      "style_zh": "black text, line height 1.7% (about 32px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.6,
+      "t1": 32.1,
+      "text": "LAST VIDE0",
+      "bbox": [
+        0.0722,
+        0.3719,
+        0.1181,
+        0.0156
+      ],
+      "style": {
+        "fill": "#93918e",
+        "fill_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 1.4% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 30.4,
+      "t1": 30.5,
+      "text": "口",
+      "bbox": [
+        0.7319,
+        0.1148,
+        0.1292,
+        0.0984
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#e8e7eb",
+        "weight": 0.409
+      },
+      "style_zh": "white text, bold, line height 9.8% (about 189px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_037",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 31.0,
+      "t1": 35.1,
+      "text": "VECTORDB",
+      "bbox": [
+        0.3722,
+        0.3539,
+        0.1806,
+        0.018
+      ],
+      "style": {
+        "fill": "#1b1917",
+        "fill_name": "black",
+        "weight": 0.109
+      },
+      "style_zh": "black text, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 31.0,
+      "t1": 35.1,
+      "text": "NEXT HOT QUESTION",
+      "bbox": [
+        0.3639,
+        0.3742,
+        0.1958,
+        0.0141
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#8b8d8b",
+        "fill_name": "grey",
+        "stroke": "#efeeec",
+        "stroke_name": "white",
+        "stroke_ratio": 0.03,
+        "weight": 0.071
+      },
+      "style_zh": "grey text, white outline, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 33.0,
+      "t1": 35.1,
+      "text": "RAG√",
+      "bbox": [
+        0.0806,
+        0.3516,
+        0.1,
+        0.018
+      ],
+      "style": {
+        "fill": "#201f1c",
+        "fill_name": "black",
+        "stroke": "#d4d2cf",
+        "stroke_name": "white",
+        "stroke_ratio": 0.016,
+        "weight": 0.056
+      },
+      "style_zh": "black text, white outline, line height 1.8% (about 35px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_040",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 32.9,
+      "t1": 35.9,
+      "text": "END",
+      "bbox": [
+        0.7639,
+        0.3516,
+        0.0625,
+        0.0188
+      ],
+      "style": {
+        "fill": "#1f1e1b",
+        "fill_name": "black",
+        "stroke": "#d8d7d3",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.053
+      },
+      "style_zh": "black text, white outline, line height 1.6% (about 31px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 33.6,
+      "t1": 35.9,
+      "text": "TRICK QUESTION",
+      "bbox": [
+        0.6014,
+        0.257,
+        0.2,
+        0.0172
+      ],
+      "style": {
+        "fill": "#be8879",
+        "fill_name": "orange",
+        "stroke": "#f4dfd6",
+        "stroke_name": "white",
+        "stroke_ratio": 0.018,
+        "weight": 0.058
+      },
+      "style_zh": "orange text, white outline, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 35.0,
+      "t1": 35.1,
+      "text": "Most people: clean bowled!",
+      "bbox": [
+        0.2403,
+        0.6992,
+        0.5208,
+        0.0266
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#22211e",
+        "weight": 0.081
+      },
+      "style_zh": "black text, line height 2.7% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 34.7,
+      "t1": 35.9,
+      "text": "VECTORDB-01CTRL+F",
+      "bbox": [
+        0.6361,
+        0.1203,
+        0.3125,
+        0.0133
+      ],
+      "style": {
+        "fill": "#9e9085",
+        "fill_name": "orange",
+        "stroke": "#7d6d5d",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.07,
+        "weight": 0.147
+      },
+      "style_zh": "orange text, grey outline, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 34.7,
+      "t1": 35.8,
+      "text": "*WHAT",
+      "bbox": [
+        0.6333,
+        0.1492,
+        0.0931,
+        0.0156
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#858585",
+        "weight": 0.191
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.7,
+      "t1": 35.8,
+      "text": "TRICK QUESTION",
+      "bbox": [
+        0.1653,
+        0.2594,
+        0.1944,
+        0.0125
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#3c3b3a",
+        "multicolor": true,
+        "highlight_name": "red",
+        "weight": 0.119
+      },
+      "style_zh": "grey text, keywords highlighted in red, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.7,
+      "t1": 35.8,
+      "text": "END",
+      "bbox": [
+        0.3264,
+        0.3523,
+        0.0597,
+        0.0164
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#2b2a27",
+        "weight": 0.091
+      },
+      "style_zh": "black text, line height 1.6% (about 31px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.7,
+      "t1": 35.8,
+      "text": "TORDB",
+      "bbox": [
+        0.0,
+        0.3531,
+        0.1153,
+        0.018
+      ],
+      "style": {
+        "fill": "#1e1d1a",
+        "fill_name": "black",
+        "stroke": "#d3d1cd",
+        "stroke_name": "white",
+        "stroke_ratio": 0.019,
+        "weight": 0.064
+      },
+      "style_zh": "black text, white outline, line height 1.8% (about 35px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.7,
+      "t1": 35.8,
+      "text": "OT QUESTION",
+      "bbox": [
+        0.0,
+        0.3742,
+        0.1208,
+        0.0133
+      ],
+      "style": {
+        "fill": "#8d8b88",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 35.2,
+      "t1": 35.9,
+      "text": "le:cleanbowled!",
+      "bbox": [
+        0.0014,
+        0.6977,
+        0.3208,
+        0.0266
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.091
+      },
+      "style_zh": "black text, line height 2.7% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.3,
+      "t1": 45.6,
+      "text": "*WHATDIDTHEAIDO?",
+      "bbox": [
+        0.0708,
+        0.1484,
+        0.3083,
+        0.0164
+      ],
+      "style": {
+        "fill": "#787878",
+        "fill_name": "grey",
+        "weight": 0.086
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_052",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 38.3,
+      "t1": 45.8,
+      "text": "LAKHSOFRESUMES",
+      "bbox": [
+        0.1014,
+        0.3367,
+        0.2236,
+        0.0156
+      ],
+      "style": {
+        "fill": "#dbdcd7",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#282425",
+        "highlight_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "white text, keywords highlighted in black, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 45.7,
+      "text": "REACT",
+      "bbox": [
+        0.5083,
+        0.4047,
+        0.0514,
+        0.0141
+      ],
+      "style": {
+        "fill": "#acaa9f",
+        "fill_name": "grey",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_058",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 40.4,
+      "text": "PYTHON",
+      "bbox": [
+        0.1917,
+        0.4055,
+        0.0569,
+        0.0133
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#ccc7be"
+      },
+      "style_zh": "white text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_059",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 43.0,
+      "text": "AWS",
+      "bbox": [
+        0.3083,
+        0.4055,
+        0.0347,
+        0.0125
+      ],
+      "style": {
+        "fill": "#b2ada3",
+        "fill_name": "grey",
+        "weight": 0.114
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_060",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 44.6,
+      "text": "API",
+      "bbox": [
+        0.4125,
+        0.4055,
+        0.0347,
+        0.0125
+      ],
+      "style": {
+        "fill": "#cfc9be",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#8a857f",
+        "highlight_name": "grey"
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 40.3,
+      "t1": 44.4,
+      "text": "JAVA",
+      "bbox": [
+        0.0944,
+        0.4047,
+        0.0444,
+        0.0141
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#8a8980",
+        "fill_name": "grey",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_055",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 44.4,
+      "text": "SQL",
+      "bbox": [
+        0.6194,
+        0.4047,
+        0.0361,
+        0.0149
+      ],
+      "style": {
+        "fill": "#ccc7be",
+        "fill_name": "white"
+      },
+      "style_zh": "white text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_056",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 45.0,
+      "text": "NODE",
+      "bbox": [
+        0.7194,
+        0.4047,
+        0.0458,
+        0.0141
+      ],
+      "style": {
+        "fill": "#99938d",
+        "fill_name": "grey",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_057",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 45.6,
+      "text": "AUTH",
+      "bbox": [
+        0.8264,
+        0.4047,
+        0.0431,
+        0.0148
+      ],
+      "style": {
+        "fill": "#c8c2b5",
+        "fill_name": "grey"
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_061",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 40.3,
+      "t1": 45.0,
+      "text": "CACHE",
+      "bbox": [
+        0.0917,
+        0.4445,
+        0.0514,
+        0.0141
+      ],
+      "style": {
+        "fill": "#ece6e2",
+        "fill_name": "white",
+        "weight": 0.141
+      },
+      "style_zh": "white text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_062",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 40.3,
+      "t1": 45.0,
+      "text": "REDIS",
+      "bbox": [
+        0.1944,
+        0.4445,
+        0.0514,
+        0.0156
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#8f8a83",
+        "fill_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_063",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 41.1,
+      "text": "NOHIAd",
+      "bbox": [
+        0.1903,
+        0.4055,
+        0.0597,
+        0.0133
+      ],
+      "style": {
+        "fill": "#c8c3b8",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_064",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "KAFKA",
+      "bbox": [
+        0.2986,
+        0.4445,
+        0.0514,
+        0.0133
+      ],
+      "style": {
+        "fill": "#bfbab1",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_065",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.7,
+      "t1": 45.0,
+      "text": "REST",
+      "bbox": [
+        0.4069,
+        0.4445,
+        0.0445,
+        0.0133
+      ],
+      "style": {
+        "fill": "#a5a198",
+        "fill_name": "grey"
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_066",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.7,
+      "t1": 45.0,
+      "text": "DOCKER",
+      "bbox": [
+        0.5042,
+        0.4445,
+        0.0597,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b2ada3",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_067",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.7,
+      "t1": 45.0,
+      "text": "CI/CD",
+      "bbox": [
+        0.6125,
+        0.4445,
+        0.0528,
+        0.0133
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#c5bfb5",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_068",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.8,
+      "t1": 45.7,
+      "text": "GRAPH",
+      "bbox": [
+        0.7181,
+        0.4445,
+        0.0514,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b5b2ab",
+        "fill_name": "grey",
+        "stroke": "#eae6df",
+        "stroke_name": "white",
+        "stroke_ratio": 0.034,
+        "weight": 0.076
+      },
+      "style_zh": "grey text, white outline, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_069",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.8,
+      "t1": 44.4,
+      "text": "ETL",
+      "bbox": [
+        0.8306,
+        0.4453,
+        0.0333,
+        0.0117
+      ],
+      "style": {
+        "fill": "#d0cdc2",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#8a8780",
+        "highlight_name": "grey"
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_070",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 43.2,
+      "text": "API",
+      "bbox": [
+        0.4125,
+        0.4812,
+        0.0375,
+        0.0109
+      ],
+      "style": {
+        "fill": "#d2cec5",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#938d85",
+        "highlight_name": "grey",
+        "weight": 0.091
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.1% (about 21px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_072",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.8,
+      "t1": 45.0,
+      "text": "LOGS",
+      "bbox": [
+        0.0944,
+        0.4844,
+        0.0431,
+        0.0133
+      ],
+      "style": {
+        "fill": "#aea9a0",
+        "fill_name": "grey"
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_073",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 45.0,
+      "text": "QUEUE",
+      "bbox": [
+        0.1944,
+        0.4844,
+        0.0514,
+        0.0133
+      ],
+      "style": {
+        "fill": "#aea9a0",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_074",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 45.0,
+      "text": "TEST",
+      "bbox": [
+        0.5125,
+        0.4844,
+        0.0431,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b9b5ac",
+        "fill_name": "grey"
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_075",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "LINUX",
+      "bbox": [
+        0.6139,
+        0.4844,
+        0.0486,
+        0.0117
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#c1b9af",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_076",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "JOBS",
+      "bbox": [
+        0.7222,
+        0.4844,
+        0.0417,
+        0.0117
+      ],
+      "style": {
+        "fill": "#8e8984",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_077",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "JSON",
+      "bbox": [
+        0.8278,
+        0.4844,
+        0.0417,
+        0.0117
+      ],
+      "style": {
+        "fill": "#b2ada5",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_078",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 43.4,
+      "text": "S3",
+      "bbox": [
+        0.3139,
+        0.4852,
+        0.0222,
+        0.0102
+      ],
+      "style": {
+        "fill": "#aaa59a",
+        "fill_name": "grey"
+      },
+      "style_zh": "grey text, line height 1.0% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_071",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 43.2,
+      "text": "Engineer",
+      "bbox": [
+        0.3903,
+        0.4812,
+        0.0778,
+        0.0219
+      ],
+      "style": {
+        "fill": "#d6d2cb",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#918b83",
+        "highlight_name": "grey",
+        "weight": 0.045
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_080",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "BILLING",
+      "bbox": [
+        0.2903,
+        0.5234,
+        0.0681,
+        0.0141
+      ],
+      "style": {
+        "fill": "#aea9a4",
+        "fill_name": "grey",
+        "weight": 0.068
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_081",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "SEARCH",
+      "bbox": [
+        0.4014,
+        0.5234,
+        0.0597,
+        0.0133
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#a29e95",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_082",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "INDEX",
+      "bbox": [
+        0.5083,
+        0.5234,
+        0.0514,
+        0.0141
+      ],
+      "style": {
+        "fill": "#b7b4ad",
+        "fill_name": "grey",
+        "weight": 0.068
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_083",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "VECTOR",
+      "bbox": [
+        0.7139,
+        0.5234,
+        0.0597,
+        0.0141
+      ],
+      "style": {
+        "fill": "#eae6df",
+        "fill_name": "white",
+        "weight": 0.068
+      },
+      "style_zh": "white text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_085",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 43.2,
+      "text": "HTTP",
+      "bbox": [
+        0.0944,
+        0.5242,
+        0.0444,
+        0.0117
+      ],
+      "style": {
+        "fill": "#a8a398",
+        "fill_name": "grey",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_086",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "ORH",
+      "bbox": [
+        0.2042,
+        0.5242,
+        0.0347,
+        0.0125
+      ],
+      "style": {
+        "fill": "#a29e95",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_079",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 45.0,
+      "text": "MODEL",
+      "bbox": [
+        0.6125,
+        0.5219,
+        0.0514,
+        0.0156
+      ],
+      "style": {
+        "fill": "#aba79e",
+        "fill_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_084",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "CHUNK",
+      "bbox": [
+        0.8222,
+        0.5234,
+        0.0514,
+        0.0141
+      ],
+      "style": {
+        "fill": "#dedad1",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#908b85",
+        "highlight_name": "grey",
+        "weight": 0.068
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_087",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "PROFILE",
+      "bbox": [
+        0.0847,
+        0.5633,
+        0.0667,
+        0.0133
+      ],
+      "style": {
+        "fill": "#beb7af",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.2% (about 23px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_088",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.0,
+      "t1": 44.4,
+      "text": "RESUME",
+      "bbox": [
+        0.1917,
+        0.5633,
+        0.0583,
+        0.0148
+      ],
+      "style": {
+        "fill": "#a69f97",
+        "fill_name": "grey",
+        "weight": 0.068
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_089",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 41.0,
+      "t1": 45.8,
+      "text": "CRORESOFCHUNKS",
+      "bbox": [
+        0.3431,
+        0.6547,
+        0.2208,
+        0.0156
+      ],
+      "style": {
+        "fill": "#1c1a19",
+        "fill_name": "black",
+        "stroke": "#d8d7d3",
+        "stroke_name": "white",
+        "stroke_ratio": 0.024,
+        "weight": 0.066
+      },
+      "style_zh": "black text, white outline, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_090",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 41.6,
+      "t1": 45.8,
+      "text": "QuERY:BackendDeveloper",
+      "bbox": [
+        0.4042,
+        0.2266,
+        0.3472,
+        0.0211
+      ],
+      "style": {
+        "fill": "#1c1714",
+        "fill_name": "black",
+        "stroke": "#cac6bf",
+        "stroke_name": "white",
+        "stroke_ratio": 0.014,
+        "weight": 0.068
+      },
+      "style_zh": "black text, white outline, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_091",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 44.0,
+      "text": "PYTHON",
+      "bbox": [
+        0.1903,
+        0.4047,
+        0.0611,
+        0.0141
+      ],
+      "style": {
+        "fill": "#8b877f",
+        "fill_name": "grey",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_094",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.4,
+      "t1": 45.0,
+      "text": "BACKEND",
+      "bbox": [
+        0.3958,
+        0.5633,
+        0.0681,
+        0.0133
+      ],
+      "style": {
+        "fill": "#191513",
+        "fill_name": "black",
+        "stroke": "#dbd7d6",
+        "stroke_name": "white",
+        "stroke_ratio": 0.043
+      },
+      "style_zh": "black text, white outline, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_095",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.4,
+      "t1": 45.0,
+      "text": "DEVOPS",
+      "bbox": [
+        0.5042,
+        0.5633,
+        0.0597,
+        0.0133
+      ],
+      "style": {
+        "fill": "#bdb8b3",
+        "fill_name": "grey",
+        "weight": 0.105
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_093",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.4,
+      "t1": 45.0,
+      "text": "DATA",
+      "bbox": [
+        0.6153,
+        0.5625,
+        0.0458,
+        0.0149
+      ],
+      "style": {
+        "fill": "#aba59f",
+        "fill_name": "grey",
+        "weight": 0.068
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_096",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 45.0,
+      "text": "SKILL",
+      "bbox": [
+        0.3,
+        0.5641,
+        0.0472,
+        0.0117
+      ],
+      "style": {
+        "fill": "#d6d2cf",
+        "fill_name": "white"
+      },
+      "style_zh": "white text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_092",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.4,
+      "t1": 45.0,
+      "text": "RAG",
+      "bbox": [
+        0.725,
+        0.5617,
+        0.0347,
+        0.0149
+      ],
+      "style": {
+        "fill": "#d8d1cb",
+        "fill_name": "white",
+        "weight": 0.066
+      },
+      "style_zh": "white text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_097",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.5,
+      "t1": 43.3,
+      "text": "LLM",
+      "bbox": [
+        0.8319,
+        0.5641,
+        0.0319,
+        0.0117
+      ],
+      "style": {
+        "fill": "#d4d0c7",
+        "fill_name": "white",
+        "weight": 0.087
+      },
+      "style_zh": "white text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_098",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.5,
+      "t1": 44.4,
+      "text": "SERVERS",
+      "bbox": [
+        0.0847,
+        0.6031,
+        0.0653,
+        0.0125
+      ],
+      "style": {
+        "fill": "#b1aca4",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_099",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.5,
+      "t1": 44.0,
+      "text": "MONGO",
+      "bbox": [
+        0.1944,
+        0.6031,
+        0.0528,
+        0.0125
+      ],
+      "style": {
+        "fill": "#afaaa2",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_100",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 43.0,
+      "text": "POSTGRES",
+      "bbox": [
+        0.2861,
+        0.6031,
+        0.075,
+        0.0125
+      ],
+      "style": {
+        "fill": "#b9b5ac",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_101",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 42.4,
+      "text": "FASTAPI",
+      "bbox": [
+        0.3958,
+        0.6031,
+        0.0681,
+        0.0125
+      ],
+      "style": {
+        "fill": "#b7b4af",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_102",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 44.4,
+      "text": "SPRING",
+      "bbox": [
+        0.5042,
+        0.6031,
+        0.0597,
+        0.0125
+      ],
+      "style": {
+        "fill": "#98938b",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.1% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_103",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 44.4,
+      "text": "TYPES",
+      "bbox": [
+        0.7181,
+        0.6031,
+        0.0514,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b6b2a9",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_104",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 44.4,
+      "text": "EVENTS",
+      "bbox": [
+        0.8181,
+        0.6031,
+        0.0583,
+        0.0133
+      ],
+      "style": {
+        "fill": "#afaaa2",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_105",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.6,
+      "t1": 42.4,
+      "text": "09",
+      "bbox": [
+        0.625,
+        0.6039,
+        0.0278,
+        0.0117
+      ],
+      "style": {
+        "fill": "#efe9de",
+        "fill_name": "white",
+        "weight": 0.087
+      },
+      "style_zh": "white text, line height 1.2% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_106",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 42.9,
+      "t1": 43.2,
+      "text": "API/Engineer",
+      "bbox": [
+        0.3847,
+        0.5844,
+        0.1653,
+        0.0453
+      ],
+      "style": {
+        "fill": "#eae6dd",
+        "fill_name": "white",
+        "weight": 0.22
+      },
+      "style_zh": "white text, bold, line height 2.3% (about 44px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_107",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.9,
+      "t1": 44.4,
+      "text": "GO",
+      "bbox": [
+        0.6264,
+        0.6039,
+        0.0264,
+        0.0117
+      ],
+      "style": {
+        "fill": "#f5efeb",
+        "fill_name": "white",
+        "weight": 0.087
+      },
+      "style_zh": "white text, line height 0.6% (about 12px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_108",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.6,
+      "t1": 44.4,
+      "text": "d11H",
+      "bbox": [
+        0.0958,
+        0.5242,
+        0.0403,
+        0.0117
+      ],
+      "style": {
+        "fill": "#d5d2cd",
+        "fill_name": "white",
+        "weight": 0.087
+      },
+      "style_zh": "white text, line height 1.2% (about 22px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_109",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.6,
+      "t1": 44.4,
+      "text": "FASTAPI",
+      "bbox": [
+        0.4,
+        0.6031,
+        0.0625,
+        0.0125
+      ],
+      "style": {
+        "fill": "#cdcac5",
+        "fill_name": "white",
+        "weight": 0.08
+      },
+      "style_zh": "white text, line height 1.2% (about 24px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_110",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.5,
+      "t1": 45.7,
+      "text": "API/Engineer",
+      "bbox": [
+        0.3861,
+        0.6898,
+        0.2347,
+        0.0649
+      ],
+      "style": {
+        "fill": "#171310",
+        "fill_name": "black",
+        "weight": 0.046
+      },
+      "style_zh": "black text, line height 3.2% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_111",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 44.6,
+      "t1": 45.8,
+      "text": "VECTOR:DB-01CTRL+F.O2 MEANING",
+      "bbox": [
+        0.4847,
+        0.1195,
+        0.4722,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b6b5b3",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_112",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 45.6,
+      "t1": 45.7,
+      "text": "03SPEED·O4INTERVIEW",
+      "bbox": [
+        0.0056,
+        0.1203,
+        0.3125,
+        0.0133
+      ],
+      "style": {
+        "fill": "#c8cac8",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#3c3735",
+        "highlight_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_113",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 44.6,
+      "t1": 45.7,
+      "text": "ndDeveloper",
+      "bbox": [
+        0.0,
+        0.2266,
+        0.1625,
+        0.0219
+      ],
+      "style": {
+        "fill": "#b1a9a9",
+        "fill_name": "grey",
+        "weight": 0.091
+      },
+      "style_zh": "grey text, line height 2.2% (about 42px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_114",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 45.6,
+      "t1": 45.7,
+      "text": "P",
+      "bbox": [
+        0.0042,
+        0.7305,
+        0.0222,
+        0.0156
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#c7c6c4",
+        "weight": 0.191
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_115",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.0,
+      "t1": 50.7,
+      "text": "Normal database?",
+      "bbox": [
+        0.0736,
+        0.1594,
+        0.5,
+        0.0391
+      ],
+      "style": {
+        "fill": "#171613",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 3.6% (about 69px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_116",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 46.2,
+      "t1": 50.6,
+      "text": "SQL",
+      "bbox": [
+        0.1792,
+        0.2594,
+        0.05,
+        0.0195
+      ],
+      "style": {
+        "fill": "#878685",
+        "fill_name": "grey",
+        "stroke": "#262422",
+        "stroke_name": "black",
+        "stroke_ratio": 0.029,
+        "weight": 0.097
+      },
+      "style_zh": "grey text, black outline, line height 1.6% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_119",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 46.6,
+      "t1": 50.6,
+      "text": "VECTORDB-01CTRL+F",
+      "bbox": [
+        0.075,
+        0.1203,
+        0.2958,
+        0.0133
+      ],
+      "style": {
+        "fill": "#f5f6f4",
+        "fill_name": "white",
+        "stroke": "#bab9b8",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.062,
+        "weight": 0.147
+      },
+      "style_zh": "white text, grey outline, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_120",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 47.6,
+      "t1": 50.3,
+      "text": "BackendDeveloper",
+      "bbox": [
+        0.3125,
+        0.3266,
+        0.2736,
+        0.0203
+      ],
+      "style": {
+        "fill": "#d1d1d1",
+        "fill_name": "white",
+        "weight": 0.049
+      },
+      "style_zh": "white text, line height 2.0% (about 39px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_121",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 47.6,
+      "t1": 50.6,
+      "text": "θrows",
+      "bbox": [
+        0.1375,
+        0.4016,
+        0.1236,
+        0.0234
+      ],
+      "style": {
+        "fill": "#ecefee",
+        "fill_name": "white",
+        "stroke": "#343031",
+        "stroke_name": "black",
+        "stroke_ratio": 0.012,
+        "weight": 0.061
+      },
+      "style_zh": "white text, black outline, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_122",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 48.1,
+      "t1": 50.7,
+      "text": "EXACT WORDS ONLY",
+      "bbox": [
+        0.0889,
+        0.4672,
+        0.2208,
+        0.0133
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#27211e",
+        "fill_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_123",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 50.1,
+      "t1": 50.7,
+      "text": "CONTROLFPROBLEM",
+      "bbox": [
+        0.0944,
+        0.6242,
+        0.3736,
+        0.0312
+      ],
+      "style": {
+        "fill": "#c07d6c",
+        "fill_name": "orange",
+        "weight": 0.064
+      },
+      "style_zh": "orange text, line height 3.1% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_124",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 51.5,
+      "t1": 60.6,
+      "text": "*VECTORDATABASE",
+      "bbox": [
+        0.0708,
+        0.1492,
+        0.2514,
+        0.0164
+      ],
+      "style": {
+        "fill": "#7b7b7b",
+        "fill_name": "grey",
+        "weight": 0.123
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_125",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 52.8,
+      "t1": 60.6,
+      "text": "WORDS",
+      "bbox": [
+        0.1556,
+        0.2016,
+        0.0778,
+        0.014
+      ],
+      "style": {
+        "fill": "#6a6a68",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_126",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 53.5,
+      "t1": 60.6,
+      "text": "MEANING",
+      "bbox": [
+        0.4819,
+        0.2,
+        0.1111,
+        0.0179
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#e2e6e3",
+        "fill_name": "white",
+        "weight": 0.081
+      },
+      "style_zh": "white text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_127",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 56.1,
+      "t1": 60.6,
+      "text": "APIENGINEER",
+      "bbox": [
+        0.1389,
+        0.2922,
+        0.1847,
+        0.0242
+      ],
+      "style": {
+        "fill": "#272320",
+        "fill_name": "black",
+        "weight": 0.042
+      },
+      "style_zh": "black text, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_129",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 57.5,
+      "t1": 60.6,
+      "text": "NUMBERS LIST",
+      "bbox": [
+        0.0917,
+        0.3703,
+        0.15,
+        0.0156
+      ],
+      "style": {
+        "fill": "#868584",
+        "fill_name": "grey",
+        "stroke": "#292825",
+        "stroke_name": "black",
+        "stroke_ratio": 0.034,
+        "weight": 0.064
+      },
+      "style_zh": "grey text, black outline, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_130",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 57.5,
+      "t1": 57.6,
+      "text": "[0.12",
+      "bbox": [
+        0.1083,
+        0.4055,
+        0.1028,
+        0.0234
+      ],
+      "style": {
+        "fill": "#908d88",
+        "fill_name": "grey",
+        "weight": 0.085
+      },
+      "style_zh": "grey text, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_131",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 57.9,
+      "t1": 60.6,
+      "text": "[0.12,-0.48,0.91,0.07,",
+      "bbox": [
+        0.1097,
+        0.4078,
+        0.5292,
+        0.0195
+      ],
+      "style": {
+        "fill": "#c89667",
+        "fill_name": "orange",
+        "multicolor": true,
+        "highlight": "#736a62",
+        "highlight_name": "grey",
+        "weight": 0.101
+      },
+      "style_zh": "orange text, keywords highlighted in grey, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_132",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.8,
+      "t1": 60.6,
+      "text": "Embedding",
+      "bbox": [
+        0.0722,
+        0.4875,
+        0.4444,
+        0.0531
+      ],
+      "style": {
+        "fill": "#171613",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.3% (about 102px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_133",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.9,
+      "t1": 60.6,
+      "text": "= Vector",
+      "bbox": [
+        0.0792,
+        0.6016,
+        0.2653,
+        0.0461
+      ],
+      "style": {
+        "fill": "#3e3c38",
+        "fill_name": "grey",
+        "weight": 0.053
+      },
+      "style_zh": "grey text, line height 4.4% (about 84px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_134",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 60.8,
+      "t1": 79.8,
+      "text": "*VECTOR=ARROW",
+      "bbox": [
+        0.0722,
+        0.1484,
+        0.2403,
+        0.0164
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#7b7d7c",
+        "fill_name": "grey",
+        "weight": 0.127
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_135",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 60.8,
+      "t1": 79.8,
+      "text": "MEANING SPACE",
+      "bbox": [
+        0.0931,
+        0.2336,
+        0.1652,
+        0.0133
+      ],
+      "style": {
+        "fill": "#88847c",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_136",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 62.6,
+      "t1": 79.8,
+      "text": "RESTAPIDeveloper",
+      "bbox": [
+        0.475,
+        0.3188,
+        0.2347,
+        0.0195
+      ],
+      "style": {
+        "fill": "#c6c2b9",
+        "fill_name": "grey",
+        "weight": 0.103
+      },
+      "style_zh": "grey text, line height 1.6% (about 31px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_137",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 62.7,
+      "t1": 79.8,
+      "text": "APIEngineer",
+      "bbox": [
+        0.6375,
+        0.3367,
+        0.1514,
+        0.018
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#1b1715",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_138",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 64.1,
+      "t1": 72.8,
+      "text": "Samemeaning→samedirection",
+      "bbox": [
+        0.0736,
+        0.6055,
+        0.5056,
+        0.0195
+      ],
+      "style": {
+        "fill": "#171516",
+        "fill_name": "black",
+        "stroke": "#d3d5d3",
+        "stroke_name": "white",
+        "stroke_ratio": 0.016,
+        "weight": 0.101
+      },
+      "style_zh": "black text, white outline, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_139",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.7,
+      "t1": 79.8,
+      "text": "Chef",
+      "bbox": [
+        0.1528,
+        0.293,
+        0.0639,
+        0.0188
+      ],
+      "style": {
+        "fill": "#c7c3ba",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_140",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 64.7,
+      "t1": 79.8,
+      "text": "GraphicDesigner",
+      "bbox": [
+        0.5264,
+        0.5258,
+        0.2028,
+        0.0195
+      ],
+      "style": {
+        "fill": "#eee8dd",
+        "fill_name": "white",
+        "weight": 0.103
+      },
+      "style_zh": "white text, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_141",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 65.4,
+      "t1": 79.4,
+      "text": "QUERY·BackendDeveLoper",
+      "bbox": [
+        0.1069,
+        0.1883,
+        0.3501,
+        0.0188
+      ],
+      "style": {
+        "fill": "#868886",
+        "fill_name": "grey",
+        "box": true,
+        "box_color": "#161512",
+        "box_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, black box, line height 1.9% (about 36px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_142",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 71.7,
+      "t1": 79.8,
+      "text": "SMALL ANGL",
+      "bbox": [
+        0.3819,
+        0.3938,
+        0.1347,
+        0.0156
+      ],
+      "style": {
+        "fill": "#bb8c7f",
+        "fill_name": "orange",
+        "weight": 0.064
+      },
+      "style_zh": "orange text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_144",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 76.0,
+      "t1": 79.8,
+      "text": "Cosine Similarity",
+      "bbox": [
+        0.0764,
+        0.6594,
+        0.5097,
+        0.0539
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.045
+      },
+      "style_zh": "black text, line height 4.6% (about 88px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_145",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 76.6,
+      "t1": 78.0,
+      "text": "QUERY·",
+      "bbox": [
+        0.1139,
+        0.1906,
+        0.1139,
+        0.0148
+      ],
+      "style": {
+        "fill": "#8e8d8c",
+        "fill_name": "grey",
+        "stroke": "#2a2729",
+        "stroke_name": "black",
+        "stroke_ratio": 0.024,
+        "weight": 0.066
+      },
+      "style_zh": "grey text, black outline, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_147",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 79.9,
+      "t1": 92.9,
+      "text": "*BRUTEFORCECOST",
+      "bbox": [
+        0.0722,
+        0.1492,
+        0.2667,
+        0.0156
+      ],
+      "style": {
+        "fill": "#232021",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_148",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 79.9,
+      "t1": 93.0,
+      "text": "Meaning",
+      "bbox": [
+        0.0708,
+        0.1805,
+        0.3625,
+        0.05
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.048
+      },
+      "style_zh": "black text, line height 4.6% (about 89px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_149",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 80.3,
+      "t1": 83.0,
+      "text": "VECTOR DB-01CTRL+F",
+      "bbox": [
+        0.075,
+        0.1203,
+        0.3014,
+        0.0133
+      ],
+      "style": {
+        "fill": "#f3f2f1",
+        "fill_name": "white",
+        "weight": 0.073
+      },
+      "style_zh": "white text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_150",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 80.3,
+      "t1": 83.0,
+      "text": "·O4INTERVIEW",
+      "bbox": [
+        0.6944,
+        0.1203,
+        0.2111,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b6b5b3",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_151",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 81.0,
+      "t1": 93.0,
+      "text": "Speed?",
+      "bbox": [
+        0.5111,
+        0.1789,
+        0.2222,
+        0.0531
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.054
+      },
+      "style_zh": "black text, line height 5.2% (about 100px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_152",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 81.9,
+      "t1": 92.6,
+      "text": "40/1,00,00,000",
+      "bbox": [
+        0.0708,
+        0.5383,
+        0.325,
+        0.0242
+      ],
+      "style": {
+        "fill": "#807f7e",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#21201d",
+        "highlight_name": "black",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 2.0% (about 39px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_153",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 84.3,
+      "t1": 88.2,
+      "text": "VECTORDB-O1CTRL+F",
+      "bbox": [
+        0.075,
+        0.1203,
+        0.3069,
+        0.0133
+      ],
+      "style": {
+        "fill": "#cacac8",
+        "fill_name": "white",
+        "weight": 0.073
+      },
+      "style_zh": "white text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_154",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 87.1,
+      "t1": 92.9,
+      "text": "SUPER SLOW",
+      "bbox": [
+        0.5236,
+        0.5383,
+        0.2875,
+        0.0344
+      ],
+      "style": {
+        "fill": "#bdbeba",
+        "fill_name": "grey",
+        "weight": 0.058
+      },
+      "style_zh": "grey text, line height 3.3% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_155",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 89.7,
+      "t1": 93.0,
+      "text": "Smart algorithm:",
+      "bbox": [
+        0.0722,
+        0.6141,
+        0.2945,
+        0.0258
+      ],
+      "style": {
+        "fill": "#171613",
+        "fill_name": "black",
+        "stroke": "#cbc9c6",
+        "stroke_name": "white",
+        "stroke_ratio": 0.01,
+        "weight": 0.078
+      },
+      "style_zh": "black text, white outline, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_156",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 91.8,
+      "t1": 92.6,
+      "text": "HNSW",
+      "bbox": [
+        0.0736,
+        0.6562,
+        0.6444,
+        0.0664
+      ],
+      "style": {
+        "fill": "#c97761",
+        "fill_name": "orange",
+        "weight": 0.134
+      },
+      "style_zh": "orange text, line height 6.6% (about 127px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_157",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 93.0,
+      "t1": 98.4,
+      "text": "*HNSW=MAPZOOM-IN",
+      "bbox": [
+        0.0722,
+        0.1492,
+        0.2931,
+        0.0156
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#808280",
+        "fill_name": "grey",
+        "weight": 0.127
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_158",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 93.1,
+      "t1": 98.4,
+      "text": "MAPS",
+      "bbox": [
+        0.0861,
+        0.1922,
+        0.0889,
+        0.0235
+      ],
+      "style": {
+        "fill": "#7d7971",
+        "fill_name": "grey",
+        "weight": 0.042
+      },
+      "style_zh": "grey text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_159",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 94.5,
+      "t1": 98.4,
+      "text": "HYDERABAD",
+      "bbox": [
+        0.2028,
+        0.2367,
+        0.1403,
+        0.0156
+      ],
+      "style": {
+        "fill": "#28231d",
+        "fill_name": "black",
+        "stroke": "#c5c2bb",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.024,
+        "weight": 0.064
+      },
+      "style_zh": "black text, grey outline, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_160",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 94.2,
+      "t1": 98.4,
+      "text": ".O4INTERVIEW",
+      "bbox": [
+        0.6917,
+        0.118,
+        0.2181,
+        0.0172
+      ],
+      "style": {
+        "fill": "#f7f6f4",
+        "fill_name": "white",
+        "stroke": "#bdbdbb",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.046,
+        "weight": 0.109
+      },
+      "style_zh": "white text, grey outline, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_161",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 95.1,
+      "t1": 98.4,
+      "text": "BANGALORE·FLAT",
+      "bbox": [
+        0.4306,
+        0.5383,
+        0.1944,
+        0.0242
+      ],
+      "style": {
+        "fill": "#c48b7f",
+        "fill_name": "red",
+        "weight": 0.041
+      },
+      "style_zh": "red text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_162",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 95.1,
+      "t1": 95.2,
+      "text": "FLAT",
+      "bbox": [
+        0.5639,
+        0.5383,
+        0.0569,
+        0.0125
+      ],
+      "style": {
+        "fill": "#d6d0c3",
+        "fill_name": "white",
+        "weight": 0.08
+      },
+      "style_zh": "white text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_163",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 97.6,
+      "t1": 98.4,
+      "text": "LANES FIRST?",
+      "bbox": [
+        0.1792,
+        0.668,
+        0.1958,
+        0.0172
+      ],
+      "style": {
+        "fill": "#25211b",
+        "fill_name": "black",
+        "weight": 0.058
+      },
+      "style_zh": "black text, line height 1.7% (about 33px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_164",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 98.4,
+      "t1": 109.4,
+      "text": "*3LAYERS",
+      "bbox": [
+        0.0722,
+        0.1492,
+        0.1528,
+        0.0156
+      ],
+      "style": {
+        "fill": "#7b7b7b",
+        "fill_name": "grey",
+        "weight": 0.155
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_165",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 98.4,
+      "t1": 122.1,
+      "text": "TOP",
+      "bbox": [
+        0.0917,
+        0.2391,
+        0.0458,
+        0.0155
+      ],
+      "style": {
+        "fill": "#877e77",
+        "fill_name": "grey",
+        "weight": 0.066
+      },
+      "style_zh": "grey text, line height 1.5% (about 28px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_166",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 98.4,
+      "t1": 109.4,
+      "text": "BANGALORE",
+      "bbox": [
+        0.7111,
+        0.2625,
+        0.1056,
+        0.0141
+      ],
+      "style": {
+        "fill": "#423c39",
+        "fill_name": "grey",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_167",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 99.7,
+      "t1": 109.4,
+      "text": "Highways",
+      "bbox": [
+        0.0889,
+        0.2797,
+        0.1653,
+        0.0281
+      ],
+      "style": {
+        "fill": "#191615",
+        "fill_name": "black",
+        "stroke": "#c9c6c1",
+        "stroke_name": "white",
+        "stroke_ratio": 0.011,
+        "weight": 0.072
+      },
+      "style_zh": "black text, white outline, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_168",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 101.4,
+      "t1": 104.8,
+      "text": ".O4INTERVIEW",
+      "bbox": [
+        0.6944,
+        0.1203,
+        0.2125,
+        0.0133
+      ],
+      "style": {
+        "fill": "#c6c5c3",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_169",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 102.4,
+      "t1": 122.1,
+      "text": "MIDDLE",
+      "bbox": [
+        0.0889,
+        0.4047,
+        0.0875,
+        0.0187
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#a3a19e",
+        "fill_name": "grey",
+        "weight": 0.055
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_170",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 103.7,
+      "t1": 109.4,
+      "text": "Mainroads",
+      "bbox": [
+        0.0931,
+        0.4484,
+        0.1778,
+        0.025
+      ],
+      "style": {
+        "fill": "#191513",
+        "fill_name": "black",
+        "stroke": "#c3c0b8",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.011,
+        "weight": 0.08
+      },
+      "style_zh": "black text, grey outline, line height 2.0% (about 39px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_171",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 104.1,
+      "t1": 108.7,
+      "text": "·O4INTERVIEW",
+      "bbox": [
+        0.6944,
+        0.1203,
+        0.2125,
+        0.0133
+      ],
+      "style": {
+        "fill": "#c0bfbb",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_172",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 105.7,
+      "t1": 122.2,
+      "text": "BOTTOM",
+      "bbox": [
+        0.0903,
+        0.5719,
+        0.0861,
+        0.0179
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#86827f",
+        "fill_name": "grey",
+        "weight": 0.056
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_173",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 105.7,
+      "t1": 109.4,
+      "text": "FLAT",
+      "bbox": [
+        0.7458,
+        0.6836,
+        0.0403,
+        0.0102
+      ],
+      "style": {
+        "fill": "#86817b",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#403935",
+        "highlight_name": "grey",
+        "weight": 0.095
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 0.9% (about 17px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_174",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 106.8,
+      "t1": 109.4,
+      "text": "Streetlevel",
+      "bbox": [
+        0.0903,
+        0.6141,
+        0.182,
+        0.0227
+      ],
+      "style": {
+        "fill": "#1b1615",
+        "fill_name": "black",
+        "stroke": "#cfc9c2",
+        "stroke_name": "white",
+        "stroke_ratio": 0.013,
+        "weight": 0.089
+      },
+      "style_zh": "black text, white outline, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_175",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 108.3,
+      "t1": 109.4,
+      "text": "STOP",
+      "bbox": [
+        0.7417,
+        0.7148,
+        0.0778,
+        0.018
+      ],
+      "style": {
+        "fill": "#262322",
+        "fill_name": "black",
+        "weight": 0.056
+      },
+      "style_zh": "black text, line height 1.5% (about 29px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_176",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 108.7,
+      "t1": 122.2,
+      "text": ".O4INTERVIEW",
+      "bbox": [
+        0.6917,
+        0.118,
+        0.2181,
+        0.0164
+      ],
+      "style": {
+        "fill": "#b5b4b2",
+        "fill_name": "grey",
+        "weight": 0.06
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_177",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 109.7,
+      "t1": 109.8,
+      "text": "N",
+      "bbox": [
+        0.2556,
+        0.1586,
+        0.0347,
+        0.0195
+      ],
+      "style": {
+        "fill": "#141618",
+        "fill_name": "black",
+        "stroke": "#c2c0bc",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.019,
+        "weight": 0.103
+      },
+      "style_zh": "black text, grey outline, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_179",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 109.7,
+      "t1": 109.8,
+      "text": "H",
+      "bbox": [
+        0.0722,
+        0.1594,
+        0.0306,
+        0.018
+      ],
+      "style": {
+        "fill": "#171518",
+        "fill_name": "black",
+        "stroke": "#c5c6be",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.016,
+        "weight": 0.112
+      },
+      "style_zh": "black text, grey outline, line height 1.8% (about 35px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_178",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 109.7,
+      "t1": 111.1,
+      "text": "S",
+      "bbox": [
+        0.4125,
+        0.1586,
+        0.0306,
+        0.0196
+      ],
+      "style": {
+        "fill": "#171717",
+        "fill_name": "black",
+        "weight": 0.101
+      },
+      "style_zh": "black text, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_180",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 109.7,
+      "t1": 111.7,
+      "text": "W",
+      "bbox": [
+        0.4986,
+        0.1594,
+        0.0417,
+        0.0188
+      ],
+      "style": {
+        "fill": "#191718",
+        "fill_name": "black",
+        "weight": 0.106
+      },
+      "style_zh": "black text, line height 1.8% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_181",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 109.4,
+      "t1": 122.1,
+      "text": "Fewnodes",
+      "bbox": [
+        0.0917,
+        0.2812,
+        0.1736,
+        0.0211
+      ],
+      "style": {
+        "fill": "#181514",
+        "fill_name": "black",
+        "stroke": "#c7c4bd",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.014,
+        "weight": 0.093
+      },
+      "style_zh": "black text, grey outline, line height 2.0% (about 39px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_182",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 109.4,
+      "t1": 122.1,
+      "text": "Morenodes",
+      "bbox": [
+        0.0931,
+        0.4484,
+        0.1875,
+        0.0203
+      ],
+      "style": {
+        "fill": "#181514",
+        "fill_name": "black",
+        "stroke": "#cbc9c6",
+        "stroke_name": "white",
+        "stroke_ratio": 0.013,
+        "weight": 0.098
+      },
+      "style_zh": "black text, white outline, line height 2.0% (about 39px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_183",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 109.4,
+      "t1": 122.1,
+      "text": "All chunks",
+      "bbox": [
+        0.0903,
+        0.6125,
+        0.1709,
+        0.025
+      ],
+      "style": {
+        "fill": "#181513",
+        "fill_name": "black",
+        "stroke": "#cdc8bf",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.08
+      },
+      "style_zh": "black text, white outline, line height 2.3% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_184",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 108.7,
+      "t1": 122.1,
+      "text": "APIEngineer",
+      "bbox": [
+        0.5639,
+        0.6367,
+        0.1042,
+        0.0125
+      ],
+      "style": {
+        "fill": "#262222",
+        "fill_name": "black",
+        "weight": 0.08
+      },
+      "style_zh": "black text, line height 1.0% (about 20px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_186",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 112.3,
+      "t1": 122.2,
+      "text": "HierarchicalNavigableSmallWorld",
+      "bbox": [
+        0.0736,
+        0.1594,
+        0.5236,
+        0.0195
+      ],
+      "style": {
+        "fill": "#84827f",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#1a1717",
+        "highlight_name": "black",
+        "weight": 0.103
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_188",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 118.9,
+      "t1": 122.2,
+      "text": "CRORES",
+      "bbox": [
+        0.0694,
+        0.7211,
+        0.1181,
+        0.0211
+      ],
+      "style": {
+        "fill": "#1c1919",
+        "fill_name": "black",
+        "stroke": "#d5d6d2",
+        "stroke_name": "white",
+        "stroke_ratio": 0.014,
+        "weight": 0.047
+      },
+      "style_zh": "black text, white outline, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_189",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 120.2,
+      "t1": 121.6,
+      "text": "QUERY.",
+      "bbox": [
+        0.5153,
+        0.2438,
+        0.0972,
+        0.0133
+      ],
+      "style": {
+        "fill": "#c0b7ac",
+        "fill_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_190",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 120.2,
+      "t1": 122.2,
+      "text": "FEWTHOUSANDCOMPARISONS",
+      "bbox": [
+        0.2931,
+        0.7227,
+        0.3971,
+        0.0202
+      ],
+      "style": {
+        "fill": "#1e1a1a",
+        "fill_name": "black",
+        "weight": 0.07
+      },
+      "style_zh": "black text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_191",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 122.9,
+      "t1": 131.2,
+      "text": "TRICKQUESTION",
+      "bbox": [
+        0.1764,
+        0.1633,
+        0.2042,
+        0.0148
+      ],
+      "style": {
+        "fill": "#c27b6c",
+        "fill_name": "red",
+        "weight": 0.068
+      },
+      "style_zh": "red text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_192",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 124.1,
+      "t1": 131.2,
+      "text": "IstheVectorDBmatch",
+      "bbox": [
+        0.1125,
+        0.25,
+        0.4695,
+        0.025
+      ],
+      "style": {
+        "fill": "#171412",
+        "fill_name": "black",
+        "stroke": "#c1bdb6",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.011,
+        "weight": 0.097
+      },
+      "style_zh": "black text, grey outline, line height 2.3% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_193",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 124.8,
+      "t1": 131.2,
+      "text": "alwaystheexact/nearestneighbour?",
+      "bbox": [
+        0.1097,
+        0.3031,
+        0.4097,
+        0.0656
+      ],
+      "style": {
+        "fill": "#161312",
+        "fill_name": "black",
+        "weight": 0.037
+      },
+      "style_zh": "black text, line height 2.5% (about 48px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_194",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 127.5,
+      "t1": 131.2,
+      "text": "MOST PEOPLE",
+      "bbox": [
+        0.0667,
+        0.4383,
+        0.1694,
+        0.0195
+      ],
+      "style": {
+        "fill": "#858585",
+        "fill_name": "grey",
+        "weight": 0.052
+      },
+      "style_zh": "grey text, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_195",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 127.9,
+      "t1": 131.2,
+      "text": "YES",
+      "bbox": [
+        0.1194,
+        0.4805,
+        0.1097,
+        0.0305
+      ],
+      "style": {
+        "fill": "#999894",
+        "fill_name": "grey",
+        "stroke": "#eeece8",
+        "stroke_name": "white",
+        "stroke_ratio": 0.023,
+        "weight": 0.065
+      },
+      "style_zh": "grey text, white outline, line height 3.0% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_196",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 129.5,
+      "t1": 131.2,
+      "text": "Correct answer:",
+      "bbox": [
+        0.0708,
+        0.5602,
+        0.3167,
+        0.0289
+      ],
+      "style": {
+        "fill": "#161614",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 2.7% (about 52px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_197",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 130.8,
+      "t1": 130.9,
+      "text": "No.",
+      "bbox": [
+        0.0583,
+        0.5961,
+        0.3167,
+        0.1047
+      ],
+      "style": {
+        "fill": "#c77862",
+        "fill_name": "orange",
+        "weight": 0.123
+      },
+      "style_zh": "orange text, line height 10.5% (about 201px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_198",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 131.5,
+      "t1": 140.8,
+      "text": "FULLSCAN",
+      "bbox": [
+        0.0889,
+        0.1586,
+        0.1333,
+        0.018
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#2d2625",
+        "fill_name": "black",
+        "stroke": "#eae6dd",
+        "stroke_name": "white",
+        "stroke_ratio": 0.073,
+        "weight": 0.055
+      },
+      "style_zh": "black text, white outline, line height 1.5% (about 28px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_199",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 132.8,
+      "t1": 140.8,
+      "text": "FOUND",
+      "bbox": [
+        0.5958,
+        0.3062,
+        0.0722,
+        0.0204
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#483f3f",
+        "fill_name": "grey",
+        "weight": 0.048
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_201",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 135.4,
+      "t1": 140.1,
+      "text": "Approximate",
+      "bbox": [
+        0.0708,
+        0.4297,
+        0.4,
+        0.0531
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.046
+      },
+      "style_zh": "black text, line height 5.0% (about 96px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_202",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 136.1,
+      "t1": 140.9,
+      "text": "NearestNeighbour",
+      "bbox": [
+        0.0722,
+        0.4984,
+        0.5597,
+        0.0477
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.051
+      },
+      "style_zh": "black text, line height 4.2% (about 81px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_203",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 137.4,
+      "t1": 140.8,
+      "text": "ANN",
+      "bbox": [
+        0.6403,
+        0.4312,
+        0.0903,
+        0.0242
+      ],
+      "style": {
+        "fill": "#1a1717",
+        "fill_name": "black",
+        "stroke": "#d3d4d0",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.081
+      },
+      "style_zh": "black text, white outline, line height 2.2% (about 42px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_204",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 138.7,
+      "t1": 140.8,
+      "text": "a little less",
+      "bbox": [
+        0.6444,
+        0.5695,
+        0.175,
+        0.0172
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#b3b3af",
+        "fill_name": "grey",
+        "weight": 0.058
+      },
+      "style_zh": "grey text, line height 1.6% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_205",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 138.7,
+      "t1": 140.1,
+      "text": "ACCURACY",
+      "bbox": [
+        0.0722,
+        0.5719,
+        0.1264,
+        0.0156
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#201b1b",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_206",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.0,
+      "t1": 140.1,
+      "text": "SPEED",
+      "bbox": [
+        0.0708,
+        0.6555,
+        0.0833,
+        0.0156
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#afaeac",
+        "weight": 0.095
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_207",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "3SPEED.04INTERVIEW",
+      "bbox": [
+        0.0097,
+        0.1203,
+        0.3014,
+        0.0133
+      ],
+      "style": {
+        "fill": "#dfdedd",
+        "fill_name": "white",
+        "weight": 0.073
+      },
+      "style_zh": "white text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_208",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 139.7,
+      "t1": 140.9,
+      "text": "VECTOR DB-01 CTRL+F.02 MEANING",
+      "bbox": [
+        0.4778,
+        0.1203,
+        0.4722,
+        0.0133
+      ],
+      "style": {
+        "fill": "#b9bbb9",
+        "fill_name": "grey",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_209",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "*ONECA",
+      "bbox": [
+        0.475,
+        0.15,
+        0.125,
+        0.0156
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7e7d7c",
+        "weight": 0.191
+      },
+      "style_zh": "grey text, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_210",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "ED",
+      "bbox": [
+        0.0,
+        0.2344,
+        0.025,
+        0.0125
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#3c3b3a",
+        "weight": 0.119
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_211",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "FOUND",
+      "bbox": [
+        0.0014,
+        0.3062,
+        0.0694,
+        0.0141
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#3b312a",
+        "weight": 0.106
+      },
+      "style_zh": "grey text, line height 1.4% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_212",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "ANN",
+      "bbox": [
+        0.0444,
+        0.432,
+        0.0903,
+        0.0242
+      ],
+      "style": {
+        "fill": "#2e2d2a",
+        "fill_name": "black",
+        "weight": 0.042
+      },
+      "style_zh": "black text, line height 2.4% (about 46px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_213",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "ir",
+      "bbox": [
+        0.0,
+        0.5117,
+        0.0403,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#aaaba7",
+        "weight": 0.116
+      },
+      "style_zh": "grey text, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_214",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 140.7,
+      "t1": 140.8,
+      "text": "a little less",
+      "bbox": [
+        0.0472,
+        0.5703,
+        0.1764,
+        0.0164
+      ],
+      "style": {
+        "fill": "#a5a7a4",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#1f1c1d",
+        "highlight_name": "black",
+        "weight": 0.06
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 1.6% (about 31px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_218",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 141.4,
+      "t1": 149.4,
+      "text": "every project?",
+      "bbox": [
+        0.0653,
+        0.2203,
+        0.3931,
+        0.0617
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.032
+      },
+      "style_zh": "black text, line height 5.2% (about 100px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_216",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 141.1,
+      "t1": 149.4,
+      "text": "*ONECATCH",
+      "bbox": [
+        0.0736,
+        0.15,
+        0.1667,
+        0.0156
+      ],
+      "style": {
+        "fill": "#7c7d79",
+        "fill_name": "grey",
+        "weight": 0.132
+      },
+      "style_zh": "grey text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_217",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 141.4,
+      "t1": 149.4,
+      "text": "A vector DB for",
+      "bbox": [
+        0.0736,
+        0.1766,
+        0.4486,
+        0.0421
+      ],
+      "style": {
+        "fill": "#312f2c",
+        "fill_name": "black",
+        "weight": 0.024
+      },
+      "style_zh": "black text, line height 3.6% (about 68px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_219",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 141.1,
+      "t1": 149.0,
+      "text": "VECTORDB-O1CTRL+F",
+      "bbox": [
+        0.075,
+        0.1203,
+        0.3014,
+        0.0125
+      ],
+      "style": {
+        "fill": "#b6b5b3",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.2% (about 24px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_220",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 143.9,
+      "t1": 149.4,
+      "text": "No!",
+      "bbox": [
+        0.0708,
+        0.2836,
+        0.1569,
+        0.0461
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.074
+      },
+      "style_zh": "black text, line height 4.4% (about 84px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_221",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 144.7,
+      "t1": 149.4,
+      "text": "FEW THOUSAND CHUNKS",
+      "bbox": [
+        0.0931,
+        0.3695,
+        0.2625,
+        0.0133
+      ],
+      "style": {
+        "fill": "#2a251d",
+        "fill_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "black text, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_222",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 146.0,
+      "t1": 149.4,
+      "text": "POSTGRES",
+      "bbox": [
+        0.1042,
+        0.4297,
+        0.1236,
+        0.0171
+      ],
+      "style": {
+        "fill": "#969795",
+        "fill_name": "grey",
+        "stroke": "#262624",
+        "stroke_name": "black",
+        "stroke_ratio": 0.015,
+        "weight": 0.06
+      },
+      "style_zh": "grey text, black outline, line height 1.6% (about 30px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_224",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 147.3,
+      "t1": 149.4,
+      "text": "PGVECTOR·ENOUGH√",
+      "bbox": [
+        0.0722,
+        0.5516,
+        0.2736,
+        0.0133
+      ],
+      "style": {
+        "fill": "#cacac8",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#242320",
+        "highlight_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "white text, keywords highlighted in black, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_225",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 147.8,
+      "t1": 149.4,
+      "text": "DON'TOVER-ENGINEERIT",
+      "bbox": [
+        0.0917,
+        0.6172,
+        0.6097,
+        0.0414
+      ],
+      "style": {
+        "fill": "#c67b69",
+        "fill_name": "orange",
+        "weight": 0.048
+      },
+      "style_zh": "orange text, line height 4.1% (about 79px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_226",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 149.7,
+      "t1": 153.7,
+      "text": "* BOTTOM LINE",
+      "bbox": [
+        0.0708,
+        0.1281,
+        0.1986,
+        0.0172
+      ],
+      "style": {
+        "fill": "#7d7b78",
+        "fill_name": "grey",
+        "weight": 0.116
+      },
+      "style_zh": "grey text, line height 1.4% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_228",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 152.5,
+      "t1": 153.7,
+      "text": "Speed → roads.",
+      "bbox": [
+        0.0681,
+        0.4148,
+        0.5069,
+        0.0634
+      ],
+      "style": {
+        "fill": "#181714",
+        "fill_name": "black",
+        "weight": 0.045
+      },
+      "style_zh": "black text, line height 6.1% (about 117px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_229",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 153.9,
+      "t1": 158.5,
+      "text": "Preparing for Al interviews?",
+      "bbox": [
+        0.0736,
+        0.1562,
+        0.6278,
+        0.032
+      ],
+      "style": {
+        "fill": "#161512",
+        "fill_name": "black",
+        "weight": 0.088
+      },
+      "style_zh": "black text, line height 3.2% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_230",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 154.0,
+      "t1": 154.9,
+      "text": "SHARE",
+      "bbox": [
+        0.4194,
+        0.3891,
+        0.0639,
+        0.0133
+      ],
+      "style": {
+        "fill": "#d9e0ed",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#737574",
+        "highlight_name": "grey"
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.3% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_231",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 154.0,
+      "t1": 154.9,
+      "text": "Send",
+      "bbox": [
+        0.4319,
+        0.4719,
+        0.0653,
+        0.0164
+      ],
+      "style": {
+        "fill": "#ecebe9",
+        "fill_name": "white",
+        "weight": 0.129
+      },
+      "style_zh": "white text, line height 1.6% (about 31px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_232",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 155.1,
+      "t1": 158.5,
+      "text": "SHARE",
+      "bbox": [
+        0.4111,
+        0.332,
+        0.0792,
+        0.0195
+      ],
+      "style": {
+        "fill": "#2d2921",
+        "fill_name": "black",
+        "weight": 0.052
+      },
+      "style_zh": "black text, line height 1.9% (about 37px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_233",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 155.1,
+      "t1": 158.5,
+      "text": "Sent",
+      "bbox": [
+        0.4167,
+        0.4164,
+        0.0833,
+        0.0211
+      ],
+      "style": {
+        "fill": "#eae7e2",
+        "fill_name": "white",
+        "stroke": "#353431",
+        "stroke_name": "black",
+        "stroke_ratio": 0.013,
+        "weight": 0.067
+      },
+      "style_zh": "white text, black outline, line height 2.1% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_234",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 157.0,
+      "t1": 158.5,
+      "text": "Stay tuned.",
+      "bbox": [
+        0.0681,
+        0.6398,
+        0.375,
+        0.0547
+      ],
+      "style": {
+        "fill": "#171613",
+        "fill_name": "black",
+        "weight": 0.052
+      },
+      "style_zh": "black text, line height 5.5% (about 105px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 0.139,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"AI INTERVIEW PRE\" appears",
+        "dt": -0.139,
+        "ref": "text_001"
+      }
+    },
+    {
+      "t": 5.05,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 5.248,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"0results\" appears",
+        "dt": 0.052,
+        "ref": "text_009"
+      }
+    },
+    {
+      "t": 5.364,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"0results\" appears",
+        "dt": -0.064,
+        "ref": "text_009"
+      }
+    },
+    {
+      "t": 12.527,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 12.875,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 16.509,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 17.183,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"mb\" appears",
+        "dt": -0.083,
+        "ref": "text_013"
+      }
+    },
+    {
+      "t": 17.984,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 23.789,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"RESUME\" appears",
+        "dt": 0.011,
+        "ref": "text_021"
+      }
+    },
+    {
+      "t": 24.764,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 25.449,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"SHORTLISTED\" appears",
+        "dt": 0.051,
+        "ref": "text_024"
+      }
+    },
+    {
+      "t": 27.249,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"BOT\" appears",
+        "dt": -0.149,
+        "ref": "text_025"
+      }
+    },
+    {
+      "t": 27.469,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 28.247,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"SHORTLISTED\" appears",
+        "dt": -0.147,
+        "ref": "text_031"
+      }
+    },
+    {
+      "t": 28.537,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 28.677,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"or\" appears",
+        "dt": 0.123,
+        "ref": "text_032"
+      }
+    },
+    {
+      "t": 32.961,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"RAG√\" appears",
+        "dt": 0.039,
+        "ref": "text_039"
+      }
+    },
+    {
+      "t": 33.89,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 34.795,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"VECTORDB-01CTRL+\" appears",
+        "dt": -0.095,
+        "ref": "text_043"
+      }
+    },
+    {
+      "t": 35.085,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Most people: cle\" appears",
+        "dt": -0.085,
+        "ref": "text_042"
+      }
+    },
+    {
+      "t": 39.625,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 40.716,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"REST\" appears",
+        "dt": -0.016,
+        "ref": "text_065"
+      }
+    },
+    {
+      "t": 40.844,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"GRAPH\" appears",
+        "dt": -0.044,
+        "ref": "text_068"
+      }
+    },
+    {
+      "t": 41.482,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"LLM\" appears",
+        "dt": 0.018,
+        "ref": "text_097"
+      }
+    },
+    {
+      "t": 42.957,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"API Engineer\" appears",
+        "dt": -0.057,
+        "ref": "text_106"
+      }
+    },
+    {
+      "t": 43.514,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"API Engineer\" appears",
+        "dt": -0.014,
+        "ref": "text_110"
+      }
+    },
+    {
+      "t": 44.211,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 44.931,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 45.058,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 46.022,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Normal database?\" appears",
+        "dt": -0.022,
+        "ref": "text_115"
+      }
+    },
+    {
+      "t": 46.243,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"SQL\" appears",
+        "dt": -0.043,
+        "ref": "text_116"
+      }
+    },
+    {
+      "t": 51.63,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"*VECTORDATABASE\" appears",
+        "dt": -0.13,
+        "ref": "text_124"
+      }
+    },
+    {
+      "t": 53.87,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 56.111,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"APIENGINEER\" appears",
+        "dt": -0.011,
+        "ref": "text_127"
+      }
+    },
+    {
+      "t": 58.12,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 58.503,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 60.685,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"*VECTOR=ARROW\" appears",
+        "dt": 0.115,
+        "ref": "text_134"
+      }
+    },
+    {
+      "t": 61.068,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 61.173,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 64.284,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"Samemeaning→same\" appears",
+        "dt": -0.184,
+        "ref": "text_138"
+      }
+    },
+    {
+      "t": 66.444,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 66.711,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 66.839,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 68.151,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 68.255,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 69.23,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 72.62,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 72.771,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 75.999,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "styled text \"Cosine Similarit\" appears",
+        "dt": 0.001,
+        "ref": "text_144"
+      }
+    },
+    {
+      "t": 77.032,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 77.241,
+      "type": "typing",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 77.671,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 77.822,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 78.449,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 78.936,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 79.215,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 80.562,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 80.863,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"Speed?\" appears",
+        "dt": 0.137,
+        "ref": "text_151"
+      }
+    },
+    {
+      "t": 81.374,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 87.562,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 87.806,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 88.305,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 89.432,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 90.5,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 90.651,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 91.405,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 92.984,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"*HNSW=MAPZOOM-IN\" appears",
+        "dt": 0.016,
+        "ref": "text_157"
+      }
+    },
+    {
+      "t": 94.436,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"HYDERABAD\" appears",
+        "dt": 0.064,
+        "ref": "text_159"
+      }
+    },
+    {
+      "t": 99.695,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"Highways\" appears",
+        "dt": 0.005,
+        "ref": "text_167"
+      }
+    },
+    {
+      "t": 104.107,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"·O4INTERVIEW\" appears",
+        "dt": -0.007,
+        "ref": "text_171"
+      }
+    },
+    {
+      "t": 104.409,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 105.186,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 105.628,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"BOTTOM\" appears",
+        "dt": 0.072,
+        "ref": "text_172"
+      }
+    },
+    {
+      "t": 105.906,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 106.394,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 108.774,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \".O4INTERVIEW\" appears",
+        "dt": -0.074,
+        "ref": "text_176"
+      }
+    },
+    {
+      "t": 109.691,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"N\" appears",
+        "dt": 0.009,
+        "ref": "text_177"
+      }
+    },
+    {
+      "t": 117.69,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 117.934,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 120.326,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"QUERY.\" appears",
+        "dt": -0.126,
+        "ref": "text_189"
+      }
+    },
+    {
+      "t": 122.984,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"TRICKQUESTION\" appears",
+        "dt": -0.084,
+        "ref": "text_191"
+      }
+    },
+    {
+      "t": 124.134,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"IstheVectorDBmat\" appears",
+        "dt": -0.034,
+        "ref": "text_192"
+      }
+    },
+    {
+      "t": 126.607,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 130.786,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "styled text \"No.\" appears",
+        "dt": 0.014,
+        "ref": "text_197"
+      }
+    },
+    {
+      "t": 132.911,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"FOUND\" appears",
+        "dt": -0.111,
+        "ref": "text_199"
+      }
+    },
+    {
+      "t": 133.55,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 136.011,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"NearestNeighbour\" appears",
+        "dt": 0.089,
+        "ref": "text_202"
+      }
+    },
+    {
+      "t": 137.474,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"ANN\" appears",
+        "dt": -0.074,
+        "ref": "text_203"
+      }
+    },
+    {
+      "t": 137.625,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 138.286,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 140.04,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"SPEED\" appears",
+        "dt": -0.04,
+        "ref": "text_206"
+      }
+    },
+    {
+      "t": 140.829,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"3SPEED.04INTERVI\" appears",
+        "dt": -0.129,
+        "ref": "text_207"
+      }
+    },
+    {
+      "t": 141.154,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"*ONECATCH\" appears",
+        "dt": -0.054,
+        "ref": "text_216"
+      }
+    },
+    {
+      "t": 141.978,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 142.303,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 142.536,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 150.024,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 151.034,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 152.172,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 152.393,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"Speed → roads.\" appears",
+        "dt": 0.107,
+        "ref": "text_228"
+      }
+    },
+    {
+      "t": 153.635,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 154.355,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 154.575,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 157.071,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"Stay tuned.\" appears",
+        "dt": -0.071,
+        "ref": "text_234"
+      }
+    },
+    {
+      "t": 157.35,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    }
+  ]
+}

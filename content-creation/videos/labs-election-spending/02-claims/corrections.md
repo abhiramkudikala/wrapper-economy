@@ -1,0 +1,7 @@
+# Corrections — labs' election spending
+
+1. **You said "the labs spent money on the midterms." Sources say: the companies didn't write the checks — their bosses did, personally, through super PACs.** OpenAI says Greg Brockman's involvement was personal capacity, not on behalf of OpenAI. Anthropic says its donations were restricted to policy/public-education work, not election spending. The video says "the bosses of the AI labs" — not "the companies."
+2. **The unreadable phrase ("HADS-Penderverse") resolved by research:** two rival AI super PAC networks — Leading the Future (OpenAI-aligned, light regulation, $125M raised) vs Public First (Anthropic-aligned, strict regulation, $63M+ spent). FEC filings through Oct 30, 2026: $81.3M in independent expenditures combined; Bloomberg puts the whole fight at $110M+.
+3. **One House primary ate a third of all AI money:** $27.26M in NY-12 (Alex Bores) — $8M against him, $15M for him. He lost the June 23 primary. This is the video's centerpiece example.
+4. **The twist is verified, not a guess:** only 7 of 95 super PAC-sponsored ads aligned with OpenAI or Anthropic directly mentioned AI (NYT review). The ads bought an election about AI without saying AI.
+5. **Results are known (election was Nov 3, 2026; Bloomberg reported Nov 8):** 41 of 48 Leading the Future-backed candidates won; 10 of 17 Public First-backed won. Both sides claim victory — but two-thirds of voters say AI will harm more than help (NBC Exit Poll), and 43 cities voted to restrict data centers. The money won seats; the public didn't buy the story.

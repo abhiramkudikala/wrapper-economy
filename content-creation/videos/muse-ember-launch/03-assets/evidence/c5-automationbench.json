@@ -1,0 +1,21 @@
+{
+  "id": "c5-automationbench",
+  "claim_id": "c5",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog (Artificial Analysis, Nov 9, 2026)",
+  "date": "Published 2026-11-09",
+  "highlight_text": "AutomationBench-AA",
+  "bbox": [
+    176.60000610351562,
+    721.7833251953125,
+    207.96664428710938,
+    15.7166748046875
+  ],
+  "clip": [
+    0,
+    421.7833251953125,
+    1080,
+    700
+  ],
+  "label": "Benchmark table: AutomationBench 37.8 vs Haiku 13.9, Luna 20.2"
+}

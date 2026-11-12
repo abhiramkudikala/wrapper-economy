@@ -1,0 +1,24 @@
+name: local_scheduling_and_queue
+title: Local scheduling and queue
+description: Bridge finished Wrapper Economy content into the schedulers — Buffer (X + LinkedIn, Abhiram's personal accounts). Reddit parked; Instagram uploads are Abhiram's own — never queue either. Validates against platform rules, pins timezone, and schedules NOTHING without Abhiram's explicit approval.
+category: Communication
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  evidence_handles:
+  - MEMORY.md:content-creation-operation:tier-1 breaking-news exception revoked 2026-09-29
+  - message:assistant-msg-ace19b69-9e9c-0599-71a0-6a0ad8a401b2
+  - load_evidence:skill_inventory:local_scheduling_and_queue:3c5dd6f40b52e8710b4983f985bd62b84d24f2fcb09e0efa6370433af7b5b33a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Scheduling-related runs queue nothing without Abhiram's explicit approval across the window, and the stale one-post-per-day cadence and tier-1 exception language do not reappear in any run output.
+    window_days: 21
+  rationale: Two staleness defects in local_scheduling_and_queue contradict Abhiram's standing rules. First, the skill.yaml description (the discovery line the model sees in the skill list) still says 'except tier-1 breaking news, which may go immediately with a report to him', but he revoked the tier-1 exception on 2026-09-29 (MEMORY.md) and the SKILL.md body was already corrected then; the Oct 14 Gemini 4 Argon tier-1 draft correctly awaited his go/no-go (message:assistant-msg-ace19b69-9e9c-0599-71a0-6a0ad8a401b2) instead of queueing. Second, the Cadence section says 'ONE post per day per platform' and points at WEEKLY_PLAN.md, while the standing 2x2 operating rule since 2026-09-30 is two posts per day (9:00 AM flagship + 8:00 PM signal) under CONTENT_CALENDAR.md. Both are fixed here.
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce
+  status: active

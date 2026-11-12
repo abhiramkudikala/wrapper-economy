@@ -1,0 +1,583 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-DfePdhuzGP4.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-DfePdhuzGP4.mp4</h1>
+<p><b>Verdict</b>: Mixed production: code / template render 47% + screen recording / screenshot 45% + 3D render 8%; overlays: text labels, subtitles, title (composited in code / an editor); real material used: UI screenshot (58.3s), screen recording (33.4s); audio: voice + 52 sound effects; packaging: 436 subtitle lines, text labels ×12, 47 sound effects land on text / sticker pops</p>
+<ul>
+<li>65.567s · 1080×1920 · 30.0fps · 9:16; 13 shots, 5.04s average; transitions: cut×11, dissolve×1</li>
+<li>Confidence (duration-weighted) 48%; decided by: deterministic forensics only; No VLM; live action / AI / 3D are told apart from pixel statistics only, so confidence is limited. An agent that can see images: run rea-video review, look at each shot and merge with apply-review; otherwise configure a VLM (any OpenAI-compatible multimodal model, e.g. Gemini / GPT-4o / Doubao / Qwen-VL): set REA_VLM_BASE_URL, REA_VLM_API_KEY and REA_VLM_MODEL (several models comma-separated as fallbacks), then rerun with --vlm</li>
+<li>Remake: 3 3D render shots → 2 generation units, 2 Seedance 2.5 calls; code render / screen capture 10 shots → 1 code project (3 parts) (see “Remake plan”)</li>
+<li>⚠️ 10 open questions, see “Open questions” first: Shot #1 (0.0–6.5s): screen recording / screenshot at only 48% confidence, runner…</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.472;background:rgb(245,158,11)' title='code / template render'>code / template render 47%</div><div class='bar' style='flex:0.453;background:rgb(100,116,139)' title='screen recording / screenshot'>screen recording / screenshot 45%</div><div class='bar' style='flex:0.075;background:rgb(14,165,233)' title='3D render'>3D render 8%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<ul>
+<li>No cast extracted (needs the VLM whole-video pass, or an agent filling top-level <code>cast</code> in <code>review_answers.json</code>)</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -17.6 dBFS, peak -0.9 dBFS; sound runs across cuts, laid in post as one bed (background changes 5.8dB at cuts vs 4.1dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>70% of the duration; pitch about 144.8Hz (male-leaning)</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (52)</p>
+<details><summary>all 52 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.55s</td><td>whoosh</td><td>text label &quot;01&quot; appears</td><td>subtitle &quot;The skill&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.04s</td><td>ding</td><td>text label &quot;your_account&quot; appears</td><td>subtitle &quot;9:41&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.16s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>2.84s</td><td>pop</td><td>text label &quot;Nobodytellsyou f&quot; appears</td><td>text label &quot;Nobodytellsyou f&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.05s</td><td>hit</td><td>text label &quot;Stop posting&quot; appears</td><td>subtitle &quot;YourName&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.18s</td><td>pop</td><td>—</td><td>subtitle &quot;YourName&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>3.91s</td><td>whoosh</td><td>—</td><td>subtitle &quot;DRAFT&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>4.62s</td><td>whoosh</td><td>text label &quot;daily.Post this&quot; appears</td><td>subtitle &quot;112&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.95s</td><td>pop</td><td>text label &quot;3reelsthat uses.&quot; appears</td><td>text label &quot;3reelsthat uses.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.40s</td><td>ding</td><td>text label &quot;acameracrew.&quot; appears</td><td>text label &quot;acameracrew.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.54s</td><td>whoosh</td><td>text label &quot;You donot need a&quot; appears</td><td>subtitle &quot;M&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>6.12s</td><td>pop</td><td>text label &quot;Stearuhis&quot; appears</td><td>subtitle &quot;YourName 48 post&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.05s</td><td>whoosh</td><td>text label &quot;·Lyon&quot; appears</td><td>text label &quot;·Lyon&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.14s</td><td>whoosh</td><td>—</td><td>subtitle &quot;About&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>9.29s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>9.54s</td><td>ding</td><td>text label &quot;schincariol   in&quot; appears</td><td>subtitle &quot;DRAFT&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.52s</td><td>whoosh</td><td>text label &quot;.claude-plugin&quot; appears</td><td>subtitle &quot;Thirteen Claude &quot; appears</td><td>deterministic_anchored</td></tr><tr><td>11.47s</td><td>pop</td><td>text label &quot; ig-reel  ig-vir&quot; appears</td><td>subtitle &quot;my-reels-claude&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.63s</td><td>ding</td><td>text label &quot; ig-reel  ig-vir&quot; appears</td><td>text label &quot; ig-reel  ig-vir&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>15.44s</td><td>hit</td><td>—</td><td>subtitle &quot;like a little te&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>15.87s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>19.96s</td><td>pop</td><td>text label &quot;&quot;Nobodytellsyouh&quot; appears</td><td>subtitle &quot;85.6&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.41s</td><td>pop</td><td>counter &quot;44.0&quot; appears</td><td>counter &quot;44.0&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>22.07s</td><td>ding</td><td>counter &quot;85.6&quot; appears</td><td>counter &quot;85.6&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>23.50s</td><td>pop</td><td>text label &quot;anpther_creator &quot; appears</td><td>text label &quot;anpther_creator &quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.00s</td><td>hit</td><td>text label &quot;another_creatorT&quot; appears</td><td>subtitle &quot;9:41&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.11s</td><td>pop</td><td>text label &quot;an&quot; appears</td><td>text label &quot;an&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.74s</td><td>pop</td><td>static sticker / image appears</td><td>—</td><td>deterministic_anchored</td></tr><tr><td>28.10s</td><td>pop</td><td>text label &quot;viewer_4 Lovethe&quot; appears</td><td>text label &quot;viewer_4 Lovethe&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>28.48s</td><td>whoosh</td><td>text label &quot;viewer_4&quot; appears</td><td>subtitle &quot;SKILL&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.84s</td><td>whoosh</td><td>text label &quot;your&quot; appears</td><td>text label &quot;your&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>31.61s</td><td>pop</td><td>styled text &quot;86&quot; appears</td><td>subtitle &quot;my-reels-claude&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>32.62s</td><td>ding</td><td>styled text &quot;Rest&quot; appears</td><td>styled text &quot;Rest&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.48s</td><td>ding</td><td>text label &quot;The craziest one&quot; appears</td><td>text label &quot;The craziest one&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.93s</td><td>whoosh</td><td>—</td><td>subtitle &quot;guess again.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>41.11s</td><td>pop</td><td>—</td><td>text label &quot;9:41&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>43.10s</td><td>hit</td><td>text label &quot;niche.o1 niche.o&quot; appears</td><td>text label &quot;niche.o1 niche.o&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.41s</td><td>pop</td><td>text label &quot;@niche_05 @niche&quot; appears</td><td>subtitle &quot;Scanning your ni&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>45.10s</td><td>pop</td><td>text label &quot;7.4x&quot; appears</td><td>text label &quot;7.4x&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.09s</td><td>pop</td><td>text label &quot;#22ContrarianFli&quot; appears</td><td>subtitle &quot;#6TheReceipt&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.63s</td><td>hit</td><td>text label &quot;&quot;Nobody tellsyou&quot; appears</td><td>subtitle &quot;@niche_02·7.4x·#&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.98s</td><td>ding</td><td>text label &quot;&quot;Nobody tells yo&quot; appears</td><td>subtitle &quot;@niche_02·7.4x·#&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>50.62s</td><td>pop</td><td>text label &quot;yourversion·fory&quot; appears</td><td>text label &quot;yourversion·fory&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>51.88s</td><td>whoosh</td><td>—</td><td>subtitle &quot;voice.md·inyourv&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>54.58s</td><td>hit</td><td>—</td><td>subtitle &quot;creator_16&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>55.47s</td><td>pop</td><td>text label &quot;creator_22&quot; appears</td><td>subtitle &quot;creator_20&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>57.12s</td><td>ding</td><td>text label &quot;HowcanI helpyou &quot; appears</td><td>subtitle &quot;04&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>60.45s</td><td>pop</td><td>text label &quot;https:  github.c&quot; appears</td><td>text label &quot;https:  github.c&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.08s</td><td>pop</td><td>text label &quot;Replyto Claude..&quot; appears</td><td>text label &quot;Replyto Claude..&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.69s</td><td>hit</td><td>—</td><td>text label &quot;Post&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>64.01s</td><td>whoosh</td><td>text label &quot;Add a comment...&quot; appears</td><td>subtitle &quot;Newmessage&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>65.07s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Framing: shot size medium shot 100%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 100%</li>
+<li>Lighting: soft frontal light (flat light). Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.0:1 (0.1 stops); soft light (wide lit-to-shadow ramp); colour temperature cool (daylight / cool-white LED); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: natural (close to the original colours); low saturation, normal contrast, normal blacks, overall neutral</li>
+<li>Editing: 11.0 cuts per minute, 5.04s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (5)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium shot</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>fixed camera (tripod / mount / on the desk)</td><td>measured</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (wide lit-to-shadow ramp)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>cool (daylight / cool-white LED)</td><td>measured</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>436 subtitle lines (bottom/middle/top, up to 5 rows): grey text, line height 1.7%; entrance: hard in×260, scale pop×66, type-on×19, slide in×7, fade in×7; keywords change colour as they are spoken</li>
+<li>styled text ×4 (multi-colour / gradient, thick outline, green fill, pop-in entrance): &quot;Code&quot;, &quot;86&quot;, &quot;Rest&quot;, &quot;agent-skill&quot;</li>
+<li>text label ×190 (3 of them follow an object): &quot;YourName&quot;, &quot;;ollowing&quot;, &quot;posts&quot;, &quot;owner·Lyon&quot;, &quot;01&quot;, &quot;1&quot; …</li>
+<li>counter ×3: &quot;44.0&quot;, &quot;85.6&quot;, &quot;8.8&quot;</li>
+<li>SFX hits on: subtitle in ×27, text label in ×17, counter_in ×2, styled text in ×1</li>
+<li>Placed by spoken line ×1 (with new wording they follow the line, not the old second): text label &quot;Add a comment.&quot; → 0.6s into &quot;commentskill&quot;, on &quot;comment&quot;</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–0.10s</td><td>subtitle</td><td>L</td><td>grey text, white box, line height 2.2% (about 42px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.30s</td><td>subtitle</td><td>your_account -</td><td>black text, line height 3.3% (about 63px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.20s</td><td>subtitle</td><td>12</td><td>black text, line height 3.3% (about 63px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–1.40s</td><td>subtitle</td><td>Claude just killed</td><td>black text, line height 2.9% (about 55px)</td><td>hard out</td><td>—</td></tr><tr><td>0.50–6.10s</td><td>subtitle</td><td>The skill</td><td>black text, white outline, line height 2.3% (about 44px)</td><td>type-on / shrink out</td><td>whoosh</td></tr><tr><td>0.50–0.60s</td><td>subtitle</td><td>your_account</td><td>grey text, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>0.50–0.60s</td><td>subtitle</td><td>Your Name ⏎ 48</td><td>black text, line height 2.9% (about 56px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>0.50–0.60s</td><td>subtitle</td><td>112</td><td>grey text, line height 3.1% (about 60px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–2.40s</td><td>subtitle</td><td>9:41</td><td>black text, line height 2.2% (about 42px)</td><td>pop / hard out (bounces / changes colour midway)</td><td>ding</td></tr><tr><td>1.00–2.40s</td><td>subtitle</td><td>112</td><td>black text, line height 2.4% (about 46px)</td><td>pop / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–2.50s</td><td>subtitle</td><td>0 ⏎ posts</td><td>black text, line height 2.2% (about 43px)</td><td>type-on / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–2.40s</td><td>subtitle</td><td>followers</td><td>black text, line height 1.8% (about 35px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–2.50s</td><td>subtitle</td><td>Cafe owner·Lyon</td><td>black text, line height 2.5% (about 48px)</td><td>slide in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–2.50s</td><td>subtitle</td><td>Edit profile</td><td>black text, line height 2.3% (about 45px)</td><td>slide in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.00–2.50s</td><td>subtitle</td><td>Share profile</td><td>black text, line height 2.3% (about 45px)</td><td>pop / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>1.30–2.40s</td><td>subtitle</td><td>M</td><td>grey text, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.40–2.40s</td><td>subtitle</td><td>Instagram.</td><td>orange text, white outline, line height 2.7% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>9:41</td><td>black text, line height 1.6% (about 31px)</td><td>pop / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>2.50–6.50s</td><td>subtitle</td><td>your_account</td><td>black text, line height 2.0% (about 39px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>subtitle</td><td>Name ⏎ 48</td><td>black text, line height 1.8% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–6.50s</td><td>subtitle</td><td>Cafe owner·Lyon</td><td>white text, line height 1.9% (about 37px)</td><td>hard out</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>Editprofile</td><td>white text, black outline, line height 1.8% (about 35px)</td><td>type-on / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>2.50–6.10s</td><td>subtitle</td><td>Shareprofile</td><td>white text, black outline, line height 1.7% (about 33px)</td><td>type-on / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>2.50–3.50s</td><td>subtitle</td><td>Now you can automate</td><td>grey text, keywords highlighted in black, line height 2.7% (about 52px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>2.90–6.50s</td><td>subtitle</td><td>howslowthe</td><td>orange text, orange outline, line height 1.5% (about 28px)</td><td>hard in</td><td>—</td></tr><tr><td>2.90–6.20s</td><td>subtitle</td><td>DRAFT</td><td>orange text, line height 1.4% (about 27px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>3.00–5.60s</td><td>subtitle</td><td>YourName</td><td>black text, line height 1.8% (about 34px)</td><td>pop / fade out</td><td>hit, pop</td></tr><tr><td>3.00–4.60s</td><td>subtitle</td><td>48 ⏎ followers</td><td>black text, line height 1.7% (about 33px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>3.00–6.10s</td><td>subtitle</td><td>instead.</td><td>white text, line height 1.6% (about 30px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>3.00–6.40s</td><td>subtitle</td><td>DRAFT</td><td>orange text, bold, line height 1.6% (about 30px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>3.50–6.10s</td><td>subtitle</td><td>Thisreplacedmy</td><td>green text, white outline, line height 2.0% (about 39px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>3.50–5.60s</td><td>subtitle</td><td>DRAFT</td><td>orange text, keywords highlighted in white, line height 1.4% (about 27px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>3.50–4.90s</td><td>subtitle</td><td>your entire Instagram</td><td>grey text, keywords highlighted in black, line height 2.7% (about 51px)</td><td>hard out</td><td>—</td></tr><tr><td>3.90–6.10s</td><td>subtitle</td><td>DRAFT</td><td>orange text, line height 1.4% (about 27px)</td><td>pop / shrink out</td><td>whoosh</td></tr><tr><td>4.00–4.80s</td><td>subtitle</td><td>$90editingapp.</td><td>green text, white outline, line height 2.1% (about 41px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>4.00–6.10s</td><td>subtitle</td><td>Ipostedfor30 ⏎ days.Here are</td><td>black text, line height 1.7% (about 33px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>4.00–6.50s</td><td>subtitle</td><td>DRAFT</td><td>white text, line height 1.3% (about 26px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>4.50–6.10s</td><td>subtitle</td><td>112</td><td>black text, line height 1.7% (about 33px)</td><td>—</td><td>whoosh</td></tr><tr><td>4.50–5.80s</td><td>subtitle</td><td>Stealthis ⏎ caption.lttook ⏎ meayear.</td><td>blue text, line height 1.6% (about 31px)</td><td>pop / fade out</td><td>—</td></tr><tr><td>4.90–6.50s</td><td>subtitle</td><td>3reelsthat ⏎ work.#2nobody ⏎ uses.</td><td>grey text, line height 1.6% (about 30px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>5.00–5.60s</td><td>subtitle</td><td>48 ⏎ posts</td><td>black text, line height 1.6% (about 31px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.00–5.60s</td><td>subtitle · follows an object</td><td>8</td><td>black text, line height 1.6% (about 31px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.00–6.10s</td><td>subtitle</td><td>following</td><td>black text, line height 1.9% (about 36px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.00–6.30s</td><td>subtitle</td><td>content with Claude</td><td>black text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–6.50s</td><td>subtitle</td><td>DRAFT</td><td>orange text, line height 1.6% (about 31px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.30–6.10s</td><td>subtitle</td><td>DRAFT</td><td>orange text, white outline, line height 1.6% (about 31px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>5.50–5.60s</td><td>subtitle</td><td>M</td><td>grey text, line height 1.5% (about 28px)</td><td>—</td><td>whoosh</td></tr><tr><td>5.50–6.10s</td><td>subtitle</td><td>You are doing ⏎ hooks wrong.</td><td>white text, line height 2.0% (about 38px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.50–5.80s</td><td>subtitle</td><td>thenumbers.</td><td>black text, line height 1.6% (about 30px)</td><td>hard out</td><td>—</td></tr><tr><td>5.50–6.10s</td><td>subtitle</td><td>Thisisthenew ⏎ link in bio.</td><td>orange text, brown outline, line height 1.7% (about 33px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.60–6.30s</td><td>subtitle</td><td>DR*r</td><td>white text, orange box, line height 1.2% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>6.00–6.10s</td><td>subtitle</td><td>YourName ⏎ 48 ⏎ posts</td><td>black text, line height 1.8% (about 35px)</td><td>hard in</td><td>pop</td></tr><tr><td>6.00–6.10s</td><td>subtitle</td><td>caption.Ittook ⏎ meayear.</td><td>blue text, line height 1.7% (about 33px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>6.40–7.50s</td><td>subtitle</td><td>and it&#x27;s completely</td><td>black text, white box, line height 2.7% (about 53px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>6.50–7.60s</td><td>subtitle</td><td>Your Name ⏎ 48</td><td>black text, line height 1.9% (about 37px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–7.60s</td><td>subtitle</td><td>112</td><td>black text, line height 2.0% (about 39px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–7.60s</td><td>subtitle</td><td>9 ⏎ posts</td><td>black text, line height 1.7% (about 33px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>Edit profile</td><td>black text, grey outline, line height 1.8% (about 35px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>Share profile</td><td>black text, grey outline, line height 1.8% (about 35px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>M</td><td>grey text, grey outline, line height 1.8% (about 34px)</td><td>hard out</td><td>—</td></tr><tr><td>6.50–7.10s</td><td>subtitle</td><td>Stop posting ⏎ instead.</td><td>grey text, line height 2.1% (about 41px)</td><td>hard out</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>This replaced my ⏎ $90 editing app.</td><td>green text, line height 2.3% (about 45px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–6.60s</td><td>subtitle</td><td>$90 editing app.</td><td>grey text, line height 2.4% (about 46px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>6.50–7.60s</td><td>subtitle</td><td>instead.</td><td>grey text, line height 2.0% (about 39px)</td><td>hard in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>DRAFT</td><td>brown text, line height 1.6% (about 31px)</td><td>slide out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.00s</td><td>subtitle</td><td>DRAFT</td><td>orange text, white outline, line height 1.6% (about 30px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–7.80s</td><td>subtitle</td><td>DRAE</td><td>orange text, bold, line height 1.4% (about 27px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–7.60s</td><td>subtitle</td><td>Ste th s ⏎ nIttook</td><td>grey text, keywords highlighted in blue, line height 1.9% (about 36px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>Free·MIT·noAPI key</td><td>black text, white outline, line height 2.7% (about 51px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>DRAFT</td><td>brown text, line height 1.6% (about 30px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>DRAFT</td><td>orange text, line height 1.3% (about 26px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.00s</td><td>subtitle</td><td>DRAFT</td><td>brown text, line height 1.6% (about 30px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>You do not need ⏎ a camera crew.</td><td>brown text, orange outline, line height 1.9% (about 37px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>This is the new ⏎ link in bio.</td><td>brown text, line height 1.9% (about 37px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>3reels that ⏎ work.#2nobody</td><td>black text, line height 1.9% (about 36px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>a camera crew.</td><td>brown text, line height 1.5% (about 29px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>uses.</td><td>black text, line height 1.6% (about 30px)</td><td>hard in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.00s</td><td>subtitle</td><td>DRAFT</td><td>orange text, brown outline, line height 1.6% (about 30px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.50–8.10s</td><td>subtitle</td><td>Ipostedfor30 ⏎ days.Her ⏎ thenuml</td><td>black text, line height 1.9% (about 36px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>7.00–7.60s</td><td>subtitle</td><td>how slow the</td><td>brown text, line height 1.7% (about 33px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.00–7.60s</td><td>subtitle</td><td>daily.Post this</td><td>grey text, line height 1.9% (about 36px)</td><td>hard in</td><td>—</td></tr><tr><td>7.00–7.10s</td><td>subtitle</td><td>ir.</td><td>blue text, line height 1.6% (about 30px)</td><td>—</td><td>—</td></tr><tr><td>7.50–7.60s</td><td>subtitle</td><td>48</td><td>black text, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.50–7.60s</td><td>subtitle</td><td>followers</td><td>black text, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.50–7.60s</td><td>subtitle</td><td>Nobody tells you ⏎ first1,000 ⏎ follower</td><td>brown text, grey outline, line height 1.9% (about 36px)</td><td>hard in</td><td>—</td></tr><tr><td>7.50–7.60s</td><td>subtitle</td><td>free.</td><td>black text, line height 2.9% (about 55px)</td><td>hard out</td><td>—</td></tr><tr><td>8.00–9.00s</td><td>subtitle</td><td>Here&#x27;s how it works.</td><td>grey text, keywords highlighted in black, line height 2.5% (about 47px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Qgithub.com ⏎ Jakeschincariol ⏎ instagra</td><td>white text, grey outline, line height 1.4% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Security and quality</td><td>white text, keywords highlighted in grey, line height 1.4% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Insights</td><td>grey text, keywords highlighted in grey, line height 1.4% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>&lt;&gt;Code</td><td>grey text, line height 1.2% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Notifications</td><td>white text, keywords highlighted in grey, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>main</td><td>grey text, white outline, keywords highlighted in grey, line height 1.3% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Restore sentence capitals after a delet.</td><td>grey text, keywords highlighted in grey, line height 1.2% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.30s</td><td>subtitle</td><td>off 26 scored hook formulas, a ⏎ linter,</td><td>white text, keywords highlighted in grey, line height 1.4% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>2months ago</td><td>grey text, keywords highlighted in grey, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>The Instagram agent skill: 13 Claude sk.</td><td>white text, keywords highlighted in grey, line height 1.4% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>The Instagram agent skill: 13 Claude ski</td><td>grey text, line height 1.2% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Contributors 2</td><td>black text, line height 1.2% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>claude Claude</td><td>orange text, line height 1.1% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>nothing to connect.</td><td>white text, line height 1.3% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>One of them writes your Reels off 26 hoo</td><td>white text, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>out of 100 and rewrites what lost points</td><td>white text, keywords highlighted in grey, line height 1.2% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Languages ⏎ Python 100%</td><td>white text, keywords highlighted in grey, line height 1.3% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>And one is the humanizer, which is the r</td><td>white text, keywords highlighted in grey, line height 1.3% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Nothing gets posted until you say yes. T</td><td>grey text, keywords highlighted in black, line height 1.2% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>Paste this into Claude:</td><td>grey text, keywords highlighted in grey, line height 1.3% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–9.20s</td><td>subtitle</td><td>cp-rinstagram-agent-skill ⏎ skills ⏎ ig-</td><td>grey text, keywords highlighted in grey, line height 1.4% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.40–9.10s</td><td>subtitle</td><td>instagram-agent-skill</td><td>grey text, line height 1.6% (about 31px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.40–8.90s</td><td>subtitle</td><td>viral research skill, a caption</td><td>white text, keywords highlighted in grey, line height 1.3% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.40–8.90s</td><td>subtitle</td><td>2months ago</td><td>white text, line height 1.5% (about 28px)</td><td>hard in</td><td>—</td></tr><tr><td>8.40–9.00s</td><td>subtitle</td><td>三</td><td>white text, keywords highlighted in grey, line height 1.0% (about 20px)</td><td>hard in</td><td>—</td></tr><tr><td>8.40–8.80s</td><td>subtitle</td><td>README</td><td>grey text, keywords highlighted in black, line height 1.0% (about 20px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.40–9.10s</td><td>subtitle</td><td>MIT license</td><td>white text, keywords highlighted in grey, line height 1.3% (about 25px)</td><td>hard in</td><td>—</td></tr><tr><td>8.40–8.90s</td><td>subtitle</td><td>TheInstagram agent skill</td><td>black text, line height 2.1% (about 41px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.40–8.90s</td><td>subtitle</td><td>Thirteen Claude skilsthat run an nstagra</td><td>white text, keywords highlighted in grey, line height 1.5% (about 28px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.40–8.90s</td><td>subtitle</td><td>One of them writes yourReels off 26 hook</td><td>white text, line height 1.5% (about 28px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>8.40–9.20s</td><td>subtitle</td><td>Languages</td><td>grey text, line height 1.6% (about 31px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.50–9.10s</td><td>subtitle</td><td>Jakeschincariol ⏎  instagram-agent-skill</td><td>grey text, line height 1.4% (about 26px)</td><td>type-on / shrink out</td><td>—</td></tr><tr><td>8.50–9.10s</td><td>subtitle</td><td>Issues35</td><td>white text, line height 1.3% (about 26px)</td><td>pop / shrink out</td><td>—</td></tr></tbody></table>
+</details>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>63.50s</td><td>text label &quot;Add a comment.&quot;</td><td>0.6s into &quot;commentskill&quot;, on &quot;comment&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>3 3D render shots → 2 generation units, 2 Seedance 2.5 calls; code render / screen capture 10 shots → 1 code project (3 parts)</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 3 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 2 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#7, #9</td><td>37.7–38.7s, 41.1–41.3s</td><td>1.2s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 7&#x27;s first frame (shots/shot_007_first.jpg)</td></tr><tr><td>G2</td><td>#13</td><td>61.9–65.6s</td><td>3.7s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 13&#x27;s first frame (shots/shot_013_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #7, #9 · 1.2s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 37.7–38.7s, 41.1–41.3s (inserted shots removed, pieces joined): reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>In the final cut these shots are separated by inserts: generate them back to back and put the inserts back in the edit</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+<li>Shots #7, #9 have no prompt</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; soft frontal light (flat light), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–1.1s): (prompt missing: run --vlm or have the agent write one from the frames)
+Shot 2 (1.1–1.2s): (prompt missing: run --vlm or have the agent write one from the frames)
+</pre>
+<p><b>G2 · 3D render · shots #13 · 3.7s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 61.9–65.6s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+<li>Shots #13 have no prompt</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; soft frontal light (flat light), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+(prompt missing: run --vlm or have the agent write one from the frames)
+</pre>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #1, #2, #3, #4, #5, #6 (0.0–37.7s); #1, #3, #5 use real screen recordings</li>
+<li>Part 2: shots #8 (38.7–41.1s)</li>
+<li>Part 3: shots #10, #11, #12 (41.3–61.9s); #10, #11 use real screen recordings</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>data chart: SVG / D3 scales for axes and marks, numbers counted up with interpolate(), bars / lines grown with spring()</li>
+<li>vector shapes: SVG shapes + interpolate() / spring() keyframes, positions and timing measured from the frame</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#1</td><td>0.0–6.5s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static frame, elements move inside it</td><td>ground #e9ddcf · #f6f7f9 #dccbba #1d1d1d #c8ae9f</td><td>The skill / 01 / 9:41 / your_account</td></tr><tr><td>#2</td><td>6.5–8.0s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #7a6d64 · #888584 #181615 #aaa39f #cbc3bd</td><td>Your Name / 9 / 48 / 112 / posts / followers</td></tr><tr><td>#3</td><td>8.0–11.4s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #fcfafc · #edecf1 #e1dedd #e1cdba #85817c</td><td>01 / The skill / Qgithub.com/Jakeschincariol/instagram-agent-skill</td></tr><tr><td>#4</td><td>11.4–23.7s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #e7ddcf · #1d1d1b #d7cdbd #f8f8f8 #392e29</td><td>agent-skill/skills/ig-* / ~/.claude/skills/ / 01 / The skill / cp -r instagran- / agent-skill/skills/ig-*~/.claude/skills/</td></tr><tr><td>#5</td><td>23.7–31.3s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #e6ddd1 · #fbfcfd #ddcfbf #1e1d1c #d3c3b3</td><td>STRONG / notrecordedyet / The team / 02 / Onotrecordedyet / 9:41</td></tr><tr><td>#6</td><td>31.3–37.7s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #e7ddcf · #222120 #1a1918 #d8cbbc #fafbfc</td><td>Theteam / 02 / The team / my-reels-claude</td></tr><tr><td>#8</td><td>38.7–41.1s</td><td>vector shapes</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #16130f · #746e66 #271c17 #e4ded3 #918a80</td><td>eels-claude / 03 / The craziest one</td></tr><tr><td>#10</td><td>41.3–43.2s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #e6dcce · #f8f9fb #d8cbbc #181818 #d3d9e4</td><td>03 / The craziest one / 9:41</td></tr><tr><td>#11</td><td>43.2–53.6s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static</td><td>ground #dccfc2 · #1c1c1a #ede1d6 #f7f8fa #473b34</td><td>03 / Thecraziest one / The craziest one / my-reels-claude / /ig-viral / what works in your niche</td></tr><tr><td>#12</td><td>53.6–61.9s</td><td>data chart</td><td>(to fill from the images: what the elements form and how they move)</td><td>static frame, elements move inside it</td><td>ground #f2efe9 · #f9f8f6 #d9ccbd #e6dfd6 #b5b2ab</td><td>creator_21 / 03 / The craziest one / Setup / 04 / 9:41</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #1 0.0–6.5s · 4 events</summary>
+<img class='sb' src="shots/shot_001_strip.jpg" alt="#1 0.0–6.5s" loading="lazy">
+<ul>
+<li>Ground #e9ddcf; other main colours #f6f7f9 #dccbba #1d1d1d #c8ae9f</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_001_elements.jpg" alt="#1 0.0–6.5s" loading="lazy">
+<ul>
+<li><a href="shots/shot_001_ly_01.jpg">crop L1</a> <a href="shots/shot_001_ly_02.jpg">crop L2</a> · Continuous layer: 10% of the frame moves through the whole shot (x 13%–89%, y 11%–90%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>0.20–0.60s · top left (x 4%–24%, y 9%–10%) · appears, ease-in-out · #d6bcb5 · text “The skill / 01” · <a href="shots/shot_001_el_01.jpg">crop</a></li>
+<li>2.40–3.13s · middle (x 29%–73%, y 31%–57%) · changes, moves leftward, ease-in-out · #f1e3da · text “your_account / YourName / 48” · <a href="shots/shot_001_el_02.jpg">crop</a></li>
+<li>3.13–4.53s · middle (x 29%–73%, y 35%–60%) · appears, unfolds downward (draw-on / grow / wipe), ease-in-out · #201d1d · text “your_account / YourName / 48” · <a href="shots/shot_001_el_03.jpg">crop</a></li>
+<li>5.60–5.67s · bottom right (x 62%–82%, y 74%–89%) · appears, instant · #191817 · text “12 / ;ollowing / 112” · <a href="shots/shot_001_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #2 6.5–8.0s · 0 events</summary>
+<img class='sb' src="shots/shot_002_strip.jpg" alt="#2 6.5–8.0s" loading="lazy">
+<ul>
+<li>Ground #7a6d64; other main colours #888584 #181615 #aaa39f #cbc3bd</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_002_elements.jpg" alt="#2 6.5–8.0s" loading="lazy">
+<ul>
+<li>S1. never moves: horizontal line · x 4%–24%, y 9%–10% · #efeae8 · text “01 / The skill / Cafe owner·Lyon” · <a href="shots/shot_002_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 76%–82%, y 74%–80% · #171411 · <a href="shots/shot_002_st_02.jpg">crop</a></li>
+<li><a href="shots/shot_002_ly_01.jpg">crop L1</a> <a href="shots/shot_002_ly_02.jpg">crop L2</a> · Continuous layer: 25% of the frame moves through the whole shot (x 7%–100%, y 0%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<details><summary>Motion #3 8.0–11.4s · 6 events</summary>
+<img class='sb' src="shots/shot_003_strip.jpg" alt="#3 8.0–11.4s" loading="lazy">
+<ul>
+<li>Ground #fcfafc; other main colours #edecf1 #e1dedd #e1cdba #85817c</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_003_elements.jpg" alt="#3 8.0–11.4s" loading="lazy">
+<ul>
+<li><a href="shots/shot_003_ly_01.jpg">crop L1</a> <a href="shots/shot_003_ly_02.jpg">crop L2</a> · Continuous layer: 48% of the frame moves through the whole shot (x 0%–100%, y 0%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>8.10–8.30s · top (x 7%–100%, y 5%–11%) · disappears, moves rightward, linear · #fefcfe · text “01 / The skill” · <a href="shots/shot_003_el_01.jpg">crop</a></li>
+<li>8.10–8.30s · middle (x 16%–96%, y 42%–91%) · disappears, moves rightward, linear · #e5ccbb · text “ Readme / The Instagram agent skill: 13 Claude sk.  / 2 months ago” · <a href="shots/shot_003_el_02.jpg">crop</a></li>
+<li>11.10–11.30s · middle (x 0%–100%, y 31%–100%) · disappears, moves downward, ease-in · #fbf9fc · text “Go to file / &lt;&gt;Code / About” · <a href="shots/shot_003_el_03.jpg">crop</a></li>
+<li>11.23–11.30s · top (x 0%–100%, y 0%–24%) · changes, instant · #cec0b3 · text “01 / The skill / Qgithub.com/Jakeschincariol/instagram-agent-skill” · <a href="shots/shot_003_el_04.jpg">crop</a></li>
+<li>11.23–11.30s · top (x 9%–100%, y 25%–30%) · disappears, instant · #000000 · text “&lt;&gt;Code / Issues35 /  Pullreques” · <a href="shots/shot_003_el_05.jpg">crop</a></li>
+<li>11.30–11.37s · top (x 47%–64%, y 29%–30%) · appears, instant · #f5f3f5 · text “Go to file / &lt;&gt;Code” · <a href="shots/shot_003_el_06.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #4 11.4–23.7s · 1 events</summary>
+<img class='sb' src="shots/shot_004_strip.jpg" alt="#4 11.4–23.7s" loading="lazy">
+<ul>
+<li>Ground #e7ddcf; other main colours #1d1d1b #d7cdbd #f8f8f8 #392e29</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_004_elements.jpg" alt="#4 11.4–23.7s" loading="lazy">
+<ul>
+<li><a href="shots/shot_004_ly_01.jpg">crop L1</a> <a href="shots/shot_004_ly_02.jpg">crop L2</a> · Continuous layer: 6% of the frame moves through the whole shot (x 4%–98%, y 20%–96%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>19.83–20.17s · top right (x 73%–87%, y 21%–26%) · disappears, moves downward, linear · #c57a52 · <a href="shots/shot_004_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #5 23.7–31.3s · 4 events</summary>
+<img class='sb' src="shots/shot_005_strip.jpg" alt="#5 23.7–31.3s" loading="lazy">
+<ul>
+<li>Ground #e6ddd1; other main colours #fbfcfd #ddcfbf #1e1d1c #d3c3b3</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_005_elements.jpg" alt="#5 23.7–31.3s" loading="lazy">
+<ul>
+<li><a href="shots/shot_005_ly_01.jpg">crop L1</a> <a href="shots/shot_005_ly_02.jpg">crop L2</a> · Continuous layer: 7% of the frame moves through the whole shot (x 4%–96%, y 0%–88%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>23.80–23.87s · bottom (x 20%–96%, y 69%–80%) · changes, instant · #fefcfe · text “Whichonewould / Post / /ig-comment·aquestion·1of9types” · <a href="shots/shot_005_el_01.jpg">crop</a></li>
+<li>24.53–24.87s · bottom (x 20%–82%, y 65%–74%) · disappears, moves rightward, ease-in · #e7edf0 · text “Whichonewould / Post / Whichonewouldyoufilmfirst?” · <a href="shots/shot_005_el_02.jpg">crop</a></li>
+<li>29.00–29.07s · bottom (x 20%–82%, y 69%–75%) · disappears, instant · #f5e2d7 · text “Whichonewould / Post / /ig-comment·aquestion·1of9types” · <a href="shots/shot_005_el_03.jpg">crop</a></li>
+<li>31.27–31.33s · top right (x 73%–87%, y 0%–9%) · appears, instant · #442c23 · <a href="shots/shot_005_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #6 31.3–37.7s · 1 events</summary>
+<img class='sb' src="shots/shot_006_strip.jpg" alt="#6 31.3–37.7s" loading="lazy">
+<ul>
+<li>Ground #e7ddcf; other main colours #222120 #1a1918 #d8cbbc #fafbfc</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_006_elements.jpg" alt="#6 31.3–37.7s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 73%–97%, y 41%–60% · #222120 · <a href="shots/shot_006_st_01.jpg">crop</a></li>
+<li>S2. never moves: vertical line · x 98%–100%, y 50%–71% · #e0d6c8 · <a href="shots/shot_006_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 82%–84%, y 54%–60% · #222120 · <a href="shots/shot_006_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 91%–100%, y 76%–82% · #e2d7c8 · <a href="shots/shot_006_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 80%–86%, y 85%–91% · #fefcfe · <a href="shots/shot_006_st_05.jpg">crop</a></li>
+<li>S6. never moves: shape / text block · x 56%–64%, y 88%–95% · #fefcfe · <a href="shots/shot_006_st_06.jpg">crop</a></li>
+<li>S7. never moves: shape / text block · x 0%–14%, y 92%–100% · #e7decf · <a href="shots/shot_006_st_07.jpg">crop</a></li>
+<li>S8. never moves: shape / text block · x 58%–86%, y 92%–100% · #fefcfe · text “86” · <a href="shots/shot_006_st_08.jpg">crop</a></li>
+<li><a href="shots/shot_006_ly_01.jpg">crop L1</a> <a href="shots/shot_006_ly_02.jpg">crop L2</a> · Continuous layer: 5% of the frame moves through the whole shot (x 2%–98%, y 18%–99%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>31.37–31.43s · bottom (x 16%–100%, y 60%–100%) · changes, instant · #191817 · text “And one plans your whole / 9:41 / your_account” · <a href="shots/shot_006_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #8 38.7–41.1s (dissolve in) · 4 events</summary>
+<img class='sb' src="shots/shot_008_strip.jpg" alt="#8 38.7–41.1s (dissolve in)" loading="lazy">
+<ul>
+<li>Ground #16130f; other main colours #746e66 #271c17 #e4ded3 #918a80</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_008_elements.jpg" alt="#8 38.7–41.1s (dissolve in)" loading="lazy">
+<ul>
+<li>S1. never moves: horizontal line · x 4%–38%, y 9%–10% · #efeae8 · text “03 / The craziest one” · <a href="shots/shot_008_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 26%–73%, y 17%–27% · #e7decf · <a href="shots/shot_008_st_02.jpg">crop</a></li>
+<li>38.80–38.93s · top (x 0%–100%, y 0%–39%) · changes, instant · #746f65 · text “03 / The craziest one / eels-claude” · <a href="shots/shot_008_el_01.jpg">crop</a></li>
+<li>38.80–38.93s · middle (x 0%–100%, y 38%–45%) · changes, moves downward, instant · #2a1d14 · text “eels-claude” · <a href="shots/shot_008_el_02.jpg">crop</a></li>
+<li>38.80–38.93s · middle left (x 0%–64%, y 46%–49%) · changes, moves leftward, instant · #342925 · text “iral / what works in your niche” · <a href="shots/shot_008_el_03.jpg">crop</a></li>
+<li>38.80–38.93s · middle (x 0%–100%, y 50%–52%) · changes, moves leftward, instant · #2b1d15 · <a href="shots/shot_008_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #10 41.3–43.2s · 0 events</summary>
+<img class='sb' src="shots/shot_010_strip.jpg" alt="#10 41.3–43.2s" loading="lazy">
+<ul>
+<li>Ground #e6dcce; other main colours #f8f9fb #d8cbbc #181818 #d3d9e4</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_010_elements.jpg" alt="#10 41.3–43.2s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 4%–96%, y 0%–11% · #191817 · text “03 / The craziest one” · <a href="shots/shot_010_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 4%–9%, y 1%–2% · #1a1918 · <a href="shots/shot_010_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 49%–53%, y 59%–65% · #fefcfe · <a href="shots/shot_010_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 49%–58%, y 66%–82% · #fffcfe · text “It goes through the / accounts in your niche / ranks thereels byhow” · <a href="shots/shot_010_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 36%–47%, y 80%–82% · #f9f6f3 · text “niche.o1 / niche.oT” · <a href="shots/shot_010_st_05.jpg">crop</a></li>
+<li>S6. never moves: shape / text block · x 27%–31%, y 81%–82% · #f9f6f2 · <a href="shots/shot_010_st_06.jpg">crop</a></li>
+<li>S7. never moves: shape / text block · x 64%–73%, y 81%–82% · #f7f4ef · <a href="shots/shot_010_st_07.jpg">crop</a></li>
+<li><a href="shots/shot_010_ly_01.jpg">crop L1</a> <a href="shots/shot_010_ly_02.jpg">crop L2</a> · Continuous layer: 6% of the frame moves through the whole shot (x 18%–87%, y 16%–89%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<details><summary>Motion #11 43.2–53.6s · 1 events</summary>
+<img class='sb' src="shots/shot_011_strip.jpg" alt="#11 43.2–53.6s" loading="lazy">
+<ul>
+<li>Ground #dccfc2; other main colours #1c1c1a #ede1d6 #f7f8fa #473b34</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_011_elements.jpg" alt="#11 43.2–53.6s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 89%–92%, y 96%–100% · #ddbea6 · <a href="shots/shot_011_st_01.jpg">crop</a></li>
+<li>Continuous layer: 2% of the frame moves through the whole shot (x 7%–87%, y 19%–94%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>48.60–48.87s · middle (x 2%–98%, y 14%–56%) · disappears, moves leftward, ease-in-out · #645749 · text “my-reels-claude / /ig-viral / what works in your niche” · <a href="shots/shot_011_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #12 53.6–61.9s · 4 events</summary>
+<img class='sb' src="shots/shot_012_strip.jpg" alt="#12 53.6–61.9s" loading="lazy">
+<ul>
+<li>Ground #f2efe9; other main colours #f9f8f6 #d9ccbd #e6dfd6 #b5b2ab</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_012_elements.jpg" alt="#12 53.6–61.9s" loading="lazy">
+<ul>
+<li><a href="shots/shot_012_ly_01.jpg">crop L1</a> <a href="shots/shot_012_ly_02.jpg">crop L2</a> · Continuous layer: 16% of the frame moves through the whole shot (x 0%–87%, y 1%–94%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>56.50–61.83s · bottom left (x 0%–4%, y 40%–100%) · changes, moves downward, ease-out · #e7decf · <a href="shots/shot_012_el_01.jpg">crop</a></li>
+<li>56.57–57.10s · top (x 4%–100%, y 9%–48%) · disappears, moves upward, ease-in-out · #d7d0bf · text “03 / The craziest one / 9:41” · <a href="shots/shot_012_el_02.jpg">crop</a></li>
+<li>56.63–61.83s · bottom right (x 91%–100%, y 50%–100%) · changes, moves downward, ease-out · #e8d0bb · <a href="shots/shot_012_el_03.jpg">crop</a></li>
+<li>59.97–60.77s · middle (x 33%–89%, y 9%–83%) · changes, moves leftward, ease-in-out · #e1d0c7 · text “creator_14 / creator_15 / No more scrolling for” · <a href="shots/shot_012_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>10 shots, 61.97s (94%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #1 (00:00.000): screen recording, whole frame</li>
+<li>Shot #1 (00:00.000): UI screenshot, part of the frame x14% y12% w75% h79%</li>
+<li>Shot #2 (00:06.500): UI screenshot, part of the frame x4% y0% w93% h80%</li>
+<li>Shot #3 (00:08.033): screen recording, whole frame</li>
+<li>Shot #3 (00:08.033): UI screenshot, part of the frame x0% y46% w75% h20%</li>
+<li>Shot #4 (00:11.367): UI screenshot, part of the frame x0% y0% w100% h40%</li>
+<li>Shot #5 (00:23.733): screen recording, whole frame</li>
+<li>Shot #5 (00:23.733): UI screenshot, part of the frame x17% y16% w68% h72%</li>
+<li>Shot #6 (00:31.300): UI screenshot, part of the frame x3% y18% w94% h61%</li>
+<li>Shot #10 (00:41.267): screen recording, whole frame</li>
+<li>Shot #10 (00:41.267): UI screenshot, part of the frame x17% y16% w69% h72%</li>
+<li>Shot #11 (00:43.200): screen recording, whole frame</li>
+<li>Shot #11 (00:43.200): UI screenshot, part of the frame x3% y18% w93% h61%</li>
+<li>Shot #12 (00:53.567): UI screenshot, part of the frame x4% y19% w93% h62%</li>
+<li>Shot #13 (01:01.867): screen recording, part of the frame x17% y15% w69% h72%</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>6.50s</td><td>screen recording / screenshot 48%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>static (subject moves)</td><td>—</td><td>screen recording · Part 1</td></tr><tr><td>2</td><td>00:06.500</td><td>1.53s</td><td>code / template render 68%</td><td>mixed (includes real material): UI screenshot</td><td>—</td><td>static</td><td>—</td><td>code render · Part 1</td></tr><tr><td>3</td><td>00:08.033</td><td>3.33s</td><td>screen recording / screenshot 48%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>static</td><td>—</td><td>screen recording · Part 1</td></tr><tr><td>4</td><td>00:11.367</td><td>12.37s</td><td>code / template render 43%</td><td>mixed (includes real material): UI screenshot</td><td>—</td><td>static</td><td>—</td><td>code render · Part 1</td></tr><tr><td>5</td><td>00:23.733</td><td>7.57s</td><td>screen recording / screenshot 43%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>static</td><td>—</td><td>screen recording · Part 1</td></tr><tr><td>6</td><td>00:31.300</td><td>6.37s</td><td>code / template render 52%</td><td>mixed (includes real material): UI screenshot</td><td>—</td><td>static</td><td>—</td><td>code render · Part 1</td></tr><tr><td>7</td><td>00:37.667</td><td>1.07s</td><td>3D render 55%</td><td>rendered by the creator</td><td>subtitle, text, title</td><td>static</td><td>—</td><td>AI generation / 3D render · G1</td></tr><tr><td>8</td><td>00:38.733</td><td>2.37s</td><td>code / template render 82%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>—</td><td>code render · Part 2</td></tr><tr><td>9</td><td>00:41.100</td><td>0.17s</td><td>3D render 66%</td><td>rendered by the creator</td><td>text, subtitle, title</td><td>static (subject moves)</td><td>—</td><td>AI generation / 3D render · G1</td></tr><tr><td>10</td><td>00:41.267</td><td>1.93s</td><td>screen recording / screenshot 47%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>static</td><td>—</td><td>screen recording · Part 3</td></tr><tr><td>11</td><td>00:43.200</td><td>10.37s</td><td>screen recording / screenshot 50%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>static</td><td>—</td><td>screen recording · Part 3</td></tr><tr><td>12</td><td>00:53.567</td><td>8.30s</td><td>code / template render 45%</td><td>mixed (includes real material): UI screenshot</td><td>—</td><td>static (subject moves)</td><td>—</td><td>code render · Part 3</td></tr><tr><td>13</td><td>01:01.867</td><td>3.70s</td><td>3D render 40%</td><td>mixed (includes real material): screen recording</td><td>subtitle, text, title</td><td>static</td><td>—</td><td>AI generation / 3D render · G2</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #1 (0.0–6.5s): screen recording / screenshot at only 48% confidence, runner-up code_render</li>
+<li>Shot #3 (8.0–11.4s): screen recording / screenshot at only 48% confidence, runner-up code_render</li>
+<li>Shot #4 (11.4–23.7s): code / template render at only 43% confidence, runner-up screen_capture</li>
+<li>Shot #5 (23.7–31.3s): screen recording / screenshot at only 43% confidence, runner-up code_render</li>
+<li>Shot #6 (31.3–37.7s): code / template render at only 52% confidence, runner-up screen_capture</li>
+<li>Shot #7 (37.7–38.7s): 3D render at only 55% confidence, runner-up code_render</li>
+<li>Shot #10 (41.3–43.2s): screen recording / screenshot at only 47% confidence, runner-up code_render</li>
+<li>Shot #11 (43.2–53.6s): screen recording / screenshot at only 50% confidence, runner-up code_render</li>
+<li>Shot #12 (53.6–61.9s): code / template render at only 45% confidence, runner-up screen_capture</li>
+<li>Shot #13 (61.9–65.6s): 3D render at only 40% confidence, runner-up code_render</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:06.500 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 48%, code / template render 34%, 3D render 12%（deterministic）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 13 text items (13 of them small type)</li>
+</ul>
+<li>OCR reads 10 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 55% flat colour blocks, 95% of pixels use only 21 colours, 49% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): YourName / 12 / Claude just killed / 0</li>
+<li>Text track (text in the picture/bottom): posts / ;ollowing / owner·Lyon / DRAFT</li>
+<li>Text track (text in the picture/bottom): owner·Lyon / Edit profile / Shareprofile</li>
+<li>Text track (text in the picture/bottom): DRAFT</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x14% y12% w75% h79%)</li>
+</ul>
+</details>
+<details><summary>#2 00:06.500–00:08.033 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 68%, 3D render 13%, AI-generated video 10%（deterministic）</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 46 text items (46 of them small type)</li>
+</ul>
+<li>54% of adjacent frames are exact duplicates, only local elements move (typical of template / motion-graphics animation, or a hold with local motion)</li>
+<li>OCR reads 9 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 40% flat colour blocks, 95% of pixels use only 75 colours, 49% axis-aligned edges</li>
+<li>97% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+<li>Duplicate frames follow a 24→60 pattern (54%, period 1): a 24/25fps source transcoded up, typical of AI-generated video, 3D / animation renders or cinema footage</li>
+<li>Text track (text in the picture/bottom): DRAFT / and it&#x27;s completely / free. / Here&#x27;s how it works.</li>
+<li>Text track (text in the picture/middle): M / Nobody tells you / Stop posting / This replaced my</li>
+<li>Text track (text in the picture/middle): how slow the / daily.Post this / $90 editing app. / first1,000</li>
+<li>Text track (text in the picture/middle): DRAFT / DRM / Ipostedfor30 / You are doing</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: UI screenshot (part of the frame x4% y0% w93% h80%)</li>
+</ul>
+</details>
+<details><summary>#3 00:08.033–00:11.367 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 48%, code / template render 17%, AI-generated video 15%（deterministic）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 16 text items (16 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 9.10s</li>
+<li>OCR reads 14 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 37% flat colour blocks, 95% of pixels use only 32 colours, 29% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): dashes, the slop vocabulary and the invi / scores what is left against a five-check / Nothing gets posted until you say yes. T / Install</li>
+<li>Text track (text in the picture/bottom): Paste this into Claude: / https://github.com/Jakes / Here&#x27;s how it works. / Install this skill, thet</li>
+<li>Text track (text in the picture/bottom): Or doit yourself, in Claude Code: / cp-rinstagram-agent-skill/skills/ig-*~/. / cp-r instagram-agent-skill/skills/ig-*~/ / shows you exactlywhat thefeeds</li>
+<li>Text track (text in the picture/bottom): Nothing gets posted until you say yes.Th / Install</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x0% y46% w75% h20%)</li>
+</ul>
+</details>
+<details><summary>#4 00:11.367–00:23.733 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 43%, screen recording / screenshot 43%, 3D render 9%（deterministic）</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 9 text items (9 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 13.57s, 17.37s, 19.13s</li>
+<li>OCR reads 10 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 68% flat colour blocks, 95% of pixels use only 18 colours, 54% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): slashcommand / /ig-dm / Keyword delivery,first message,follow-up / /ig-repurpose</li>
+<li>Text track (text in the picture/bottom): and it&#x27;s not one skill / it&#x27;s thirteen. / Each one has its own / 9:41</li>
+<li>Text track (text in the picture/bottom): another_creator</li>
+<li>Text track (text in the picture/middle): *Welcome to Claude Code! / /help for help,/status for your current  / cwd:~/my-reels / *Welcome toClaudeCode！</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h40%)</li>
+</ul>
+</details>
+<details><summary>#5 00:23.733–00:31.300 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 43%, code / template render 43%, 3D render 9%（deterministic）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 15 text items (15 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 24.50s, 26.33s</li>
+<li>OCR reads 9 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 56% flat colour blocks, 95% of pixels use only 23 colours, 55% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): Anotheronewrites / commentsforother / people&#x27;s posts. / One drafts replies to</li>
+<li>Text track (text in the picture/bottom): /ig-comment·aquestion·1of9types / Lovethe7amshot / Draftreply:Thankyou,thatlightisthebestpa / Draftreply:Thankyou,that light is thebes</li>
+<li>Text track (text in the picture/middle): another_creator / Comments / EXAMPLE / viewer_1</li>
+<li>Text track (text in the picture/middle): another_creatorTwowaystoopenacafeor / Whichonewouldyoupick? / ay / Whichonewouldyoufilmfirst?</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x17% y16% w68% h72%)</li>
+</ul>
+</details>
+<details><summary>#6 00:31.300–00:37.667 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 52%, screen recording / screenshot 37%, 3D render 6%（deterministic）</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 19 text items (19 of them small type)</li>
+</ul>
+<li>OCR reads 7 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 62% flat colour blocks, 95% of pixels use only 20 colours, 51% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): And one plans your whole / 9:41 / week / what to post</li>
+<li>Text track (text in the picture/bottom): your_account / 86</li>
+<li>Text track (text in the picture/middle): /ig-plan·your week / MON / TUE / /ig-plan·yourweek</li>
+<li>Text track (text in the picture/middle): Reel / Carousel / Rest / Story</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: UI screenshot (part of the frame x3% y18% w94% h61%)</li>
+</ul>
+</details>
+<details><summary>#7 00:37.667–00:38.733 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 55%, code / template render 37%, screen recording / screenshot 2%（deterministic）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 81% flat colour blocks, 95% of pixels use only 9 colours, 65% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.36) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): Butthen / there&#x27;sthecraziest</li>
+<li>Text track (text/middle): eels-claude</li>
+<li>Text track (subtitle/middle): iral / what works in your niche</li>
+<li>Text track (title/top): 03 / Thecraziestone / The craziestone</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+</ul>
+</details>
+<details><summary>#8 00:38.733–00:41.100 · code / template render</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 82%, 3D render 11%, screen recording / screenshot 1%（deterministic）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 39.27s</li>
+<li>83% of adjacent frames are exact duplicates, only local elements move (typical of template / motion-graphics animation, or a hold with local motion)</li>
+<li>Rendered texture: 74% flat colour blocks, 95% of pixels use only 21 colours, 65% axis-aligned edges</li>
+<li>98% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+<li>Text track (text in the picture/bottom): there&#x27;sthecraziest / one / the virality skill. / 9:41</li>
+<li>Text track (text in the picture/bottom): 9.41 / niohe_01</li>
+<li>Text track (text in the picture/middle): eels-claude</li>
+<li>Text track (text in the picture/middle): iral / what works in your niche</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#9 00:41.100–00:41.267 · 3D render + code / editor overlays (text labels, subtitles, title)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 66%, code / template render 25%, screen recording / screenshot 2%（deterministic）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 68% flat colour blocks, 95% of pixels use only 21 colours, 60% axis-aligned edges</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): the virality skill.</li>
+<li>Text track (text/middle): els-claude</li>
+<li>Text track (subtitle/middle): iral / what works in your niche</li>
+<li>Text track (title/top): Thecraziestone / 03</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+</ul>
+</details>
+<details><summary>#10 00:41.267–00:43.200 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 47%, code / template render 30%, 3D render 17%（deterministic）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 10 text items (10 of them small type)</li>
+</ul>
+<li>OCR reads 7 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 47% flat colour blocks, 95% of pixels use only 24 colours, 69% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.20) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Text track (text in the picture/bottom): It goes through the / accounts in your niche / niche.o1 / niche.oT</li>
+<li>Text track (text in the picture/bottom): ntche_03 / miche_oa / micneo / niche_Oa</li>
+<li>Text track (text in the picture/middle): niche_01 / niche_02</li>
+<li>Text track (text in the picture/middle): niche_03 / niche_04</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x17% y16% w69% h72%)</li>
+</ul>
+</details>
+<details><summary>#11 00:43.200–00:53.567 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 50%, code / template render 29%, 3D render 14%（deterministic）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 19 text items (19 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 48.57s, 50.20s</li>
+<li>OCR reads 8 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 56% flat colour blocks, 95% of pixels use only 30 colours, 57% axis-aligned edges</li>
+<li>Text track (text in the picture/bottom): ranks the reelsby how / 9:41 / ranksthereelsbyhow / far they beat their own</li>
+<li>Text track (text in the picture/bottom): niche_01 / niche_02</li>
+<li>Text track (text in the picture/middle): /ig-viral / what works in your niche / Scanning your niche·8/8 accounts / Scanningyourniche·8/8 accounts</li>
+<li>Text track (text in the picture/middle): Ranked by multiple over each account&#x27;s o / @niche_04 / 2.2 / 2.2#</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x3% y18% w93% h61%)</li>
+</ul>
+</details>
+<details><summary>#12 00:53.567–01:01.867 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 45%, screen recording / screenshot 41%, 3D render 9%（deterministic）</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 10 text items (10 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 56.47s, 57.97s</li>
+<li>OCR reads 8 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Rendered texture: 65% flat colour blocks, 95% of pixels use only 18 colours, 62% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.24) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Text track (text in the picture/bottom): No more scrolling for / hours hunting for / crea / content ideas.</li>
+<li>Text track (text in the picture/bottom): creator_22 / HowcanI helpyou today? / How canI help you today? / How can I helpyou today?</li>
+<li>Text track (text in the picture/middle): creator_14 / 04 / Biorewrite</li>
+<li>Text track (text in the picture/middle): creator_15 / swipe-file.md·ideasready</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: UI screenshot (part of the frame x4% y19% w93% h62%)</li>
+</ul>
+</details>
+<details><summary>#13 01:01.867–01:05.567 · 3D render + code / editor overlays (subtitles, text labels, title); brings in real material (screen recording)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 40%, code / template render 37%, screen recording / screenshot 17%（deterministic）</li>
+<li>Material: mixed (includes real material): screen recording</li>
+<ul>
+<li>screen recording: a light UI panel holding 10 text items (10 of them small type)</li>
+</ul>
+<li>Rendered texture: 51% flat colour blocks, 95% of pixels use only 22 colours, 57% axis-aligned edges</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Add a comment... / setup guide / SKI / Post</li>
+<li>Text track (text/bottom): Reply</li>
+<li>Text track (text/middle): The Instagram agent skill</li>
+<li>Text track (subtitle/middle): Comments / younow / SKILL / you now</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: screen recording (part of the frame x17% y15% w69% h72%)</li>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Lavf62.12.102</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

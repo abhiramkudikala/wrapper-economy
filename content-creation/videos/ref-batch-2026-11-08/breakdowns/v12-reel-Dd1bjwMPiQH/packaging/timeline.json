@@ -1,0 +1,495 @@
+{
+  "video": "reel-Dd1bjwMPiQH.mp4",
+  "duration_s": 85.0,
+  "size": "720x1280",
+  "fps": 30,
+  "method": "manual 1fps frame read (85 frames) + numpy audio forensics; caption timings +-1s",
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Ever wondered why a",
+      "highlight": "wondered"
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "candy that cost ₹1",
+      "highlight": "candy"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "when you were a child",
+      "highlight": "child"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "can still cost ₹1",
+      "highlight": "still"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "today, while almost",
+      "highlight": "today,"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "become more expensive?",
+      "highlight": "expensive?"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "We'll answer that",
+      "highlight": "We'll"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "in just 70 seconds.",
+      "highlight": "70"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Let's say that making",
+      "highlight": "making"
+    },
+    {
+      "start": 14.0,
+      "end": 15.5,
+      "text": "the candy becomes 10%",
+      "highlight": "10%"
+    },
+    {
+      "start": 15.5,
+      "end": 17.0,
+      "text": "more expensive, the",
+      "highlight": "more"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "mathematically correct",
+      "highlight": "mathematically"
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "new price is ₹1.10.",
+      "highlight": "price"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "But ₹1.10 is a terrible",
+      "highlight": "terrible"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "retail price: it",
+      "highlight": "price:"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "needs ten-paise change",
+      "highlight": "change"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "that is barely used.",
+      "highlight": "barely"
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "The next practical",
+      "highlight": "next"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "sticker price is ₹2.",
+      "highlight": "price"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "So a 10% rise in cost",
+      "highlight": "10%"
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "text": "can force the company to",
+      "highlight": "force"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "choose between keeping",
+      "highlight": "choose"
+    },
+    {
+      "start": 37.0,
+      "end": 39.0,
+      "text": "the price at ₹1... or",
+      "highlight": "price"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "doubling it to ₹2.",
+      "highlight": "doubling"
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "text": "But doubling the price",
+      "highlight": "doubling"
+    },
+    {
+      "start": 42.0,
+      "end": 44.0,
+      "text": "can kill the very reason",
+      "highlight": "very"
+    },
+    {
+      "start": 44.0,
+      "end": 45.0,
+      "text": "the candy sells so",
+      "highlight": "sells"
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "easily: one coin, one",
+      "highlight": "coin,"
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "candy, no calculation.",
+      "highlight": "calculation."
+    },
+    {
+      "start": 49.0,
+      "end": 51.0,
+      "text": "So instead of doubling",
+      "highlight": "instead"
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "candy, manufacturers",
+      "highlight": "manufacturers"
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "text": "start squeezing",
+      "highlight": "squeezing"
+    },
+    {
+      "start": 54.0,
+      "end": 56.0,
+      "text": "the candy inward.",
+      "highlight": "candy"
+    },
+    {
+      "start": 56.0,
+      "end": 57.0,
+      "text": "This is a form of",
+      "highlight": "form"
+    },
+    {
+      "start": 57.0,
+      "end": 59.0,
+      "text": "shrinkflation, where",
+      "highlight": "shrinkflation,"
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "text": "instead of increasing",
+      "highlight": "increasing"
+    },
+    {
+      "start": 60.0,
+      "end": 61.0,
+      "text": "the price, the company",
+      "highlight": "price,"
+    },
+    {
+      "start": 61.0,
+      "end": 62.0,
+      "text": "reduces how much",
+      "highlight": "reduces"
+    },
+    {
+      "start": 62.0,
+      "end": 63.0,
+      "text": "product you receive",
+      "highlight": "product"
+    },
+    {
+      "start": 63.0,
+      "end": 65.0,
+      "text": "for that price.",
+      "highlight": "price."
+    },
+    {
+      "start": 65.0,
+      "end": 66.5,
+      "text": "The recipe gets cheaper.",
+      "highlight": "cheaper."
+    },
+    {
+      "start": 66.5,
+      "end": 68.0,
+      "text": "The filling gets thinner.",
+      "highlight": "thinner."
+    },
+    {
+      "start": 68.0,
+      "end": 70.0,
+      "text": "A fraction of a gram disappears.",
+      "highlight": "disappears."
+    },
+    {
+      "start": 70.0,
+      "end": 72.0,
+      "text": "The wrapper gets lighter.",
+      "highlight": "lighter."
+    },
+    {
+      "start": 72.0,
+      "end": 73.0,
+      "text": "Production and",
+      "highlight": "Production"
+    },
+    {
+      "start": 73.0,
+      "end": 74.0,
+      "text": "transport get tightened",
+      "highlight": "tightened"
+    },
+    {
+      "start": 74.0,
+      "end": 76.0,
+      "text": "wherever possible.",
+      "highlight": "possible."
+    },
+    {
+      "start": 76.0,
+      "end": 77.0,
+      "text": "All in the pursuit of",
+      "highlight": "pursuit"
+    },
+    {
+      "start": 77.0,
+      "end": 78.0,
+      "text": "preserving the magical",
+      "highlight": "magical"
+    },
+    {
+      "start": 78.0,
+      "end": 81.0,
+      "text": "price tag of 1 Rupee.",
+      "highlight": "1 Rupee."
+    }
+  ],
+  "scenes": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 5.0,
+      "description": "Hook — kirana shop counter, candy jars, June 2001 calendar; nostalgia paradox question."
+    },
+    {
+      "shot": 2,
+      "start": 5.0,
+      "end": 10.0,
+      "description": "Stakes — June 2026, ₹1 coin stacks growing, chai glass, milk packet; everything else got expensive."
+    },
+    {
+      "shot": 3,
+      "start": 10.0,
+      "end": 12.5,
+      "description": "Promise — giant stopwatch '70 SECONDS'; 'We'll answer that in just 70 seconds.'"
+    },
+    {
+      "shot": 4,
+      "start": 12.5,
+      "end": 29.5,
+      "description": "Math — balance scale; 10% cost rise → correct price ₹1.10; ten-paise change problem. Countdown HUD (70→1) appears top-left ~14s."
+    },
+    {
+      "shot": 5,
+      "start": 29.5,
+      "end": 41.0,
+      "description": "Dilemma — factory conveyor, price stickers ₹1 / ₹1.10 / ₹2; sugar, milk, wrapper each +10%; keep ₹1 or double to ₹2."
+    },
+    {
+      "shot": 6,
+      "start": 41.0,
+      "end": 49.5,
+      "description": "One coin, one candy — two jars (₹2 red candy vs ₹1 mixed candy), coin on counter; the reason the candy sells."
+    },
+    {
+      "shot": 7,
+      "start": 49.5,
+      "end": 59.5,
+      "description": "Turn — press/squeeze machine crushes the candy inward; 'This is a form of shrinkflation'."
+    },
+    {
+      "shot": 8,
+      "start": 59.5,
+      "end": 75.0,
+      "description": "Evidence — biscuit pack 100g → 75g with big SHRINKFLATION title; chocolate factory: recipe cheaper, filling 4.8g → 4.4g, wrapper lighter, production/transport tightened."
+    },
+    {
+      "shot": 9,
+      "start": 75.0,
+      "end": 85.0,
+      "description": "Payoff + end card — boxes on conveyor, return to the shop, candy picked up for ₹1; Indian Finance Academy logo end card ~82-85s."
+    }
+  ],
+  "persistent_layers": [
+    {
+      "layer": "watermark 'INDIAN FINANCE ACADEMY' top-right",
+      "span": [
+        0.0,
+        85.0
+      ]
+    },
+    {
+      "layer": "countdown stopwatch HUD top-left, 70 down to 1",
+      "span": [
+        14.0,
+        81.0
+      ]
+    },
+    {
+      "layer": "word-by-word caption track, bottom centre",
+      "span": [
+        0.0,
+        81.0
+      ]
+    }
+  ],
+  "in_picture_text": [
+    "JUNE 2001 / JUNE 2026 calendars; flipping year pages 2018, 2025, 2026",
+    "70 SECONDS stopwatch; countdown HUD 70-1",
+    "MILK packet, SUGAR sack, CHOCOLATE labels; +10% weights",
+    "Price starbursts (pink/magenta): ₹1, ₹1.10, ₹2",
+    "100g -> 75g green digital readout; SHRINKFLATION teal caps; BISCUITS pack",
+    "Filling gauge 4.8g -> 4.4g; -0.4g tag; SCAN & PAY QR standee"
+  ],
+  "transcript": {
+    "model": "faster-whisper tiny (word timestamps)",
+    "file": "../transcript.txt",
+    "lang": "en",
+    "lang_prob": 1.0,
+    "note": "Whisper mishears 'ten-paise' as '10%' and '₹1.10' as 'one rupee 10%'; on-screen captions are authoritative for those. Narration ends 80.2s; end card 80-85s silent.",
+    "segments": [
+      [
+        0.0,
+        5.9,
+        "Ever wondered why a candy that cost one rupee when you were a child can still cost one rupee today"
+      ],
+      [
+        5.9,
+        8.8,
+        "while almost everything else has become more expensive?"
+      ],
+      [
+        9.4,
+        11.7,
+        "We'll answer that in just 70 seconds."
+      ],
+      [
+        12.8,
+        16.2,
+        "Let's say that making the candy becomes 10% more expensive."
+      ],
+      [
+        16.9,
+        20.8,
+        "The mathematically correct new price is one rupee 10% [on-screen: ₹1.10]"
+      ],
+      [
+        20.8,
+        24.9,
+        "But one rupee 10% [on-screen: ₹1.10] is a terrible retail price."
+      ],
+      [
+        25.3,
+        28.1,
+        "It needs 10% change [on-screen: ten-paise change] that is barely used."
+      ],
+      [
+        29.0,
+        31.9,
+        "The next practical sticker price is two rupees."
+      ],
+      [
+        32.9,
+        38.8,
+        "So a 10% rise in cost can force the company to choose between keeping the price at one rupee"
+      ],
+      [
+        38.8,
+        44.3,
+        "or doubling it to two rupees. But doubling the price can kill the very reason the candy"
+      ],
+      [
+        44.3,
+        48.8,
+        "sells so easily. One coin, one candy, no calculation."
+      ],
+      [
+        49.7,
+        55.0,
+        "So instead of doubling the price of the candy, manufacturer starts squeezing the candy inward."
+      ],
+      [
+        55.8,
+        58.4,
+        "This is a form of shrink-flation."
+      ],
+      [
+        58.8,
+        64.3,
+        "Where instead of increasing the price, the company reduces how much product you receive for that price."
+      ],
+      [
+        64.7,
+        67.7,
+        "The recipe gets cheaper. The filling gets thinner."
+      ],
+      [
+        68.3,
+        71.6,
+        "A fraction of a gram disappears. The wrapper gets lighter."
+      ],
+      [
+        72.3,
+        75.4,
+        "Production and transport get tightened wherever possible."
+      ],
+      [
+        75.9,
+        80.2,
+        "All in the pursuit of preserving the magical price tag of one rupee."
+      ]
+    ]
+  }
+}

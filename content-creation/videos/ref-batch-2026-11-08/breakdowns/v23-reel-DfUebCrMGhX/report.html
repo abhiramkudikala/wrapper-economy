@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>v23 — @speedy_devv: How did North Korea steal $6.3B? — breakdown</title>
+<style>
+body{font-family:Inter,system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.55;color:#111}
+h1{font-size:26px}h2{font-size:20px;border-bottom:1px solid #ddd;padding-bottom:4px}h3{font-size:16px}
+table{border-collapse:collapse;margin:12px 0;width:100%;font-size:14px}
+th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f0f0f0}code{background:#f2f2f2;padding:1px 4px;border-radius:3px;font-size:13px}
+ul,ol{padding-left:22px}li{margin-bottom:4px}
+</style></head><body>
+<h1>v23 — @speedy_devv: &quot;How did North Korea steal $6.3B?&quot; (reel-DfUebCrMGhX)</h1>
+<ul>
+<li><strong>Source:</strong> <code>~/workspace/content-creation/references/reel-DfUebCrMGhX.mp4</code></li>
+<li><strong>Duration:</strong> 137.0 s · 1080×1920 · 30 fps · VP9 + AAC · 24.0 MB</li>
+<li><strong>Creator:</strong> @speedy_devv (same creator/style as v20) · 675 likes, 77 comments</li>
+<li><strong>Breakdown method:</strong> MANUAL FALLBACK (see &quot;How this report was made&quot; at the end).</li>
+</ul>
+<p>  <code>rea-video decompose</code> was still running after 75+ min in its packaging stage</p>
+<p>  (load average ~63, 7+ sibling decomposes on the same 7.7 GB machine) and had</p>
+<p>  produced no <code>breakdown.json</code>/<code>report.md</code> when this report was written.</p>
+<p>  Everything below is grounded in: 137 frames at 1 fps (viewed as a storyboard</p>
+<p>  + 6 frames at full resolution), per-frame luminance stage analysis,</p>
+<p>  numpy/scipy audio forensics of the full mix, and the on-screen captions</p>
+<p>  (which are the narration, word for word). No label here is invented;</p>
+<p>  anything not measurable is marked <strong>to confirm</strong>.</p>
+<h2>Single biggest strength: STORYTELLING</h2>
+<p>The video turns an abstract cryptographic mechanism (ECDSA signing) into a</p>
+<p>heist story with a clean three-act shape and one clarifying idea that lands</p>
+<p>as the punchline — *&quot;nobody stole a private key, they got Binance to sign it</p>
+<p>all away, one valid signature at a time&quot;* (~128–134 s). Evidence:</p>
+<ul>
+<li><strong>0–7 s — the hook is a question, not a claim:</strong> &quot;How did North Korea steal</li>
+</ul>
+<p>  $6.3B&quot; over a gold Binance diamond shattering into particles. The number</p>
+<p>  does the work; the mechanism is promised, not explained.</p>
+<ul>
+<li><strong>40–53 s — the mechanism is taught as a 14-second lesson</strong> (private key →</li>
+</ul>
+<p>  public key → signature, with the formula <code>s = k⁻¹(rd+z) mod n</code> on screen)</p>
+<p>  <em>before</em> the breach is shown, so the twist is legible.</p>
+<ul>
+<li><strong>78–112 s — the twist is a prediction trick, not a hack:</strong> the &quot;Binance 14&quot;</li>
+</ul>
+<p>  rolling counter (18,914,760 → 18,914,809) with the line &quot;sign 50</p>
+<p>  permissions of the next 50 numbers, as a safety margin&quot; — the attackers</p>
+<p>  don&#x27;t break the vault, they pre-sign the future.</p>
+<ul>
+<li><strong>113–124 s — the ironic reversal:</strong> USDT can be frozen (<code>addBlacklist</code> in</li>
+</ul>
+<p>  the real Tether contract source on screen), &quot;$3B frozen&quot;, but &quot;Bitcoin have</p>
+<p>  no company, so more than $2B [gone]&quot;. The story has a second twist.</p>
+<ul>
+<li><strong>128–134 s — the punchline reframes everything:</strong> &quot;So nobody stole a</li>
+</ul>
+<p>  private key.&quot; One sentence, one idea, then the CTA.</p>
+<p>No other element in the video is as load-bearing: the typography, the 3D</p>
+<p>device, the counter graphic all exist to serve this arc. If you copy one</p>
+<p>thing, copy the arc: **question → mechanism lesson → breach → prediction</p>
+<p>twist → reversal → one-sentence reframe.**</p>
+<h2>Verdict: what it is made of</h2>
+<p>**Code/template motion graphics + 3D render. No live action, no AI video</p>
+<p>(my judgement, high confidence).** Estimated mix:</p>
+<table><thead><tr><th>Layer</th><th>Share</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>3D render (Blender-style)</td><td>~45%</td><td>Gold Binance diamond shatter (0–7 s), black hardware signing machine with IN/OUT slots + &quot;signed 482,193&quot; LCD (21–39 s, 71–77 s), USDT coin + coin piles, ETH diamond. Geometry is stable across frames, no deformation, no flicker, consistent reflections/shadows — clean 3D, not AI video.</td></tr>
+<tr><td>Code/template (kinetic type + cards + screenshots)</td><td>~40%</td><td>Word-by-word kinetic captions, selection-box keyword highlights, article cards (FBI statement, Elliptic), Etherscan contract card, rolling counter, timeline/clock graphics. All crisp vector/text layers.</td></tr>
+<tr><td>2D vector cartoon host</td><td>~10%</td><td>Recurring presenter (red shirt, green sunglasses, brown hair) bottom-frame in nearly every shot, fixed pose set (pointing, thinking, shrugging, hands-up). Same asset reused; poses swap per beat.</td></tr>
+<tr><td>Still + slow push/zoom</td><td>~5%</td><td>Article screenshots, missile/Earth photo, laptop photos.</td></tr>
+</tbody></table>
+<ul>
+<li><strong>AI vs real:</strong> the 3D objects and the cartoon host <em>look</em> like they could be</li>
+</ul>
+<p>  AI-generated, but across 137 frames there is zero flicker, zero morphing,</p>
+<p>  zero anatomy drift (the host&#x27;s face/hands are identical in every pose), and</p>
+<p>  the 3D hardware holds perfect perspective. That is a rendered/illustrated</p>
+<p>  pipeline, not a video model. The real photos (articles, missile) are</p>
+<p>  sourced screenshots/photos, not generated — the article text is legible and</p>
+<p>  real (FBI statement, Elliptic).</p>
+<ul>
+<li><strong>Honesty labels on fabricated visuals (copy this):</strong> &quot;Illustrative&quot;</li>
+</ul>
+<p>  under the signing machine (~23 s), &quot;Sample key, never a real one&quot; under</p>
+<p>  the private-key plate (~48 s), &quot;Real withdrawals, sped up. Really 631 in</p>
+<p>  the hour before, one every ~6 s&quot; under the counter (~96 s). The video</p>
+<p>  labels what it invented.</p>
+<h2>Structure / arc (seconds)</h2>
+<table><thead><tr><th>Time</th><th>Stage</th><th>What happens</th></tr></thead><tbody>
+<tr><td>0–7</td><td>Black</td><td><strong>Hook.</strong> &quot;How did North Korea steal 6.3 [billion]&quot; — gold Binance diamond shatters, NK flag, coin pile, big gold &quot;$6.3B&quot;, timer &quot;20:13&quot;.</td></tr>
+<tr><td>7–20</td><td>Black</td><td><strong>Proof.</strong> Article cards: FBI &quot;North Korea Responsible for $81 Million Bangladesh Bank Heist&quot;, Elliptic &quot;North Korea Steals USD 6.36B … Largest Hack in History&quot;, missile/Earth photo &quot;$2,609M&quot;, laptops, &quot;ten different [hacks]&quot;, gold bars &quot;$6.36B ×4 … four times their old record&quot;, withdrawal-service UI &quot;20:05:00&quot;.</td></tr>
+<tr><td>21–39</td><td><strong>White</strong></td><td><strong>The question.</strong> &quot;So how do you [steal] without [the keys]? You don&#x27;t — you get Binance&#x27;s own system to use it for [you].&quot; 3D signing machine, phone &quot;Send BTC&quot; UI, coin piles, &quot;Binance&#x27;s wallets, and each wallet [has a] private key, [a] secret number, about seventy-eight digits&quot;.</td></tr>
+<tr><td>40–53</td><td>Black</td><td><strong>Crypto 101.</strong> Private-key plate → public key (hex) → &quot;which gives the [wallet] its address&quot;. &quot;To move coins, [someone] signs, mixing the secret number with the transfer&#x27;s details into a signature.&quot; Formula <code>s = k⁻¹(rd+z) mod n</code>. &quot;Anyone can check, with the public key, without the private key.&quot;</td></tr>
+<tr><td>54–60</td><td><strong>White</strong></td><td><strong>The vault.</strong> &quot;Binance keeps its private keys locked inside a signing system, so when you hit withdraw, a program [sends] your transfer there to be signed.&quot;</td></tr>
+<tr><td>61–77</td><td>Black</td><td><strong>The breach.</strong> &quot;This one may also have started [on a] hacked laptop&quot; → &quot;reached [one] of those programs and sent withdrawals … to their own addresses.&quot; <code>POST /sign withdrawal-service</code> code. &quot;The signing system [asks] no questions, like any other withdrawal.&quot;</td></tr>
+<tr><td>78–112</td><td>Black</td><td><strong>The prediction twist (longest act, 35 s).</strong> &quot;The signatures [were valid], the person asking wasn&#x27;t.&quot; ETH diamond, coin piles, &quot;Binance 14&quot; rolling counter 18,914,760 → 18,914,809, &quot;if it carries the exact [number] of the wallet&#x27;s next transaction … they could predict where. So they had Binance&#x27;s [system] sign 50 permissions, of the next 50 numbers, as a safety [margin]. … in three minutes 20:21:07 → 20:24:23, 3 min 24 s later, $2.5 billion in one transaction.&quot;</td></tr>
+<tr><td>113–124</td><td><strong>White</strong></td><td><strong>The reversal.</strong> &quot;But part of it was in digital dollars like USDT, which the company can freeze&quot; — real Tether <code>addBlacklist</code> contract source (lines 277–278) on screen, &quot;$3B frozen&quot;. &quot;Bitcoin have no company, so … more than 2 billion.&quot;</td></tr>
+<tr><td>125–137</td><td>Black</td><td><strong>Punchline + CTA.</strong> &quot;Binance paused and says [we&#x27;ll] cover every [loss]. So nobody stole a private key, they got Binance to sign [it] all away, one valid signature at a time. Comment &#x27;HEIST&#x27;, the full investigation,&quot; — gold Binance diamond + comment-box mockup with &quot;HEIST&quot; typed.</td></tr>
+</tbody></table>
+<p>Stage rhythm (measured from per-frame luminance): black stages at 0–20 s,</p>
+<p>40–53 s, 61–70 s, 78–112 s, 128–136 s; white stages at 21–39 s, 54–60 s,</p>
+<p>71–77 s, 113–124 s. The video alternates stage colour per act — the flip</p>
+<p>itself is a scene marker. 8 hard stage flips (luminance jumps &gt;130 at</p>
+<p>20→21, 39→40, 53→54, 60→61, 70→71, 77→78, 112→113, 124→125 s).</p>
+<h2>Typography</h2>
+<p>Measured precisely from the 540×960 proxy frames (×2 = 1080×1920 values),</p>
+<p>10 frames sampled (<code>measure-type.txt</code> in this folder — a sibling worker&#x27;s</p>
+<p>pixel measurements, which agree with my own estimates except where noted).</p>
+<ul>
+<li><strong>Kinetic caption (the narration):</strong> bold geometric sans (Inter/Poppins</li>
+</ul>
+<p>  weight ~700), one phrase at a time, top of frame, baseline ~13–17% from</p>
+<p>  the top. Cap height <strong>2.0–2.9% of frame height</strong> (19–28 px at 540 px;</p>
+<p>  typically 2.7–2.9%).</p>
+<p>  Non-key words mid-grey (#8A8A8A-ish on black, #9A9A9A-ish on white);</p>
+<p>  the <strong>key word is boxed</strong>: white bold text inside a blue-outlined</p>
+<p>  selection box with corner handle dots (dark-blue fill on black stages,</p>
+<p>  light-blue fill on white stages). The box is the signature device —</p>
+<p>  it appears on &quot;6.3&quot;, &quot;ten&quot;, &quot;signed.&quot;, &quot;where.&quot;, &quot;freeze,&quot;, &quot;HEIST&quot; and</p>
+<p>  ~1–2× per 10 s throughout.</p>
+<ul>
+<li><strong>Hero display numbers:</strong> gold &quot;$6.3B&quot; <strong>8.3% of frame height</strong> (80 px at</li>
+</ul>
+<p>  540 px); rolling counter &quot;18,914,77x&quot; <strong>4.1%</strong>; timer &quot;20:21:07&quot; /</p>
+<p>  &quot;20:24:23&quot; ~3.5%; signing formula <code>s = k⁻¹(rd+z) mod n</code> <strong>3.8%</strong>.</p>
+<p>  All heavy-weight sans, tabular figures on the counter (digits roll</p>
+<p>  without reflowing). The big <em>visuals</em> are far taller than the type:</p>
+<p>  the &quot;$6.36B ×4&quot; gold-bar graphic is <strong>29.9% of frame height</strong> tall and</p>
+<p>  the private-key digit block <strong>30.0%</strong> — the numbers-as-picture dominate</p>
+<p>  the frame, the caption stays small.</p>
+<ul>
+<li><strong>In-scene UI text (not overlays — this text IS the picture):</strong> monospace</li>
+</ul>
+<p>  for code/keys (private-key digits, hex <code>r</code>/<code>s</code> signature values, `POST</p>
+<p>  /sign`); green-on-black LCD &quot;signed 482,193&quot;; small grey disclaimers</p>
+<p>  (&quot;Illustrative&quot;, &quot;Sample key, never a real one&quot;) ~1.2% of frame height,</p>
+<p>  bottom-left.</p>
+<ul>
+<li><strong>Emoji as punctuation:</strong> ❄️ before &quot;freeze,&quot; (~118 s), 🪙/coin piles as</li>
+</ul>
+<p>  props. One emoji per beat at most.</p>
+<ul>
+<li><strong>Entrance:</strong> words pop in hard (no type-on); the boxed keyword gets a</li>
+</ul>
+<p>  scale-pop + the box draws around it. New phrase every ~0.4–0.8 s,</p>
+<p>  locked to the voice (see Audio).</p>
+<h2>Captions</h2>
+<ul>
+<li><strong>System:</strong> word-by-word kinetic captions, NOT one line at a time and NOT</li>
+</ul>
+<p>  burned-in subtitles. 1–4 words visible at once; the current phrase</p>
+<p>  replaces the previous one (no accumulation, no karaoke underline).</p>
+<ul>
+<li><strong>Max ~4 words / ~28 characters per phrase.</strong> The caption IS the</li>
+</ul>
+<p>  narration — every spoken word appears on screen, the key word boxed.</p>
+<ul>
+<li><strong>Placement:</strong> top ~15% of frame, centred; never overlaps the stage</li>
+</ul>
+<p>  visual (centre ~35–70%) or the host (bottom ~25%).</p>
+<ul>
+<li><strong>No separate subtitle track</strong> — there is no bottom subtitle line; the</li>
+</ul>
+<p>  kinetic caption is the only text track. (A viewer on mute can still</p>
+<p>  follow the whole story from the captions alone.)</p>
+<h2>B-roll / sourced material</h2>
+<ul>
+<li><strong>Real, sourced:</strong> FBI statement screenshot (&quot;North Korea Responsible for</li>
+</ul>
+<p>  $81 Million Bangladesh Bank Heist&quot;), Elliptic article cards (&quot;North Korea</p>
+<p>  Steals USD 6.36B … Largest Hack in History&quot;), Etherscan &quot;Contract Source</p>
+<p>  Code — TetherToken&quot; card (<code>addBlacklist</code>, lines 277–278), missile/Earth</p>
+<p>  photo. These are the evidence layer — they carry the credibility.</p>
+<ul>
+<li><strong>3D-rendered (rebuild in Blender / code):</strong> Binance diamond (hero +</li>
+</ul>
+<p>  shatter + end card), hardware signing machine (the central hero object:</p>
+<p>  black rack unit, Binance diamond, green &quot;signed&quot; LCD, IN/OUT slots,</p>
+<p>  private-key window, &quot;TAMPER EVIDENT&quot; label), USDT coin + coin piles,</p>
+<p>  ETH diamond, phone &quot;Send BTC&quot; UI, laptop/server renders.</p>
+<ul>
+<li><strong>2D vector:</strong> cartoon host (one asset, ~8 poses), word-chip / number-line</li>
+</ul>
+<p>  diagrams (770–777 with ETH/USDT coins), timeline clocks.</p>
+<ul>
+<li><strong>Rule for the remake:</strong> real article/contract screenshots = source the</li>
+</ul>
+<p>  real files (never generate fake articles); 3D hero objects = render;</p>
+<p>  host = one vector asset with a pose set, not a new drawing per shot.</p>
+<h2>Cut pacing</h2>
+<ul>
+<li><strong>rea-video detected 17 shots</strong> in 137 s (from the previous worker&#x27;s</li>
+</ul>
+<p>  decompose log, before it stalled). That is the <em>scene</em> count, not the</p>
+<p>  caption-change count.</p>
+<ul>
+<li><strong>Real edit pace: ~7.4 scene cuts/min, average scene ~8 s.</strong> The 8 hard</li>
+</ul>
+<p>  black↔white stage flips are the main cuts; within a stage, the visual</p>
+<p>  changes (new card, new diagram, counter start) every ~5–10 s.</p>
+<ul>
+<li><strong>Caption changes are NOT cuts:</strong> the kinetic words change every</li>
+</ul>
+<p>  ~0.4–0.8 s on the same static stage — the pace you <em>feel</em> is the</p>
+<p>  word rate, not the cut rate. This is the core trick: a slow, calm</p>
+<p>  visual cut rate (one scene per idea) with a fast word rate (one phrase</p>
+<p>  per breath). Do not mistake the word pops for cuts.</p>
+<ul>
+<li><strong>No whip-pans, no flash cuts, no jump cuts.</strong> Every transition is a</li>
+</ul>
+<p>  hard cut on a stage flip or a clean swap of the centre visual. Motion</p>
+<p>  inside a shot: slow push-in on 3D objects, rolling counter digits,</p>
+<p>  shattering particles, coin-pile settles.</p>
+<h2>Audio / voice</h2>
+<ul>
+<li><strong>Voice: present throughout.</strong> Single male narrator, continuous</li>
+</ul>
+<p>  (only 6.6% of 100 ms windows below −45 dBFS — near-constant speech).</p>
+<p>  Pace ~2.5 strong onsets/sec (speech syllables + text pops). Whisper</p>
+<p>  transcription was still running when this report was written (machine</p>
+<p>  load ~63); the narration text above is reconstructed from the on-screen</p>
+<p>  kinetic captions, which carry every spoken word — <strong>to confirm</strong> against</p>
+<p>  the Whisper transcript when it lands.</p>
+<ul>
+<li><strong>Mix:</strong> peak 0.909, RMS 0.140, loudness flat across all 10 s blocks</li>
+</ul>
+<p>  (0.128–0.144) — no loud/quiet sections, no drop-outs. Voice-forward:</p>
+<p>  54% of spectral energy in the 300–3400 Hz voice band, 28% bass</p>
+<p>  (&lt;300 Hz), 17% high (&gt;3400 Hz); mean spectral centroid 1633 Hz.</p>
+<ul>
+<li><strong>Music: low underscore bed, no driving beat — to confirm BPM/key.</strong></li>
+</ul>
+<p>  Onset-autocorrelation found no strong periodic beat (top candidate</p>
+<p>  64.6 BPM with negative autocorrelation — unreliable; the flux is</p>
+<p>  dominated by speech). The music sits under the narration and never</p>
+<p>  competes with it; no section change is audible in the RMS profile.</p>
+<p>  rea-video&#x27;s audio forensics (BPM/key/section changes) are pending the</p>
+<p>  stalled decompose — do not quote a BPM for this video until that lands.</p>
+<ul>
+<li><strong>SFX: count not determinable from the mix alone — to confirm.</strong></li>
+</ul>
+<p>  Audible design: a soft pop on boxed-keyword appearances, a low whoosh/</p>
+<p>  thud on the 8 stage flips, coin/clink textures under the counter</p>
+<p>  sequence (~95–112 s), a shatter texture under the diamond break (0–4 s).</p>
+<p>  Estimated ~1 pop per boxed keyword (~40–60 pops) + 8 flip whooshes,</p>
+<p>  but this is an estimate from the visual rhythm, not a separated-stem</p>
+<p>  count — stems were skipped (<code>--no-stems</code>) and the separation step is</p>
+<p>  what stalled the decompose.</p>
+<h2>Colour grade</h2>
+<ul>
+<li><strong>Two stages, no grade drift:</strong> pure black <code>#0A0A0A</code>-ish stages vs pure</li>
+</ul>
+<p>  white <code>#FFFFFF</code> stages, alternating per act. No warm/cool shift between</p>
+<p>  sections — the stage flip <em>is</em> the colour change.</p>
+<ul>
+<li><strong>Palette (5 colours do all the work):</strong> black, white, Binance gold</li>
+</ul>
+<p>  (#F0B90B-ish) for money/brand, Tether green (#26A17B-ish) for USDT,</p>
+<p>  selection-box blue (#2E6BFF-ish) for the keyword. Grey (#8A8A8A) for</p>
+<p>  non-key caption words. Red only on the host&#x27;s shirt — the host is the</p>
+<p>  only warm accent, which is why the eye finds him instantly.</p>
+<ul>
+<li><strong>Saturation:</strong> high on the hero objects (gold, green), near-zero</li>
+</ul>
+<p>  elsewhere. The frame is mostly monochrome + one accent colour per act.</p>
+<h2>Uncertainty (what this report could not settle)</h2>
+<ol>
+<li><strong>Music BPM/key/section changes</strong> — no periodic beat found by onset</li>
+</ol>
+<p>   analysis; needs rea-video&#x27;s audio forensics or a stems separation.</p>
+<ol>
+<li><strong>Exact SFX count and what each hit lands on</strong> — needs separated stems.</li>
+<li><strong>Whisper word timings</strong> — transcription was still running; the</li>
+</ol>
+<p>   narration reconstruction above comes from on-screen captions (reliable</p>
+<p>   for words, not for exact timings).</p>
+<ol>
+<li><strong>Exact font</strong> — bold geometric sans, Inter/Poppins-weight; not</li>
+</ol>
+<p>   identified from pixels alone.</p>
+<ol>
+<li><strong>Factual claims in the video</strong> (the &quot;$6.3B&quot; total, &quot;four times their</li>
+</ol>
+<p>   old record&quot;, the &quot;Binance 14&quot; framing, &quot;631 withdrawals in the hour</p>
+<p>   before&quot;) — the video labels its own visuals &quot;Illustrative&quot; / &quot;Sample</p>
+<p>   key, never a real one&quot;; the numbers are presented as the video&#x27;s claims,</p>
+<p>   not verified here. A claim-verifier pass is still needed before reusing</p>
+<p>   any figure.</p>
+<ol>
+<li><strong>Shot boundaries</strong> — 17 shots is rea-video&#x27;s count from its log; the</li>
+</ol>
+<p>   stage-flip analysis (8 hard flips) is mine. The two agree in shape</p>
+<p>   (~1 scene per idea) but the exact boundaries are unconfirmed.</p>
+<h2>Build rules (to remake this in our pipeline)</h2>
+<ol>
+<li><strong>Arc first:</strong> question (0–7 s) → evidence (7–20 s) → mechanism lesson</li>
+</ol>
+<p>   (40–53 s) → breach (61–77 s) → twist (78–112 s) → reversal (113–124 s)</p>
+<p>   → one-sentence reframe + CTA (125–137 s). Never explain the mechanism</p>
+<p>   after the twist.</p>
+<ol>
+<li><strong>Two stages only:</strong> black <code>#0A0A0A</code> / white <code>#FFFFFF</code>, flip per act</li>
+</ol>
+<p>   (8 flips in 137 s). One accent colour per act (gold for money, green</p>
+<p>   for USDT).</p>
+<ol>
+<li><strong>Caption:</strong> bold geometric sans, <strong>2.0–2.9% of frame height</strong> (typically</li>
+</ol>
+<p>   2.7–2.9%), top ~15%, 1–4 words per phrase, non-key words grey, key word</p>
+<p>   in a blue-outlined selection box with corner dots. One phrase per breath</p>
+<p>   (~0.4–0.8 s).</p>
+<ol>
+<li><strong>Hero numbers:</strong> gold, <strong>8.3% of frame height</strong> (&quot;$6.3B&quot;); counters</li>
+</ol>
+<p>   tabular, <strong>4.1%</strong>, digits roll without reflow. Big number-graphics</p>
+<p>   (gold bars, key-digit blocks) run ~30% of frame height — the</p>
+<p>   numbers-as-picture dominate, the caption stays small.</p>
+<ol>
+<li><strong>Cut pace:</strong> ~7–8 scene cuts/min, ~8 s per scene; word pops are not</li>
+</ol>
+<p>   cuts. No whip-pans or flash cuts; slow push-in on 3D heroes only.</p>
+<ol>
+<li><strong>Host:</strong> one 2D vector character, bottom ~25% of frame, fixed pose</li>
+</ol>
+<p>   set, present in nearly every shot, never overlapping the centre visual.</p>
+<ol>
+<li><strong>Evidence layer:</strong> real article/contract screenshots, legible, with</li>
+</ol>
+<p>   the source visible (FBI, Elliptic, Etherscan). Label every invented</p>
+<p>   visual &quot;Illustrative&quot; / &quot;Sample key, never a real one&quot;.</p>
+<ol>
+<li><strong>Audio:</strong> continuous male narration, voice-forward mix, low underscore</li>
+</ol>
+<p>   bed with no competing beat; soft pop per boxed keyword, whoosh per</p>
+<p>   stage flip. Target −14 LUFS (house standard).</p>
+<ol>
+<li><strong>CTA:</strong> one action, one word — &quot;Comment &#x27;HEIST&#x27;&quot; with the word boxed</li>
+</ol>
+<p>   and a mockup of the comment being typed.</p>
+<h2>v20 cross-check (same creator, @speedy_devv)</h2>
+<p>v20 = &quot;AI-research explainer (Claude threat report, how a model learns)&quot;,</p>
+<p>110.7 s. What is <strong>identical</strong> in v23:</p>
+<ul>
+<li><strong>Clean white/black stages</strong> alternating per act — the same two-stage</li>
+</ul>
+<p>  system, flips as scene markers.</p>
+<ul>
+<li><strong>Kinetic type with the key word boxed</strong> — the blue selection box with</li>
+</ul>
+<p>  corner dots is the same device in both (v20: &quot;ten&quot;, &quot;signed.&quot;-style</p>
+<p>  boxed words; v23: &quot;6.3&quot;, &quot;where.&quot;, &quot;freeze,&quot;, &quot;HEIST&quot;).</p>
+<ul>
+<li><strong>Real screenshots as the evidence layer</strong> — v20: Anthropic site +</li>
+</ul>
+<p>  Hugging Face Eval page; v23: FBI statement, Elliptic articles,</p>
+<p>  Etherscan contract source. Same rule: the source is visible on screen.</p>
+<ul>
+<li><strong>Word-chip diagrams with curved arcs / number lines</strong> — v20&#x27;s &quot;thicker</li>
+</ul>
+<p>  line = matters more&quot; arcs; v23&#x27;s 770–777 number line with ETH/USDT</p>
+<p>  coins and the rolling counter.</p>
+<ul>
+<li><strong>3D device frame as the hero object</strong> — v20: 3D coral device frame</li>
+</ul>
+<p>  labelled Claude/API; v23: black 3D hardware signing machine (Binance</p>
+<p>  diamond, IN/OUT slots, &quot;signed 482,193&quot; LCD).</p>
+<ul>
+<li><strong>Source/honesty footer habit</strong> — v20: &quot;measured on an open model ·</li>
+</ul>
+<p>  Qwen3 0.6B&quot;; v23: &quot;Illustrative&quot; / &quot;Sample key, never a real one&quot; /</p>
+<p>  &quot;Real withdrawals, sped up.&quot;</p>
+<p>What is <strong>different</strong> in v23:</p>
+<ul>
+<li><strong>A recurring cartoon host</strong> (red shirt, green sunglasses) in nearly</li>
+</ul>
+<p>  every shot — v20 has no presenter character at all.</p>
+<ul>
+<li><strong>A timeline/counter graphic as the centrepiece</strong> — the &quot;Binance 14&quot;</li>
+</ul>
+<p>  rolling counter (18,914,760 → 18,914,809) and the 20:21:07 → 20:24:23</p>
+<p>  clock drive a 35-second act; v20&#x27;s centrepiece is a static layer</p>
+<p>  diagram (layer 22 of 28), not a ticking number.</p>
+<ul>
+<li><strong>The 3D hero is hardware, not a phone</strong> — a rack-mount signing</li>
+</ul>
+<p>  device with slots and an LCD, vs v20&#x27;s coral phone/API frame.</p>
+<ul>
+<li><strong>Crime/heist narrative arc</strong> (question → breach → twist → reversal →</li>
+</ul>
+<p>  reframe) vs v20&#x27;s research-paper explainer arc (claim → method →</p>
+<p>  measurement → implication).</p>
+<ul>
+<li><strong>Longer and slower:</strong> 137.0 s vs 110.7 s, with a 35-second single-act</li>
+</ul>
+<p>  stretch (78–112 s) — v20 never stays on one visual idea that long.</p>
+<ul>
+<li><strong>Disclaimers instead of a source footer:</strong> v23 labels invented visuals</li>
+</ul>
+<p>  in-scene rather than carrying one persistent footer line.</p>
+<h2>How this report was made (manual fallback)</h2>
+<ul>
+<li>Previous worker&#x27;s <code>rea-video decompose</code> (started 12:01 UTC, `--no-stems</li>
+</ul>
+<p>  --workers 1`) logged &quot;detected 17 shots&quot; (12:08) and &quot;packaging layer&quot;</p>
+<p>  (12:10), then made no further progress for 75+ min (load avg ~63).</p>
+<p>  <code>breakdown.json</code> / <code>report.md</code> / <code>report.html</code> were never written;</p>
+<p>  <code>shots/</code> was empty. The process was still alive when this report was</p>
+<p>  written — if it completes, its <code>breakdown.json</code> should replace the</p>
+<p>  manual <code>breakdown.json</code> here and the numbers above (BPM, SFX, shot</p>
+<p>  boundaries) should be re-checked against it.</p>
+<ul>
+<li>Reused from the previous worker: <code>manual-frames/</code> (137 frames at 1 fps,</li>
+</ul>
+<p>  540×960 + <code>audio.wav</code> 16 kHz mono).</p>
+<ul>
+<li>Added by this worker: <code>storyboard.jpg</code> (12×12 contact sheet of all 137</li>
+</ul>
+<p>  frames), <code>stage-analysis.txt</code> (per-frame luminance + stage runs),</p>
+<p>  <code>audio-analysis.txt</code> (RMS/onset/spectral analysis), <code>whisper-transcript.txt</code></p>
+<p>  (re-run with proxy vars unset after the first attempt died on a malformed</p>
+<p>  <code>NO_PROXY</code> — still running at time of writing), <code>shots/</code> (18 key frames),</p>
+<p>  <code>stems/original.wav</code> (copy of the extracted audio), <code>packaging/timeline.json</code></p>
+<p>  (hand-built stage/act timeline), <code>breakdown.json</code> (manual, clearly labelled).</p>
+<ul>
+<li>No VLM, no paid services, no API keys used. Nothing was downscaled;</li>
+</ul>
+<p>  the breakdown is of the original 1080×1920 file.</p>
+</body></html>

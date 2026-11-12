@@ -1,0 +1,223 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-DfIds7Nun-z.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-DfIds7Nun-z.mp4</h1>
+<p><b>Verdict</b>: code / template render 100%; audio: voice + 78 sound effects; packaging: 41 subtitle lines, 61 sound effects land on text / sticker pops</p>
+<ul>
+<li>80.15s · 1080×1920 · 60.0fps · 9:16; 2 shots, 40.08s average; transitions: dissolve×1</li>
+<li>Confidence (duration-weighted) 84%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 2/2 shots by eye; merged into the verdict</li>
+<li>Remake: code render / screen capture 2 shots → 1 code project (see “Remake plan”)</li>
+<li>⚠️ 1 open questions, see “Open questions” first: voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:1.0;background:rgb(245,158,11)' title='code / template render'>code / template render 100%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>Narrator (voice only)</td><td>other</td><td>never seen</td><td>Runs three card experiments (linear scan, bubble sort, binary search) to show ho</td><td>male, ~118 Hz, calm explanatory, direct address</td><td>—</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Dark stage with a single ring of playing cards</td><td>entire video (0-80s)</td><td>near-black #0c0f0e, lime/white/grey bold type, card ring centre-frame, pill scoreboard under the captions</td><td>—</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>52-card deck in a ring: Face-up, fanned in a circle, slowly rotating; doubles to 104 red backs (spiral-in); becomes a 1,000,000-card hair-ring in the finale</li>
+<li>Target card (2 of diamonds): Shown face-down in a dashed outline at ring centre, then face-up with a lime border when found; the binary-search midpoint probe is the King of diamonds</li>
+<li>Pill scoreboard: O(n) / O(n^2) / O(log n): Active pill gets a lime outline; each pill accumulates its scaling result: x2, x4, +1</li>
+<li>Centre counter: Big white number + small grey unit (look / looks / comparison / comparisons / cards); lime rays fan from centre to each checked card; O(n^2) test fills the ring</li>
+<li>Coffee-cup illustration: Small white mug with steam, bottom-right ~71s — visual joke that the O(n^2) sort takes so long you can go make coffee</li>
+<li>Under the Silicon end card: Chip icon (white outline, lime lower half, three dots) + &#x27;UNDER THE SILICON&#x27; + LIKE (dark pill) and + FOLLOW (solid lime pill)</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -17.5 dBFS, peak -2.1 dBFS</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>61% of the duration; pitch about 118.2Hz (male-leaning)</li>
+<li>Source: to confirm (tts 43%, human_recording 43%, ai_video_native 14%)</li>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (78)</p>
+<details><summary>all 60 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.35s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>1.06s</td><td>hit</td><td>text label &quot;o(logn)&quot; appears</td><td>text label &quot;o(logn)&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.58s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>5.58s</td><td>pop</td><td>—</td><td>text label &quot;everyone&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>6.46s</td><td>whoosh</td><td>—</td><td>text label &quot;it&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>7.48s</td><td>pop</td><td>text label &quot;Here&#x27;s the trick&quot; appears</td><td>text label &quot;Here&#x27;s the trick&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.16s</td><td>pop</td><td>text label &quot;double the cards&quot; appears</td><td>text label &quot;double the cards&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.30s</td><td>whoosh</td><td>—</td><td>text label &quot;double the cards&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>9.03s</td><td>pop</td><td>text label &quot;and&quot; appears</td><td>text label &quot;and&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.31s</td><td>ding</td><td>text label &quot;the&quot; appears</td><td>text label &quot;the&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.50s</td><td>whoosh</td><td>text label &quot;count&quot; appears</td><td>text label &quot;count&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>11.09s</td><td>ding</td><td>text label &quot;Test one&quot; appears</td><td>text label &quot;Test one&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.04s</td><td>pop</td><td>text label &quot;one card at&quot; appears</td><td>text label &quot;one card at&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.20s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>13.98s</td><td>whoosh</td><td>—</td><td>text label &quot;a time&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>16.42s</td><td>pop</td><td>text label &quot;32&quot; appears</td><td>subtitle &quot;it&#x27;s the very&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.47s</td><td>ding</td><td>text label &quot;46&quot; appears</td><td>text label &quot;46&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.94s</td><td>click</td><td>—</td><td>subtitle &quot;o(n)&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>18.01s</td><td>typing</td><td>—</td><td>subtitle &quot;o(n)&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>18.40s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>18.56s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>19.11s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>19.76s</td><td>whoosh</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>19.83s</td><td>pop</td><td>—</td><td>text label &quot;Double the deck&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>19.97s</td><td>ding</td><td>text label &quot;Double the deck&quot; appears</td><td>text label &quot;Double the deck&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.94s</td><td>pop</td><td>text label &quot;104&quot; appears</td><td>text label &quot;104&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>23.79s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>24.44s</td><td>whoosh</td><td>—</td><td>text label &quot;X2&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>24.84s</td><td>ding</td><td>text label &quot;×2&quot; appears</td><td>text label &quot;×2&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.59s</td><td>ding</td><td>text label &quot;X2&quot; appears</td><td>text label &quot;X2&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.90s</td><td>pop</td><td>—</td><td>text label &quot;O(n)&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>26.16s</td><td>ding</td><td>—</td><td>text label &quot;O(n)&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>28.20s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>28.30s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>29.56s</td><td>ding</td><td>—</td><td>subtitle &quot;2&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>34.41s</td><td>pop</td><td>text label &quot;about one&quot; appears</td><td>text label &quot;about one&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.50s</td><td>ding</td><td>text label &quot;of&quot; appears</td><td>text label &quot;of&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.82s</td><td>ding</td><td>text label &quot;cards&quot; appears</td><td>text label &quot;cards&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.14s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>38.05s</td><td>whoosh</td><td>text label &quot;times&quot; appears</td><td>text label &quot;times&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>38.51s</td><td>ding</td><td>text label &quot;pairs&quot; appears</td><td>text label &quot;pairs&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.04s</td><td>pop</td><td>text label &quot;5,300&quot; appears</td><td>text label &quot;5,300&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.60s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>40.31s</td><td>click</td><td>—</td><td>text label &quot;That&#x27;s&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>40.73s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>40.96s</td><td>pop</td><td>—</td><td>subtitle &quot;O(n²)&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>42.81s</td><td>whoosh</td><td>text label &quot;Test three&quot; appears</td><td>text label &quot;Test three&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.95s</td><td>pop</td><td>text label &quot;the deck sorted&quot; appears</td><td>text label &quot;the deck sorted&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>45.58s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>47.51s</td><td>ding</td><td>text label &quot;(u bo1)0&quot; appears</td><td>text label &quot;(u bo1)0&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.51s</td><td>whoosh</td><td>text label &quot;too far&quot; appears</td><td>text label &quot;too far&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>51.14s</td><td>pop</td><td>—</td><td>subtitle &quot;2&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>51.69s</td><td>whoosh</td><td>—</td><td>text label &quot;left&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>52.40s</td><td>ding</td><td>text label &quot;again&quot; appears</td><td>text label &quot;again&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>56.70s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>57.04s</td><td>click</td><td>—</td><td>text label &quot;seven&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>57.24s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>60.45s</td><td>pop</td><td>text label &quot;+1&quot; appears</td><td>subtitle &quot;O(log n)&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.12s</td><td>ding</td><td>text label &quot;Now&quot; appears</td><td>text label &quot;Now&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.57s</td><td>ding</td><td>text label &quot;125,662&quot; appears</td><td>text label &quot;125,662&quot; appears</td><td>deterministic_anchored</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Faceless motion-graphics explainer; no presenter on screen. Single male voice-over (pitch ~118 Hz per tool forensics; TTS vs human recording undecided 43/43 — to confirm).</li>
+<li>Editing: 0.7 cuts per minute, 40.08s average shot; no live-action shots</li>
+</ul>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>41 subtitle lines (middle/top, up to 2 rows): white text, line height 3.4%; entrance: hard in×22, scale pop×5, fade in×3, slide in×1; keywords change colour as they are spoken</li>
+<li>styled text ×1 (large size, multi-colour / gradient): &quot;XD&quot;</li>
+<li>text label ×108 (3 of them follow an object): &quot;O(n) O(n²) O(l&quot;, &quot;o(logn)&quot;, &quot;Programmers&quot;, &quot;these&quot;, &quot;everyone&quot;, &quot;it&quot; …</li>
+<li>counter ×2: &quot;18&quot;, &quot;20&quot;</li>
+<li>SFX hits on: text label in ×51, subtitle in ×8, counter_in ×1, styled text in ×1</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (41 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–3.60s</td><td>subtitle</td><td>O(n) ⏎ O(n²)</td><td>white text, black outline, keywords highlighted in green, line height 6.3% (about 122px)</td><td>—</td><td>—</td></tr><tr><td>6.00–6.60s</td><td>subtitle</td><td>gets</td><td>green text, line height 3.8% (about 72px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>10.00–10.60s</td><td>subtitle</td><td>o(n)</td><td>white text, line height 3.0% (about 59px)</td><td>hard in</td><td>—</td></tr><tr><td>10.00–10.10s</td><td>subtitle</td><td>O(n²)</td><td>grey text, keywords highlighted in white, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.50–10.60s</td><td>subtitle</td><td>(zu)o</td><td>white text, line height 3.3% (about 63px)</td><td>—</td><td>—</td></tr><tr><td>11.00–17.60s</td><td>subtitle</td><td>(u)o</td><td>white text, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.00–12.60s</td><td>subtitle</td><td>O(n²)</td><td>white text, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.00–13.10s</td><td>subtitle</td><td>(Zu)o</td><td>white text, line height 3.0% (about 59px)</td><td>—</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>subtitle</td><td>O(n²)</td><td>white text, line height 3.0% (about 59px)</td><td>—</td><td>—</td></tr><tr><td>14.00–20.10s</td><td>subtitle</td><td>(zu)o</td><td>white text, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.40–16.50s</td><td>subtitle</td><td>Unlucky</td><td>green text, line height 4.2% (about 81px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>16.50–16.60s</td><td>subtitle</td><td>it&#x27;s the very</td><td>white text, black outline, line height 4.4% (about 84px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>18.00–19.60s</td><td>subtitle</td><td>o(n)</td><td>white text, line height 3.3% (about 63px)</td><td>hard in</td><td>click, typing</td></tr><tr><td>20.00–25.60s</td><td>subtitle</td><td>(u)o</td><td>white text, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>20.50–20.60s</td><td>subtitle</td><td>O(n²)</td><td>white text, line height 3.0% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.00–25.60s</td><td>subtitle</td><td>(zu)o</td><td>white text, line height 3.0% (about 59px)</td><td>hard out</td><td>—</td></tr><tr><td>26.00–62.60s</td><td>subtitle</td><td>O(n) x2</td><td>green text, keywords highlighted in white, line height 2.9% (about 55px)</td><td>hard out</td><td>—</td></tr><tr><td>26.00–26.60s</td><td>subtitle</td><td>O(n²)</td><td>white text, line height 3.0% (about 59px)</td><td>hard in</td><td>—</td></tr><tr><td>27.00–41.60s</td><td>subtitle</td><td>(zu)o</td><td>white text, line height 3.3% (about 63px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–30.40s</td><td>subtitle</td><td>2</td><td>white text, line height 4.9% (about 94px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>30.40–31.00s</td><td>subtitle</td><td>swap</td><td>grey text, line height 2.9% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.40–30.80s</td><td>subtitle</td><td>3</td><td>white text, black outline, line height 4.5% (about 87px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.80–31.10s</td><td>subtitle</td><td>5</td><td>white text, black outline, line height 4.5% (about 87px)</td><td>hard out</td><td>—</td></tr><tr><td>31.50–31.80s</td><td>subtitle</td><td>6</td><td>white text, black outline, line height 5.1% (about 98px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.00–32.10s</td><td>subtitle</td><td>275</td><td>white text, line height 4.9% (about 94px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.50–32.60s</td><td>subtitle</td><td>1,064</td><td>white text, black outline, line height 5.9% (about 114px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>33.00–34.40s</td><td>subtitle</td><td>comparisons</td><td>white text, line height 3.0% (about 59px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>33.00–36.10s</td><td>subtitle</td><td>1,298</td><td>white text, black outline, line height 5.7% (about 109px)</td><td>fade in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>36.50–36.60s</td><td>subtitle</td><td>0</td><td>black text, white box, line height 4.5% (about 85px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>37.00–37.10s</td><td>subtitle</td><td>O</td><td>white text, bold, line height 3.8% (about 74px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.00–42.10s</td><td>subtitle</td><td>O(n²)</td><td>green text, line height 3.8% (about 74px)</td><td>pop / hard out</td><td>pop</td></tr><tr><td>41.80–62.50s</td><td>subtitle</td><td>0(n²) x4</td><td>green text, keywords highlighted in white, line height 3.0% (about 59px)</td><td>hard out</td><td>—</td></tr><tr><td>51.00–52.10s</td><td>subtitle</td><td>2</td><td>black text, keywords highlighted in white, line height 4.1% (about 78px)</td><td>pop</td><td>pop</td></tr><tr><td>52.40–53.20s</td><td>subtitle</td><td>3</td><td>black text, line height 3.3% (about 63px)</td><td>hard in</td><td>—</td></tr><tr><td>53.20–53.60s</td><td>subtitle</td><td>5</td><td>white text, line height 4.3% (about 83px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>53.60–54.60s</td><td>subtitle</td><td>6</td><td>white text, line height 3.7% (about 70px)</td><td>fade out</td><td>—</td></tr><tr><td>55.50–55.60s</td><td>subtitle</td><td>6</td><td>black text, white outline, line height 3.3% (about 63px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>57.00–60.60s</td><td>subtitle</td><td>7</td><td>white text, line height 3.5% (about 68px)</td><td>fade in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>60.50–61.60s</td><td>subtitle</td><td>O(log n)</td><td>green text, line height 4.0% (about 76px)</td><td>hard out</td><td>pop</td></tr><tr><td>67.50–72.70s</td><td>subtitle</td><td>1,000,000</td><td>green text, line height 3.5% (about 68px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>77.90–80.20s</td><td>subtitle</td><td>LIKE</td><td>white text, line height 2.8% (about 54px)</td><td>hard in</td><td>pop</td></tr></tbody></table>
+</details>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>code render / screen capture 2 shots → 1 code project</b></p>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #1, #2 (0.0–80.2s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>vector shapes: SVG shapes + interpolate() / spring() keyframes, positions and timing measured from the frame</li>
+<li>data chart: SVG / D3 scales for axes and marks, numbers counted up with interpolate(), bars / lines grown with spring()</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#1</td><td>0.0–61.9s</td><td>vector shapes</td><td>0.0-61.9s: one continuous motion-graphics scene on a near-black stage. A ring of 52 playing cards (face-up, fanned in a circle, slowly rotating) is the single central visual. Opens with a centre stack O(n)/O(n^2)/O(log n) with the active item in lime; karaoke captions run across the top (past words grey, current word lime, upcoming white). Three experiments run on the same ring: Test 1 O(n) linear scan for the 2 of diamonds (52 looks worst case, 104 with a doubled deck, pill becomes &#x27;O(n) x2&#x27;); Test 2 O(n^2) bubble sort comparing neighbours (1,298 comparisons, ~5,300 doubled, pill &#x27;O(n^2) x4&#x27;, ring interior fills with a dense lime all-pairs web and the deck ends sorted); Test 3 O(log n) binary search on the now-sorted deck (6 looks, 7 doubled, pill &#x27;O(log n) +1&#x27;, wrong halves dim and split apart). A big centre counter (looks/comparisons) and thin lime rays track the work done.</td><td>static</td><td>ground #0c0f0e · #161614 #4a4746 #33312d #434d26</td><td>Programmers / these / everyone / gets / it / Here&#x27;s</td></tr><tr><td>#2</td><td>61.9–80.2s</td><td>data chart</td><td>61.9-80.15s: finale and outro, same code-rendered scene. The ring scales to a million cards (dense hair-ring, &#x27;1,000,000 cards&#x27;), then splits into three stacked mini-rings that fill in one by one: O(log n) 20 looks (a few lime rays), O(n) 1,000,000 (disc glows lime), O(n^2) 500,000,000,000 (dense lime web, counter visibly counts up through 219,109,463,722). A small coffee-cup illustration appears bottom-right as a visual joke (&#x27;Go make...&#x27;). Recap: opening ring + centre stack now reading O(n) x2 / O(n^2) x4 / O(log n) +1 while the voice lands the thesis (&#x27;So O isn&#x27;t how fast your [algorithm is]. It&#x27;s [about how the work grows] when the list gets big&#x27;), camera pushes into the ring, then a static end card: Under the Silicon chip logo, LIKE (dark pill) and + FOLLOW (solid lime pill).</td><td>static</td><td>ground #0c0f0e · #171715 #c1ee3a #31312d #555a49</td><td>Now / Now make it / O(n) x2 / O(logn) +1 / million cards / a</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #1 0.0–61.9s · 10 events</summary>
+<img class='sb' src="shots/shot_001_strip.jpg" alt="#1 0.0–61.9s" loading="lazy">
+<ul>
+<li>Ground #0c0f0e; other main colours #161614 #4a4746 #33312d #434d26</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_001_elements.jpg" alt="#1 0.0–61.9s" loading="lazy">
+<ul>
+<li><a href="shots/shot_001_ly_01.jpg">crop L1</a> <a href="shots/shot_001_ly_02.jpg">crop L2</a> · Continuous layer: 14% of the frame moves through the whole shot (x 11%–89%, y 15%–75%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>14.40–61.73s · middle right (x 60%–91%, y 34%–76%) · changes, unfolds downward (draw-on / grow / wipe), ease-in-out · #978f8e · <a href="shots/shot_001_el_01.jpg">crop</a></li>
+<li>16.00–60.93s · middle (x 29%–67%, y 64%–69%) · disappears, unfolds leftward (draw-on / grow / wipe), ease-out · #cac1c2 · <a href="shots/shot_001_el_02.jpg">crop</a></li>
+<li>17.20–50.27s · middle left (x 22%–33%, y 41%–54%) · disappears, unfolds upward (draw-on / grow / wipe), ease-in-out · #e1d8d9 · <a href="shots/shot_001_el_03.jpg">crop</a></li>
+<li>41.33–41.73s · middle (x 29%–60%, y 42%–62%) · disappears, unfolds upward (draw-on / grow / wipe), ease-in-out · #373d2e · text “O(n) / o(logn) / O(n²)” · <a href="shots/shot_001_el_04.jpg">crop</a></li>
+<li>60.67–60.80s · top (x 42%–71%, y 14%–19%) · appears, instant · #637333 · text “Programmers / these / gets” · <a href="shots/shot_001_el_05.jpg">crop</a></li>
+<li>60.80–61.27s · middle (x 36%–71%, y 44%–63%) · disappears, moves upward, linear · #14150e · text “O(n) / o(logn) / O(n²)” · <a href="shots/shot_001_el_06.jpg">crop</a></li>
+<li>61.13–61.80s · top (x 13%–89%, y 22%–28%) · changes, unfolds leftward (draw-on / grow / wipe), ease-in-out · #272723 · text “o(n) / O(n²) / O(log n)” · <a href="shots/shot_001_el_07.jpg">crop</a></li>
+<li>61.53–61.87s · bottom (x 24%–55%, y 69%–76%) · appears, slides leftward, linear · #bcb7b9 · <a href="shots/shot_001_el_08.jpg">crop</a></li>
+<li>61.67–61.87s · middle (x 58%–76%, y 39%–49%) · appears, slides leftward, ease-in · #c2bec0 · <a href="shots/shot_001_el_09.jpg">crop</a></li>
+<li>61.87–61.93s · top (x 0%–100%, y 0%–10%) · changes, instant · #665656 · <a href="shots/shot_001_el_10.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #2 61.9–80.2s (dissolve in) · 13 events</summary>
+<img class='sb' src="shots/shot_002_strip.jpg" alt="#2 61.9–80.2s (dissolve in)" loading="lazy">
+<ul>
+<li>Ground #0c0f0e; other main colours #171715 #c1ee3a #31312d #555a49</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_002_elements.jpg" alt="#2 61.9–80.2s (dissolve in)" loading="lazy">
+<ul>
+<li><a href="shots/shot_002_ly_01.jpg">crop L1</a> <a href="shots/shot_002_ly_02.jpg">crop L2</a> · Continuous layer: 4% of the frame moves through the whole shot (x 18%–67%, y 15%–75%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>64.43–77.43s · middle (x 29%–69%, y 48%–51%) · changes, moves leftward, ease-in · #1d1c1b · text “980,426 / o(n) / O(n)” · <a href="shots/shot_002_el_01.jpg">crop</a></li>
+<li>64.50–77.23s · middle left (x 16%–38%, y 30%–80%) · disappears, unfolds downward (draw-on / grow / wipe), ease-in-out · #402e2d · <a href="shots/shot_002_el_02.jpg">crop</a></li>
+<li>70.17–77.23s · bottom left (x 13%–40%, y 70%–81%) · disappears, unfolds leftward (draw-on / grow / wipe), ease-in-out · #bcd056 · <a href="shots/shot_002_el_03.jpg">crop</a></li>
+<li>71.03–77.37s · bottom (x 13%–100%, y 72%–84%) · disappears, moves rightward, ease-in-out · #889e37 · text “9,598,535,495 / 105,656,502,168 / 393,801,031,152” · <a href="shots/shot_002_el_04.jpg">crop</a></li>
+<li>72.43–77.03s · middle (x 13%–89%, y 35%–76%) · changes, moves upward, linear · #191817 · text “53 / cards / 125,662” · <a href="shots/shot_002_el_05.jpg">crop</a></li>
+<li>72.70–77.37s · bottom (x 31%–93%, y 72%–84%) · disappears, moves rightward, ease-in-out · #908f49 · text “9,598,535,495 / 105,656,502,168 / 393,801,031,152” · <a href="shots/shot_002_el_06.jpg">crop</a></li>
+<li>74.30–77.97s · middle (x 11%–89%, y 32%–76%) · disappears, moves leftward, linear · #cec6c3 · text “53 / cards / 125,662” · <a href="shots/shot_002_el_07.jpg">crop</a></li>
+<li>76.77–77.57s · middle (x 0%–100%, y 0%–100%) · disappears, moves leftward, ease-in-out · #ded6d6 · text “Now / O(n) x2 / 0(n²) x4” · <a href="shots/shot_002_el_08.jpg">crop</a></li>
+<li>76.97–77.43s · top (x 13%–89%, y 14%–28%) · changes, moves leftward, ease-in-out · #5e653c · text “Now / O(n) x2 / 0(n²) x4” · <a href="shots/shot_002_el_09.jpg">crop</a></li>
+<li>77.43–77.63s · top left (x 0%–24%, y 0%–6%) · disappears, linear · #e6e3e4 · <a href="shots/shot_002_el_10.jpg">crop</a></li>
+<li>77.43–77.63s · top right (x 82%–100%, y 0%–6%) · disappears, linear · #e6e4e6 · <a href="shots/shot_002_el_11.jpg">crop</a></li>
+<li>77.70–78.03s · top (x 38%–62%, y 14%–31%) · appears, slides leftward, linear · #c4e336 · text “Now / 0(n²) x4 / Now make it” · <a href="shots/shot_002_el_12.jpg">crop</a></li>
+<li>78.23–80.10s · middle right (x 53%–87%, y 52%–60%) · appears, linear · #c4f232 · text “o(n) / 26,131 / 744,919” · <a href="shots/shot_002_el_13.jpg">crop</a></li>
+</ul>
+</details>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>61.90s</td><td>code / template render 84%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>0.0-61.9s: one continuous motion-graphic…</td><td>code render · Part 1</td></tr><tr><td>2</td><td>01:01.900</td><td>18.25s</td><td>code / template render 84%</td><td>rendered by the creator</td><td>—</td><td>static</td><td>61.9-80.15s: finale and outro, same code…</td><td>code render · Part 1</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–01:01.900 · code / template render</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 44%, 3D render 37%, AI-generated video 8%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 15.35s, 19.85s, 25.58s, 29.25s, 36.62s, 41.37s, 47.10s, 55.08s</li>
+<li>Rendered texture: 37% flat colour blocks, 95% of pixels use only 21 colours, 15% axis-aligned edges</li>
+<li>[spideyyy-agent review] Background is pixel-frozen near-black (#0c0f0e): 37% flat colour blocks, 95% of pixels use only 21 colours, 15% axis-aligned edges; noise_sigma 0.05 (far below live-action &gt;1)</li>
+<li>[spideyyy-agent review] Whole scene is vector UI: bold rounded-sans text stack, pill tags, counters, lime rays — a template/motion-graphics composition, not a filmed set (no hands, table, camera shake; static virtual camera)</li>
+<li>[spideyyy-agent review] Playing cards are geometrically perfect and stable for 61.9s with zero deformation, flicker or texture drift; the floating ring arrangement is physically impossible as a live shoot — 3D-rendered card assets composited inside the code-rendered scene</li>
+<li>[spideyyy-agent review] Encoder Lavf62.12.102 (ffmpeg export), 60fps, no camera metadata</li>
+<li>[spideyyy-agent review] Tool&#x27;s AI-video share (16%) is too high in my judgement: no morphing, no flicker, no anatomy/text errors anywhere in 80s — AI video of this length with zero artefacts is unlikely; I put ai_video at 0.06</li>
+<li>Picture: 0.0-61.9s: one continuous motion-graphics scene on a near-black stage. A ring of 52 playing cards (face-up, fanned in a circle, slowly rotating) is the single central visual. Opens with a centre stack O(n)/O(n^2)/O(log n) with the active item in lime; karaoke captions run across the top (past words grey, current word lime, upcoming white). Three experiments run on the same ring: Test 1 O(n) linear scan for the 2 of diamonds (52 looks worst case, 104 with a doubled deck, pill becomes &#x27;O(n) x2&#x27;); Test 2 O(n^2) bubble sort comparing neighbours (1,298 comparisons, ~5,300 doubled, pill &#x27;O(n^2) x4&#x27;, ring interior fills with a dense lime all-pairs web and the deck ends sorted); Test 3 O(log n) binary search on the now-sorted deck (6 looks, 7 doubled, pill &#x27;O(log n) +1&#x27;, wrong halves dim and split apart). A big centre counter (looks/comparisons) and thin lime rays track the work done.</li>
+<li>Text track (text in the picture/middle): O(n) / o(n) / O(n²)</li>
+<li>Text track (text in the picture/middle): O(n²) / O(n2) / O(log n) / comparisons</li>
+<li>Text track (text in the picture/middle): o(logn) / O(log n) / look / 2</li>
+<li>Text track (text in the picture/middle): o(n) / O(n²) / O(log n) / (zu)o</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#2 01:01.900–01:20.150 · code / template render</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 43%, 3D render 38%, AI-generated video 8%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 63.95s, 72.38s, 76.58s</li>
+<li>Rendered texture: 39% flat colour blocks, 95% of pixels use only 15 colours, 17% axis-aligned edges</li>
+<li>[spideyyy-agent review] Same frozen near-black stage: 39% flat colour blocks, 95% of pixels use only 15 colours, 17% axis-aligned edges; noise_sigma 0.047</li>
+<li>[spideyyy-agent review] Finale is pure vector/data-viz: the card ring becomes a 1,000,000-card hair-ring, then splits into three small stacked rings (O(log n) 20 / O(n) 1,000,000 / O(n^2) 500,000,000,000) with count-up numbers — a code-built chart, not footage</li>
+<li>[spideyyy-agent review] Recap returns to the opening composition with the results baked into the centre stack (O(n) x2 / O(n^2) x4 / O(log n) +1), then a slow push-in through the ring; end card is a static logo lockup (chip icon + UNDER THE SILICON + LIKE / +FOLLOW pills)</li>
+<li>[spideyyy-agent review] Same no-artefact argument as shot 1 against AI video: perfect geometry, no flicker, no deformation</li>
+<li>Picture: 61.9-80.15s: finale and outro, same code-rendered scene. The ring scales to a million cards (dense hair-ring, &#x27;1,000,000 cards&#x27;), then splits into three stacked mini-rings that fill in one by one: O(log n) 20 looks (a few lime rays), O(n) 1,000,000 (disc glows lime), O(n^2) 500,000,000,000 (dense lime web, counter visibly counts up through 219,109,463,722). A small coffee-cup illustration appears bottom-right as a visual joke (&#x27;Go make...&#x27;). Recap: opening ring + centre stack now reading O(n) x2 / O(n^2) x4 / O(log n) +1 while the voice lands the thesis (&#x27;So O isn&#x27;t how fast your [algorithm is]. It&#x27;s [about how the work grows] when the list gets big&#x27;), camera pushes into the ring, then a static end card: Under the Silicon chip logo, LIKE (dark pill) and + FOLLOW (solid lime pill).</li>
+<li>Text track (text in the picture/bottom): 9,598,535,495 / 105,656,502,168 / 393,801,031,152 / 500,000,000,000</li>
+<li>Text track (text in the picture/middle): O(n) x2 / 0(n²) x4 / O(logn) +1 / O（n）x2</li>
+<li>Text track (text in the picture/middle): 53 / cards / 125,662 / 980,426</li>
+<li>Text track (text in the picture/middle): O(logn) / 7 / O(log n) / 18</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Lavf62.12.102</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

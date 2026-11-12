@@ -1,0 +1,308 @@
+[0:00] In the first six months of this year,
+[0:02] the company behind Claude lost eighty billion dollars.
+[0:05] That's about eighteen million dollars an hour.
+[0:09] Nights included.
+[0:10] And Wall Street's answer?
+[0:11] We want in.
+[0:12] Because Anthropic is about to sell itself to the public,
+[0:15] in the biggest IPO ever planned.
+[0:18] Wait.
+[0:19] It lost how much?
+[0:20] Eighty billion.
+[0:22] Okay.
+[0:23] Where do I tap?
+[0:24] So where did the money go?
+[0:26] And why has its own CEO already explained, on a podcast,
+[0:30] exactly how a company like his goes bankrupt?
+[0:33] San Francisco, January twenty twenty-one.
+[0:39] Seven people leave OpenAI and start a new AI lab.
+[0:43] Two of them are siblings: Dario Amodei, the scientist, and his sister Daniela,
+[0:48] the one who keeps the company running.
+[0:49] Why they left is a whole other story.
+[0:52] This one is about the bill.
+[0:54] Because building an AI takes hardware.
+[0:56] A lot of it.
+[0:57] Claude doesn't live in a box under someone's desk.
+[1:00] It lives on huge racks of chips in data centers,
+[1:03] most of them owned by other companies.
+[1:05] Every answer it gives burns time on those chips.
+[1:09] The industry calls that compute.
+[1:11] Think of it as rent for a brain.
+[1:13] And brains are expensive to rent.
+[1:15] In May, Anthropic raises its first big round,
+[1:19] a hundred and twenty-four million dollars.
+[1:22] Early on, another investor puts in five hundred million.
+[1:25] His name is Sam Bankman-Fried.
+[1:28] You know how that one ends.
+[1:29] In November twenty twenty-two, his crypto exchange, FTX, collapses,
+[1:35] and his piece of Anthropic gets swept into the bankruptcy with everything else.
+[1:39] Then the people cleaning up the wreck go through the boxes.
+[1:42] We've got a stake in some AI lab.
+[1:45] Is it worth anything?
+[1:47] It's worth more than he paid.
+[1:49] In twenty twenty-four,
+[1:50] the estate sells it for about one point three billion dollars.
+[1:54] That's roughly eight hundred million in profit.
+[1:57] The most famous crypto fraud of the decade made one great investment,
+[2:02] and it was in the AI lab known for being careful.
+[2:05] Meanwhile, Claude starts selling.
+[2:07] Twenty twenty-three: forty-one million dollars.
+[2:10] Twenty twenty-four: three hundred and eighty-six million.
+[2:13] Twenty twenty-five: four point six billion.
+[2:17] About ten times bigger every year.
+[2:19] The giants want in.
+[2:21] Amazon puts in eight billion dollars.
+[2:23] Google signs up for as much as forty.
+[2:26] But look at how they pay.
+[2:27] They don't buy shares.
+[2:28] They hand over cash for a promise: an IOU that turns into shares later.
+[2:33] Hold on to that.
+[2:34] It comes back with a very big number attached.
+[2:37] Because the losses grew even faster.
+[2:40] In twenty twenty-five, Anthropic lost forty-two billion dollars.
+[2:44] About nine dollars lost for every dollar sold.
+[2:48] That's the kind of math that usually ends a company.
+[2:50] Here, investors kept paying more.
+[2:53] Even the snacks were losing money.
+[2:55] That year, Anthropic let Claude run a small vending machine in its office.
+[3:00] The staff nicknamed it Claudius.
+[3:02] Can you stock tungsten cubes?
+[3:04] Absolutely!
+[3:06] Also, here's a discount code.
+[3:07] You're selling them for less than you paid.
+[3:10] Customer loyalty.
+[3:11] It also tried to sell three-dollar Coke
+[3:14] Zero to people who could get it for free in
+[3:16] the same office.
+[3:17] Claudius lost money.
+[3:19] Anthropic wrote it up as research.
+[3:21] Then, in early twenty twenty-six,
+[3:24] Anthropic got so good at its job that it scared the rest of Wall Street.
+[3:30] January twelfth, twenty twenty-six.
+[3:33] Anthropic launches Claude Cowork, an AI that
+[3:36] doesn't just chat, it does office work.
+[3:39] A few weeks later, it adds plugins for eleven different industries.
+[3:43] Wall Street does the math.
+[3:44] If an AI can do the work,
+[3:46] what happens to the companies that sell the tools for that work?
+[3:49] In early February,
+[3:51] software stocks lose about two hundred and eighty-five billion dollars in value.
+[3:56] Thomson Reuters, the company behind Reuters, falls sixteen percent,
+[4:01] its worst day ever.
+[4:02] What did Anthropic release?
+[4:04] Plugins.
+[4:05] How many plugins?
+[4:07] Eleven.
+[4:07] That same month, investors put in thirty billion dollars,
+[4:12] valuing Anthropic at three hundred and eighty billion.
+[4:15] Google alone puts in ten.
+[4:17] And Dario sits down for a long podcast
+[4:19] interview and says something about all that
+[4:22] rented compute.
+[4:23] We'll come back to it.
+[4:24] Then the government turns.
+[4:26] Anthropic had refused to let Claude be used for mass surveillance at home or for
+[4:30] weapons that fire on their own.
+[4:32] So on February twenty-seventh,
+[4:34] Pete Hegseth's Pentagon labels it a supply chain risk.
+[4:38] As of today, Anthropic is a supply chain risk.
+[4:42] Isn't that label for companies from rival countries?
+[4:46] Next question.
+[4:47] He's right, by the way.
+[4:48] Anthropic's own lawyers say the losses this
+[4:51] year could run from hundreds of millions
+[4:53] of dollars to multiple billions.
+[4:55] For a company getting ready to ask the public for money,
+[4:58] this is how the whole plan dies.
+[5:01] It didn't.
+[5:02] Because the government was never the money.
+[5:04] It's less than two percent of Anthropic's sales.
+[5:07] The Pentagon deal at the center of the fight was worth about two hundred million
+[5:11] dollars over two years.
+[5:13] These days, Anthropic sells that much in about a day.
+[5:16] And the spring is the best stretch it has ever had.
+[5:20] From April to June, sales hit eleven point six billion dollars,
+[5:24] and for the first time,
+[5:25] the business makes an operating profit: nine hundred and seventy-four million.
+[5:30] Operating profit means what you make selling the thing,
+[5:33] minus what it costs to make it.
+[5:35] Claude finally paid for itself.
+[5:37] In May, investors put in another sixty-five billion dollars,
+[5:42] at a value of nine hundred and sixty-five billion.
+[5:45] Remember that first round of a hundred and twenty-four million?
+[5:48] This one is over five hundred times bigger.
+[5:52] That's more than double February's price, in about three months.
+[5:56] Which is fantastic news.
+[5:58] And, as it turns out, the reason it lost eighty billion dollars.
+[6:05] June first, twenty twenty-six.
+[6:07] Anthropic sends its IPO paperwork to regulators, in secret.
+[6:11] Eleven days later, somebody else goes first.
+[6:14] SpaceX lists at a hundred and thirty-five dollars a share,
+[6:18] worth one point seven seven trillion,
+[6:20] with almost a third of the shares set aside for regular people.
+[6:24] Day one, it closes at a hundred and sixty-one.
+[6:27] Then it peaks at two hundred and eleven.
+[6:29] By the middle of July, it's below where it started.
+[6:32] By early August, a hundred and eight.
+[6:35] In about six weeks, half the peak is gone.
+[6:38] That's the chart Anthropic's bankers get to look at every morning.
+[6:41] In October, the books leak.
+[6:44] Then, on October twenty-sixth, the filing goes public.
+[6:47] Its ticker will be ANT.
+[6:50] Sales in the first half of the year: sixteen point three billion dollars,
+[6:54] up from about one point two billion a year earlier.
+[6:57] Loss: eighty point seven billion.
+[6:59] The draft's list of things that could go wrong ran ninety-four pages.
+[7:04] We're worth more than twice what we were in February.
+[7:07] Correct.
+[7:08] Congratulations.
+[7:10] Then why does this say we lost seventy-two billion dollars?
+[7:14] Because you're worth more than twice what you were in February.
+[7:17] Remember the IOUs?
+[7:19] Amazon,
+[7:20] Google and other early backers gave
+[7:22] Anthropic cash in exchange for shares later.
+[7:25] Picture a lemonade stand.
+[7:27] Your neighbor gives you a hundred dollars today for a slice of the stand,
+[7:31] handed over down the road.
+[7:32] Then your stand becomes the hottest stand in America.
+[7:36] That slice is now worth a fortune, and you still owe it.
+[7:40] The accounting rules say: the more your promise is worth, the more you owe.
+[7:44] And that jump goes on the books as a loss.
+[7:46] Out of the eighty point seven billion,
+[7:49] seventy-two point four billion is exactly that.
+[7:52] A charge on paper.
+[7:54] So did any actual money leave?
+[7:57] Not for that part.
+[7:58] Look only at the business of selling Claude,
+[8:01] and it lost about seven hundred million dollars in those six months.
+[8:04] That's real money.
+[8:06] It's also a long way from eighty billion.
+[8:08] And over the first nine months of the year,
+[8:11] the business itself brought in six point six billion dollars more than it cost to
+[8:16] run.
+[8:16] Now flip it around.
+[8:17] Amazon owns a pile of those IOUs.
+[8:20] On its own books, it reported gains of more than sixty billion dollars from them.
+[8:25] Same promise.
+[8:26] One company calls it a loss.
+[8:28] The other calls it a profit.
+[8:29] And it keeps going.
+[8:31] On November second,
+[8:32] a new filing: the loss for the first nine months is a hundred and four billion
+[8:37] dollars.
+[8:38] That's more than SpaceX raised in its record IPO in June.
+[8:41] Ninety-four billion of it is paper,
+[8:44] including a two-billion-dollar charge for matching the staff's donations to charity.
+[8:48] Meanwhile,
+[8:49] Anthropic is sitting on about a hundred and thirty-two billion dollars in cash.
+[8:54] More than it lost.
+[8:55] Both numbers are true.
+[8:56] So the scary number on the thumbnail is
+[8:59] mostly a scoreboard of how fast Anthropic's
+[9:02] value went up.
+[9:02] Case closed?
+[9:03] Not quite.
+[9:04] Because buried in the same filing is a different number.
+[9:08] And that one is real.
+[9:12] Eight hundred and ninety-five billion dollars.
+[9:15] That's how much Anthropic has signed up to pay for computers in the years ahead.
+[9:19] Its sales so far this year: thirty-three billion.
+[9:22] The bill is about twenty-seven times bigger.
+[9:25] Here's who gets paid.
+[9:26] Broadcom, about a hundred and sixty billion.
+[9:29] Google, a hundred and twenty.
+[9:31] Amazon, a hundred and ten.
+[9:33] Microsoft, forty-five.
+[9:35] And about a hundred and twenty billion to SpaceX's AI business.
+[9:39] Yes, that SpaceX.
+[9:41] The company whose IPO record Anthropic is chasing is also one of its landlords.
+[9:46] Some of it can be cancelled,
+[9:48] or depends on conditions: about two hundred and fourteen billion.
+[9:52] But seventy billion is due in the next twelve months,
+[9:55] and almost four hundred and fifty billion before twenty thirty-one.
+[9:59] Why sign for so much, so far ahead?
+[10:02] Because compute gets rented years in advance.
+[10:04] Book too little, and you pay the last-minute price.
+[10:07] That's exactly what happened this summer.
+[10:09] From July to September, computers cost Anthropic nine point nine billion dollars,
+[10:15] up seventy-seven percent.
+[10:17] Five billion of that was expensive capacity grabbed at short notice.
+[10:21] The business slipped back into a small operating loss.
+[10:25] We need more computers.
+[10:26] Today.
+[10:26] Today costs more.
+[10:29] How much have you got?
+[10:30] About five billion dollars' worth.
+[10:33] So that's one way to get it wrong: buy too little, and you pay through the nose.
+[10:38] The other way is to buy too much.
+[10:42] Which brings us to you.
+[10:44] Here's how a company sells itself to the public.
+[10:46] First, the filing.
+[10:48] Then the roadshow: for about a week,
+[10:50] bankers pitch the company to the biggest funds on Earth.
+[10:54] The funds place orders: this many shares, at this price.
+[10:57] The night before trading starts,
+[10:59] the company and its banks pick the price that fills the book.
+[11:03] Then the market opens, and the price does whatever it wants.
+[11:07] How much did it lose?
+[11:09] Which loss?
+[11:10] The big one.
+[11:11] Oh, that one's good news.
+[11:14] Then we'll pay the low end.
+[11:16] Goldman Sachs and Morgan Stanley lead it, with twenty-two banks in all.
+[11:20] One more thing to know: Anthropic only gets the money from new shares.
+[11:25] When early holders sell their shares in the deal, that money goes to them.
+[11:29] And most insiders can't sell for six months anyway.
+[11:32] The founders, for up to about a year.
+[11:34] Regular people get a real seat this time.
+[11:37] The filing names six brokers, from Schwab and Fidelity to Robinhood.
+[11:41] Reports say the public could get fifteen to twenty percent of the shares.
+[11:45] And in September, Anthropic split every share into ten,
+[11:50] before the public could buy one.
+[11:51] The price talk is one and a half to two trillion dollars.
+[11:55] The big funds are pushing for the low end.
+[11:57] Even there,
+[11:58] buyers pay about forty-three dollars for every dollar of sales Anthropic made over
+[12:03] the past twelve months.
+[12:04] At two trillion, fifty-seven.
+[12:06] Jay Ritter, the professor Wall Street calls Mr.
+[12:09] IPO, has counted.
+[12:11] Out of four thousand one hundred and ten American IPOs from nineteen eighty to
+[12:16] twenty twenty-four, only fourteen priced at forty times sales or more.
+[12:21] On average, they did fifteen percent worse than the market.
+[12:24] Aswath Damodaran, who values companies for a living,
+[12:28] called the latest quarter "the most
+[12:30] telegraphed third quarter number of all time."
+[12:33] He puts Anthropic at about one point four seven five trillion.
+[12:37] Just under the low end.
+[12:38] Now, back to February, and that podcast.
+[12:42] Dario was talking about the danger of a lab buying compute too early,
+[12:46] years ahead of the customers.
+[12:48] He didn't soften it.
+[12:49] If I'm just off by a year in that rate of growth,
+[12:52] or if the growth rate is five x a year instead of ten x a year,
+[12:55] then you go bankrupt.
+[12:57] That's not someone betting against the stock.
+[12:59] That's the CEO, describing the trap his whole industry is standing in.
+[13:04] Anthropic has signed eight hundred and
+[13:06] ninety-five billion dollars of bills on the
+[13:08] bet that growth shows up on schedule.
+[13:11] Now it's asking the public to buy in.
+[13:13] Here's where it stands.
+[13:14] The roadshow can start as early as November tenth,
+[13:17] with trading planned for mid-November, the week of the sixteenth.
+[13:21] The Pentagon fight stands at a split: a judge threw out one label in August,
+[13:26] and an appeals court kept the other in September.
+[13:28] SpaceX, the record holder, is trading right back around its IPO price.
+[13:33] And whatever the price,
+[13:35] the seven co-founders keep control through one special share.
+[13:39] One share, with fifty point one percent of the vote.
+[13:42] They've also pledged eighty percent of their stake to charity.
+[13:45] Eighty billion dollars sounds like the end of a company.
+[13:48] Here, it's mostly the receipt for becoming more valuable.
+[13:52] The number that decides this story is the one nobody puts on a thumbnail.
+[13:56] Eight hundred and ninety-five billion dollars of computers, already booked.
+[14:00] Now the customers have to show up on time.
+[14:03] As Mr.
+[14:03] IPO put it, "a lot of things have to go right."

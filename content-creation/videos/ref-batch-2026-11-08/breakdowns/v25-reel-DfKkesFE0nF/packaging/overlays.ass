@@ -1,0 +1,56 @@
+[Script Info]
+Title: v25 reel-DfKkesFE0nF captions (rebuilt from Whisper word timings)
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,80,&HFFFFFFFF,&HFF9A9A9A,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,40,40,326,1
+Style: Key,Inter,80,&HFF35FABC,&HFF9A9A9A,&H00000000,&H00000000,-1,0,1,0,100,100,0,0,1,0,0,8,40,40,326,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.38,Cap,,0,0,0,,What's the actual difference between Claude Duet,
+Dialogue: 0,0:00:02.92,0:00:03.70,Cap,,0,0,0,,ChatGPT's dots,
+Dialogue: 0,0:00:04.08,0:00:05.40,Cap,,0,0,0,,Grok Bot, and Meta's Muse?
+Dialogue: 0,0:00:05.78,0:00:07.52,Cap,,0,0,0,,Under the hood, they're built the same way.
+Dialogue: 0,0:00:07.66,0:00:10.08,Cap,,0,0,0,,Each one is a chat model like the one you already use,
+Dialogue: 0,0:00:10.22,0:00:11.90,Cap,,0,0,0,,with its own computer and an alarm clock.
+Dialogue: 0,0:00:12.10,0:00:13.98,Cap,,0,0,0,,The real difference is what wakes it up.
+Dialogue: 0,0:00:14.34,0:00:16.92,Cap,,0,0,0,,Imagine you wake up and Claude Duet has already messaged you.
+Dialogue: 0,0:00:17.16,0:00:19.48,Cap,,0,0,0,,Three things need you today, and the replies are drafted.
+Dialogue: 0,0:00:19.78,0:00:21.68,Cap,,0,0,0,,It did that on its own computer in the cloud,
+Dialogue: 0,0:00:21.88,0:00:23.00,Cap,,0,0,0,,so your phone could stay off,
+Dialogue: 0,0:00:23.10,0:00:24.48,Cap,,0,0,0,,but it wasn't awake all night.
+Dialogue: 0,0:00:24.68,0:00:26.60,Cap,,0,0,0,,The model only runs when something wakes it.
+Dialogue: 0,0:00:26.78,0:00:27.74,Cap,,0,0,0,,That's called a trigger.
+Dialogue: 0,0:00:27.74,0:00:29.94,Cap,,0,0,0,,A clock, like every weekday at nine,
+Dialogue: 0,0:00:30.12,0:00:32.10,Cap,,0,0,0,,or an event, like a new message in Slack.
+Dialogue: 0,0:00:32.38,0:00:34.88,Cap,,0,0,0,,It wakes, reads what changed in your inbox and calendar,
+Dialogue: 0,0:00:35.14,0:00:36.26,Cap,,0,0,0,,and asks one question.
+Dialogue: 0,0:00:36.44,0:00:37.32,Cap,,0,0,0,,Does this need you?
+Dialogue: 0,0:00:37.44,0:00:39.44,Cap,,0,0,0,,If not, it goes back to sleep without a word.
+Dialogue: 0,0:00:39.70,0:00:41.40,Cap,,0,0,0,,If it does, it drafts the work,
+Dialogue: 0,0:00:41.56,0:00:43.78,Cap,,0,0,0,,and before it sends, pays, or deletes anything,
+Dialogue: 0,0:00:43.98,0:00:45.86,Cap,,0,0,0,,it shows you exactly what it's about to do.
+Dialogue: 0,0:00:46.06,0:00:47.74,Cap,,0,0,0,,But every check uses up your plan.
+Dialogue: 0,0:00:47.92,0:00:49.96,Cap,,0,0,0,,That's why Duet only checks every few hours,
+Dialogue: 0,0:00:50.16,0:00:52.62,Cap,,0,0,0,,so something urgent can land right after a check and wait.
+Dialogue: 0,0:00:53.00,0:00:54.24,Cap,,0,0,0,,So here's what wakes each one.
+Dialogue: 0,0:00:54.42,0:00:55.58,Cap,,0,0,0,,Duet runs on the clock.
+Dialogue: 0,0:00:55.58,0:00:58.72,Cap,,0,0,0,,Dots also wakes on events and can set its own next alarm.
+Dialogue: 0,0:00:59.00,0:01:00.96,Cap,,0,0,0,,Grok Bot lets you run up to about 50 bots
+Dialogue: 0,0:01:00.96,0:01:02.04,Cap,,0,0,0,,that can wake each other up,
+Dialogue: 0,0:01:02.20,0:01:03.74,Cap,,0,0,0,,and Muse lives in WhatsApp too,
+Dialogue: 0,0:01:03.84,0:01:05.10,Cap,,0,0,0,,and wakes when your calendar changes.
+Dialogue: 0,0:01:05.54,0:01:06.58,Cap,,0,0,0,,Muse is free to start.
+Dialogue: 0,0:01:06.88,0:01:09.88,Cap,,0,0,0,,Duet comes with Claude's $20 plan by waitlist in the US.
+Dialogue: 0,0:01:10.20,0:01:11.96,Cap,,0,0,0,,Grok Bot with X's $30 Premium,
+Dialogue: 0,0:01:12.28,0:01:14.50,Cap,,0,0,0,,and dots with ChatGPT Pro from $100.
+Dialogue: 0,0:01:14.96,0:01:16.42,Cap,,0,0,0,,So what's the actual difference?
+Dialogue: 0,0:01:16.66,0:01:17.34,Cap,,0,0,0,,Not the AI.
+Dialogue: 0,0:01:17.56,0:01:18.70,Cap,,0,0,0,,It's what wakes it up.
+Dialogue: 0,0:01:19.00,0:01:20.92,Cap,,0,0,0,,Send this to the friends, still trying to pick one,
+Dialogue: 0,0:01:21.08,0:01:23.62,Cap,,0,0,0,,and follow if you want AI to finally make sense.

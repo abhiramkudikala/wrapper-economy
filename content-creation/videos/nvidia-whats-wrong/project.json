@@ -1,0 +1,38 @@
+{
+ "assumptions": [],
+ "bank_id": 17,
+ "decisions": [
+  "Hook H1 per task brief: \"The world's most valuable chipmaker lost a fifth of its value in a month. The chips didn't break. Something else did.\" No Nvidia name in frame 1 (hold-the-reveal); name lands S02.",
+  "Proof = $229 \u2192 $177, -22.6% (C1) + NVDA -9.3% Nov 5 vs SMH -11.2% (C2) + Democrat sweep / data-centre slowdown fear (C3) + board probe, alleged only (C4/C5) + Q2 $96.2B +106%, earnings Nov 17 (C6).",
+  "Parody joke IN, clearly labelled on screen 'PARODY JOKE \u2014 NOT REAL' + VO 'parody joke, not a real split' (C7).",
+  "Alice Huang NEVER named or shown in this video \u2014 stricter than the Nov 9 huang-affair video's paper name card. Only the CEO role is named.",
+  "Reveal: 'NVIDIA' name lands in S02 when the VO first says it; frame 1 is hook words + falling chart only.",
+  "Build route: Remotion 4.0.541 + GSAP, copied from ai-bubble (reference build, post-upload-77: static solid stages, SelectionBox captions, no ShaderBackground/Pixelfx)."
+ ],
+ "gate_a": "waived by his 2026-11-10 03:21 IST 'Make the videos bro what's stopping you' (Gate A/B stops waived \u2014 build to final)",
+ "gate_b": "waived by the same explicit build order \u2014 build to final, storyboard internal",
+ "hook": "The world's most valuable chipmaker lost a fifth of its value in a month. The chips didn't break. Something else did.",
+ "script_words": 161,
+ "slug": "nvidia-whats-wrong",
+ "stage": "done",
+ "target_duration_s": 60,
+ "title": "The Chips Didn't Break. Something Else Did.",
+ "duration_s": 62.3,
+ "fix_loops_used": 2,
+ "loudness_lufs": -14.2,
+ "true_peak_db": -1.49,
+ "lra": 1.7,
+ "md5_final": "bc21220bbfef1b9e5ebea4510fe25512",
+ "md5_final_light": "3202ec27bf92ad8c85a20753dcf3b4ad",
+ "md5_thumbnail": "0260f3eaa4ec24d0015bc06d3654d8e5",
+ "qa_sync": "34/34 PASS",
+ "qa_transcript_ratio": 0.98,
+ "qa_freeze_events": 1,
+ "qa_freeze_note": "43.40-43.90 (0.50s, S06 opening, at detection threshold; detector-bound title-card hold)",
+ "qa_black_events": 0,
+ "known_issues": [
+  "Freeze 0.50s at 43.40-43.90 (S06 opening, thin-label on flat stage; detector-bound)",
+  "S06 bottom chip pill border runs off both frame edges (cosmetic \u2014 text 'PARODY JOKE, NOT A REAL SPLIT' fully legible once settled; final 'T' briefly cut during the 0.22s pop-in); one-line fix if loop 3 approved: shorten chip to 'NOT A REAL SPLIT'"
+ ],
+ "status": "DONE - NOT published, NOT queued"
+}

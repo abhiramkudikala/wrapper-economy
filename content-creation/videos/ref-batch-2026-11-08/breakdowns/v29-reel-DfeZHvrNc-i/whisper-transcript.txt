@@ -1,0 +1,32 @@
+[0.0-2.0] Everyone edits videos with Claude now,
+[2.2-4.5] but most people lock the setup behind a course.
+[5.0-6.9] Here's the whole thing in 60 seconds.
+[7.5-9.8] First, download the Claude desktop app
+[9.8-11.2] and open Claude code there.
+[11.6-13.6] Make a folder called AI Video Editor
+[13.6-15.1] with three subfolders.
+[15.5-17.6] Raw footage, references, and exports.
+[18.1-20.3] Start a local chat and select that folder.
+[20.8-22.4] Now Claude can see your files.
+[23.0-24.0] Next, tools.
+[24.6-25.2] You need five.
+[25.8-28.1] Remotion and hyperframes build the motion graphics.
+[28.9-30.4] FFMpeg cuts and exports.
+[31.0-32.2] Whisper writes the captions.
+[33.1-34.8] YTDLP grabs your references.
+[35.4-37.5] Just paste this prompt to install everything.
+[38.1-39.4] Now teach it your taste.
+[39.9-42.6] Paste three to five videos you love into this prompt.
+[43.0-46.0] The key line is inspired by them, not a copy.
+[46.4-48.1] That makes your edit in your style.
+[48.7-50.3] Last step, film like normal
+[50.3-52.7] and drop the raw file in your raw footage folder.
+[53.1-53.9] Run this prompt.
+[54.4-56.9] Claude cuts the dead air, adds captions and music,
+[56.9-58.3] and lays it out for review.
+[58.8-60.7] If something is off, just say it plainly,
+[60.9-62.1] like make the hook bigger.
+[62.7-63.4] The tools cut.
+[63.8-65.2] Your taste does the rest.
+[65.5-67.3] Comment edit for the setup guide.
+LANG: en prob: 1

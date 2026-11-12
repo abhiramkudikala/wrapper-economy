@@ -1,0 +1,122 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,61,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,53,&H0010131B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,53,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,53,&H003563CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,63,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,62,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,52,&H0010131B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_8,Sans,59,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,62,&H003261CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_10,Sans,57,&H000F121B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_11,Sans,61,&H00436FD0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_12,Sans,64,&H003563CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_13,Sans,57,&H000F121B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_14,Sans,86,&H00FA5A60,&H0000FFFF,&H000C0E0F,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_15,Sans,55,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_16,Sans,65,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,64,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,62,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_19,Sans,50,&H003261CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_20,Sans,62,&H0010131C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_21,Sans,55,&H003764C9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,62,&H003562CC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_23,Sans,58,&H003965C7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,52,&H0010131C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,57,&H003563CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,52,&H003764C9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,54,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,35,&H00E8F1F6,&H0000FFFF,&H003064DB,&H003064DB,0,0,0,0,100,100,0,2,3,8,0,5,0,0,0,1
+Style: subtitle_29,Sans,56,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,59,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_31,Sans,56,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_32,Sans,48,&H003461CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_33,Sans,52,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_34,Sans,52,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,58,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_36,Sans,35,&H00E9F2F7,&H0000FFFF,&H003064DB,&H003064DB,0,0,0,0,100,100,0,2,3,8,0,5,0,0,0,1
+Style: subtitle_37,Sans,64,&H003764C9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,56,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_39,Sans,60,&H000F121B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_40,Sans,37,&H00E9F2F7,&H0000FFFF,&H003265DA,&H00000000,0,0,0,0,100,100,0,2,1,1,0,5,0,0,0,1
+Style: subtitle_41,Sans,56,&H003563CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,62,&H003361CD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_43,Sans,60,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,44,&H00E5F0F5,&H0000FFFF,&H003064DB,&H003064DB,0,0,0,0,100,100,0,2,3,8,0,5,0,0,0,1
+Style: subtitle_45,Sans,64,&H003362CC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_46,Sans,63,&H000F121B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_47,Sans,35,&H00E8F1F6,&H0000FFFF,&H003064DB,&H003064DB,0,0,0,0,100,100,0,2,3,8,0,5,0,0,0,1
+Style: subtitle_48,Sans,52,&H003662C9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_49,Sans,43,&H000F121A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_50,Sans,57,&H00EDF5F8,&H0000FFFF,&H003064DB,&H003064DB,0,0,0,0,100,100,0,-8,3,8,0,5,0,0,0,1
+Style: subtitle_51,Sans,56,&H003562CC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_52,Sans,65,&H003563CA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_53,Sans,58,&H000F121B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,62,&H003361CD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,56,&H003664CB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: subtitle_56,Sans,33,&H002149B0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,subtitle_1,,0,0,0,,{\pos(541,1374)}Most people are using
+Dialogue: 0,0:00:01.00,0:00:02.00,subtitle_2,,0,0,0,,{\pos(543,1368)}Claude to edit their
+Dialogue: 0,0:00:02.00,0:00:03.30,subtitle_3,,0,0,0,,{\pos(543,1370)}reels, and that's the
+Dialogue: 0,0:00:03.30,0:00:04.90,subtitle_4,,0,0,0,,{\pos(540,1371)}smallest thing it cando
+Dialogue: 0,0:00:05.00,0:00:05.60,subtitle_5,,0,0,0,,{\pos(541,1373)}Nobody's talking about how
+Dialogue: 0,0:00:06.00,0:00:07.30,subtitle_6,,0,0,0,,{\pos(542,1376)}Claude can make your
+Dialogue: 0,0:00:07.50,0:00:07.60,subtitle_7,,0,0,0,,{\pos(542,1371)}reels for you
+Dialogue: 0,0:00:08.00,0:00:09.30,subtitle_8,,0,0,0,,{\pos(540,1379)}or connect to your
+Dialogue: 0,0:00:09.40,0:00:10.70,subtitle_9,,0,0,0,,{\pos(545,1370)}ManyChat automations
+Dialogue: 0,0:00:11.00,0:00:11.60,subtitle_10,,0,0,0,,{\pos(541,1373)}or turn your boring
+Dialogue: 0,0:00:12.00,0:00:12.70,subtitle_11,,0,0,0,,{\pos(446,776)}One prompt.
+Dialogue: 0,0:00:12.00,0:00:13.50,subtitle_12,,0,0,0,,{\pos(542,1367)}StanStorePDFsinto
+Dialogue: 0,0:00:13.50,0:00:14.90,subtitle_13,,0,0,0,,{\pos(542,1369)}your own website that
+Dialogue: 0,0:00:14.50,0:00:16.60,subtitle_14,,0,0,0,,{\pos(422,706)}$9
+Dialogue: 0,0:00:14.90,0:00:16.00,subtitle_15,,0,0,0,,{\pos(542,1375)}people pay for right
+Dialogue: 0,0:00:16.00,0:00:17.00,subtitle_16,,0,0,0,,{\pos(542,1374)}on the page
+Dialogue: 0,0:00:17.00,0:00:18.30,subtitle_17,,0,0,0,,{\pos(541,1371)}Less than 30 days
+Dialogue: 0,0:00:18.30,0:00:19.40,subtitle_18,,0,0,0,,{\pos(544,1372)}ago, Ihad about
+Dialogue: 0,0:00:19.40,0:00:20.80,subtitle_19,,0,0,0,,{\pos(541,1367)}1,500 followers
+Dialogue: 0,0:00:21.00,0:00:21.60,subtitle_20,,0,0,0,,{\pos(544,1374)}Today, Ihave over
+Dialogue: 0,0:00:22.00,0:00:23.60,subtitle_21,,0,0,0,,{\pos(542,1371)}26, 000 and over
+Dialogue: 0,0:00:24.00,0:00:25.90,subtitle_22,,0,0,0,,{\pos(540,1367)}2millionviewswith
+Dialogue: 0,0:00:26.00,0:00:27.50,subtitle_23,,0,0,0,,{\pos(542,1368)}reels claude made for me
+Dialogue: 0,0:00:27.50,0:00:29.40,subtitle_24,,0,0,0,,{\pos(544,1367)}And it turned into sales
+Dialogue: 0,0:00:29.50,0:00:30.10,subtitle_25,,0,0,0,,{\pos(540,1372)}My cartoon guide sold
+Dialogue: 0,0:00:30.50,0:00:33.00,subtitle_26,,0,0,0,,{\pos(542,1374)}44 copies in 5 days
+Dialogue: 0,0:00:33.00,0:00:33.60,subtitle_27,,0,0,0,,{\pos(541,1370)}If you're interested in
+Dialogue: 0,0:00:33.50,0:00:36.60,subtitle_28,,0,0,0,,{\pos(308,1229)}TheCreatorMachine
+Dialogue: 0,0:00:34.00,0:00:35.00,subtitle_29,,0,0,0,,{\pos(541,1374)}learning this
+Dialogue: 0,0:00:35.00,0:00:35.50,subtitle_30,,0,0,0,,{\pos(542,1375)}or you want to
+Dialogue: 0,0:00:35.20,0:00:35.60,subtitle_31,,0,0,0,,{\pos(541,1367)}learn how to do
+Dialogue: 0,0:00:36.00,0:00:36.60,subtitle_32,,0,0,0,,{\pos(534,1373)}it stepbystep
+Dialogue: 0,0:00:37.00,0:00:38.50,subtitle_33,,0,0,0,,{\pos(540,1375)}I've built an interactive
+Dialogue: 0,0:00:38.50,0:00:40.30,subtitle_34,,0,0,0,,{\pos(544,1370)}guide with 15 lessons
+Dialogue: 0,0:00:40.40,0:00:41.30,subtitle_35,,0,0,0,,{\pos(541,1368)}You'll learnhowto
+Dialogue: 0,0:00:41.00,0:00:42.80,subtitle_36,,0,0,0,,{\pos(338,1229)\fad(200,200)}Module2·Makethereels
+Dialogue: 0,0:00:41.50,0:00:41.60,subtitle_37,,0,0,0,,{\pos(540,1370)}setup Claudeto
+Dialogue: 0,0:00:42.00,0:00:43.00,subtitle_38,,0,0,0,,{\pos(541,1372)}make your reels
+Dialogue: 0,0:00:43.00,0:00:43.90,subtitle_39,,0,0,0,,{\pos(542,1370)}how to connect it
+Dialogue: 0,0:00:43.50,0:00:45.60,subtitle_40,,0,0,0,,{\pos(365,1229)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Module3·PosttoInstagram
+Dialogue: 0,0:00:43.90,0:00:44.90,subtitle_41,,0,0,0,,{\pos(541,1373)}to Instagram soit
+Dialogue: 0,0:00:44.90,0:00:46.00,subtitle_42,,0,0,0,,{\pos(540,1373)}poststhemforyou
+Dialogue: 0,0:00:46.00,0:00:46.10,subtitle_43,,0,0,0,,{\pos(540,1372)}how to set up
+Dialogue: 0,0:00:46.00,0:00:47.60,subtitle_44,,0,0,0,,{\pos(354,1227)}Module4·CommenttoDM
+Dialogue: 0,0:00:46.50,0:00:48.00,subtitle_45,,0,0,0,,{\pos(545,1371)}theManyChatautomations
+Dialogue: 0,0:00:48.00,0:00:49.50,subtitle_46,,0,0,0,,{\pos(542,1372)}and everything you need
+Dialogue: 0,0:00:48.50,0:00:50.10,subtitle_47,,0,0,0,,{\pos(365,1227)}Modules5+6·Store+Stripe
+Dialogue: 0,0:00:49.50,0:00:50.10,subtitle_48,,0,0,0,,{\pos(541,1371)}to build your guides
+Dialogue: 0,0:00:50.50,0:00:51.50,subtitle_49,,0,0,0,,{\pos(543,1369)}All of it is
+Dialogue: 0,0:00:51.00,0:00:56.00,subtitle_50,,0,0,0,,{\pos(793,783)\fad(200,200)}Copy
+Dialogue: 0,0:00:51.50,0:00:52.50,subtitle_51,,0,0,0,,{\pos(539,1374)}stepby stepwith
+Dialogue: 0,0:00:52.50,0:00:53.80,subtitle_52,,0,0,0,,{\pos(540,1376)}everypromptreadyto
+Dialogue: 0,0:00:53.80,0:00:55.00,subtitle_53,,0,0,0,,{\pos(541,1375)}copy, even if you've
+Dialogue: 0,0:00:55.00,0:00:55.60,subtitle_54,,0,0,0,,{\pos(540,1373)}neveropenedClaude
+Dialogue: 0,0:00:56.00,0:00:58.00,subtitle_55,,0,0,0,,{\pos(540,1366)}It opens November 18th
+Dialogue: 0,0:00:59.50,0:01:02.80,subtitle_56,,0,0,0,,{\pos(544,1265)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}& Ill send it to you first

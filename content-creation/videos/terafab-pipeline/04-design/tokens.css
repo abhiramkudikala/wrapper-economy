@@ -1,0 +1,61 @@
+/* TeraFab pipeline — design tokens (video-design-system defaults) */
+:root {
+  --bg: #0B0D10;
+  --text: #F5F5F2;
+  --accent: #FFD400;
+  --good: #3DDC97;
+  --bad: #FF4D4D;
+  --muted: #9AA0A6;
+  /* Safe zones (9:16, 1080x1920): top 220px, bottom 380px, left 60px, right 120px */
+  --safe-top: 220px;
+  --safe-bottom: 380px;
+  --safe-left: 60px;
+  --safe-right: 120px;
+  /* Typography */
+  --font-hero: "Anton", "Archivo Black", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --hero-size: 140px;          /* 140-180px */
+  --caption-size: 80px;        /* 72-88px, Inter 800, line-height 1.05 */
+  --tag-size: 28px;            /* JetBrains Mono 700, min 28px */
+  /* Motion */
+  --enter: 0.35s;
+  --exit: 0.2s;
+  --stagger: 0.06s;
+  --hl-sweep: 0.35s;
+}
+
+/* Legibility: dark scrim behind text over footage */
+.scrim {
+  background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.4) 100%);
+}
+.text-stroke { text-shadow: 0 0 6px rgba(0,0,0,0.9), 0 2px 12px rgba(0,0,0,0.9); }
+
+/* Marker-sweep highlight (signature element) */
+.hl { position: relative; display: inline-block; color: #000; }
+.hl-bar {
+  position: absolute; inset: -0.05em -0.12em;
+  background: var(--accent);
+  transform-origin: left center; transform: scaleX(0); z-index: -1;
+}
+
+/* Evidence card */
+.evidence-card {
+  background: #fff; color: #111; border-radius: 24px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.5);
+}
+.evidence-card .source-tag {
+  font-family: var(--font-mono); font-size: var(--tag-size);
+  color: var(--muted);
+}
+.status-pill {
+  font-family: var(--font-mono); font-weight: 700; font-size: var(--tag-size);
+  background: rgba(0,0,0,0.68); color: #fff;
+  border-radius: 12px; padding: 10px 18px; letter-spacing: 4px;
+}
+
+/* Credit tag (third-party media, whole duration) */
+.credit-tag {
+  font-family: var(--font-mono); font-size: var(--tag-size); color: #fff;
+  background: rgba(0,0,0,0.55); border-radius: 8px; padding: 6px 12px;
+}

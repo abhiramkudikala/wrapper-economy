@@ -1,0 +1,21 @@
+{
+  "id": "c2-help-reviewed",
+  "claim_id": "c2",
+  "url": "https://support.google.com/gemini/answer/16836988",
+  "publisher": "Google \u2014 Gemini Apps Help",
+  "date": "2026-11-10 (page as captured)",
+  "highlight_text": "Data from Connected Apps is used and human reviewed",
+  "bbox": [
+    81,
+    676,
+    580,
+    48
+  ],
+  "clip": [
+    0,
+    376,
+    1080,
+    700
+  ],
+  "label": "Help page: 'used and human reviewed'"
+}

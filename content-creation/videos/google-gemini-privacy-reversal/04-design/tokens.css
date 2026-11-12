@@ -1,0 +1,33 @@
+/* Design tokens — Google Gemini privacy reversal (video-pipeline, video-design-system).
+   One tokens file; the build uses only these values, no inline numbers.
+   9:16, 1080x1920, 30fps. Accent is warning red: this video is a warning. */
+:root{
+  --bg:#0B0D10;
+  --bg-white:#FFFFFF;
+  --text:#F5F5F2;
+  --accent:#FF4D4D;          /* warning red — highlights, key numbers, the struck-through NEVER */
+  --good:#3DDC97;            /* exempt / OFF / fix beats */
+  --bad:#FF4D4D;
+  --muted:#9AA0A6;
+  /* type */
+  --font-hero:'Anton', sans-serif;            /* uppercase, 140-180px */
+  --font-body:'Inter', sans-serif;            /* 800, captions 72-88px, lh 1.05, max 2 lines */
+  --font-mono:'JetBrains Mono', monospace;    /* 700, min 28px, pills/tags */
+  /* captions — speedy_devv grammar: active word = bold + thin corner-dotted outline box.
+     NEVER the black-on-#FFD400 flood box. Word-synced, y 1250-1450. */
+  --caption-y-min:1250px;
+  --caption-y-max:1450px;
+  /* watermark — @thewrapper.economy, bottom-right, y 1470-1530, Inter 700 ~30px,
+     white 55-65% opacity, no box, no border, no animation */
+  --watermark-opacity:0.6;
+  --watermark-y:1500px;
+  /* motion */
+  --ease-enter:cubic-bezier(0.16, 1, 0.3, 1);      /* ease-out-expo */
+  --ease-exit:cubic-bezier(0.7, 0, 0.84, 0);       /* ease-in-expo */
+  --ease-move:cubic-bezier(0.76, 0, 0.24, 1);      /* ease-in-out-quart */
+  --dur-evidence-enter:350ms;
+  --dur-hero-reveal:750ms;
+  --dur-marker-sweep:350ms;
+  --spring-damping:0.7;                              /* premium, no bounce on type */
+  /* safe zones: top 220, bottom 380, left 60, right 120 */
+}

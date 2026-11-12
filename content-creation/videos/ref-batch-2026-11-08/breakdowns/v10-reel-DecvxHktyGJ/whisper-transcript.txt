@@ -1,0 +1,287 @@
+[0.00-1.80] You just stole $10 million.
+  w 0.00 0.22  You
+  w 0.22 0.52  just
+  w 0.52 0.78  stole
+  w 0.78 1.18  $10
+  w 1.18 1.80  million.
+[2.52-5.04] It's sitting on a motel bed in four duffle bags.
+  w 2.52 2.74  It's
+  w 2.74 2.88  sitting
+  w 2.88 3.04  on
+  w 3.04 3.20  a
+  w 3.20 3.52  motel
+  w 3.52 3.80  bed
+  w 3.80 4.22  in
+  w 4.22 4.42  four
+  w 4.42 4.74  duffle
+  w 4.74 5.04  bags.
+[5.42-7.30] And the hard part, it starts now,
+  w 5.42 5.56  And
+  w 5.56 5.74  the
+  w 5.74 5.80  hard
+  w 5.80 6.20  part,
+  w 6.24 6.46  it
+  w 6.46 6.70  starts
+  w 6.70 7.30  now,
+[7.62-9.48] because every dollar leaves a trail.
+  w 7.62 7.78  because
+  w 7.78 8.28  every
+  w 8.28 8.66  dollar
+  w 8.66 8.94  leaves
+  w 8.94 9.22  a
+  w 9.22 9.48  trail.
+[10.26-12.14] Problem one, you can't even carry it.
+  w 10.26 10.28  Problem
+  w 10.28 10.64  one,
+  w 10.88 11.00  you
+  w 11.00 11.26  can't
+  w 11.26 11.50  even
+  w 11.50 11.84  carry
+  w 11.84 12.14  it.
+[12.36-14.24] A single bill weighs about 1 gram.
+  w 12.36 12.40  A
+  w 12.40 12.68  single
+  w 12.68 12.94  bill
+  w 12.94 13.18  weighs
+  w 13.18 13.48  about
+  w 13.48 13.76  1
+  w 13.76 14.24  gram.
+[14.66-17.58] 10 million in hundreds is 100,000 bills.
+  w 14.66 14.92  10
+  w 14.92 15.26  million
+  w 15.26 15.46  in
+  w 15.46 15.84  hundreds
+  w 15.84 16.18  is
+  w 16.18 16.62  100
+  w 16.62 17.14 ,000
+  w 17.14 17.58  bills.
+[17.86-20.82] That's 100 kilos, 220 pounds.
+  w 17.86 18.10  That's
+  w 18.10 18.46  100
+  w 18.46 18.96  kilos,
+  w 20.02 20.02  220
+  w 20.02 20.82  pounds.
+[21.02-23.28] And if the bank gave you 20s, half a ton.
+  w 21.02 21.10  And
+  w 21.10 21.24  if
+  w 21.24 21.46  the
+  w 21.46 21.54  bank
+  w 21.54 21.70  gave
+  w 21.70 21.84  you
+  w 21.84 22.56  20s,
+  w 22.68 22.76  half
+  w 22.76 23.04  a
+  w 23.04 23.28  ton.
+[23.86-25.86] Problem two, banks keep bait money.
+  w 23.86 24.04  Problem
+  w 24.04 24.46  two,
+  w 24.68 24.92  banks
+  w 24.92 25.28  keep
+  w 25.28 25.54  bait
+  w 25.54 25.86  money.
+[26.22-28.06] Bills with their serial numbers written down,
+  w 26.22 26.38  Bills
+  w 26.38 26.60  with
+  w 26.60 26.82  their
+  w 26.82 27.08  serial
+  w 27.08 27.40  numbers
+  w 27.40 27.70  written
+  w 27.70 28.06  down,
+[28.20-29.46] mixed in with the real cash.
+  w 28.20 28.36  mixed
+  w 28.36 28.56  in
+  w 28.56 28.72  with
+  w 28.72 28.90  the
+  w 28.90 29.06  real
+  w 29.06 29.46  cash.
+[29.46-32.48] Spend one in the wrong place and it gets flagged.
+  w 29.46 30.20  Spend
+  w 30.20 30.44  one
+  w 30.44 30.56  in
+  w 30.56 30.66  the
+  w 30.66 30.84  wrong
+  w 30.84 31.28  place
+  w 31.28 31.50  and
+  w 31.50 31.58  it
+  w 31.58 31.82  gets
+  w 31.82 32.48  flagged.
+[32.64-34.64] You have no idea which ones they are.
+  w 32.64 32.66  You
+  w 32.66 32.90  have
+  w 32.90 33.22  no
+  w 33.22 33.66  idea
+  w 33.66 33.88  which
+  w 33.88 34.12  ones
+  w 34.12 34.36  they
+  w 34.36 34.64  are.
+[34.86-37.28] Rule one, never spend it near where you took it.
+  w 34.86 34.98  Rule
+  w 34.98 35.38  one,
+  w 35.64 35.82  never
+  w 35.82 36.14  spend
+  w 36.14 36.34  it
+  w 36.34 36.48  near
+  w 36.48 36.70  where
+  w 36.70 36.80  you
+  w 36.80 36.98  took
+  w 36.98 37.28  it.
+[37.52-39.18] Day two, you need it in a bank.
+  w 37.52 37.62  Day
+  w 37.62 37.94  two,
+  w 38.18 38.24  you
+  w 38.24 38.44  need
+  w 38.44 38.62  it
+  w 38.62 38.76  in
+  w 38.76 38.90  a
+  w 38.90 39.18  bank.
+[39.50-41.76] So you walk in with a backpack full of cash.
+  w 39.50 39.62  So
+  w 39.62 39.78  you
+  w 39.78 40.00  walk
+  w 40.00 40.20  in
+  w 40.20 40.36  with
+  w 40.36 40.50  a
+  w 40.50 40.84  backpack
+  w 40.84 41.14  full
+  w 41.14 41.38  of
+  w 41.38 41.76  cash.
+[41.98-42.98] Here's what you don't know.
+  w 41.98 42.18  Here's
+  w 42.18 42.28  what
+  w 42.28 42.44  you
+  w 42.44 42.66  don't
+  w 42.66 42.98  know.
+[43.20-45.18] Any cash deposit over $10,000,
+  w 43.20 43.38  Any
+  w 43.38 43.68  cash
+  w 43.68 44.06  deposit
+  w 44.06 44.38  over
+  w 44.38 44.62  $10
+  w 44.62 45.18 ,000,
+[45.64-48.18] the bank reports to the federal government automatically,
+  w 45.64 45.74  the
+  w 45.74 45.98  bank
+  w 45.98 46.30  reports
+  w 46.30 46.52  to
+  w 46.52 46.64  the
+  w 46.64 46.88  federal
+  w 46.88 47.46  government
+  w 47.46 48.18  automatically,
+[48.60-49.32] every time.
+  w 48.60 48.94  every
+  w 48.94 49.32  time.
+[49.56-51.52] So you get smart, $9,000.
+  w 49.56 49.74  So
+  w 49.74 50.00  you
+  w 50.00 50.20  get
+  w 50.20 50.56  smart,
+  w 50.66 50.98  $9
+  w 50.98 51.52 ,000.
+[52.08-54.64] A different bank every day, just under the line.
+  w 52.08 52.16  A
+  w 52.16 52.44  different
+  w 52.44 52.84  bank
+  w 52.84 53.26  every
+  w 53.26 53.58  day,
+  w 53.76 54.04  just
+  w 54.04 54.24  under
+  w 54.24 54.50  the
+  w 54.50 54.64  line.
+[54.90-58.66] 9, 18, 27, 36,000.
+  w 54.90 55.18  9,
+  w 55.44 56.02  18,
+  w 56.48 56.88  27,
+  w 57.44 57.94  36
+  w 57.94 58.66 ,000.
+[58.66-61.64] Except that pattern has a name, structuring.
+  w 58.66 59.42  Except
+  w 59.42 59.90  that
+  w 59.90 60.18  pattern
+  w 60.18 60.44  has
+  w 60.44 60.60  a
+  w 60.60 60.88  name,
+  w 61.24 61.64  structuring.
+[61.94-64.66] It's a federal crime on its own, even if the money was clean.
+  w 61.94 62.12  It's
+  w 62.12 62.24  a
+  w 62.24 62.46  federal
+  w 62.46 62.78  crime
+  w 62.78 62.98  on
+  w 62.98 63.18  its
+  w 63.18 63.44  own,
+  w 63.52 63.70  even
+  w 63.70 63.88  if
+  w 63.88 63.98  the
+  w 63.98 64.12  money
+  w 64.12 64.36  was
+  w 64.36 64.66  clean.
+[64.98-67.14] And it's exactly what banks are trained to spot.
+  w 64.98 65.04  And
+  w 65.04 65.26  it's
+  w 65.26 65.62  exactly
+  w 65.62 65.92  what
+  w 65.92 66.14  banks
+  w 66.14 66.36  are
+  w 66.36 66.58  trained
+  w 66.58 66.86  to
+  w 66.86 67.14  spot.
+[67.48-69.76] For deposits in and someone is already looking
+  w 67.48 67.60  For
+  w 67.60 67.92  deposits
+  w 67.92 68.42  in
+  w 68.42 68.64  and
+  w 68.64 68.88  someone
+  w 68.88 69.26  is
+  w 69.26 69.48  already
+  w 69.48 69.76  looking
+[69.76-71.44] at a screen with your name on it.
+  w 69.76 70.00  at
+  w 70.00 70.08  a
+  w 70.08 70.30  screen
+  w 70.30 70.56  with
+  w 70.56 70.78  your
+  w 70.78 71.02  name
+  w 71.02 71.22  on
+  w 71.22 71.44  it.
+[71.56-76.60] Day three, you've got 9,964,000 dollars you can't touch.
+  w 71.56 71.72  Day
+  w 71.72 72.16  three,
+  w 72.50 72.66  you've
+  w 72.66 72.82  got
+  w 72.82 73.14  9
+  w 73.14 74.94 ,964
+  w 74.94 75.40 ,000
+  w 75.40 75.70  dollars
+  w 75.70 75.92  you
+  w 75.92 76.28  can't
+  w 76.28 76.60  touch.
+[76.88-78.24] And you're sick of motel noodles.
+  w 76.88 76.98  And
+  w 76.98 77.30  you're
+  w 77.30 77.40  sick
+  w 77.40 77.64  of
+  w 77.64 77.92  motel
+  w 77.92 78.24  noodles.
+[78.60-80.84] You can hide it or you can spend it.
+  w 78.60 78.68  You
+  w 78.68 78.86  can
+  w 78.86 79.04  hide
+  w 79.04 79.36  it
+  w 79.36 79.88  or
+  w 79.88 80.00  you
+  w 80.00 80.20  can
+  w 80.20 80.40  spend
+  w 80.40 80.84  it.
+[80.94-82.44] Comment, hide or spend.
+  w 80.94 81.12  Comment,
+  w 81.56 81.64  hide
+  w 81.64 82.02  or
+  w 82.02 82.44  spend.
+[82.74-84.10] Part two follows what you pick.
+  w 82.74 82.90  Part
+  w 82.90 83.22  two
+  w 83.22 83.54  follows
+  w 83.54 83.80  what
+  w 83.80 83.88  you
+  w 83.88 84.10  pick.
+LANG: en prob: 1

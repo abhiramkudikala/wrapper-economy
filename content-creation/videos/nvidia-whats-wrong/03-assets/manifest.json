@@ -1,0 +1,41 @@
+{
+ "assets": [
+  {
+   "credit": "Geekerwan (Wikimedia Commons); channel logo cropped out of the top of the frame",
+   "file": "03-assets/images/a01-h100-gpu.png",
+   "id": "a01",
+   "kind": "photo",
+   "license": "CC-BY-3.0",
+   "source": "Wikimedia Commons \u2014 'NVIDIA H100 (Geekerwan) 011.png' (https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png) \u2014 same file as ai-bubble a02, reused",
+   "use": "S03 Hit 1 beat \u2014 real NVIDIA H100 GPUs, the physical hero object (never a drawn chip)"
+  },
+  {
+   "credit": "BalticServers.com (Wikimedia Commons)",
+   "file": "03-assets/images/a02-datacenter.jpg",
+   "id": "a02",
+   "kind": "photo",
+   "license": "CC-BY-SA-3.0",
+   "source": "Wikimedia Commons \u2014 'BalticServers data center' (https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg) \u2014 same file as ai-bubble a01, reused",
+   "use": "S04 midterms beat \u2014 blue-lit server racks, the data centres whose buildout investors fear slowing"
+  },
+  {
+   "credit": "Wikimedia Commons \u2014 'NVIDIA Headquarters.jpg' (Endeavour building, Santa Clara, NVIDIA sign visible)",
+   "file": "03-assets/images/a03-nvidia-hq.jpg",
+   "id": "a03",
+   "kind": "photo",
+   "license": "CC BY-SA 4.0",
+   "source": "Wikimedia Commons \u2014 'NVIDIA Headquarters.jpg' (same file as nvidia-huang-affair a03)",
+   "use": "S05 probe beat \u2014 real NVIDIA HQ photo at shot start, the company the probe is about"
+  },
+  {
+   "credit": "CNN Nov 9, 2026; stockanalysis.com via mmfx; Google Finance (his screenshot)",
+   "file": "02-claims/claims.json",
+   "id": "e01",
+   "kind": "evidence",
+   "license": "n/a \u2014 facts, rebuilt as original graphics",
+   "source": "See claims.json sources; figures rebuilt as our own code components on screen \u2014 no screenshots zoomed",
+   "use": "Claim ledger: $229 \u2192 $177, -22.6% (C1); NVDA -9.3% Nov 5, SMH -11.2% (C2); Democrat sweep / data-centre slowdown fear (C3); board probe, alleged, no secrets compromised, Huang stays CEO (C4/C5); Q2 $96.2B +106%, earnings Nov 17 (C6); parody joke, labelled (C7)"
+  }
+ ],
+ "project": "nvidia-whats-wrong"
+}

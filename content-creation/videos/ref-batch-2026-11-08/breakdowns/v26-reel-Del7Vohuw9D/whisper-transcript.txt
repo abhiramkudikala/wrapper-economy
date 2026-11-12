@@ -1,0 +1,17 @@
+[0.0-3.0] Doctors were unknowingly killing their own patients
+[3.0-6.8] until one man discovered a simple habit that could save lives.
+[7.2-9.4] His name was Ignaz Semmelweis.
+[9.8-12.7] In the 1840s, he noticed women were dying
+[12.7-15.2] from childbirth fever at alarming rates.
+[15.4-18.0] He discovered that doctors were going from autopsies
+[18.0-20.2] to patients without washing their hands.
+[20.5-22.8] So he introduced hand disinfection.
+[23.0-24.8] The death rate dropped dramatically,
+[25.2-26.9] but doctors rejected his idea.
+[26.9-30.1] Years later, germ theory proved why he was right.
+[30.6-31.8] He didn't know about bacteria,
+[32.4-35.4] but he discovered that clean hands could save lives.
+[35.7-37.4] The editors making work like this
+[37.4-40.4] started with a project file from earnedits.com.
+LANG: en prob: 1
+EXIT:0

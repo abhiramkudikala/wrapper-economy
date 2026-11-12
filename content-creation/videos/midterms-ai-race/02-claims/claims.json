@@ -1,0 +1,23 @@
+{
+  "topic": "US midterm elections 2026 and the AI race",
+  "verified": "2026-11-08, web search (Nikkei Asia, PwC, Le Monde, The Hindu, political.org, TenBrief, Asia Daily, China AI Dispatch)",
+  "claims": [
+    {"id": "C1", "claim": "Democrats won BOTH chambers in the Nov 3, 2026 midterms: House (228 seats, need 218) and Senate (at least 54 seats).", "source": "Nikkei Asia 2026-11-04; PwC 2026-11-04; Le Monde 2026-11-04; The Hindu 2026-11-04", "status": "verified"},
+    {"id": "C2", "claim": "Senate flips: Democrats flipped 7 Republican seats — North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa, Maine. Republicans flipped none. Alaska + Mississippi uncalled.", "source": "AP via political.org, updated 2026-11-05; Le Monde", "status": "verified"},
+    {"id": "C3", "claim": "Before the election Republicans held the House 219-214 and Senate 53-47, with President Trump in the White House. The result = divided government for Trump's final two years; new Congress convenes Jan 3, 2027.", "source": "Le Monde; political.org", "status": "verified"},
+    {"id": "C4", "claim": "Democrats flipped 5 governorships (Nevada, Texas, Iowa, Ohio, Georgia) and hold a majority of governorships for the first time in 16 years.", "source": "The Hindu; Le Monde", "status": "verified"},
+    {"id": "C5", "claim": "Democrats did NOT win a supermajority: 54 Senate seats vs 67 needed to remove a president via impeachment; no 2/3 House majority to override vetoes.", "source": "Le Monde", "status": "verified"},
+    {"id": "C6", "claim": "Voter discontent driving the result included inflation, tariffs, AI data centers, and the Iran war.", "source": "Nikkei Asia", "status": "verified"},
+    {"id": "C7", "claim": "US has restricted advanced AI chip exports to China since Oct 2022 (EAR/BIS). Control travels with the chip — re-export from a third country also needs a licence.", "source": "TenBrief 2026-10-30; prompt20 guide", "status": "verified"},
+    {"id": "C8", "claim": "Nvidia chips reach China via transshipment through Malaysia, Singapore, Thailand — legal entry, re-export under new papers. Singapore does NOT enforce US export controls directly; it prosecutes fraud/money laundering. Malaysia seized 30 AI servers Oct 28, 2026 (and 72 earlier).", "source": "TenBrief 2026-10-30; Asia Daily", "status": "verified"},
+    {"id": "C9", "claim": "AI OVERWATCH Act (bipartisan: Sen. Jim Banks (R) + Sen. Elizabeth Warren (D)) would keep China at least 2 generations behind US chips; H200 is 2 generations behind Rubin. NOT yet law. Chip Security Act (Sen. Tom Cotton (R), supported by Warren (D)) would require location verification. NOT yet law.", "source": "Asia Daily, 2026-11-07", "status": "verified"},
+    {"id": "C10", "claim": "Nvidia H200 was cleared for China in Jan 2026 but effectively not selling — Beijing discouraged purchases; ~600,000 H200 chips waiting in Hong Kong. Nvidia largely lost the China AI market (H20 halted Apr 2025, $4.5B write-off).", "source": "Asia Daily; China AI Dispatch", "status": "verified"},
+    {"id": "C11", "claim": "Huawei shipped ~812,000 Ascend cards in 2025 (IDC) and leads China's domestic accelerator push; China switched on a 500MW wind-and-solar AI data center in June 2026.", "source": "China AI Dispatch", "status": "verified"},
+    {"id": "C12", "claim": "AI export controls are BIPARTISAN, not one party's policy — the two live bills are co-sponsored across party lines. Any 'ban/stop AI' framing must name the specific bill and sponsor, not a party.", "source": "Asia Daily (Banks+Warren, Cotton+Warren)", "status": "verified — thesis correction"}
+  ],
+  "thesis_corrections_for_abhiram": [
+    "The 'ruling party' (Republicans) LOST Congress — Democrats now control both chambers. The next two years are divided government, not one-party rule.",
+    "The AI chip controls are bipartisan (Banks-Warren, Cotton-Warren). Framing AI restriction as one party's agenda is not supported — name the bill, not the party.",
+    "Singapore's advantage is as a transshipment hub (chips pass through legally; Singapore prosecutes fraud, not US controls). It is not a policy Singapore set to beat the US — it is a gap in enforcement."
+  ]
+}

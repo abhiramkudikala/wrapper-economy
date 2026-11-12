@@ -1,0 +1,276 @@
+{
+  "schema": "rea_video.breakdown.v1",
+  "tool": {
+    "name": "rea-video",
+    "version": "0.1.0"
+  },
+  "lang": "en",
+  "source": {
+    "path": "/home/hatch/workspace/content-creation/references/reel-Dd1bjwMPiQH.mp4",
+    "filename": "reel-Dd1bjwMPiQH.mp4",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 85.0,
+    "vcodec": "h264",
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "rotation": 0
+  },
+  "provenance": {
+    "method": "MANUAL FALLBACK — rea-video decompose stalled (see report.md); shot count 9 is the tool's own detection before it stalled; everything else is a 1fps frame read + numpy audio forensics by the agent",
+    "rea_video_status": "FAILED/STALLED: attempt 1 killed by 1500s timeout with zero output; attempt 2 (no timeout, --no-stems --workers 1) detected 9 shots then stalled in shot-forensics for 35+ min under load avg 50-75 (12 parallel sibling decomposes on a 4-core 7.7GB machine); left running in background, PID 8680 at time of writing",
+    "evidence": [
+      "85 frames at 1fps viewed",
+      "numpy spectral-flux BPM/transient analysis of stems/original.wav",
+      "rea-video log: 'detected 9 shots'",
+      "Whisper-tiny transcription with word timings (transcript.txt) — completed late, confirms the caption-derived script"
+    ]
+  },
+  "summary": {
+    "duration": 85.0,
+    "shots": 9,
+    "verdict": "2D vector illustration animation (code/template render) 100%; no live action, no 3D, no AI video. Voice + low music bed ~82.5 BPM (estimate) + pop/SFX hits on visual pops. Packaging: 50 caption lines, one keyword highlighted yellow per line; persistent countdown HUD 70->1; persistent INDIAN FINANCE ACADEMY watermark; end-card logo.",
+    "production_mix": [
+      {
+        "label": "code_render",
+        "label_zh": "code / template render",
+        "seconds": 85.0,
+        "ratio": 1.0
+      }
+    ],
+    "overlay_kinds": [
+      "caption_track",
+      "countdown_hud",
+      "watermark",
+      "end_card"
+    ],
+    "confidence": 0.85,
+    "transitions": {
+      "hard_cut": 8,
+      "continuous_camera_within_scenes": "pan/zoom/dolly throughout"
+    },
+    "avg_shot_s": 9.4,
+    "real_material": {
+      "shots": [],
+      "seconds": 0.0,
+      "ratio": 0.0,
+      "kinds": {}
+    },
+    "aspects": [
+      "Editing: 6.4 cuts/min, 9.4s average shot; continuous motion inside shots — a new visual beat every ~1.5s"
+    ],
+    "packaging": [
+      "50 caption lines (bottom centre, one line, max ~30 chars): bold white sans, one keyword per line highlighted yellow; no pill, no outline, slight shadow; each line up 1-3s",
+      "in-picture graphic text: SHRINKFLATION teal caps ~4.7% frame height; 100g/75g and 4.8g/4.4g green digital readouts; pink starburst price stickers ₹1/₹1.10/₹2; calendars 2001/2026",
+      "persistent layers: caption track 0-81s; countdown stopwatch HUD 14-81s; INDIAN FINANCE ACADEMY watermark 0-85s",
+      "SFX: 72 strong transients in the mixed track (speech+music+SFX combined); dedicated SFX count not isolable — to confirm; expected hits on sticker pops, coin-stack growth, scale tilt, press squeeze, 100g->75g flip, gauge drop"
+    ],
+    "production": "2D illustrated animation, 9 scenes, one continuous kirana-shop world + factory cutaways; most likely After Effects + Illustrator assets (judgement, to confirm)",
+    "strongest_aspect": "storytelling"
+  },
+  "audio": {
+    "voice": true,
+    "voice_note": "English narration throughout, ~200 words over 0-80.2s (~150 wpm); narration ends 80.2s, end card 80-85s silent. Voice character (gender/accent/pitch) not verified by listening — to confirm",
+    "music_bpm_estimate": 82.5,
+    "music_bpm_note": "numpy onset-envelope autocorrelation peak; 165-176 double-time cluster also scores — treat as ~82 BPM, to confirm",
+    "music_key": "unresolved — chroma flat (voice-led mix), weak F-minor fit r=0.44, do not use",
+    "music_sections": "none detected — RMS 0.128-0.158 flat across all 10s blocks; one continuous low bed",
+    "transients_mixed_track": 72,
+    "transients_note": "spectral-flux peaks above mean+2.5sd in the mixed track; includes speech plosives and music beats, not an SFX count",
+    "loudness_rms": 0.137,
+    "peak": 0.856,
+    "transcript": "transcript.txt (Whisper-tiny, en prob 1.0, word timestamps)"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 5.0,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Hook — kirana shop counter, candy jars, June 2001 calendar; nostalgia paradox question.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 2,
+      "start": 5.0,
+      "end": 10.0,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Stakes — June 2026, ₹1 coin stacks growing, chai glass, milk packet; everything else got expensive.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 3,
+      "start": 10.0,
+      "end": 12.5,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Promise — giant stopwatch '70 SECONDS'; 'We'll answer that in just 70 seconds.'",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 4,
+      "start": 12.5,
+      "end": 29.5,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Math — balance scale; 10% cost rise → correct price ₹1.10; ten-paise change problem. Countdown HUD (70→1) appears top-left ~14s.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 5,
+      "start": 29.5,
+      "end": 41.0,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Dilemma — factory conveyor, price stickers ₹1 / ₹1.10 / ₹2; sugar, milk, wrapper each +10%; keep ₹1 or double to ₹2.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 6,
+      "start": 41.0,
+      "end": 49.5,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "One coin, one candy — two jars (₹2 red candy vs ₹1 mixed candy), coin on counter; the reason the candy sells.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 7,
+      "start": 49.5,
+      "end": 59.5,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Turn — press/squeeze machine crushes the candy inward; 'This is a form of shrinkflation'.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 8,
+      "start": 59.5,
+      "end": 75.0,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Evidence — biscuit pack 100g → 75g with big SHRINKFLATION title; chocolate factory: recipe cheaper, filling 4.8g → 4.4g, wrapper lighter, production/transport tightened.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    },
+    {
+      "shot": 9,
+      "start": 75.0,
+      "end": 85.0,
+      "label": "code_render",
+      "label_probs": {
+        "code_render": 0.95,
+        "ai_video": 0.03,
+        "cg_3d": 0.02
+      },
+      "description": "Payoff + end card — boxes on conveyor, return to the shop, candy picked up for ₹1; Indian Finance Academy logo end card ~82-85s.",
+      "evidence": "flat vector illustration, stable geometry, perfect rendered text, recurring identical props"
+    }
+  ],
+  "analysis": {
+    "structure_arc_s": {
+      "hook_2001_paradox": [
+        0,
+        5
+      ],
+      "stakes_2026_prices_up": [
+        5,
+        10
+      ],
+      "promise_70_seconds": [
+        10,
+        12.5
+      ],
+      "math_1.10_dilemma": [
+        12.5,
+        29.5
+      ],
+      "sticker_price_2_choice": [
+        29.5,
+        41
+      ],
+      "one_coin_one_candy": [
+        41,
+        49.5
+      ],
+      "turn_shrinkflation": [
+        49.5,
+        59.5
+      ],
+      "evidence_100g_75g_factory": [
+        59.5,
+        75
+      ],
+      "payoff_end_card": [
+        75,
+        85
+      ]
+    },
+    "typography": {
+      "captions": "bold white sans, cap-height ~30px on 1280 (~2.3% frame height), line ~3.1%; centred bottom (~90% height); one keyword yellow per line; no pill/outline; hard in with the spoken phrase, up 1-3s",
+      "graphic_text": "SHRINKFLATION teal caps ~60px (~4.7%); 70 SECONDS stopwatch numerals ~90px (~7%); price starbursts ~50px (~3.9%); digital readouts green 7-segment style",
+      "watermark": "INDIAN FINANCE ACADEMY small caps grey, top-right, ~1.2% height"
+    },
+    "colour": "warm amber shop (tungsten bulb, brown counter) vs cool dark-blue factory; teal/green data accents; pink/magenta price starbursts; dark backgrounds, saturated flat illustration",
+    "uncertainty": [
+      "exact authoring tool (After Effects vs other 2D tool) — to confirm",
+      "music BPM/key — estimates only, to confirm",
+      "dedicated SFX count — not isolable from mixed track, to confirm",
+      "voice character — not verified by listening, to confirm",
+      "caption timings +-1s (1fps sampling); Whisper segment timings are the precise ones (transcript.txt)",
+      "shot boundaries +-1s (agent estimates; tool detected 9 shots but never returned their boundaries)",
+      "Whisper mishears 'ten-paise' as '10%' and '₹1.10' as 'one rupee 10%' — on-screen captions are authoritative for those"
+    ]
+  },
+  "platform_meta": {
+    "platform": "Instagram",
+    "post_date": "2026-09-28",
+    "likes": 72141,
+    "comments": 164,
+    "account": "Indian Finance Academy"
+  },
+  "stems": {
+    "original": "stems/original.wav",
+    "note": "vocals/music separation NOT run (--no-stems; ONNX step is the memory hog). stems/ contains original.wav only."
+  },
+  "review_aspects": [
+    "manual fallback — no rea-video review pass; agent viewed all 85 1fps frames"
+  ],
+  "review_cast": [
+    "shopkeeper hand (kalava thread), customer hand (watch), candy jars, balance scale, factory machine, biscuit pack"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c4-efficiency-frontier",
+  "claim_id": "c4",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog",
+  "date": "Published 2026-11-09",
+  "highlight_text": "matches Haiku's best score at about a third of the cost",
+  "bbox": [
+    100,
+    1188,
+    880,
+    128
+  ],
+  "clip": [
+    0,
+    888,
+    1080,
+    700
+  ],
+  "label": "Blog intro: matches Haiku at a third of the cost, efficiency frontier"
+}

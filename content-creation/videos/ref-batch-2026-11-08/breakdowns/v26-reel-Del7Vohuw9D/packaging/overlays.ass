@@ -1,0 +1,290 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,68,&H00A47B6C,&H0000FFFF,&H00F9EFE8,&H00000000,0,0,0,0,100,100,0,-8,1,1,0,5,0,0,0,1
+Style: label_2,Sans,56,&H00FCF2F0,&H0000FFFF,&H00B28787,&H00000000,0,0,0,0,100,100,0,-2,1,3,0,5,0,0,0,1
+Style: huazi_3,Sans,87,&H002420F5,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_4,Sans,91,&H00725A39,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: huazi_5,Sans,113,&H00574426,&H0000FFFF,&H008C652E,&H00000000,0,0,0,0,100,100,0,-2,1,2,0,5,0,0,0,1
+Style: subtitle_6,Sans,90,&H0068512D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_7,Sans,103,&H004F402C,&H0000FFFF,&H00B0853D,&H00000000,0,0,0,0,100,100,0,10,1,1,0,5,0,0,0,1
+Style: label_8,Sans,136,&H004B402E,&H0000FFFF,&H008F6929,&H00000000,0,0,0,0,100,100,0,12,1,2,0,5,0,0,0,1
+Style: subtitle_9,Sans,49,&H00221A0F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_10,Sans,236,&H00494748,&H0000FFFF,&H00B2B1B4,&H00000000,0,0,0,0,100,100,0,16,1,0,0,5,0,0,0,1
+Style: label_11,Sans,53,&H00444546,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_12,Sans,58,&H00373939,&H0000FFFF,&H00C1D9EA,&H00C1D9EA,0,0,0,0,100,100,0,-4,3,8,0,5,0,0,0,1
+Style: label_13,Sans,43,&H005D5E5F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: label_14,Sans,42,&H007B7E82,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: label_15,Sans,41,&H006C6F71,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_16,Sans,41,&H00646869,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_17,Sans,46,&H004F4F4F,&H0000FFFF,&H00434244,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_18,Sans,42,&H00525254,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: label_19,Sans,42,&H004F5152,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_20,Sans,42,&H00686766,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_21,Sans,41,&H00585858,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_22,Sans,45,&H00585858,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_23,Sans,44,&H004D4D4D,&H0000FFFF,&H00373739,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_24,Sans,40,&H00373535,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_25,Sans,44,&H00191610,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_26,Sans,43,&H00363532,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_27,Sans,43,&H00868582,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_28,Sans,44,&H002C2B28,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_29,Sans,53,&H00A7AAAE,&H0000FFFF,&H00D6D9DE,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_30,Sans,65,&H00555A63,&H0000FFFF,&H009CA0A7,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_31,Sans,57,&H00555A63,&H0000FFFF,&H009CA0A7,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: subtitle_32,Sans,62,&H00555A63,&H0000FFFF,&H009CA0A7,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: label_33,Sans,46,&H00313138,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_34,Sans,24,&H00BFBEC3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: huazi_35,Sans,63,&H005B5F5C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: huazi_36,Sans,115,&H0042454B,&H0000FFFF,&H008F93A0,&H00000000,0,0,0,0,100,100,0,6,1,1,0,5,0,0,0,1
+Style: huazi_37,Sans,89,&H0032353B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,7,1,0,0,5,0,0,0,1
+Style: huazi_38,Sans,54,&H002B343F,&H0000FFFF,&H00565F6B,&H00000000,0,0,0,0,100,100,0,-10,1,1,0,5,0,0,0,1
+Style: label_39,Sans,73,&H00161C24,&H0000FFFF,&H00E0EEF8,&H00E0EEF8,0,0,0,0,100,100,0,-9,3,8,0,5,0,0,0,1
+Style: label_40,Sans,81,&H00141A22,&H0000FFFF,&H0069717A,&H00000000,0,0,0,0,100,100,0,-9,1,1,0,5,0,0,0,1
+Style: label_41,Sans,38,&H007D8892,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-9,1,0,0,5,0,0,0,1
+Style: label_42,Sans,29,&H008E98A3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-9,1,0,0,5,0,0,0,1
+Style: label_43,Sans,76,&H000E1219,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_44,Sans,105,&H00090F19,&H0000FFFF,&H0024BEEB,&H00000000,0,0,0,0,100,100,0,6,1,3,0,5,0,0,0,1
+Style: label_45,Sans,26,&H00E7EFF7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_46,Sans,23,&H00E5EFF7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_47,Sans,29,&H00151E29,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_48,Sans,30,&H006D7781,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_49,Sans,16,&H0077828F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_50,Sans,18,&H008E9AA7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_51,Sans,16,&H00DCE8F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: label_52,Sans,17,&H00151D2A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_53,Sans,17,&H00D8E3F1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_54,Sans,17,&H00D5E2F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_55,Sans,18,&H00BCCDDD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_56,Sans,16,&H00526475,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_57,Sans,19,&H00DCE8F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_58,Sans,23,&H00A9B9CC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_59,Sans,15,&H00DDE7F1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: huazi_60,Sans,12,&H00D7E2EE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: label_61,Sans,27,&H00D9E5F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: label_62,Sans,21,&H00B9C9D9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: label_63,Sans,17,&H00D9E5F0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: huazi_64,Sans,17,&H00A1ABB2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_65,Sans,15,&H00E4EFF4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: huazi_66,Sans,19,&H007C8997,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_67,Sans,20,&H00070E18,&H0000FFFF,&H00CEDCEC,&H00CEDCEC,0,0,0,0,100,100,0,8,3,8,0,5,0,0,0,1
+Style: label_68,Sans,28,&H000C121A,&H0000FFFF,&H00D4E0EF,&H00D4E0EF,0,0,0,0,100,100,0,8,3,8,0,5,0,0,0,1
+Style: label_69,Sans,17,&H00CFDCEB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_70,Sans,67,&H0008101B,&H0000FFFF,&H0024B9EB,&H00000000,0,0,0,0,100,100,0,9,1,1,0,5,0,0,0,1
+Style: label_71,Sans,16,&H00808B95,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_72,Sans,17,&H0088949F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_73,Sans,21,&H00D6E1ED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_74,Sans,15,&H0077828F,&H0000FFFF,&H00D1DDEC,&H00D1DDEC,0,0,0,0,100,100,0,8,3,8,0,5,0,0,0,1
+Style: label_75,Sans,18,&H00B8C4D2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_76,Sans,17,&H00A9B9CC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_77,Sans,21,&H00A8BACE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,6,1,0,0,5,0,0,0,1
+Style: label_78,Sans,86,&H00EDE6DF,&H0000FFFF,&H00BDAF9A,&H00000000,0,0,0,0,100,100,0,-59,1,2,0,5,0,0,0,1
+Style: label_79,Sans,64,&H00070D1A,&H0000FFFF,&H0027BCEB,&H00000000,0,0,0,0,100,100,0,9,1,1,0,5,0,0,0,1
+Style: label_80,Sans,21,&H007D8896,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,13,1,0,0,5,0,0,0,1
+Style: label_81,Sans,27,&H000D1420,&H0000FFFF,&H0028C1EF,&H00000000,0,0,0,0,100,100,0,10,1,1,0,5,0,0,0,1
+Style: label_82,Sans,17,&H00CED9E5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_83,Sans,16,&H00E2EBF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_84,Sans,20,&H00141B26,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_85,Sans,16,&H00D8E3EF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_86,Sans,13,&H00BCCDDD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_87,Sans,30,&H006F7E91,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_88,Sans,29,&H003E464E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_89,Sans,17,&H00D8E4ED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_90,Sans,16,&H0067717B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: label_91,Sans,72,&H00060D1D,&H0000FFFF,&H0024B9EC,&H00000000,0,0,0,0,100,100,0,9,1,2,0,5,0,0,0,1
+Style: label_92,Sans,16,&H00D3DFEA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_93,Sans,14,&H00DEE9F1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_94,Sans,21,&H00626E7D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: label_95,Sans,19,&H00C3D0DF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_96,Sans,18,&H00B0BFD1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_97,Sans,16,&H008A9CAF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_98,Sans,26,&H00BCCADC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,11,1,0,0,5,0,0,0,1
+Style: label_99,Sans,28,&H000D131F,&H0000FFFF,&H0026BEEE,&H00000000,0,0,0,0,100,100,0,10,1,1,0,5,0,0,0,1
+Style: label_100,Sans,77,&H00050D1B,&H0000FFFF,&H0022BEF0,&H00000000,0,0,0,0,100,100,0,10,1,3,0,5,0,0,0,1
+Style: label_101,Sans,72,&H00060D1D,&H0000FFFF,&H0025C4F3,&H00000000,0,0,0,0,100,100,0,8,1,3,0,5,0,0,0,1
+Style: label_102,Sans,13,&H00D8E3EF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_103,Sans,21,&H000D1019,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_104,Sans,17,&H00CBDAE9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,12,1,0,0,5,0,0,0,1
+Style: label_105,Sans,64,&H00060E1B,&H0000FFFF,&H0026BEEE,&H00000000,0,0,0,0,100,100,0,9,1,1,0,5,0,0,0,1
+Style: label_106,Sans,20,&H00E2EAF4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_107,Sans,17,&H00C2D0DF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_108,Sans,14,&H00C1CEE0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,11,1,0,0,5,0,0,0,1
+Style: label_109,Sans,17,&H00D7E2EE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,11,1,0,0,5,0,0,0,1
+Style: label_110,Sans,17,&H00A7B9CD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,9,1,0,0,5,0,0,0,1
+Style: label_111,Sans,19,&H00CDDAE9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,10,1,0,0,5,0,0,0,1
+Style: label_112,Sans,16,&H00B6C8DB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: huazi_113,Sans,97,&H001C1915,&H0000FFFF,&H00AEA9A4,&H00000000,0,0,0,0,100,100,0,-20,1,1,0,5,0,0,0,1
+Style: label_114,Sans,97,&H001E1A12,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-8,1,0,0,5,0,0,0,1
+Style: label_115,Sans,405,&H00697FBF,&H0000FFFF,&H008AA5DC,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_116,Sans,59,&H00221D18,&H0000FFFF,&H00E1DCD6,&H00000000,0,0,0,0,100,100,0,-4,1,1,0,5,0,0,0,1
+Style: label_117,Sans,95,&H005755CB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_118,Sans,117,&H006B6B6B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_119,Sans,74,&H003A393B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_120,Sans,107,&H00282627,&H0000FFFF,&H004A494B,&H00000000,0,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+Style: label_121,Sans,16,&H003D3C3B,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_122,Sans,27,&H00BABABA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_123,Sans,24,&H00575757,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_124,Sans,26,&H00F2F4F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_125,Sans,14,&H0071706F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_126,Sans,16,&H00EEE4DB,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_127,Sans,14,&H00C7C6C2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_128,Sans,14,&H00838383,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_129,Sans,14,&H00514F4E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_130,Sans,17,&H000A1107,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_131,Sans,18,&H00162C15,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_132,Sans,18,&H000A1009,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_133,Sans,15,&H008C9D8D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_134,Sans,19,&H00080A03,&H0000FFFF,&H00DDDEDB,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_135,Sans,14,&H002A9026,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: label_136,Sans,13,&H00E9EDE3,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-5,1,0,0,5,0,0,0,1
+Style: label_137,Sans,14,&H00908F8E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_138,Sans,13,&H0092948F,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_139,Sans,23,&H003D86D9,&H0000FFFF,&H0031609A,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: label_140,Sans,14,&H00373633,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.50,0:00:00.60,label_1,,0,0,0,,{\pos(475,1456)}HOSPITAL
+Dialogue: 1,0:00:01.00,0:00:01.10,label_2,,0,0,0,,{\pos(533,1267)}HOSPITAL
+Dialogue: 1,0:00:05.00,0:00:05.10,huazi_3,,0,0,0,,{\pos(665,791)}DISCOVERED
+Dialogue: 1,0:00:05.50,0:00:05.60,label_4,,0,0,0,,{\pos(493,810)}ASPLE
+Dialogue: 1,0:00:05.80,0:00:07.60,huazi_5,,0,0,0,,{\pos(535,842)}AT COULDSAVE LIVES
+Dialogue: 0,0:00:06.00,0:00:06.10,subtitle_6,,0,0,0,,{\pos(310,830)}HABITTHAT
+Dialogue: 1,0:00:07.50,0:00:07.60,label_7,,0,0,0,,{\pos(801,778)}LIVES
+Dialogue: 1,0:00:07.50,0:00:07.60,label_8,,0,0,0,,{\pos(178,899)}TCOUL
+Dialogue: 0,0:00:08.50,0:00:09.60,subtitle_9,,0,0,0,,{\pos(726,848)\fad(200,200)}Ignaz Semmelweis
+Dialogue: 1,0:00:10.00,0:00:10.20,label_10,,0,0,0,,{\pos(552,978)}1840s
+Dialogue: 1,0:00:12.50,0:00:12.60,label_11,,0,0,0,,{\pos(523,639)}W\No\Nm\Ne\Nn\N \ND\Ne\Na\Nt\Nh\Ns
+Dialogue: 1,0:00:13.00,0:00:13.10,label_12,,0,0,0,,{\pos(250,578)}W\No\Nm\Ne\Nn\ND\Ne\Na\Nt\Nh\Ns
+Dialogue: 1,0:00:13.00,0:00:13.10,label_13,,0,0,0,,{\pos(538,1012)}1848
+Dialogue: 1,0:00:13.50,0:00:13.60,label_14,,0,0,0,,{\pos(104,1006)}1846
+Dialogue: 1,0:00:13.50,0:00:13.60,label_15,,0,0,0,,{\pos(467,1018)}1850
+Dialogue: 1,0:00:13.50,0:00:13.60,label_16,,0,0,0,,{\pos(1009,1033)}1856
+Dialogue: 1,0:00:14.00,0:00:14.10,label_17,,0,0,0,,{\pos(495,1115)}1854\NYears
+Dialogue: 1,0:00:14.00,0:00:14.10,label_18,,0,0,0,,{\pos(185,1089)}1850
+Dialogue: 1,0:00:14.00,0:00:14.10,label_19,,0,0,0,,{\pos(371,1087)}1852
+Dialogue: 1,0:00:14.50,0:00:14.60,label_20,,0,0,0,,{\pos(840,1200)}1860
+Dialogue: 1,0:00:14.50,0:00:14.60,label_21,,0,0,0,,{\pos(658,1210)}1858
+Dialogue: 1,0:00:14.50,0:00:14.60,label_22,,0,0,0,,{\pos(481,1220)}1856
+Dialogue: 1,0:00:14.50,0:00:14.60,label_23,,0,0,0,,{\pos(246,1262)}1854\NYears
+Dialogue: 1,0:00:14.50,0:00:14.60,label_24,,0,0,0,,{\pos(123,1241)}1852
+Dialogue: 1,0:00:15.00,0:00:15.10,label_25,,0,0,0,,{\pos(678,1368)}1860
+Dialogue: 1,0:00:15.00,0:00:15.10,label_26,,0,0,0,,{\pos(498,1384)}1858
+Dialogue: 1,0:00:15.00,0:00:15.10,label_27,,0,0,0,,{\pos(321,1402)}1856
+Dialogue: 1,0:00:15.00,0:00:15.10,label_28,,0,0,0,,{\pos(144,1417)}1854
+Dialogue: 1,0:00:15.50,0:00:15.60,label_29,,0,0,0,,{\pos(539,65)}Autopsy Room
+Dialogue: 0,0:00:16.00,0:00:16.80,subtitle_30,,0,0,0,,{\pos(585,401)\fad(200,200)}Autopsy Room
+Dialogue: 0,0:00:16.90,0:00:17.20,subtitle_31,,0,0,0,,{\pos(877,418)}Autopsy Room
+Dialogue: 0,0:00:18.50,0:00:18.60,subtitle_32,,0,0,0,,{\pos(98,428)}ntRoom
+Dialogue: 1,0:00:21.00,0:00:21.10,label_33,,0,0,0,,{\pos(369,237)}HAND
+Dialogue: 1,0:00:21.00,0:00:21.10,label_34,,0,0,0,,{\pos(352,259)}DISINFECTA
+Dialogue: 1,0:00:24.00,0:00:25.20,huazi_35,,0,0,0,,{\pos(544,328)}THE DEATH RATE
+Dialogue: 1,0:00:26.00,0:00:26.60,huazi_36,,0,0,0,,{\pos(607,747)\fad(200,200)}DOCTORS
+Dialogue: 1,0:00:26.50,0:00:26.60,huazi_37,,0,0,0,,{\pos(565,896)}HIS IDEA.
+Dialogue: 1,0:00:27.50,0:00:27.60,huazi_38,,0,0,0,,{\pos(785,532)}The Daily Chrvcide
+Dialogue: 1,0:00:27.50,0:00:27.60,label_39,,0,0,0,,{\pos(733,733)}Scientific evidenc\Ncause disease
+Dialogue: 1,0:00:27.50,0:00:27.60,label_40,,0,0,0,,{\pos(737,748)}confirms microbe
+Dialogue: 1,0:00:27.50,0:00:27.60,label_41,,0,0,0,,{\pos(452,929)}ATurning
+Dialogue: 1,0:00:27.50,0:00:27.60,label_42,,0,0,0,,{\pos(432,957)}Point in
+Dialogue: 1,0:00:28.00,0:00:28.10,label_43,,0,0,0,,{\pos(706,698)}evidence
+Dialogue: 1,0:00:28.00,0:00:28.60,label_44,,0,0,0,,{\pos(532,802)}confirms
+Dialogue: 1,0:00:28.00,0:00:28.10,label_45,,0,0,0,,{\pos(545,905)}Germtheory,oncedoubted,snowprovenbynewresearch,
+Dialogue: 1,0:00:28.00,0:00:28.10,label_46,,0,0,0,,{\pos(562,930)}showing thatmicroscopicorganisms areresponsibleforillnes.
+Dialogue: 1,0:00:28.00,0:00:28.10,label_47,,0,0,0,,{\pos(300,1024)}A Turning\NMedicine
+Dialogue: 1,0:00:28.00,0:00:28.10,label_48,,0,0,0,,{\pos(288,1029)}Pointin
+Dialogue: 1,0:00:28.00,0:00:28.10,label_49,,0,0,0,,{\pos(313,1103)}confirmed that tiny
+Dialogue: 1,0:00:28.00,0:00:28.10,label_50,,0,0,0,,{\pos(307,1121)}microorganisms-
+Dialogue: 1,0:00:28.00,0:00:28.10,label_51,,0,0,0,,{\pos(318,1155)}are thereal causeof
+Dialogue: 1,0:00:28.00,0:00:28.60,label_52,,0,0,0,,{\pos(614,1359)}Healthier Lives\Ntheory opensthedoorto\Nmarkingamajor steptoward
+Dialogue: 1,0:00:28.00,0:00:28.10,label_53,,0,0,0,,{\pos(626,1392)}The confirmation of germ\Nbettrntaonvccinn\Nmarkingamajor steptoward
+Dialogue: 1,0:00:28.00,0:00:28.10,label_54,,0,0,0,,{\pos(624,1409)}theory opensthe door to\Nandmedical treatments.\Naheathierandsaferfture
+Dialogue: 1,0:00:28.00,0:00:28.10,label_55,,0,0,0,,{\pos(845,1416)}reuctionin the ead
+Dialogue: 1,0:00:28.00,0:00:28.10,label_56,,0,0,0,,{\pos(802,1439)}ofdisease
+Dialogue: 1,0:00:28.00,0:00:29.10,label_57,,0,0,0,,{\pos(325,1187)\fad(200,200)}supporisthegerm\Nwaythe world\Nand treats ilness.
+Dialogue: 1,0:00:28.00,0:00:29.10,label_58,,0,0,0,,{\pos(841,1357)}cleanercommunities
+Dialogue: 1,0:00:28.40,0:00:28.70,label_59,,0,0,0,,{\pos(306,1097)}Pointin\NYears ofresearch have\Nmicroorganisms
+Dialogue: 1,0:00:28.40,0:00:28.60,huazi_60,,0,0,0,,{\pos(317,1295)}and treats illness.
+Dialogue: 1,0:00:28.50,0:00:30.60,label_61,,0,0,0,,{\pos(769,552)}MONDAY,
+Dialogue: 1,0:00:28.50,0:00:30.60,label_62,,0,0,0,,{\pos(770,566)}APR12.1885
+Dialogue: 1,0:00:28.50,0:00:28.60,label_63,,0,0,0,,{\pos(190,638)}SCIENCE\NWORLD
+Dialogue: 1,0:00:28.50,0:00:30.60,huazi_64,,0,0,0,,{\pos(750,622)\fad(200,200)}REALLYGREATSITE.COM
+Dialogue: 1,0:00:28.50,0:00:30.60,label_65,,0,0,0,,{\pos(487,664)}ADAILY NEWSPAPER FOBABRIGHTER TOMOROW
+Dialogue: 1,0:00:28.50,0:00:30.10,huazi_66,,0,0,0,,{\pos(233,683)}VOL.21.NO.184
+Dialogue: 1,0:00:28.50,0:00:28.70,label_67,,0,0,0,,{\pos(529,867)}s microbes\Nshowing that microscopic organisms areresponsible forillness.
+Dialogue: 1,0:00:28.50,0:00:28.60,label_68,,0,0,0,,{\pos(509,920)}Germthryncedoubtedisnowprovenbywresearch,
+Dialogue: 1,0:00:28.50,0:00:28.60,label_69,,0,0,0,,{\pos(605,1384)}andmedical reatents
+Dialogue: 1,0:00:29.00,0:00:29.20,label_70,,0,0,0,,{\pos(446,875)}cause disease
+Dialogue: 1,0:00:29.00,0:00:29.60,label_71,,0,0,0,,{\pos(336,1113)}confirmed that tiny
+Dialogue: 1,0:00:29.00,0:00:29.10,label_72,,0,0,0,,{\pos(395,1228)}ingthe
+Dialogue: 1,0:00:29.00,0:00:29.10,label_73,,0,0,0,,{\pos(634,1344)}Healthier Lives\Nbettertotn\Nahealtherandsfeute
+Dialogue: 1,0:00:29.00,0:00:29.10,label_74,,0,0,0,,{\pos(625,1319)}The confrmation of germ
+Dialogue: 1,0:00:29.00,0:00:29.60,label_75,,0,0,0,,{\pos(636,1331)}theoryopensthedoorto
+Dialogue: 1,0:00:29.00,0:00:30.10,label_76,,0,0,0,,{\pos(856,1353)\fad(200,200)}reductionin the spread
+Dialogue: 1,0:00:29.00,0:00:30.10,label_77,,0,0,0,,{\pos(817,1372)}of disease
+Dialogue: 1,0:00:29.00,0:00:31.40,label_78,,0,0,0,,{\pos(282,1670)\fad(200,200)}37.0
+Dialogue: 1,0:00:29.00,0:00:30.10,label_79,,0,0,0,,{\pos(515,749)\fad(200,200)}The Daily Chronicle\NScientific evidence\Ncause disease
+Dialogue: 1,0:00:29.50,0:00:29.60,label_80,,0,0,0,,{\pos(212,638)}HEALTH
+Dialogue: 1,0:00:29.50,0:00:30.10,label_81,,0,0,0,,{\pos(547,908)}Germthryoncedoubted,isnowprovenbywresearch,
+Dialogue: 1,0:00:29.50,0:00:29.70,label_82,,0,0,0,,{\pos(352,1197)}nowknownas germs\Nevidence strongly\Nway the world
+Dialogue: 1,0:00:29.50,0:00:29.70,label_83,,0,0,0,,{\pos(360,1217)}are thereal causeof\Ntheory,changing the\Nand treats illness.
+Dialogue: 1,0:00:29.50,0:00:29.60,label_84,,0,0,0,,{\pos(625,1269)}NewDiscoveries,
+Dialogue: 1,0:00:29.50,0:00:30.60,label_85,,0,0,0,,{\pos(657,1329)\fad(200,200)}NewDiscoveries,\NThe confirmation of germ\Nandmedicalreaents
+Dialogue: 1,0:00:29.50,0:00:29.70,label_86,,0,0,0,,{\pos(859,1344)}redaction in the spread
+Dialogue: 1,0:00:29.50,0:00:30.60,label_87,,0,0,0,,{\pos(664,1352)\fad(200,200)}HealthierLives\Nbettrantoncn
+Dialogue: 1,0:00:29.90,0:00:30.20,label_88,,0,0,0,,{\pos(330,1023)}A Turning
+Dialogue: 1,0:00:30.00,0:00:30.20,label_89,,0,0,0,,{\pos(220,638)}SCIENCE\NWORLD
+Dialogue: 1,0:00:30.00,0:00:30.20,label_90,,0,0,0,,{\pos(224,664)}SOCIETY
+Dialogue: 1,0:00:30.00,0:00:30.10,label_91,,0,0,0,,{\pos(537,793)}confirms microbes
+Dialogue: 1,0:00:30.00,0:00:30.10,label_92,,0,0,0,,{\pos(353,1180)}Medicine\Nconfirmed that tiny\Nare therealcause of\Nevidence strongly\Nand treatsillness.
+Dialogue: 1,0:00:30.00,0:00:30.60,label_93,,0,0,0,,{\pos(375,1178)\fad(200,200)}nowknownas germs\Ndiseases.This scientific
+Dialogue: 1,0:00:30.00,0:00:30.70,label_94,,0,0,0,,{\pos(841,1247)\fad(200,200)}Global Impact
+Dialogue: 1,0:00:30.00,0:00:30.60,label_95,,0,0,0,,{\pos(877,1294)\fad(200,200)}Thenewscentif cnns\Nwordwide.leading to
+Dialogue: 1,0:00:30.00,0:00:30.20,label_96,,0,0,0,,{\pos(862,1323)}cleaner comunite
+Dialogue: 1,0:00:30.00,0:00:30.60,label_97,,0,0,0,,{\pos(949,1313)}safer
+Dialogue: 1,0:00:30.00,0:00:30.20,label_98,,0,0,0,,{\pos(878,1336)}hostalsandimt
+Dialogue: 1,0:00:30.30,0:00:31.10,label_99,,0,0,0,,{\pos(556,920)\fad(200,200)}Germthryoncedoubted,isnowprovenbynwrsearch
+Dialogue: 1,0:00:30.30,0:00:30.80,label_100,,0,0,0,,{\pos(364,903)\fad(200,200)}causec
+Dialogue: 1,0:00:30.40,0:00:30.80,label_101,,0,0,0,,{\pos(578,866)\fad(200,200)}disease
+Dialogue: 1,0:00:30.40,0:00:30.70,label_102,,0,0,0,,{\pos(379,1299)\fad(200,200)}and treatsillness.
+Dialogue: 1,0:00:30.50,0:00:30.60,label_103,,0,0,0,,{\pos(559,771)}The Daily Chronicle\Nconfirmsmicrobes\Nshowing that microscopic organisms are responsible forillness.
+Dialogue: 1,0:00:30.50,0:00:30.80,label_104,,0,0,0,,{\pos(249,674)\fad(200,200)}SCIENCE\NWORLD\NVOL.2,NO.184
+Dialogue: 1,0:00:30.50,0:00:30.60,label_105,,0,0,0,,{\pos(528,730)}Scientific evidence
+Dialogue: 1,0:00:30.50,0:00:30.60,label_106,,0,0,0,,{\pos(372,1174)}Pointin\Nconfirmed that tiny\Nare therealcause of\Nevidence strongly\Nunderstndsprents
+Dialogue: 1,0:00:30.50,0:00:30.60,label_107,,0,0,0,,{\pos(869,1334)}cleaner commnitue
+Dialogue: 1,0:00:30.50,0:00:30.60,label_108,,0,0,0,,{\pos(887,1348)}hospitals andasiniticant
+Dialogue: 1,0:00:30.50,0:00:30.60,label_109,,0,0,0,,{\pos(664,1349)}theoryopensthedoorto
+Dialogue: 1,0:00:30.50,0:00:30.60,label_110,,0,0,0,,{\pos(881,1364)}nactionin thespread
+Dialogue: 1,0:00:30.50,0:00:30.60,label_111,,0,0,0,,{\pos(683,1392)}markingamjorsepfowad
+Dialogue: 1,0:00:30.50,0:00:30.60,label_112,,0,0,0,,{\pos(842,1388)}of disease
+Dialogue: 1,0:00:32.50,0:00:32.60,huazi_113,,0,0,0,,{\pos(634,799)}discovered
+Dialogue: 1,0:00:33.00,0:00:34.10,label_114,,0,0,0,,{\pos(597,699)}hands
+Dialogue: 1,0:00:34.50,0:00:35.10,label_115,,0,0,0,,{\pos(503,1223)\fad(200,200)}山
+Dialogue: 1,0:00:34.50,0:00:35.40,label_116,,0,0,0,,{\pos(569,649)\fad(200,200)}lives.
+Dialogue: 1,0:00:36.00,0:00:37.10,label_117,,0,0,0,,{\pos(543,788)}THE EDITORS
+Dialogue: 1,0:00:36.30,0:00:36.60,label_118,,0,0,0,,{\pos(335,985)}LIKE
+Dialogue: 0,0:00:36.40,0:00:37.50,subtitle_119,,0,0,0,,{\pos(543,876)\fad(200,200)}MAKINGWORK
+Dialogue: 1,0:00:37.00,0:00:37.10,label_120,,0,0,0,,{\pos(538,968)}LKETHIS
+Dialogue: 1,0:00:38.00,0:00:38.10,label_121,,0,0,0,,{\pos(531,1091)}H
+Dialogue: 1,0:00:38.00,0:00:38.10,label_122,,0,0,0,,{\pos(309,1208)}Bsfore
+Dialogue: 1,0:00:38.50,0:00:38.60,label_123,,0,0,0,,{\pos(418,711)}After
+Dialogue: 1,0:00:38.50,0:00:38.60,label_124,,0,0,0,,{\pos(307,741)}Before
+Dialogue: 1,0:00:38.50,0:00:38.60,label_125,,0,0,0,,{\pos(617,806)}Before &After Using EarnEdits
+Dialogue: 1,0:00:38.50,0:00:38.60,label_126,,0,0,0,,{\pos(400,827)}HE'S
+Dialogue: 1,0:00:38.50,0:00:38.60,label_127,,0,0,0,,{\pos(548,1007)}Real Feedback From Real Creators
+Dialogue: 1,0:00:39.00,0:00:39.10,label_128,,0,0,0,,{\pos(550,630)}Real Feedback From Real Creators
+Dialogue: 1,0:00:39.00,0:00:39.10,label_129,,0,0,0,,{\pos(550,911)}Open theTimelineCreate Viral Edits
+Dialogue: 1,0:00:39.00,0:00:39.10,label_130,,0,0,0,,{\pos(613,1008)}Cleal
+Dialogue: 1,0:00:39.00,0:00:39.10,label_131,,0,0,0,,{\pos(696,1010)}ontent
+Dialogue: 1,0:00:39.50,0:00:39.60,label_132,,0,0,0,,{\pos(611,623)}Clea
+Dialogue: 1,0:00:39.50,0:00:39.60,label_133,,0,0,0,,{\pos(697,624)}ontent
+Dialogue: 1,0:00:39.50,0:00:39.60,label_134,,0,0,0,,{\pos(665,853)}JoinEarnEdits\NCommunity
+Dialogue: 1,0:00:39.50,0:00:40.10,label_135,,0,0,0,,{\pos(360,853)}EarnEdits works in4simple steps
+Dialogue: 1,0:00:39.50,0:00:39.60,label_136,,0,0,0,,{\pos(330,893)}FOREDITORS
+Dialogue: 1,0:00:40.30,0:00:40.70,label_137,,0,0,0,,{\pos(361,551)}EarnEdits works in4simple steps
+Dialogue: 1,0:00:40.50,0:00:40.60,label_138,,0,0,0,,{\pos(658,785)}ExploreOurCllectionOfAfterEffectsPrjcts
+Dialogue: 1,0:00:40.50,0:00:40.60,label_139,,0,0,0,,{\pos(376,827)}SISIH\NSETH
+Dialogue: 1,0:00:40.50,0:00:40.60,label_140,,0,0,0,,{\pos(549,950)}What's Included?

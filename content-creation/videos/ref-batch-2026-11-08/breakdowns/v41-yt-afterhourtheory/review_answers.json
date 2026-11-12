@@ -1,0 +1,1518 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-2.10",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Rainy night city; blue Google HQ tower centre frame; newspapers fly in: 'THE DAILY CIRCUIT - GOOGLE AI FAILS' / 'IS GOOGLE FINISHED?'. Slow push-in.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "2.10-4.80",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Stick-figure man (white round head, brown hair, black suit) in a dark room, purple carpet, night-city window; smug grin, holds a phone. 'But then [Elon Musk] posted'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "4.80-5.23",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "0.43s flash frame: same night city, Musk X-post card on top: 'Google will win the AI race in the West.' Tool over-segmentation of shot 4's scene.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "5.23-6.97",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same city; Musk tweet card stays up; sun rises behind the Google tower and rays burst out. 'on X: Google will win the AI race in the West.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "6.97-8.63",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Workshop: pegboard wall of tools over a workbench; big blue 3D '?' drops in and spins. 'But how?'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "8.63-9.77",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same workbench; white flash, green TPU chip assembles from flying fragments on the bench. 'First, you need chips.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "9.77-11.63",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Night exterior, NVIDIA warehouse; queue of white delivery trucks. 'But you don't [want to wait] in line for Nvidia to give you GPUs.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "11.63-12.87",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Fast motion-blur truck pass (whoosh transition); stick-figure driver with blue cap in the cab. 'to give you GPUs.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "12.87-14.27",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Google warehouse dock; truck reverses in, robotic arm loads a white server box. 'So you build your own,'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "14.27-17.03",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.2
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Lab bench; two robotic arms assemble a TPU chip on a pedestal; wall text 'Tensor Processing Unit', big 'TPU' title. 'the Tensor Processing Unit, the TPU.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "17.03-20.40",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Night-city diorama; giant glowing Gemini orb on a pedestal, YouTube logo, 'DATA' gauge. 'Now you need data to train your AI.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "20.40-23.33",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "White classical building with red YouTube play button, red carpet, bookshelf walls = the video library. 'You own the largest video [library] on Earth, YouTube.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "23.33-27.23",
+   "label_probs": {
+    "cg_3d": 0.85,
+    "ai_video": 0.15
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Red-carpet corridor between tall bookshelves; hanging sign ticks 0 -> 470 -> 500 HOURS / MINUTE. 'Hundreds of hours of video are uploaded every single minute.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "27.23-29.33",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Back to the Gemini orb city; video thumbnails fly into the orb. 'and you use it to train AI.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "29.33-64.03",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.2
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "ONE 34.7s continuous shot: slow orbit/push through the Gemini orb city; stick figure (orange shirt) stands on the central disc as app screens fly in around him - Maps, Meet, Chrome, Password Manager, Drive, Keep, Sheets, Fitbit, Gmail - one per product named. 'But your AI needs to be personal... you own people's lives.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "64.03-74.03",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Night room; stick figure holds a giant phone showing messages/codes. 'And even if you didn't know their password... codes land right in Gmail.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "74.03-77.00",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.2
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Globe on a pedestal; row of phones fills in, '7 / 10' counter appears. 'you own the world's biggest phone platform, Android. Android already runs 7 out of 10 phones on Earth.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "77.00-79.40",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same globe set; lower row flips to white iPhones. 'And the other 3 phones? iPhone.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "79.40-80.87",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Teal Apple Store room; iPhone character (purple 9:41 lock screen, arms and legs) walks in through the door. 'So this year, [Apple] walks in'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "80.87-82.33",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "iPhone character at a table picks up the Gemini spark. 'and picks Gemini'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "82.33-83.33",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Close on the iPhone; screen shows the Gemini star and 'How can I help? the new Siri.' 'to power the new Siri.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "83.33-85.10",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "ai_video": 0.15,
+    "code_render": 0.15
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Stick figure alone on a blue disc under stars; a ring of Google app icons blooms around him. 'Every dot is connected.' Diagram-like radial layout, but same 3D world, disc and figure as shots 15/30.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "85.10-89.93",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Desk with corkboard of sticky notes; desk calendar flips 2026 -> 2019 -> 2015 APRIL 14 TUESDAY. 'In theory, you could reconstruct what someone was doing years before AI even existed,'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "89.93-96.23",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same desk; laptop with a Google search, sticky note 'Sat, Apr 14', miniature town map with route pins. 'which tabs were open in Chrome that day... where they went.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "96.23-98.53",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Night city; Gemini orb on a pedestal, a dark silhouette passes. 'And now you release a new class of model called Gemini'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "98.53-99.73",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same orb; title 'GEMINI ARGON' appears above it, spark lands on the orb. 'Argon.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "99.73-103.40",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "ai_video": 0.2
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Lab; golden chandelier-like quantum computer hangs centre, Google sign on the wall; two stick figures look up at it. 'Also, don't forget you have [a] quantum computer lying around in your lab.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "103.40-104.83",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Same lab; camera pushes in on the quantum machine. 'Give it a few years to train on,'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "104.83-107.13",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Race track; FINISH gantry, Google F1 car crosses the line. 'and now you own the AI race.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "107.13-109.33",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "Stick figure at the centre of a ring of app icons under stars. 'And you own people's lives.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "109.33-113.40",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "ai_video": 0.25
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks."
+   ],
+   "description": "YouTube 'Watching' diagram (figure at the centre of icons), then the figure on a couch with a tablet, takeout on the table. 'Oh, in case you forgot, you are watching the video on YouTube.' No end card; loops.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "One continuous 3D world, no camera: smooth pans, push-ins and a 34.7s orbit inside scenes (shot 15), hard cuts between scenes. No locked-off shot; every scene has camera movement. The tool's 'moving camera 100%' is the 3D camera move, not a gimbal.",
+   "gear_guess": "3D animation package (Blender-style) with one built world and reused sets/props; no filmed camera involved."
+  },
+  "lighting": {
+   "lighting_overall": "Dark throughout: deep blue/purple night skies, glowing windows and neon rims; warm practicals in interiors (workshop, Apple room, desk, living room). The darkness is the palette discipline - one cool night grade with warm interior islands."
+  },
+  "grade": {
+   "grade_overall": "Dark, cool, vivid: high saturation on neon accents (Gemini star, YouTube red, TPU green) against deep blue/purple; interiors warm. No grade shift between sections - the night grade is constant for 113s."
+  },
+  "editing": {
+   "editing": "Hard cuts between scenes, one scene per sentence (~2.5-4s per scene; the tool counts 15.9 cuts/min but the real grammar is a cut per VO sentence). One exception: shot 15 is a single 34.7s continuous camera move carrying a whole 35s litany, not cuts. Cuts land on sentence boundaries, never mid-word. No dissolves; the only transition effect is the motion-blur truck whoosh (shot 8) and the white flash that assembles the chip (shot 6)."
+  },
+  "format": {
+   "format": "Full 3D cartoon / stick-figure animated explainer, 9:16, no presenter, continuous VO + electronic music bed. This is the animated-shorts medium (cartoon characters in a 3D world) done as an explainer, not a story short."
+  }
+ },
+ "cast": {
+  "style": "Full 3D cartoon / stick-figure animated world; no presenter, no live footage. One recurring stick-figure man carries the whole 113s.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "The stick-figure man",
+    "kind": "cartoon 3D character",
+    "look": "White round head, brown hair, thin black stick limbs; black suit in the opening, orange shirt in the middle; same face and proportions in every shot",
+    "role": "The 'you' (Google) and the user; the continuity device - he walks through every set",
+    "voice": "None on screen; narrated by the VO",
+    "shots": [
+     2,
+     15,
+     16,
+     22,
+     27,
+     30,
+     31
+    ]
+   },
+   {
+    "id": "B",
+    "name": "iPhone character",
+    "kind": "cartoon 3D character",
+    "look": "White iPhone with arms and legs, purple 9:41 lock screen, Apple logo on the back",
+    "role": "Apple walks in and picks Gemini",
+    "voice": "None",
+    "shots": [
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "id": "C",
+    "name": "Truck driver",
+    "kind": "cartoon 3D character",
+    "look": "Stick figure with a blue cap in a truck cab",
+    "role": "Nvidia's GPU delivery",
+    "voice": "None",
+    "shots": [
+     8
+    ]
+   },
+   {
+    "id": "D",
+    "name": "Second stick figure (lab)",
+    "kind": "cartoon 3D character",
+    "look": "Stick figure with brown hair, light shirt, standing next to character A",
+    "role": "Witness to the quantum computer",
+    "voice": "None",
+    "shots": [
+     27
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Rainy night city with the blue Google tower",
+    "when": "Opening, and the Gemini city returns",
+    "look": "Deep blue/purple night, glowing windows, rain, neon",
+    "shots": [
+     1,
+     3,
+     4,
+     11,
+     14,
+     15,
+     25,
+     26,
+     30
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Workshop with pegboard tools and workbench",
+    "when": "'But how?' / chips beat",
+    "look": "Warm beige pegboard, blue stripe, workbench",
+    "shots": [
+     5,
+     6
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "NVIDIA warehouse and truck queue at night",
+    "when": "GPUs beat",
+    "look": "Dark blue night, lit warehouse door, white trucks",
+    "shots": [
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "TPU assembly lab",
+    "when": "'Tensor Processing Unit'",
+    "look": "Pale green walls, robotic arms, pedestal",
+    "shots": [
+     10
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "YouTube library building and bookshelf corridor",
+    "when": "Data / YouTube beat",
+    "look": "White classical facade, red carpet, tall bookshelves",
+    "shots": [
+     12,
+     13
+    ]
+   },
+   {
+    "id": "S6",
+    "where": "Gemini orb city (night diorama)",
+    "when": "Data, personal-data litany, Gemini reveal",
+    "look": "Purple starry sky, glowing orb, DATA gauge, neon rings",
+    "shots": [
+     11,
+     14,
+     15,
+     25,
+     26
+    ]
+   },
+   {
+    "id": "S7",
+    "where": "Android globe stage",
+    "when": "Android 7/10 beat",
+    "look": "Night sky, globe on gold pedestal, phone rows",
+    "shots": [
+     17,
+     18
+    ]
+   },
+   {
+    "id": "S8",
+    "where": "Teal Apple Store room",
+    "when": "iPhone picks Gemini",
+    "look": "Teal walls, Apple logos, wood floor, white table",
+    "shots": [
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "id": "S9",
+    "where": "Desk with corkboard, calendar, laptop, town map",
+    "when": "Time-travel / reconstruction beat",
+    "look": "Warm desk lamp light, sticky notes, 2015 calendar",
+    "shots": [
+     23,
+     24
+    ]
+   },
+   {
+    "id": "S10",
+    "where": "Quantum lab",
+    "when": "Quantum computer beat and closer",
+    "look": "Teal walls, golden chandelier machine, Google sign",
+    "shots": [
+     27,
+     28
+    ]
+   },
+   {
+    "id": "S11",
+    "where": "Race track with FINISH gantry",
+    "when": "'you own the AI race'",
+    "look": "Bright day, checkered gantry, grandstand",
+    "shots": [
+     29
+    ]
+   },
+   {
+    "id": "S12",
+    "where": "Living room, couch",
+    "when": "Final line",
+    "look": "Blue night room, warm lamp, takeout on the table",
+    "shots": [
+     31
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Gemini orb",
+    "note": "Glowing sphere with the Gemini star; reused across shots 11, 14, 15, 25, 26 - the same prop, not a new generation",
+    "shots": [
+     11,
+     14,
+     15,
+     25,
+     26
+    ]
+   },
+   {
+    "name": "TPU chip",
+    "note": "Green chip that assembles from fragments on the workbench, then appears on a pedestal",
+    "shots": [
+     6,
+     10
+    ]
+   },
+   {
+    "name": "500 HOURS / MINUTE counter",
+    "note": "Ticking number in the library corridor: 0 -> 470 -> 500; a moving number, shown counting, not printed",
+    "shots": [
+     13
+    ]
+   },
+   {
+    "name": "7 / 10 phone counter",
+    "note": "Phones fill in row by row under a '7 / 10' title; then 3 flip to iPhone",
+    "shots": [
+     17,
+     18
+    ]
+   },
+   {
+    "name": "2015 April 14 calendar",
+    "note": "Desk calendar flips backwards 2026 -> 2019 -> 2015; the time-travel visual for 'reconstruct what someone was doing years before AI existed'",
+    "shots": [
+     23
+    ]
+   },
+   {
+    "name": "Quantum computer",
+    "note": "Golden chandelier-like machine hanging in the lab; the closer's hero object",
+    "shots": [
+     27,
+     28
+    ]
+   },
+   {
+    "name": "App-icon ring",
+    "note": "Ring of Google product icons around the stick figure; blooms in shot 22, returns in shot 30",
+    "shots": [
+     22,
+     30
+    ]
+   },
+   {
+    "name": "Musk X-post card",
+    "note": "'Google will win the AI race in the West.' - the inciting post, shown as a phone UI card",
+    "shots": [
+     3,
+     4
+    ]
+   },
+   {
+    "name": "Newspapers",
+    "note": "'THE DAILY CIRCUIT - GOOGLE AI FAILS' / 'IS GOOGLE FINISHED?' flying over the night city in the hook",
+    "shots": [
+     1
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   },
+   {
+    "id": "text_092",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

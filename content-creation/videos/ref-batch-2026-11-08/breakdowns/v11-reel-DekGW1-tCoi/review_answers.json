@@ -1,0 +1,470 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-4.13",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "code_render": 0.12,
+    "ai_video": 0.08,
+    "live_action": 0.02,
+    "still_motion": 0.02,
+    "static_hold": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Clean 3D render: glasses are a stable 3D model with consistent soft shadow, no deformation or flicker across frames",
+    "Giant 'INVISIBLE' type is flat graphic type composited over the 3D scene, with a red strike line",
+    "No photographic noise; near-monochrome white/grey palette",
+    "Blueprint grid and axis labels are designed scene dressing, not a real screenshot"
+   ],
+   "description": "White void, camera tracks right across a 3D scene: wireframe glasses float over giant condensed type 'INVISIBLE' struck through with a red line; small serif text 'Your content is' appears beside it; faint blueprint grid lines and axis labels (XZ, X4) float in the background; a small dictionary-style definition of 'Video Editing' sits bottom-right. The hook beat.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "4.13-6.50",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.08,
+    "ai_video": 0.07,
+    "live_action": 0.02,
+    "screen_capture": 0.02,
+    "still_motion": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Column capital ornament stays geometrically identical across frames - a stable 3D model, not AI video (no morphing/flicker)",
+    "Soft consistent shadow under the capital; flat white void background",
+    "The 'UI screenshot' the tool flagged is the typeset dictionary definition block - designed text in the scene, not a real screenshot",
+    "No photographic texture or noise anywhere"
+   ],
+   "description": "A Corinthian column (3D model) rises bottom-left against a faint architectural blueprint background; bold type 'Structure Problem' sits centre; a small dictionary definition block for 'Structure' is typeset mid-frame. Camera pans right as the column grows.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "6.50-9.23",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.1,
+    "ai_video": 0.05,
+    "live_action": 0.02,
+    "still_motion": 0.02,
+    "static_hold": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Notepad paper, spiral binding and pens are stable 3D models with physically consistent soft shadows",
+    "Text sits ON the notepad surface as in-scene text, with the red oval drawn over 'Weak'",
+    "Geometry identical frame to frame; zero flicker or deformation",
+    "Clean high-key white, no photographic noise"
+   ],
+   "description": "Top-down 3D scene: a spiral notepad on a white surface with two pens top and bottom; italic serif text 'if your script is' writes onto the notepad, 'Weak' appears with a hand-drawn red oval circled around it; 'MOTION DESIGN' in grey condensed type fades in below.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "9.23-10.10",
+   "label_probs": {
+    "cg_3d": 0.7,
+    "still_motion": 0.15,
+    "code_render": 0.1,
+    "ai_video": 0.03,
+    "live_action": 0.02
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Same notepad and pen models as shot 3, geometry identical - this is a punch-in on the same scene, not a new shot",
+    "Whole frame moves as one rigid zoom, which is why the tool read it as still+pan/zoom",
+    "'USELESS' is flat composited title type, dark red (#7d0206)"
+   ],
+   "description": "Same notepad scene as shot 3, punch-in: 'USELESS' in huge dark-red condensed capitals slams in below the notepad. Only 0.87 s - a zoom/punch transition beat on the same 3D scene, not a new scene.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "10.10-12.80",
+   "label_probs": {
+    "cg_3d": 0.78,
+    "code_render": 0.1,
+    "ai_video": 0.07,
+    "live_action": 0.02,
+    "still_motion": 0.02,
+    "static_hold": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Magnifying glass is a stable 3D model - rim, handle and lens distortion stay consistent across frames",
+    "Brick wall is a flat designed texture, not a photograph",
+    "The lens reveal ('hides the Problem' visible only inside the glass) is a composited mask effect",
+    "No flicker, deformation or photographic noise"
+   ],
+   "description": "Dark-red condensed 'OVEREDITING' spans the top; a 3D magnifying glass slides across a grey brick wall; inside the lens, small text 'hides the Problem' is revealed. A small definition paragraph sits top-centre.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "12.80-14.83",
+   "label_probs": {
+    "cg_3d": 0.8,
+    "code_render": 0.1,
+    "ai_video": 0.05,
+    "live_action": 0.02,
+    "screen_capture": 0.02,
+    "still_motion": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Key is a stable 3D model - teeth, bow and shaft geometry identical across frames, consistent drop shadow",
+    "Corner brackets are flat graphic marks; 'STRUCTURE' is composited title type",
+    "The tool-flagged 'screenshot' is the typeset definition text block, not a real UI screenshot",
+    "No photographic noise; white void background"
+   ],
+   "description": "Huge dark-red 'STRUCTURE' with italic 'Solves it' beneath; an antique metal key (3D model) stands vertically right of centre inside corner-bracket marks; a dictionary definition of 'Structure' is typeset as a small text block on the left.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "14.83-18.57",
+   "label_probs": {
+    "cg_3d": 0.75,
+    "code_render": 0.15,
+    "ai_video": 0.05,
+    "live_action": 0.02,
+    "still_motion": 0.02,
+    "static_hold": 0.01
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Book cover is a clean 3D/card render with soft shadow, stable geometry",
+    "Dashed circle and pill button are flat vector-style graphics composited over the scene",
+    "'Want my' and '\"structure\"' are styled overlay text with pop-in entrances",
+    "No faces, no photographic material, no flicker"
+   ],
+   "description": "CTA: a white book/guide cover reading 'SCRIPT framework' in dark red sits inside a dashed circle; 'Want my' above it; a pill-shaped button reading '\"structure\"' pops in below. Slow zoom out to end.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Minimalist white 3D motion-design scene, bright high-key studio void, soft shadows, one hero 3D object, huge condensed typography, dark red accent, editorial blueprint details, 9:16 vertical",
+    "video_prompt": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps",
+    "video_prompt_en": "Slow camera pan/track across a clean white 3D scene; hero object drifts in with ease-in-out; giant condensed title text pops in with a scale pop; soft shadows; 30fps"
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No live camera: every shot is a virtual camera move inside a 3D scene - slow pan/track/dolly in all 7 shots, plus a punch-in zoom at 9.23s (shot 4, same scene as shot 3). No handheld shake; moves are smooth ease-in-out.",
+   "gear_guess": "3D render (Blender / Cinema 4D style) composited in an editor (After Effects style); no physical camera."
+  },
+  "lighting": {
+   "lighting_overall": "Bright high-key white void, soft frontal daylight, very soft drop shadows under objects, cool white. Near-monochrome; the only colour is the dark-red accent on punch words."
+  },
+  "grade": {
+   "grade_overall": "Near-monochrome white/grey/black with a single dark-red accent (#7d0206) for the punch words USELESS / OVEREDITING / STRUCTURE. Low saturation, normal contrast, lifted whites; clean editorial/architectural look."
+  },
+  "editing": {
+   "editing": "7 tool shots in 18.57s (2.65s average, 19.4 cuts/min), but shot 4 (0.87s) is a punch-in on the same scene as shot 3, so the real pace is 6 scenes, ~3.1s each. All transitions are hard cuts except the punch-in zoom. Cuts land on voice beats, not on the music beat (cuts_on_beat 0.167)."
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30fps, 18.57s. Instagram reel."
+  }
+ },
+ "cast": {
+  "style": "Minimalist white 3D motion design, editorial/architectural - no people, no faces, no live footage. One hero 3D object per scene + giant condensed typography + small dictionary-definition text blocks.",
+  "characters": [],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "White void studio (virtual 3D space)",
+    "when": "n/a",
+    "look": "Bright white, soft shadows, blueprint grid lines, dictionary text blocks",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Wireframe glasses (3D model)",
+    "note": "Floats over the INVISIBLE title",
+    "shots": [
+     1
+    ]
+   },
+   {
+    "name": "Corinthian column (3D model)",
+    "note": "Rises bottom-left against blueprint background",
+    "shots": [
+     2
+    ]
+   },
+   {
+    "name": "Spiral notepad + 2 pens (3D models)",
+    "note": "'if your script is Weak' written on it, red oval around Weak",
+    "shots": [
+     3,
+     4
+    ]
+   },
+   {
+    "name": "Magnifying glass + grey brick wall (3D models)",
+    "note": "Lens reveals 'hides the Problem'",
+    "shots": [
+     5
+    ]
+   },
+   {
+    "name": "Antique metal key (3D model)",
+    "note": "Stands vertical inside corner brackets under STRUCTURE",
+    "shots": [
+     6
+    ]
+   },
+   {
+    "name": "SCRIPT framework book/guide cover",
+    "note": "White cover, dark-red title, inside dashed circle; CTA prop",
+    "shots": [
+     7
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "scene"
+   },
+   {
+    "id": "text_004",
+    "kind": "label"
+   },
+   {
+    "id": "text_005",
+    "kind": "label"
+   },
+   {
+    "id": "text_006",
+    "kind": "label"
+   },
+   {
+    "id": "text_007",
+    "kind": "label"
+   },
+   {
+    "id": "text_008",
+    "kind": "label"
+   },
+   {
+    "id": "text_009",
+    "kind": "label"
+   },
+   {
+    "id": "text_010",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_011",
+    "kind": "label"
+   },
+   {
+    "id": "text_012",
+    "kind": "scene"
+   },
+   {
+    "id": "text_013",
+    "kind": "label"
+   },
+   {
+    "id": "text_014",
+    "kind": "label"
+   },
+   {
+    "id": "text_015",
+    "kind": "scene"
+   },
+   {
+    "id": "text_016",
+    "kind": "label"
+   },
+   {
+    "id": "text_018",
+    "kind": "label"
+   },
+   {
+    "id": "text_019",
+    "kind": "label"
+   },
+   {
+    "id": "text_022",
+    "kind": "label"
+   },
+   {
+    "id": "text_023",
+    "kind": "label"
+   },
+   {
+    "id": "text_024",
+    "kind": "label"
+   },
+   {
+    "id": "text_025",
+    "kind": "label"
+   },
+   {
+    "id": "text_028",
+    "kind": "label"
+   },
+   {
+    "id": "text_029",
+    "kind": "scene"
+   },
+   {
+    "id": "text_030",
+    "kind": "scene"
+   },
+   {
+    "id": "text_031",
+    "kind": "scene"
+   },
+   {
+    "id": "text_032",
+    "kind": "scene"
+   },
+   {
+    "id": "text_033",
+    "kind": "label"
+   },
+   {
+    "id": "text_034",
+    "kind": "label"
+   },
+   {
+    "id": "text_035",
+    "kind": "label"
+   },
+   {
+    "id": "text_036",
+    "kind": "label"
+   },
+   {
+    "id": "text_039",
+    "kind": "scene"
+   },
+   {
+    "id": "text_040",
+    "kind": "scene"
+   },
+   {
+    "id": "text_041",
+    "kind": "scene"
+   },
+   {
+    "id": "text_042",
+    "kind": "scene"
+   },
+   {
+    "id": "text_044",
+    "kind": "label"
+   },
+   {
+    "id": "text_043",
+    "kind": "label"
+   },
+   {
+    "id": "text_045",
+    "kind": "scene"
+   },
+   {
+    "id": "text_046",
+    "kind": "scene"
+   },
+   {
+    "id": "text_047",
+    "kind": "scene"
+   },
+   {
+    "id": "text_048",
+    "kind": "label"
+   },
+   {
+    "id": "text_050",
+    "kind": "label"
+   },
+   {
+    "id": "text_051",
+    "kind": "label"
+   },
+   {
+    "id": "text_053",
+    "kind": "label"
+   },
+   {
+    "id": "text_054",
+    "kind": "label"
+   },
+   {
+    "id": "text_055",
+    "kind": "label"
+   },
+   {
+    "id": "text_056",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_057",
+    "kind": "label"
+   },
+   {
+    "id": "text_059",
+    "kind": "huazi"
+   }
+  ],
+  "missed": []
+ }
+}

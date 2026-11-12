@@ -1,0 +1,42 @@
+{
+  "assumptions": [
+    "His v2 script is the shooting script \u2014 VO lines kept verbatim; only formatted into the pipeline's beat structure.",
+    "Voice = Kokoro TTS af_heart placeholder until he records his own voice (his standing plan).",
+    "Media from the Nov 7 hand-built TeraFab video (17 real assets, credited) is reusable where it fits; asset-hunter will re-vet and fill gaps, incl. evidence shots.",
+    "New design system from the stack (Anton/Archivo Black hero, Inter 800 captions, marker-sweep highlights, evidence cards, -14 LUFS) \u2014 this is a fresh build, not a re-render of the Nov 7 video."
+  ],
+  "decisions": [
+    "Hook = his own hook (scored 10/10, see 01-script/hooks.md).",
+    "Beat 4 keeps the verified fixed line ('makes today \u2014 a line it took TSMC nearly forty years to be able to build').",
+    "Film length follows the real VO (~48-54s), not the script's 60s guess \u2014 the 11s question from Nov 8 is answered by the VO timing, not by padding."
+  ],
+  "slug": "terafab-pipeline",
+  "source": "Abhiram's script v2 (script-draft-v2.md, 2026-11-07), run through the video-pipeline stack",
+  "stage": "done",
+  "stages": {
+    "asset-hunter": "pending",
+    "claim-verifier": "done",
+    "gate-a": "pending \u2014 waiting for Abhiram's approval",
+    "gate-b": "pending",
+    "hyperframes-build": "pending",
+    "raw-to-script": "done",
+    "storyboard-builder": "pending",
+    "video-design-system": "pending",
+    "video-qa-gate": "pending"
+  },
+  "title": "TeraFab \u2014 Musk builds his own chip factory",
+  "out": {
+    "final": "out/final.mp4 (49.4 MB, 49.73s, 1080x1920, 30fps, -14.0 LUFS)",
+    "light": "out/final-light.mp4 (9.6 MB)",
+    "qa": "07-qa/qa-report.md",
+    "publish_pack": "out/publish-pack.md"
+  },
+  "qa": {
+    "loudness_lufs": -14.0,
+    "peak_db": -1.4,
+    "black_frames": 0,
+    "frozen_frames": 0,
+    "transcript": "word order exact",
+    "fix_loops": 1
+  }
+}

@@ -1,0 +1,1001 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-2119573376230392164.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-2119573376230392164.mp4</h1>
+<p><b>Verdict</b>: Mixed production: live action 40% + AI-generated video 38% + 3D render 18% + still image + pan/zoom 4%; overlays: styled text, text labels, static graphics, static sticker, subtitles, title (composited in code / an editor); real material used: live footage (29.8s), UI screenshot (11.1s); audio: voice + 69 sound effects; packaging: 87 subtitle lines, styled text ×3, text labels ×131, stickers / GIFs ×2, 63 sound effects land on text / sticker pops</p>
+<ul>
+<li>74.032s · 1080×1920 · 23.976fps · 9:16; 35 shots, 2.11s average; transitions: cut×30, jump cut×4</li>
+<li>Confidence (duration-weighted) 60%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 35/35 shots by eye; merged into the verdict</li>
+<li>Remake: 11 AI video shots + 5 3D render shots → 14 generation units, 14 Seedance 2.5 calls; live action 17 shots → 1 scene, 4 camera setups; still-image move / static frame 2 shots → rebuilt locally (see “Remake plan”)</li>
+<li>⚠️ 21 open questions, see “Open questions” first: Shot #1 (0.0–2.6s): live action at only 56% confidence, runner-up ai_video</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.402;background:rgb(46,160,67)' title='live action'>live action 40%</div><div class='bar' style='flex:0.384;background:rgb(217,70,239)' title='AI-generated video'>AI-generated video 38%</div><div class='bar' style='flex:0.176;background:rgb(14,165,233)' title='3D render'>3D render 18%</div><div class='bar' style='flex:0.038;background:rgb(168,85,247)' title='still image + pan/zoom'>still image + pan/zoom 4%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<ul>
+<li>No cast extracted (needs the VLM whole-video pass, or an agent filling top-level <code>cast</code> in <code>review_answers.json</code>); shots where the face detector saw a face (person or character): #1, #3, #4, #5, #6, #7, #8, #9, #10, #11, #12, #13, #14, #15, #16, #17, #18, #19, #20, #22, #23, #24, #25, #26, #27, #28, #29, #30, #32, #33, #34, #35</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -19.6 dBFS, peak -2.4 dBFS; sound runs across cuts, laid in post as one bed (background changes 8.4dB at cuts vs 6.9dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>78% of the duration; pitch about 137.8Hz (male-leaning); sung</li>
+<li>Source: to confirm (tts 43%, human_recording 43%, ai_video_native 14%)</li>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (69)</p>
+<details><summary>all 60 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.93s</td><td>ding</td><td>text label &quot;HONEYPOT&quot; appears</td><td>subtitle &quot;MOSTIMPORTANT&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.45s</td><td>whoosh</td><td>text label &quot;CHEATED&quot; appears</td><td>text label &quot;CHEATED&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.96s</td><td>ding</td><td>text label &quot;ON HIS WIFE&quot; appears</td><td>text label &quot;ON HIS WIFE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.81s</td><td>pop</td><td>text label &quot;THAT JENSEN&quot; appears</td><td>text label &quot;THAT JENSEN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.36s</td><td>whoosh</td><td>text label &quot;WAS HAUING&quot; appears</td><td>text label &quot;WAS HAUING&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.09s</td><td>ding</td><td>text label &quot;AN AFFAIR WITH&quot; appears</td><td>text label &quot;IS NAMED&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.00s</td><td>ding</td><td>text label &quot;ALICE HUANG&quot; appears</td><td>text label &quot;ALICE HUANG&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.00s</td><td>whoosh</td><td>text label &quot;EXECUTIUE&quot; appears</td><td>text label &quot;EXECUTIUE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.34s</td><td>ding</td><td>text label &quot;AT A SINGAPORE&quot; appears</td><td>text label &quot;AT A SINGAPORE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>15.29s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>15.64s</td><td>whoosh</td><td>—</td><td>text label &quot;FROM NUIDIA.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>16.43s</td><td>pop</td><td>text label &quot;MEGASPEED&quot; appears</td><td>subtitle &quot;MEGASPEED.AI&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.05s</td><td>whoosh</td><td>text label &quot;山&quot; appears</td><td>subtitle &quot;THE JERUSALEM PO&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.45s</td><td>ding</td><td>text label &quot;TO A-US&quot; appears</td><td>text label &quot;TO A-US&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.95s</td><td>pop</td><td>text label &quot;TNTELLTGENCE&quot; appears</td><td>subtitle &quot;G&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.07s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>21.51s</td><td>pop</td><td>—</td><td>text label &quot;TOP SPY AGENCY&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>21.94s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>22.46s</td><td>whoosh</td><td>text label &quot;WITH A MISSION&quot; appears</td><td>text label &quot;WITH A MISSION&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.43s</td><td>whoosh</td><td>text label &quot;TO JENSEN.&quot; appears</td><td>text label &quot;TO JENSEN.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.57s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>26.33s</td><td>whoosh</td><td>text label &quot;TRYING TO&quot; appears</td><td>text label &quot;TRYING TO&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>27.38s</td><td>hit</td><td>text label &quot;WHAT BEIJING&quot; appears</td><td>text label &quot;WHAT BEIJING&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>29.71s</td><td>ding</td><td>text label &quot;INUIDIOUS&quot; appears</td><td>text label &quot;INUIDIOUS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>30.46s</td><td>whoosh</td><td>text label &quot;RESTRICTED&quot; appears</td><td>text label &quot;RESTRICTED&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>31.92s</td><td>ding</td><td>text label &quot;TECHNOLOGY&quot; appears</td><td>subtitle &quot;BUILTIN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>33.49s</td><td>whoosh</td><td>text label &quot;NUIDIA AI CHIPS &quot; appears</td><td>subtitle &quot;WHAT CHINA CAN B&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.46s</td><td>whoosh</td><td>text label &quot;LICENSEONLY&quot; appears</td><td>subtitle &quot;H200&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.48s</td><td>ding</td><td>text label &quot;TO BUY.&quot; appears</td><td>text label &quot;TO BUY.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.87s</td><td>whoosh</td><td>—</td><td>text label &quot;AND WHO&quot;S&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>37.02s</td><td>pop</td><td>text label &quot;AND WHO&quot;S&quot; appears</td><td>text label &quot;AND WHO&quot;S&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>37.53s</td><td>ding</td><td>—</td><td>text label &quot;LOUDEST&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>37.99s</td><td>whoosh</td><td>—</td><td>text label &quot;UOICE IN&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>39.08s</td><td>whoosh</td><td>text label &quot;SAYTNG&quot; appears</td><td>subtitle &quot;FORTUNE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>41.95s</td><td>whoosh</td><td>text label &quot;DAVIDFRIEDBERG&quot; appears</td><td>subtitle &quot;PRESIDENT&#x27;S COUN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.27s</td><td>ding</td><td>text label &quot;SCIENCE&quot; appears</td><td>text label &quot;SCIENCE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>44.59s</td><td>whoosh</td><td>text label &quot;COUNCIL.&quot; appears</td><td>text label &quot;COUNCIL.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>45.40s</td><td>whoosh</td><td>—</td><td>text label &quot;THE DOTS.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>46.37s</td><td>ding</td><td>text label &quot;FAIR,&quot; appears</td><td>text label &quot;FAIR,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.67s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>48.05s</td><td>ding</td><td>text label &quot;&#x27;groundless&#x27;&quot; appears</td><td>subtitle &quot;SOUTH CHINA MORN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.62s</td><td>ding</td><td>text label &quot;TS-DENYTNG&quot; appears</td><td>text label &quot;TS-DENYTNG&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.97s</td><td>pop</td><td>text label &quot;EUERYTHTNG.&quot; appears</td><td>text label &quot;EUERYTHTNG.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.49s</td><td>ding</td><td>text label &quot;Chinese spy plot&quot; appears</td><td>subtitle &quot;ABC7NEWS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.99s</td><td>ding</td><td>text label &quot;SAYS THAT NO&quot; appears</td><td>text label &quot;SAYS THAT NO&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>50.64s</td><td>ding</td><td>text label &quot;WERE SHARED.&quot; appears</td><td>text label &quot;WERE SHARED.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>51.63s</td><td>ding</td><td>text label &quot;MEAN.&quot; appears</td><td>text label &quot;MEAN.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>52.34s</td><td>ding</td><td>text label &quot;JENSEN&quot; appears</td><td>text label &quot;JENSEN&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>52.69s</td><td>ding</td><td>text label &quot;WAS PLAYING&quot; appears</td><td>text label &quot;WAS PLAYING&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>53.23s</td><td>pop</td><td>text label &quot;40 CHESS&quot; appears</td><td>text label &quot;40 CHESS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>56.27s</td><td>ding</td><td>text label &quot;USTNG HER&quot; appears</td><td>text label &quot;USTNG HER&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>57.18s</td><td>whoosh</td><td>text label &quot;BUT WE*RE NOT&quot; appears</td><td>text label &quot;BUT WE*RE NOT&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>57.84s</td><td>ding</td><td>—</td><td>text label &quot;GOTNG TO&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>58.19s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>58.39s</td><td>ding</td><td>text label &quot;ANYTHTNG&quot; appears</td><td>text label &quot;ANYTHTNG&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>61.51s</td><td>whoosh</td><td>styled text &quot;USA&quot; appears</td><td>styled text &quot;USA&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>61.87s</td><td>ding</td><td>text label &quot;AND CHINA OUER&quot; appears</td><td>text label &quot;AND CHINA OUER&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.08s</td><td>ding</td><td>styled text &quot;CHINA&quot; appears</td><td>styled text &quot;CHINA&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>62.57s</td><td>ding</td><td>text label &quot;WHO BUILDS&quot; appears</td><td>text label &quot;WHO BUILDS&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>63.09s</td><td>whoosh</td><td>text label &quot;THE MOST&quot; appears</td><td>text label &quot;THE MOST&quot; appears</td><td>deterministic_anchored</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+<ul>
+<li>Separated stems: <code>stems/original.wav</code> (original), <code>stems/vocals.wav</code> (dry voice; transient sound effects land here too), <code>stems/music.wav</code> (music + ambience)</li>
+</ul>
+<div class='stems'><div>original: <audio controls preload='none' src='stems/original.wav'></audio></div><div>dry voice: <audio controls preload='none' src='stems/vocals.wav'></audio></div><div>music + ambience: <audio controls preload='none' src='stems/music.wav'></audio></div></div>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Framing: shot size medium close-up 48%, medium shot 31%, close-up 22%; subject is a face (shot size from face height)</li>
+<li>Camera: moving camera (gimbal / handheld pan) 94%, handheld 6%; typical move push-in</li>
+<li>Lighting: soft frontal light (flat light). Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.3:1 (0.4 stops); hard light (sharp shadow edge); colour temperature neutral (about 5000K); background slightly soft</li>
+<li>Grade: dark and desaturated (cinematic); normal saturation, normal contrast, normal blacks, overall cool</li>
+<li>Editing: 27.6 cuts per minute, 1.75s average live-action shot; 5 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 60%; 25% of cuts land in pauses of the speech</li>
+<li>Format: talking head (face as subject 87%, objects / hands as subject 13%, handheld 100%)</li>
+</ul>
+<p><b>Shooting plan for the remake</b></p>
+<ol>
+<li>Format: talking head</li>
+<li>Framing: mostly medium close-up</li>
+<li>Camera: moving camera (gimbal / handheld pan) 94%, handheld 6%; typical move push-in</li>
+<li>Lighting: soft frontal light (flat light) — a large source from the camera side, almost no shadow on the subject: facing a window, a ring light, or a big softbox behind the camera</li>
+<li>Editing: 27.6 cuts per minute, 1.75s average live-action shot; 5 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 60%; 25% of cuts land in pauses of the speech</li>
+</ol>
+<p>Gear:</p>
+<ul>
+<li>18-inch ring light or a diffused LED panel just behind and above the phone</li>
+<li>or face a window by day, window behind the camera</li>
+<li>Note: background slightly soft</li>
+</ul>
+<details><summary>Per-item measurements and image readings (6)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>moving camera (gimbal / handheld pan)</td><td>measured</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>hard light (sharp shadow edge)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>neutral (about 5000K)</td><td>measured</td></tr><tr><td>Grade</td><td>colour grade</td><td>dark and desaturated (cinematic)</td><td>measured</td></tr><tr><td>Format</td><td>video format</td><td>talking head</td><td>measured</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>87 subtitle lines (middle/top, up to 5 rows): white text, line height 2.1%; entrance: hard in×52, scale pop×16, fade in×8, type-on×4, slide in×2; keywords change colour as they are spoken</li>
+<li>styled text ×3 (large size, pop-in entrance): &quot;Nvidia Board t&quot;, &quot;USA&quot;, &quot;CHINA&quot;</li>
+<li>text label ×131: &quot;CHINESE HONEYP&quot;, &quot;HONEYPOT&quot;, &quot;HONEYPOT&quot;, &quot;CHEATED&quot;, &quot;ON HIS WIFE&quot;, &quot;THIS GETS INSA&quot; …</li>
+<li>Stickers / GIFs: static sticker / image ×2</li>
+<li>SFX hits on: text label in ×50, subtitle in ×11, styled text in ×2</li>
+<li>Placed by spoken line ×6 (with new wording they follow the line, not the old second): text label &quot;ALICE HUANG&quot; → 2.0s into &quot;Chinesebusinesswom&quot;, on &quot;alicehuang&quot;, text label &quot;BY CHINA&#x27;S&quot; → 0.8s after &quot;Chinesebusinesswom&quot;, on &quot;bychinas&quot;, text label &quot;SAYS THAT NO&quot; → 0.5s after &quot;Megaspeed has prev&quot;, on &quot;sthat&quot; …</li>
+<li>2 persistent layers (unchanged across cuts: lay each on once for its span, not per shot): static sticker / image 40.9–44.9s, static sticker / image 59.8–64.2s</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.30–0.80s</td><td>subtitle</td><td>THE CEO OF THE</td><td>white text, line height 2.1% (about 41px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>0.50–2.60s</td><td>subtitle</td><td>AliceHu</td><td>white text, line height 1.7% (about 33px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>0.50–3.10s</td><td>text label</td><td>CHINESE ⏎ HONEYPOT</td><td>white text, black outline, bold, line height 4.8% (about 92px)</td><td>slide out</td><td>—</td></tr><tr><td>1.00–1.10s</td><td>subtitle</td><td>MOSTIMPORTANT</td><td>white text, line height 2.1% (about 41px)</td><td>hard in</td><td>ding</td></tr><tr><td>1.00–1.10s</td><td>text label</td><td>HONEYPOT</td><td>white text, bold, line height 4.8% (about 92px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.10–1.70s</td><td>subtitle</td><td>COMPANY IN</td><td>white text, line height 2.5% (about 48px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>1.70–2.50s</td><td>subtitle</td><td>THE WORLD</td><td>white text, line height 2.3% (about 45px)</td><td>hard in</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>subtitle</td><td>JUST ADMITTED</td><td>white text, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–3.10s</td><td>text label</td><td>HONEYPOT</td><td>white text, black outline, bold, line height 6.4% (about 122px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>2.60–3.20s</td><td>subtitle</td><td>THAT HE</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.50–3.60s</td><td>text label</td><td>CHEATED</td><td>white text, keywords highlighted in red, line height 2.4% (about 46px)</td><td>hard out</td><td>whoosh</td></tr><tr><td>3.90–4.80s</td><td>text label</td><td>ON HIS WIFE</td><td>red text, red box, keywords highlighted in white, line height 2.6% (about 50px)</td><td>slide in / hard out</td><td>ding</td></tr><tr><td>5.00–6.60s</td><td>text label</td><td>THIS GETS INSANE</td><td>black text, line height 2.1% (about 41px)</td><td>pop (bounces / changes colour midway)</td><td>—</td></tr><tr><td>5.50–6.10s</td><td>subtitle</td><td>www.invetec.com</td><td>white text, white box, line height 3.0% (about 58px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>5.50–5.60s</td><td>subtitle</td><td>N</td><td>grey text, line height 3.1% (about 60px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.00–7.80s</td><td>text label</td><td>SO THE WOMAN</td><td>white text, line height 2.3% (about 45px)</td><td>hard out</td><td>—</td></tr><tr><td>7.80–8.40s</td><td>text label</td><td>THAT JENSEN</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>7.90–8.80s</td><td>subtitle</td><td>KRI</td><td>grey text, keywords highlighted in white, line height 1.3% (about 25px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>8.00–8.20s</td><td>subtitle</td><td>ultu</td><td>white text, keywords highlighted in black, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.40–8.70s</td><td>text label</td><td>WAS HAUING</td><td>white text, line height 2.8% (about 54px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>AN AFFAIR WITH</td><td>white text, line height 2.1% (about 41px)</td><td>hard in</td><td>—</td></tr><tr><td>9.10–9.70s</td><td>text label</td><td>IS NAMED</td><td>white text, line height 2.4% (about 46px)</td><td>hard out</td><td>ding</td></tr><tr><td>10.00–10.80s</td><td>text label</td><td>ALICE HUANG</td><td>white text, line height 2.1% (about 41px)</td><td>hard out</td><td>ding</td></tr><tr><td>10.80–11.40s</td><td>text label</td><td>SAME LAST</td><td>white text, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.40–11.80s</td><td>text label</td><td>NAME.</td><td>white text, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>12.00–12.20s</td><td>text label</td><td>NO RELATION.</td><td>white text, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>12.10–12.60s</td><td>text label</td><td>SHE&#x27;S AN</td><td>white text, line height 2.4% (about 46px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>12.90–13.40s</td><td>text label</td><td>EXECUTIUE</td><td>white text, line height 2.3% (about 45px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>13.40–13.70s</td><td>text label</td><td>AT A SINGAPORE</td><td>white text, line height 2.1% (about 41px)</td><td>—</td><td>ding</td></tr><tr><td>13.90–14.10s</td><td>text label</td><td>COMPANY</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.70s</td><td>text label</td><td>THAT BUYS</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>14.90–15.10s</td><td>text label</td><td>A TON OF CHIPS</td><td>grey text, line height 2.3% (about 45px)</td><td>hard out</td><td>—</td></tr><tr><td>15.50–16.30s</td><td>text label</td><td>FROM NUIDIA.</td><td>grey text, white outline, line height 2.3% (about 45px)</td><td>—</td><td>whoosh</td></tr><tr><td>16.30–16.60s</td><td>subtitle</td><td>MEGASPEED.AI</td><td>black text, bold, line height 1.5% (about 28px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>16.30–17.00s</td><td>text label</td><td>MEGASPEED</td><td>white text, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>16.30–16.90s</td><td>text label</td><td>WELL .</td><td>white text, line height 2.7% (about 51px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>16.90–17.40s</td><td>text label</td><td>ACCORDTNG</td><td>black text, line height 2.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>17.00–18.70s</td><td>subtitle</td><td>THE JERUSALEM POST</td><td>grey text, black box, keywords highlighted in white, line height 1.6% (about 30px)</td><td>fade out</td><td>whoosh</td></tr><tr><td>17.00–19.10s</td><td>subtitle</td><td>Nvidia CEO targeted by Chinese- ⏎ recrui</td><td>white text, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–19.10s</td><td>subtitle</td><td>ChinesebusinesswomanAliceHuang,alsoknown</td><td>white text, black outline, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–19.10s</td><td>subtitle · follows an object</td><td>relationshipwithandgatherinformationonth</td><td>white text, line height 1.9% (about 36px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–18.60s</td><td>subtitle</td><td>FollowusonGoogle</td><td>white text, keywords highlighted in black, line height 2.0% (about 38px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–17.60s</td><td>text label</td><td>山</td><td>white text, keywords highlighted in black, line height 1.6% (about 31px)</td><td>hard in</td><td>—</td></tr><tr><td>17.00–18.60s</td><td>subtitle</td><td>BerlinGPU Technology Conference(GTC)onOc</td><td>white text, line height 1.6% (about 31px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>17.00–18.70s</td><td>text label</td><td>(photoCredit:SEANGALLUP ⏎ GETTYIMAGES)</td><td>grey text, keywords highlighted in black, line height 1.3% (about 26px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>17.40–18.00s</td><td>text label</td><td>TO A-US</td><td>black text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>18.00–18.20s</td><td>subtitle</td><td>G</td><td>white text, line height 1.6% (about 30px)</td><td>hard in</td><td>pop</td></tr><tr><td>18.00–18.50s</td><td>text label</td><td>TNTELLTGENCE</td><td>grey text, line height 2.0% (about 39px)</td><td>hard in</td><td>—</td></tr><tr><td>18.10–18.60s</td><td>text label</td><td>MEMO.</td><td>black text, line height 2.1% (about 41px)</td><td>hard out</td><td>—</td></tr><tr><td>19.00–19.90s</td><td>text label</td><td>ALICE HUANG</td><td>white text, line height 2.5% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>19.90–21.40s</td><td>text label</td><td>BY CHINA&#x27;S</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.40–22.50s</td><td>text label</td><td>TOP SPY AGENCY</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>22.50–23.40s</td><td>text label</td><td>WITH A MISSION</td><td>white text, line height 2.2% (about 43px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>23.40–24.30s</td><td>text label</td><td>TO GET CLOSE</td><td>black text, white outline, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>24.30–24.80s</td><td>text label</td><td>TO JENSEN.</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>25.00–28.60s</td><td>text label</td><td>河路</td><td>grey text, keywords highlighted in blue, line height 1.4% (about 27px)</td><td>hard in / shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>25.00–25.80s</td><td>text label</td><td>WELL. U.S</td><td>white text, black outline, line height 2.5% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>25.80–26.40s</td><td>text label</td><td>INTELLIGENCE</td><td>white text, line height 2.1% (about 41px)</td><td>—</td><td>—</td></tr><tr><td>26.40–26.70s</td><td>text label</td><td>TRYING TO</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>27.00–27.40s</td><td>text label</td><td>WORK OUT</td><td>white text, line height 2.3% (about 45px)</td><td>hard in</td><td>—</td></tr><tr><td>27.40–28.30s</td><td>text label</td><td>WHAT BEIJING</td><td>white text, keywords highlighted in white, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>hit</td></tr><tr><td>27.90–28.70s</td><td>subtitle</td><td>合和平里</td><td>blue text, line height 1.8% (about 35px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>28.30–28.90s</td><td>text label</td><td>WANTED,</td><td>grey text, line height 2.3% (about 45px)</td><td>hard out</td><td>—</td></tr><tr><td>29.00–29.10s</td><td>text label</td><td>BUT LET&#x27;S</td><td>red text, line height 2.6% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.50–29.60s</td><td>text label</td><td>ABOUT IT.</td><td>black text, line height 2.4% (about 46px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>29.80–30.30s</td><td>text label</td><td>INUIDIOUS</td><td>grey text, white outline, line height 2.1% (about 41px)</td><td>pop / hard out</td><td>ding</td></tr><tr><td>29.90–31.90s</td><td>subtitle</td><td>Q1XXG4-P</td><td>white text, grey outline, line height 4.1% (about 78px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>30.50–31.90s</td><td>text label</td><td>RESTRICTED</td><td>white text, line height 2.3% (about 45px)</td><td>pop / hard out</td><td>whoosh</td></tr><tr><td>30.90–31.30s</td><td>text label</td><td>上</td><td>black text, orange outline, line height 1.2% (about 22px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>31.90–33.50s</td><td>subtitle</td><td>BUILTIN</td><td>grey text, black box, keywords highlighted in white, line height 1.6% (about 30px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>31.90–33.60s</td><td>subtitle</td><td>A GuidetoHowAmerica</td><td>white text, line height 3.2% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>31.90–33.60s</td><td>subtitle</td><td>Controls Nvidia Chip Exports</td><td>white text, line height 4.5% (about 87px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>31.90–33.60s</td><td>subtitle</td><td>to China</td><td>white text, line height 3.4% (about 65px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>31.90–32.50s</td><td>text label</td><td>TECHNOLOGY</td><td>black text, white outline, gradient, bold, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.00–33.10s</td><td>subtitle</td><td>Inside the evolving export-control syste</td><td>white text, line height 2.3% (about 45px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>32.50–32.60s</td><td>subtitle</td><td>Nvidia&#x27;s advanced Al chipsreachChineseda</td><td>white text, white outline, line height 2.2% (about 42px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.50–33.00s</td><td>text label</td><td>THATAMERICA</td><td>white text, keywords highlighted in black, line height 2.1% (about 41px)</td><td>hard in</td><td>—</td></tr><tr><td>32.60–33.10s</td><td>text label</td><td>HAS</td><td>white text, line height 2.5% (about 48px)</td><td>hard out</td><td>—</td></tr><tr><td>33.40–33.60s</td><td>text label</td><td>OURGOUERNMENT</td><td>white text, line height 2.1% (about 41px)</td><td>hard in</td><td>—</td></tr><tr><td>33.50–37.20s</td><td>subtitle</td><td>WHAT CHINA CAN BUY</td><td>white text, line height 3.3% (about 63px)</td><td>pop / hard out</td><td>whoosh</td></tr><tr><td>33.50–37.20s</td><td>text label</td><td>NUIDIA AI CHIPS UNDER US EXPORT RULES</td><td>black text, grey outline, bold, line height 1.8% (about 35px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>33.50–37.20s</td><td>subtitle</td><td>SOURCE:AP  ⏎  US COMMERCE DEPT RULE,JAN</td><td>white text, line height 1.6% (about 30px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>33.80–37.20s</td><td>subtitle</td><td>RUBIN</td><td>white text, line height 3.1% (about 60px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>33.80–37.20s</td><td>subtitle</td><td>BLOCKED</td><td>red text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>34.00–34.10s</td><td>text label</td><td>DECIDES</td><td>white text, line height 2.3% (about 45px)</td><td>hard out</td><td>—</td></tr><tr><td>34.50–37.20s</td><td>subtitle</td><td>BLACKWELL</td><td>white text, line height 3.0% (about 59px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>34.50–37.20s</td><td>subtitle</td><td>BLOCKED</td><td>white text, line height 2.3% (about 44px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>34.50–35.60s</td><td>text label</td><td>CHINA</td><td>white text, keywords highlighted in white, line height 2.4% (about 46px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>35.50–37.20s</td><td>subtitle</td><td>H200</td><td>white text, line height 3.0% (about 57px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>35.50–37.20s</td><td>text label</td><td>LICENSEONLY</td><td>yellow text, black outline, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>36.00–36.40s</td><td>text label</td><td>IS EUEN</td><td>white text, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>36.40–36.70s</td><td>text label</td><td>TO BUY.</td><td>black text, white outline, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>37.00–37.20s</td><td>text label</td><td>AND WHO&quot;S</td><td>white text, line height 2.5% (about 48px)</td><td>hard in / hard out</td><td>whoosh, pop</td></tr><tr><td>37.40–37.60s</td><td>text label</td><td>LOUDEST</td><td>black text, white outline, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>38.00–38.40s</td><td>text label</td><td>UOICE IN</td><td>black text, white outline, line height 2.3% (about 45px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>38.20–39.20s</td><td>subtitle</td><td>May 22, 2025, 3:13 AM ET</td><td>white text, line height 1.6% (about 30px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>38.40–39.00s</td><td>text label</td><td>WASHINGTON</td><td>white text, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.00–40.60s</td><td>subtitle</td><td>FORTUNE</td><td>grey text, black box, keywords highlighted in white, line height 1.8% (about 34px)</td><td>pop / fade out (bounces / changes colour midway)</td><td>whoosh</td></tr><tr><td>39.00–40.80s</td><td>subtitle</td><td>POLITICS·NVIDIA</td><td>white text, grey outline, keywords highlighted in grey, line height 1.5% (about 28px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>39.00–40.80s</td><td>subtitle</td><td>Jensen Huang blasts U.s. curbs on the sa</td><td>white text, line height 2.6% (about 51px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>39.00–40.80s</td><td>subtitle</td><td>a failure&#x27;</td><td>black text, line height 2.3% (about 45px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>39.00–40.80s</td><td>subtitle</td><td>ByStuartDyos ⏎ Weekend News Fellow ⏎ May</td><td>white text, line height 1.6% (about 30px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>39.00–40.80s</td><td>subtitle</td><td>Follow</td><td>white text, keywords highlighted in grey, line height 1.6% (about 30px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>39.00–39.50s</td><td>text label</td><td>SAYTNG</td><td>black text, bold, line height 2.2% (about 42px)</td><td>hard in</td><td>—</td></tr><tr><td>39.50–40.80s</td><td>text label</td><td>THOSE RULES?</td><td>grey text, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.50–40.80s</td><td>subtitle</td><td>口</td><td>white text, bold, line height 1.8% (about 35px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>40.80–41.20s</td><td>text label</td><td>OUR BOY</td><td>black text, white outline, line height 2.4% (about 46px)</td><td>hard out</td><td>—</td></tr><tr><td>41.20–41.60s</td><td>text label</td><td>JENSEN.</td><td>white text, line height 2.4% (about 46px)</td><td>hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>PRESIDENT&#x27;S COUNCIL OF ADUISORS ⏎ ON SCI</td><td>white text, line height 2.3% (about 43px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>FIRST MEMBERS,NAMED MARCH 2026</td><td>black text, line height 1.7% (about 33px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>MARCANDREESSEN</td><td>black text, white outline, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>text label</td><td>DAVIDFRIEDBERG</td><td>black text, white outline, bold, line height 1.8% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>SERGEY BRIN</td><td>white text, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>JENSEN HUANG</td><td>black text, yellow box, line height 2.1% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>SAFRA CATZ</td><td>black text, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>text label</td><td>JOHN MARTINIS</td><td>black text, white outline, bold, line height 2.0% (about 39px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>MICHAEL DELL</td><td>white text, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>text label</td><td>BOB MUMGAARD</td><td>black text, white outline, bold, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>text label</td><td>LISA SU</td><td>grey text, keywords highlighted in white, line height 2.3% (about 44px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.90–45.00s</td><td>subtitle</td><td>JACOB DEWITTE</td><td>white text, white outline, bold, line height 1.9% (about 37px)</td><td>hard in / hard out</td><td>—</td></tr></tbody></table>
+</details>
+<p><b>Stickers / GIFs / picture-in-picture</b></p>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Position</th><th>Motion</th><th>Confidence</th><th>Crop</th></tr></thead><tbody><tr><td>40.90–44.90s</td><td>static sticker / image</td><td>x45% y86% w20% h9%</td><td>static</td><td>medium（unchanged across a cut）</td><td><img src="packaging/sticker_01.jpg" alt="sticker_01" loading="lazy"></td></tr><tr><td>59.80–64.20s</td><td>static sticker / image</td><td>x5% y51% w15% h9%</td><td>static</td><td>medium（unchanged across a cut）</td><td><img src="packaging/sticker_02.jpg" alt="sticker_02" loading="lazy"></td></tr></tbody></table>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>19.00s</td><td>text label &quot;ALICE HUANG&quot;</td><td>2.0s into &quot;Chinesebusinesswom&quot;, on &quot;alicehuang&quot;</td></tr><tr><td>19.90s</td><td>text label &quot;BY CHINA&#x27;S&quot;</td><td>0.8s after &quot;Chinesebusinesswom&quot;, on &quot;bychinas&quot;</td></tr><tr><td>40.90s</td><td>static sticker / image</td><td>0.1s after &quot;ByStuartDyos Weeke&quot;</td></tr><tr><td>50.00s</td><td>text label &quot;SAYS THAT NO&quot;</td><td>0.5s after &quot;Megaspeed has prev&quot;, on &quot;sthat&quot;</td></tr><tr><td>56.00s</td><td>styled text &quot;Nvidia Board t&quot;</td><td>0.0s into &quot;Jensen Huang,who s&quot;</td></tr><tr><td>59.80s</td><td>static sticker / image</td><td>0.1s after &quot;Jensen Huang,who s&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>11 AI video shots + 5 3D render shots → 14 generation units, 14 Seedance 2.5 calls; live action 17 shots → 1 scene, 4 camera setups; still-image move / static frame 2 shots → rebuilt locally</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 16 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 14 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, sticker, styled text on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#2</td><td>2.6–3.6s</td><td>1.0s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 2&#x27;s first frame (shots/shot_002_first.jpg)</td></tr><tr><td>G2</td><td>#7–#8</td><td>7.2–11.8s</td><td>4.6s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 7&#x27;s first frame (shots/shot_007_first.jpg)</td></tr><tr><td>G3</td><td>#11</td><td>16.3–17.0s</td><td>0.7s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 11&#x27;s first frame (shots/shot_011_first.jpg)</td></tr><tr><td>G4</td><td>#12</td><td>17.0–19.1s</td><td>2.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 12&#x27;s first frame (shots/shot_012_first.jpg)</td></tr><tr><td>G5</td><td>#19</td><td>31.9–37.2s</td><td>5.2s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 19&#x27;s first frame (shots/shot_019_first.jpg)</td></tr><tr><td>G6</td><td>#20</td><td>37.2–39.2s</td><td>2.0s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 20&#x27;s first frame (shots/shot_020_first.jpg)</td></tr><tr><td>G7</td><td>#21</td><td>39.2–40.8s</td><td>1.6s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 21&#x27;s first frame (shots/shot_021_first.jpg)</td></tr><tr><td>G8</td><td>#23</td><td>41.9–45.0s</td><td>3.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 23&#x27;s first frame (shots/shot_023_first.jpg)</td></tr><tr><td>G9</td><td>#25</td><td>46.0–48.0s</td><td>1.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 25&#x27;s first frame (shots/shot_025_first.jpg)</td></tr><tr><td>G10</td><td>#26–#27</td><td>48.0–56.1s</td><td>8.2s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 26&#x27;s first frame (shots/shot_026_first.jpg)</td></tr><tr><td>G11</td><td>#28</td><td>56.1–59.7s</td><td>3.5s</td><td>single shot</td><td>first frame = last frame of G10, continue the action</td></tr><tr><td>G12</td><td>#30</td><td>61.0–64.3s</td><td>3.3s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 30&#x27;s first frame (shots/shot_030_first.jpg)</td></tr><tr><td>G13</td><td>#31</td><td>64.3–66.3s</td><td>2.0s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 31&#x27;s first frame (shots/shot_031_first.jpg)</td></tr><tr><td>G14</td><td>#34</td><td>69.4–71.7s</td><td>2.2s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 34&#x27;s first frame (shots/shot_034_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · AI-generated video · shots #2 · 1.0s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 2.6–3.6s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.0s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Talking head only, medium shot, Nickson at his desk. VO: &#x27;that he [cheated on his wife]&#x27;. Camera slowly pushes in.
+</pre>
+<p><b>G2 · AI-generated video · shots #7, #8 · 4.6s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 7.2–11.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–3.0s): Split: event photo of Jensen (black tee) with Alice (pink dress) on top, slow push-in; host below. Small white mono captions at the seam: &#x27;SO THE WOMAN / THAT JENSEN / AN AFFAIR WITH / IS NAMED&#x27;.
+Shot 2 (3.0–4.6s): Split: photo on top, host below, hand gestures. VO: Alice Huang&#x27;s name lands.
+</pre>
+<p><b>G3 · AI-generated video · shots #11 · 0.7s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 16.3–17.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 0.7s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Megaspeed logo + dark chip boards on top, host below. Captions &#x27;WELL.&#x27; / &#x27;ACCORDING&#x27; at the seam.
+</pre>
+<p><b>G4 · AI-generated video · shots #12 · 2.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 17.0–19.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.1s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Jerusalem Post article screenshot on top — &#x27;Nvidia CEO targeted by Chinese-recruited woman in suspected industrial espionage plot - report&#x27; with the Alice Huang paragraph visible — host below. VO: &#x27;according to a US intelligence memo&#x27;.
+</pre>
+<p><b>G5 · AI-generated video · shots #19 · 5.2s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 31.9–37.2s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Fortune article screenshot on top — &#x27;A Guide to How America Controls Nvidia Chip Exports to China&#x27; — host below.
+</pre>
+<p><b>G6 · AI-generated video · shots #20 · 2.0s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 37.2–39.2s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.0s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: US Capitol photo on top, host below. VO: &#x27;And who&#x27;s been [lobbying] in Washington to loosen those rules?&#x27;
+</pre>
+<p><b>G7 · 3D render · shots #21 · 1.6s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 39.2–40.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.6s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Weekend News Today article screenshot on top — &#x27;Jensen Huang blasts U.S. curbs on the sale of Nvidia chips to China: Export control was a failure&#x27; (Stuart Dyos, May 22, 2025) — host below. Captions &#x27;SAYING / TO LOOSEN / THOSE RULES?&#x27;.
+</pre>
+<p><b>G8 · AI-generated video · shots #23 · 3.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 41.9–45.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 3.1s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: President&#x27;s Council of Advisors on Science and Technology member list on top (Andreessen, Jensen Huang, Zuckerberg, Lisa Su, Larry Ellison names visible) — host below. VO: &#x27;Same guy who sits on the President&#x27;s science and technology council.&#x27;
+</pre>
+<p><b>G9 · 3D render · shots #25 · 1.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 46.0–48.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.9s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Bloomberg article screenshot on top — &#x27;NVIDIA pushes back against report linking CEO Jensen Huang to suspected Chinese intelligence asset&#x27; — host below. VO: &#x27;But to be fair, none of this is proven.&#x27;
+</pre>
+<p><b>G10 · AI-generated video · shots #26, #27 · 8.2s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 48.0–56.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–3.7s): Split: South China Morning Post article screenshot on top — &#x27;China dismisses US report of suspected spy&#x27; — host below. VO: &#x27;China&#x27;s denying everything. And Nvidia says no secrets were shared.&#x27;
+Shot 2 (3.7–8.2s): Split: black-and-white chess photo on top (a fallen king, shallow depth of field) — host below. VO: &#x27;there&#x27;s a world where Jensen was playing 4D chess. He knew she was a honeypot.&#x27; Captions &#x27;I MEAN. / WAS PLAYING / HE KNEW / AND WAS&#x27;.
+</pre>
+<p><b>G11 · 3D render · shots #28 · 3.5s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 56.1–59.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: Bloomberg article screenshot on top — &#x27;Nvidia Board to Probe Spying Case After CEO Admits Affair&#x27; — host below. VO: &#x27;Probably not. I&#x27;m not going to rule out anything at this point.&#x27;
+</pre>
+<p><b>G12 · AI-generated video · shots #30 · 3.3s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 61.0–64.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 3.3s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: code-rendered graphic on top — blue &#x27;USA&#x27; box vs red &#x27;CHINA&#x27; box, &#x27;WHO BUILDS THE MOST POWERFUL AI?&#x27; below — host below. Captions &#x27;IS THIS RACE / AND CHINA OVER / THE MOST / AND WHO LEADS&#x27;. VO: the race over who builds the most powerful AI and leads the next century.
+</pre>
+<p><b>G13 · AI-generated video · shots #31 · 2.0s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 64.3–66.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.0s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: server-rack photo on top (blue data-centre aisle), host below. VO: the race &#x27;relies heavily on Nvidia&#x27;s chips&#x27;.
+</pre>
+<p><b>G14 · 3D render · shots #34 · 2.2s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 69.4–71.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.2s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), neutral (about 5000K), background sharp. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Split: news headline screenshot on top — &#x27;Nvidia CEO under growing scrutiny amid reported ties to Chinese spy&#x27; (Ben Borkowski) — host below. Captions &#x27;AND THE / HONEYPOT / JUST / LET ME KNOW&#x27;. VO: &#x27;And a Chinese honeypot might have just compromised that.&#x27;
+</pre>
+<h3>Shooting scenes</h3>
+<p>Shoot every shot of one scene before moving to the next; within a scene, shoot the wider sizes first and the close-ups last so the lighting is set only once. Leave about 1s of handle at both ends of every take.</p>
+<p><b>S1</b>: shots #1, #4, #5, #6, #9, #10, #13, #14, #15, #16, #17, #18, #22, #24, #29, #32, #35 (29.78s on screen); Hook: split frame — top is a real event photo of Jensen Huang with Alice Huang (face-inset zoom box on her), bottom is Nickson talking head. Giant white condensed caps across the middle: &#x27;THE CEO OF THE MOST IMPORTANT COMPANY IN THE WORLD JUST ADMITTED / CHINESE HONEYPOT&#x27;.</p>
+<ul>
+<li>Lighting: soft frontal light (flat light), frontal (from the camera side; both sides of the subject about equally bright), about 1.3:1 (0.4 stops), warm (about 3000–4000K)</li>
+<li>Setup medium shot · moving camera (gimbal / handheld pan) · push-in/static: shots #10, #18, #32, 7.21s on screen, shoot about 13.2s</li>
+<li>Setup medium shot · handheld · static: shots #14, 1.92s on screen, shoot about 3.9s</li>
+<li>Setup medium close-up · moving camera (gimbal / handheld pan) · pull-out/push-in/static: shots #1, #4, #5, #13, #16, #35, 14.18s on screen, shoot about 26.2s</li>
+<li>Setup close-up · moving camera (gimbal / handheld pan) · push-in: shots #6, #9, #15, #17, #22, #24, #29, 6.47s on screen, shoot about 20.5s</li>
+</ul>
+<h3>Local rebuild</h3>
+<ul>
+<li>#3 still image + pan/zoom 1.2s; #33 still image + pan/zoom 1.6s: one image + the measured zoom / pan parameters, rendered straight from ffmpeg</li>
+</ul>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>21 shots, 40.88s (55%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #1 (00:00.000): live footage, whole frame</li>
+<li>Shot #4 (00:04.796): live footage, whole frame</li>
+<li>Shot #5 (00:05.297): live footage, whole frame</li>
+<li>Shot #6 (00:06.340): live footage, whole frame</li>
+<li>Shot #9 (00:11.762): live footage, whole frame</li>
+<li>Shot #10 (00:12.638): live footage, whole frame</li>
+<li>Shot #13 (00:19.061): live footage, whole frame</li>
+<li>Shot #14 (00:22.898): live footage, whole frame</li>
+<li>Shot #15 (00:24.816): live footage, whole frame</li>
+<li>Shot #16 (00:25.025): live footage, whole frame</li>
+<li>Shot #17 (00:28.904): live footage, whole frame</li>
+<li>Shot #18 (00:29.947): live footage, whole frame</li>
+<li>Shot #21 (00:39.164): UI screenshot, part of the frame x0% y0% w100% h60%</li>
+<li>Shot #22 (00:40.791): live footage, whole frame</li>
+<li>Shot #24 (00:45.003): live footage, whole frame</li>
+<li>Shot #26 (00:47.965): UI screenshot, part of the frame x0% y0% w100% h61%</li>
+<li>Shot #28 (00:56.139): UI screenshot, part of the frame x0% y0% w100% h61%</li>
+<li>Shot #29 (00:59.685): live footage, whole frame</li>
+<li>Shot #32 (01:06.316): live footage, whole frame</li>
+<li>Shot #34 (01:09.444): UI screenshot, part of the frame x0% y0% w100% h60%</li>
+<li>Shot #35 (01:11.655): live footage, whole frame</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>2.59s</td><td>live action 56%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text, graphic</td><td>smooth move</td><td>Hook: split frame — top is a real event …</td><td>reshoot · S1</td></tr><tr><td>2</td><td>00:02.586</td><td>1.00s</td><td>AI-generated video 68%</td><td>AI-generated</td><td>subtitle, graphic</td><td>static</td><td>Talking head only, medium shot, Nickson …</td><td>AI generation (first / last frame) · G1</td></tr><tr><td>3</td><td>00:03.587</td><td>1.21s</td><td>still image + pan/zoom 85%</td><td>to confirm; real or not, to confirm: photo / image</td><td>text</td><td>whole-frame zoom / pan</td><td>FULL-SCREEN still photo (host drops out)…</td><td>local ffmpeg move</td></tr><tr><td>4</td><td>00:04.796</td><td>0.50s</td><td>live action 71%</td><td>the user&#x27;s real material: live footage</td><td>text</td><td>smooth move</td><td>Talking head, medium shot. VO: &#x27;And excu…</td><td>reshoot · S1</td></tr><tr><td>5</td><td>00:05.297</td><td>1.04s</td><td>live action 74%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: photo on top (Jensen/Alice), host…</td><td>reshoot · S1</td></tr><tr><td>6</td><td>00:06.340</td><td>0.83s</td><td>live action 70%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>smooth move</td><td>Talking head only. VO: &#x27;Same last name, …</td><td>reshoot · S1</td></tr><tr><td>7</td><td>00:07.174</td><td>3.00s</td><td>AI-generated video 70%</td><td>AI-generated</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: event photo of Jensen (black tee)…</td><td>AI generation (first / last frame) · G2</td></tr><tr><td>8</td><td>00:10.177</td><td>1.58s</td><td>AI-generated video 66%</td><td>AI-generated</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: photo on top, host below, hand ge…</td><td>AI generation (first / last frame) · G2</td></tr><tr><td>9</td><td>00:11.762</td><td>0.88s</td><td>live action 70%</td><td>the user&#x27;s real material: live footage</td><td>subtitle</td><td>smooth move</td><td>Talking head only. VO: &#x27;Same last name, …</td><td>reshoot · S1</td></tr><tr><td>10</td><td>00:12.638</td><td>3.67s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: dark chip-render/stock photo on t…</td><td>reshoot · S1</td></tr><tr><td>11</td><td>00:16.308</td><td>0.67s</td><td>AI-generated video 67%</td><td>AI-generated</td><td>text, title</td><td>smooth move</td><td>Split: Megaspeed logo + dark chip boards…</td><td>AI generation (first / last frame) · G3</td></tr><tr><td>12</td><td>00:16.975</td><td>2.08s</td><td>AI-generated video 41%</td><td>AI-generated</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: Jerusalem Post article screenshot…</td><td>AI generation (first / last frame) · G4</td></tr><tr><td>13</td><td>00:19.061</td><td>3.84s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: event photo on top, host below. V…</td><td>reshoot · S1</td></tr><tr><td>14</td><td>00:22.898</td><td>1.92s</td><td>live action 71%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>handheld shake</td><td>Talking head only. VO: US intelligence s…</td><td>reshoot · S1</td></tr><tr><td>15</td><td>00:24.816</td><td>0.21s</td><td>live action 71%</td><td>the user&#x27;s real material: live footage</td><td>text</td><td>smooth move</td><td>Talking head only, 0.2s flash cut — a ju…</td><td>reshoot · S1</td></tr><tr><td>16</td><td>00:25.025</td><td>3.88s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>text, subtitle, graphic</td><td>smooth move</td><td>Split: photo on top, host below. VO: &#x27;Bu…</td><td>reshoot · S1</td></tr><tr><td>17</td><td>00:28.904</td><td>1.04s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>subtitle</td><td>smooth move</td><td>Talking head only. VO: Nvidia&#x27;s chips ar…</td><td>reshoot · S1</td></tr><tr><td>18</td><td>00:29.947</td><td>2.00s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text, graphic</td><td>smooth move</td><td>Split: Beijing street scene photo on top…</td><td>reshoot · S1</td></tr><tr><td>19</td><td>00:31.949</td><td>5.21s</td><td>AI-generated video 50%</td><td>AI-generated</td><td>subtitle, title, graphic</td><td>static</td><td>Split: Fortune article screenshot on top…</td><td>AI generation (first / last frame) · G5</td></tr><tr><td>20</td><td>00:37.162</td><td>2.00s</td><td>AI-generated video 70%</td><td>AI-generated</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: US Capitol photo on top, host bel…</td><td>AI generation (first / last frame) · G6</td></tr><tr><td>21</td><td>00:39.164</td><td>1.63s</td><td>3D render 38%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: Weekend News Today article screen…</td><td>AI generation / 3D render · G7</td></tr><tr><td>22</td><td>00:40.791</td><td>1.13s</td><td>live action 70%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, static sticker</td><td>smooth move</td><td>Talking head only. VO: &#x27;Our boy Jensen.&#x27;</td><td>reshoot · S1</td></tr><tr><td>23</td><td>00:41.917</td><td>3.09s</td><td>AI-generated video 53%</td><td>AI-generated</td><td>subtitle, title, static sticker</td><td>static</td><td>Split: President&#x27;s Council of Advisors o…</td><td>AI generation (first / last frame) · G8</td></tr><tr><td>24</td><td>00:45.003</td><td>1.04s</td><td>live action 69%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text, title</td><td>smooth move</td><td>Talking head only. VO: &#x27;Now we&#x27;re connec…</td><td>reshoot · S1</td></tr><tr><td>25</td><td>00:46.046</td><td>1.92s</td><td>3D render 44%</td><td>rendered by the creator</td><td>subtitle, text, title, graphic</td><td>smooth move</td><td>Split: Bloomberg article screenshot on t…</td><td>AI generation / 3D render · G9</td></tr><tr><td>26</td><td>00:47.965</td><td>3.71s</td><td>3D render 44%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: South China Morning Post article …</td><td>AI generation / 3D render · G10</td></tr><tr><td>27</td><td>00:51.677</td><td>4.46s</td><td>AI-generated video 64%</td><td>AI-generated</td><td>subtitle, title, graphic, styled text</td><td>smooth move</td><td>Split: black-and-white chess photo on to…</td><td>AI generation (first / last frame) · G10</td></tr><tr><td>28</td><td>00:56.139</td><td>3.54s</td><td>3D render 43%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, title, graphic, styled text</td><td>smooth move</td><td>Split: Bloomberg article screenshot on t…</td><td>AI generation / 3D render · G11</td></tr><tr><td>29</td><td>00:59.685</td><td>1.33s</td><td>live action 54%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, title, static sticker</td><td>smooth move</td><td>Split: code-rendered title card on top —…</td><td>reshoot · S1</td></tr><tr><td>30</td><td>01:01.019</td><td>3.25s</td><td>AI-generated video 52%</td><td>AI-generated</td><td>subtitle, title, graphic, styled text, static sticker</td><td>static</td><td>Split: code-rendered graphic on top — bl…</td><td>AI generation (first / last frame) · G12</td></tr><tr><td>31</td><td>01:04.273</td><td>2.04s</td><td>AI-generated video 55%</td><td>AI-generated</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: server-rack photo on top (blue da…</td><td>AI generation (first / last frame) · G13</td></tr><tr><td>32</td><td>01:06.316</td><td>1.54s</td><td>live action 70%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, graphic</td><td>smooth move</td><td>Split: chip macro photo on top (green di…</td><td>reshoot · S1</td></tr><tr><td>33</td><td>01:07.859</td><td>1.58s</td><td>still image + pan/zoom 86%</td><td>to confirm; real or not, to confirm: photo / image</td><td>subtitle, graphic</td><td>whole-frame zoom / pan</td><td>FULL-SCREEN still photo (host drops out)…</td><td>local ffmpeg move</td></tr><tr><td>34</td><td>01:09.444</td><td>2.21s</td><td>3D render 41%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, title, graphic</td><td>smooth move</td><td>Split: news headline screenshot on top —…</td><td>AI generation / 3D render · G14</td></tr><tr><td>35</td><td>01:11.655</td><td>2.34s</td><td>live action 73%</td><td>the user&#x27;s real material: live footage</td><td>subtitle</td><td>smooth move</td><td>CLOSER — full-screen talking head, mediu…</td><td>reshoot · S1</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #1 (0.0–2.6s): live action at only 56% confidence, runner-up ai_video</li>
+<li>Shot #2 (2.6–3.6s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #3 (3.6–4.8s): photo / image: real material or generated, to confirm</li>
+<li>Shot #7 (7.2–10.2s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #8 (10.2–11.8s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #11 (16.3–17.0s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #12 (17.0–19.1s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #19 (31.9–37.2s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #20 (37.2–39.2s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #21 (39.2–40.8s): Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #23 (41.9–45.0s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #25 (46.0–48.0s): Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #26 (48.0–51.7s): Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #27 (51.7–56.1s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #28 (56.1–59.7s): Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #29 (59.7–61.0s): live action at only 54% confidence, runner-up code_render</li>
+<li>Shot #30 (61.0–64.3s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #31 (64.3–66.3s): Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #33 (67.9–69.4s): photo / image: real material or generated, to confirm</li>
+<li>Shot #34 (69.4–71.7s): Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>voice source to confirm: leaning to confirm (43%)</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:02.586 · live action + code / editor overlays (subtitles, text labels, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: live action 47%, AI-generated video 21%, 3D render 7%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.29, 197 colours, 7% flat blocks</li>
+<li>[spideyyy-agent review] Real event photo of Jensen + Alice (warm restaurant light)</li>
+<li>[spideyyy-agent review] Host is a real filmed talking head, not AI — consistent face, hands, sweater across all 35 shots</li>
+<li>[spideyyy-agent review] Giant keyword text is composited in the editor</li>
+<li>Picture: Hook: split frame — top is a real event photo of Jensen Huang with Alice Huang (face-inset zoom box on her), bottom is Nickson talking head. Giant white condensed caps across the middle: &#x27;THE CEO OF THE MOST IMPORTANT COMPANY IN THE WORLD JUST ADMITTED / CHINESE HONEYPOT&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): THE CEO OF THE / AliceHu / CHINESE / MOSTIMPORTANT</li>
+<li>Text track (text/middle): HONEYPOT</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Hook: split frame — top is a real event photo of Jensen Huang with Alice Huang (face-inset zoom box on her), bottom is Nickson talking head. Giant white condensed caps across the middle: &#x27;THE CEO OF THE MOST IMPORTANT COMPANY IN THE WORLD JUST ADMITTED / CHINESE HONEYPOT&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:02.586–00:03.587 · AI-generated video + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 68%, live action 11%, 3D render 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.31, 242 colours, 5% flat blocks</li>
+<li>[spideyyy-agent review] Same studio, same sweater, same chair as every host shot — one continuous filmed take cut up</li>
+<li>Picture: Talking head only, medium shot, Nickson at his desk. VO: &#x27;that he [cheated on his wife]&#x27;. Camera slowly pushes in.</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): THAT HE / CHINESE</li>
+<li>Text track (subtitle/middle): HONEYPOT / CHEATED</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Talking head only, medium shot, Nickson at his desk. VO: &#x27;that he [cheated on his wife]&#x27;. Camera slowly pushes in.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:03.587–00:04.796 · still image + pan/zoom + code / editor overlays (text labels)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: still image + pan/zoom 85%, AI-generated video 7%, 2D animation 2%（fused_agent）</li>
+<li>Still source: unknown</li>
+<li>Material: to confirm; real or not, to confirm: photo / image</li>
+<li>Whole frame moves as one rigid transform (100% inliers, 0.05px residual, no local motion) → pan/zoom on a still image: zoom +6.7%/s, pan 33px/s</li>
+<li>Photographic texture: noise σ=0.38, 113 colours, 1% flat blocks</li>
+<li>[spideyyy-agent review] Real concert photo — crowd silhouettes at the bottom, stage lights</li>
+<li>[spideyyy-agent review] No host in frame for 1.2s — the only full-screen photo beat besides #33</li>
+<li>Picture: FULL-SCREEN still photo (host drops out): Jensen Huang and his wife on a giant circular concert screen. Slow push-in. Small white mono caps centre: &#x27;CHEATED&#x27; then &#x27;ON HIS WIFE.&#x27;</li>
+<li>Text track (text/middle): ON HIS WIFE</li>
+<li>Remake: Still-image move: one image + the measured zoom / pan parameters, reproduced exactly with local ffmpeg</li>
+</ul>
+</details>
+<details><summary>#4 00:04.796–00:05.297 · live action + code / editor overlays (text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: live action 63%, AI-generated video 19%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 33% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 5% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.27, 127 colours, 12% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head, medium shot. VO: &#x27;And excuse me, but this gets insane.&#x27; Hand gesture, camera push-in continues.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/middle): INEXCUSABLE</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head, medium shot. VO: &#x27;And excuse me, but this gets insane.&#x27; Hand gesture, camera push-in continues.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:05.297–00:06.340 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: live action 66%, AI-generated video 14%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 20% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 0% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.56, 262 colours, 3% flat blocks</li>
+<li>[spideyyy-agent review] Photo is a real event still, not generated — same photo set as #1/#7</li>
+<li>Picture: Split: photo on top (Jensen/Alice), host below. VO introduces Alice Huang.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan)</li>
+<li>Text track (subtitle/middle): THIS GETS INSANE / THIS GETS INSANE.</li>
+<li>Text track (title/top): www.inve.tec.com / N / www.invetec.com</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: photo on top (Jensen/Alice), host below. VO introduces Alice Huang.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:06.340–00:07.174 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: live action 63%, AI-generated video 19%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.35, 293 colours, 3% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: &#x27;Same last name, no relation.&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): THIS GETS INSANE / SO THE WOMAN</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: &#x27;Same last name, no relation.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:07.174–00:10.177 · AI-generated video + code / editor overlays (subtitles, title, static graphics)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 76%, AI avatar (talking head) 10%, 3D render 5%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm and no duplicate frames (re-encodes leave it too), the image reader calls it live action, and there is no AIGC label</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Low-light shot: 33% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 3% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.25, 208 colours, 11% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.08) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real event photo — natural skin, glass in hand, background people</li>
+<li>[spideyyy-agent review] Captions are 2-word chunks, word-synced, mono caps</li>
+<li>Picture: Split: event photo of Jensen (black tee) with Alice (pink dress) on top, slow push-in; host below. Small white mono captions at the seam: &#x27;SO THE WOMAN / THAT JENSEN / AN AFFAIR WITH / IS NAMED&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): SO THE WOMAN / THAT JENSEN / WAS HAUING / AN AFFAIR WITH</li>
+<li>Text track (title/top): ultu / KRI / KR</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: event photo of Jensen (black tee) with Alice (pink dress) on top, slow push-in; host below. Small white mono captions at the seam: &#x27;SO THE WOMAN / THAT JENSEN / AN AFFAIR WITH / IS NAMED&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 00:10.177–00:11.762 · AI-generated video + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 66%, live action 13%, AI avatar (talking head) 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Low-light shot: 30% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 5% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.25, 184 colours, 9% flat blocks</li>
+<li>[spideyyy-agent review] Same photo set as #7</li>
+<li>Picture: Split: photo on top, host below, hand gestures. VO: Alice Huang&#x27;s name lands.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): ALICE HUANG. / SAME LAST / NAME.</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: photo on top, host below, hand gestures. VO: Alice Huang&#x27;s name lands.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#9 00:11.762–00:12.638 · live action + code / editor overlays (subtitles); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: live action 63%, AI-generated video 19%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 33% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 5% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.28, 123 colours, 8% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: &#x27;Same last name, no relation.&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); unclear</li>
+<li>Text track (subtitle/middle): NO RELATION. / SHE&#x27;S AN</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: &#x27;Same last name, no relation.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#10 00:12.638–00:16.308 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: live action 61%, AI-generated video 17%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.31, 273 colours, 3% flat blocks</li>
+<li>[spideyyy-agent review] Top image is a dark product render/stock photo of chips — used as B-roll, not evidence</li>
+<li>Picture: Split: dark chip-render/stock photo on top (Megaspeed-era chips), host below. VO: she&#x27;s an executive at a Singapore company that buys a ton of chips from Nvidia.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.3 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): EXECUTIUE / AT A SINGAPORE / COMPANY / THAT BUYS</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: dark chip-render/stock photo on top (Megaspeed-era chips), host below. VO: she&#x27;s an executive at a Singapore company that buys a ton of chips from Nvidia.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#11 00:16.308–00:16.975 · AI-generated video + code / editor overlays (text labels, title)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 67%, AI avatar (talking head) 9%, live action 8%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.26, 150 colours, 12% flat blocks</li>
+<li>[spideyyy-agent review] Megaspeed logo is a real logo; chip boards are a stock/render image</li>
+<li>Picture: Split: Megaspeed logo + dark chip boards on top, host below. Captions &#x27;WELL.&#x27; / &#x27;ACCORDING&#x27; at the seam.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): WELL .</li>
+<li>Text track (title/top): MEGASPEED.AI / MEGASPEED</li>
+<li>Text track (title/top): INTERNATIONAL</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: Megaspeed logo + dark chip boards on top, host below. Captions &#x27;WELL.&#x27; / &#x27;ACCORDING&#x27; at the seam.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#12 00:16.975–00:19.061 · AI-generated video + code / editor overlays (subtitles, title, static graphics)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 41%, 3D render 37%, code / template render 8%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm and no duplicate frames (re-encodes leave it too), the image reader calls it live action, and there is no AIGC label</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.47) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real article screenshot, readable headline + body text</li>
+<li>[spideyyy-agent review] Evidence shown at the exact moment the VO cites it</li>
+<li>Picture: Split: Jerusalem Post article screenshot on top — &#x27;Nvidia CEO targeted by Chinese-recruited woman in suspected industrial espionage plot - report&#x27; with the Alice Huang paragraph visible — host below. VO: &#x27;according to a US intelligence memo&#x27;.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): industrial espionage plot - report / ChinesebusinesswomanAliceHuang,alsoknown</li>
+<li>Text track (subtitle/middle): relationshipwithandgatherinformationonth / 山 / FollowusonGoogle / name,Huang Le,wasreportedlyrecruited byC</li>
+<li>Text track (subtitle/middle): Berlin GPU Technology Conference(GTC)onO / (photoCredit:SEANGALLUP/GETTYIMAGES) / ACCORDTNG / Berlin GPUTechnology Conference(GTC)onOc</li>
+<li>Text track (title/top): THE JERUSALEM POST / JerusalemPost/Business&amp;Innovation</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: Jerusalem Post article screenshot on top — &#x27;Nvidia CEO targeted by Chinese-recruited woman in suspected industrial espionage plot - report&#x27; with the Alice Huang paragraph visible — host below. VO: &#x27;according to a US intelligence memo&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#13 00:19.061–00:22.898 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<ul>
+<li>Probabilities: live action 61%, AI-generated video 16%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.24, 208 colours, 8% flat blocks</li>
+<li>[spideyyy-agent review] Real event photo</li>
+<li>Picture: Split: event photo on top, host below. VO: recruited by China&#x27;s top spy agency with a mission to get close to Jensen.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.7:1 (0.8 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): ALICE HUANG / WAS RECRUITED / BY CHINA&#x27;S / TOP SPY AGENCY</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: event photo on top, host below. VO: recruited by China&#x27;s top spy agency with a mission to get close to Jensen.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#14 00:22.898–00:24.816 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<ul>
+<li>Probabilities: live action 64%, AI-generated video 18%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.30, 230 colours, 4% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: US intelligence still working out what Beijing wanted.</li>
+<li>Camera / lighting: medium shot; handheld; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): WITH A MISSION / TO GET CLOSE / TO JENSEN.</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: US intelligence still working out what Beijing wanted.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#15 00:24.816–00:25.025 · live action + code / editor overlays (text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<ul>
+<li>Probabilities: live action 63%, AI-generated video 18%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 33% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 4% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.25, 116 colours, 9% flat blocks</li>
+<li>[spideyyy-agent review] 0.2s duration — tool over-segmentation of a jump cut</li>
+<li>Picture: Talking head only, 0.2s flash cut — a jump cut inside one host take, not a new shot in editorial terms.</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): 河路</li>
+<li>Text track (text/middle): WELL. U.S</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only, 0.2s flash cut — a jump cut inside one host take, not a new shot in editorial terms.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#16 00:25.025–00:28.904 · live action + code / editor overlays (text labels, subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_016.jpg" alt="shot_016" loading="lazy">
+<ul>
+<li>Probabilities: live action 60%, AI-generated video 18%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.67, 212 colours, 3% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.69) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real event photo</li>
+<li>Picture: Split: photo on top, host below. VO: &#x27;But let&#x27;s think about it.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.3 stops); hard light (sharp shadow edge)</li>
+<li>Text track (text/middle): 河路</li>
+<li>Text track (subtitle/middle): WELL. U.S. / INTELLIGENCE / TRYING TO / WORK OUT</li>
+<li>Text track (title/top): 合和平里</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: photo on top, host below. VO: &#x27;But let&#x27;s think about it.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#17 00:28.904–00:29.947 · live action + code / editor overlays (subtitles); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_017.jpg" alt="shot_017" loading="lazy">
+<ul>
+<li>Probabilities: live action 62%, AI-generated video 19%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 35% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 6% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.23, 109 colours, 11% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: Nvidia&#x27;s chips are some of the most restricted technology America has.</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): BUT LET&#x27;S / ABOUT IT.</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: Nvidia&#x27;s chips are some of the most restricted technology America has.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#18 00:29.947–00:31.949 · live action + code / editor overlays (subtitles, text labels, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_018.jpg" alt="shot_018" loading="lazy">
+<ul>
+<li>Probabilities: live action 60%, AI-generated video 17%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.76, 195 colours, 2% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.72) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real street photo — traffic, buildings, daylight</li>
+<li>Picture: Split: Beijing street scene photo on top, host below. VO: our government decides which chips China is even allowed to buy.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): Q1XXG4-P</li>
+<li>Text track (subtitle/middle): INUIDIOUS / ARE SOME / RESTRICTED</li>
+<li>Text track (text/middle): 上</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: Beijing street scene photo on top, host below. VO: our government decides which chips China is even allowed to buy.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#19 00:31.949–00:37.162 · AI-generated video + code / editor overlays (subtitles, title, static graphics)</summary>
+<img class='sb' src="shots/shot_019.jpg" alt="shot_019" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 50%, AI avatar (talking head) 21%, 3D render 18%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm and no duplicate frames (re-encodes leave it too), the image reader calls it live action, and there is no AIGC label</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.10, 142 colours, 3% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.02) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>67% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+<li>[spideyyy-agent review] Real article screenshot, headline + deck readable</li>
+<li>Picture: Split: Fortune article screenshot on top — &#x27;A Guide to How America Controls Nvidia Chip Exports to China&#x27; — host below.</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): to China / Inside the evolving export-control syste / toChina / Inside the evolving export-control syste</li>
+<li>Text track (subtitle/middle): Nvidia&#x27;s advanced Al chipsreach Chinese  / Nvidia&#x27;s advanced Al chipsreachChineseda / Nvidia&#x27;s advanced Al chips reach Chinese / H200</li>
+<li>Text track (subtitle/middle): TECHNOLOGY / THATAMERICA / HAS / OURGOUERNMENT</li>
+<li>Text track (subtitle/middle): SOURCE:AP / US COMMERCE DEPT RULE, JAN 2 / SOURCE:AP / US COMMERCE DEPT RULE,JAN 20 / SOURCE:AP/ US COMMERCE DEPT RULE,JAN 202</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: Fortune article screenshot on top — &#x27;A Guide to How America Controls Nvidia Chip Exports to China&#x27; — host below.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#20 00:37.162–00:39.164 · AI-generated video + code / editor overlays (subtitles, title, static graphics)</summary>
+<img class='sb' src="shots/shot_020.jpg" alt="shot_020" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 74%, AI avatar (talking head) 10%, 3D render 5%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm and no duplicate frames (re-encodes leave it too), the image reader calls it live action, and there is no AIGC label</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.40, 166 colours, 4% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.81) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real Capitol photo, daylight</li>
+<li>Picture: Split: US Capitol photo on top, host below. VO: &#x27;And who&#x27;s been [lobbying] in Washington to loosen those rules?&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): LOUDEST / UOICE IN / WASHINGTON / SAYTNG</li>
+<li>Text track (subtitle/middle): a failure&#x27; / ByStuartDyos / Follow</li>
+<li>Text track (subtitle/middle): Weekend News Fellow / May 22, 2025, 3:13 AM ET</li>
+<li>Text track (title/top): FORTUNE</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: US Capitol photo on top, host below. VO: &#x27;And who&#x27;s been [lobbying] in Washington to loosen those rules?&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#21 00:39.164–00:40.791 · 3D render + code / editor overlays (subtitles, title, static graphics); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_021.jpg" alt="shot_021" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 38%, AI-generated video 37%, code / template render 11%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 11 text items (11 of them small type)</li>
+</ul>
+<li>[spideyyy-agent review] Real article screenshot with byline and date visible</li>
+<li>[spideyyy-agent review] The tool&#x27;s cg_3d 0.39 label is wrong — this is a flat screenshot, not a render</li>
+<li>Picture: Split: Weekend News Today article screenshot on top — &#x27;Jensen Huang blasts U.S. curbs on the sale of Nvidia chips to China: Export control was a failure&#x27; (Stuart Dyos, May 22, 2025) — host below. Captions &#x27;SAYING / TO LOOSEN / THOSE RULES?&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): a failure&#x27; / ByStuartDyos / Follow / 口</li>
+<li>Text track (subtitle/middle): Weekend News Fellow / May 22, 2025, 3:13 AM ET / May 22,2025,3:13 AM ET</li>
+<li>Text track (subtitle/middle): TO-LOOSEN / THOSE RULES?</li>
+<li>Text track (title/top): FORTUNE</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h60%)</li>
+<ul>
+<li>Video prompt: Split: Weekend News Today article screenshot on top — &#x27;Jensen Huang blasts U.S. curbs on the sale of Nvidia chips to China: Export control was a failure&#x27; (Stuart Dyos, May 22, 2025) — host below. Captions &#x27;SAYING / TO LOOSEN / THOSE RULES?&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#22 00:40.791–00:41.917 · live action + code / editor overlays (subtitles, static sticker); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_022.jpg" alt="shot_022" loading="lazy">
+<ul>
+<li>Probabilities: live action 62%, AI-generated video 19%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 35% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 4% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.27, 112 colours, 9% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: &#x27;Our boy Jensen.&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): OUR BOY / JENSEN.</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: &#x27;Our boy Jensen.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#23 00:41.917–00:45.003 · AI-generated video + code / editor overlays (subtitles, title, static sticker)</summary>
+<img class='sb' src="shots/shot_023.jpg" alt="shot_023" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 53%, AI avatar (talking head) 22%, 3D render 10%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.13, 125 colours, 2% flat blocks</li>
+<li>67% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+<li>[spideyyy-agent review] Real document screenshot — names list, &#x27;SOURCE: WHITEHOUSE.GOV&#x27; line</li>
+<li>Picture: Split: President&#x27;s Council of Advisors on Science and Technology member list on top (Andreessen, Jensen Huang, Zuckerberg, Lisa Su, Larry Ellison names visible) — host below. VO: &#x27;Same guy who sits on the President&#x27;s science and technology council.&#x27;</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): SAFRA CATZ / JOHN MARTINIS / MICHAEL DELL / BOB MUMGAARD</li>
+<li>Text track (subtitle/middle): JACOB DEWITTE / LISA SU / FRED EHRSAM / MARK ZUCKERBERG</li>
+<li>Text track (subtitle/middle): LARRY ELLISON / SOURCE:WHITEHOUSE.GOU</li>
+<li>Text track (subtitle/middle): SAME GUY / IN THE / PRESIDENT&#x27;S / SCIENCE</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: President&#x27;s Council of Advisors on Science and Technology member list on top (Andreessen, Jensen Huang, Zuckerberg, Lisa Su, Larry Ellison names visible) — host below. VO: &#x27;Same guy who sits on the President&#x27;s science and technology council.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#24 00:45.003–00:46.046 · live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_024.jpg" alt="shot_024" loading="lazy">
+<ul>
+<li>Probabilities: live action 62%, AI-generated video 20%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 37% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 5% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.24, 107 colours, 10% flat blocks</li>
+<li>[spideyyy-agent review] Continuous filmed take</li>
+<li>Picture: Talking head only. VO: &#x27;Now we&#x27;re connecting the dots.&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): THE DOTS. / BUTTOBE</li>
+<li>Text track (subtitle/middle): Chinese intelligence asset / NVIDlAsays allegations againstMegaspeedw / debunkedlastyear,whiletheTimesreportcite</li>
+<li>Text track (text/middle): intelligencesources.</li>
+<li>Text track (title/top): TWEAKTOWN</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Talking head only. VO: &#x27;Now we&#x27;re connecting the dots.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#25 00:46.046–00:47.965 · 3D render + code / editor overlays (subtitles, text labels, title, static graphics)</summary>
+<img class='sb' src="shots/shot_025.jpg" alt="shot_025" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 44%, AI-generated video 39%, code / template render 10%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.81) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real article screenshot</li>
+<li>Picture: Split: Bloomberg article screenshot on top — &#x27;NVIDIA pushes back against report linking CEO Jensen Huang to suspected Chinese intelligence asset&#x27; — host below. VO: &#x27;But to be fair, none of this is proven.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); medium-soft</li>
+<li>Text track (subtitle/middle): Chinese intelligence asset / NVIDIA says allegations against Megaspee / debunked lastyear,whiletheTimesreportcit / NVIDlA says allegations against Megaspee</li>
+<li>Text track (text/middle): intelligencesources.</li>
+<li>Text track (subtitle/middle): FAIR, / THIS IS PROUEN</li>
+<li>Text track (title/top): TWEAKTOWN</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Split: Bloomberg article screenshot on top — &#x27;NVIDIA pushes back against report linking CEO Jensen Huang to suspected Chinese intelligence asset&#x27; — host below. VO: &#x27;But to be fair, none of this is proven.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#26 00:47.965–00:51.677 · 3D render + code / editor overlays (subtitles, title, static graphics); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_026.jpg" alt="shot_026" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 44%, AI-generated video 36%, code / template render 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 9 text items (7 of them small type)</li>
+</ul>
+<li>Motion beats within the shot: 49.59s</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.04) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real article screenshot</li>
+<li>Picture: Split: South China Morning Post article screenshot on top — &#x27;China dismisses US report of suspected spy&#x27; — host below. VO: &#x27;China&#x27;s denying everything. And Nvidia says no secrets were shared.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): &#x27;groundless&#x27; / Megaspeed has previously come under US s / Chinese spy plot / Thereport claimed the CEO was targeted b</li>
+<li>Text track (subtitle/middle): suspicions that the company was helping  / exportcontrols on chips / exportcontrolsonchips / export controls on chips</li>
+<li>Text track (subtitle/middle): CHTNA / TS-DENYTNG / EUERYTHTNG. / AND-NUTDTA</li>
+<li>Text track (title/top): SOUTH CHINA MORNING POST / ABC7NEWS</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h61%)</li>
+<ul>
+<li>Video prompt: Split: South China Morning Post article screenshot on top — &#x27;China dismisses US report of suspected spy&#x27; — host below. VO: &#x27;China&#x27;s denying everything. And Nvidia says no secrets were shared.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#27 00:51.677–00:56.139 · AI-generated video + code / editor overlays (subtitles, title, static graphics, styled text)</summary>
+<img class='sb' src="shots/shot_027.jpg" alt="shot_027" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 64%, 3D render 15%, live action 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.27, 121 colours, 16% flat blocks</li>
+<li>[spideyyy-agent review] Real stock photo of chess pieces — the tool&#x27;s cg_3d 0.64 label is wrong; it is a photograph</li>
+<li>[spideyyy-agent review] The visual metaphor carries the theory beat</li>
+<li>Picture: Split: black-and-white chess photo on top (a fallen king, shallow depth of field) — host below. VO: &#x27;there&#x27;s a world where Jensen was playing 4D chess. He knew she was a honeypot.&#x27; Captions &#x27;I MEAN. / WAS PLAYING / HE KNEW / AND WAS&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): A WORLD / JENSEN / WAS PLAYING / 40 CHESS</li>
+<li>Text track (subtitle/middle): Bloomberg News / Jensen Huang,who said he isfullycooperat</li>
+<li>Text track (subtitle/middle): the chipmaker&#x27;s CEOpending the results o / Photographer:AlexKraus/Bloomberg</li>
+<li>Text track (subtitle/middle): NvidiaCorp.&#x27;sboard islaunchinganinvestig / ChiefExecutiveOfficerJensenHuangwastarge / espionage plot after he admitted to empl</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: black-and-white chess photo on top (a fallen king, shallow depth of field) — host below. VO: &#x27;there&#x27;s a world where Jensen was playing 4D chess. He knew she was a honeypot.&#x27; Captions &#x27;I MEAN. / WAS PLAYING / HE KNEW / AND WAS&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#28 00:56.139–00:59.685 · 3D render + code / editor overlays (subtitles, title, static graphics, styled text); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_028.jpg" alt="shot_028" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 43%, AI-generated video 40%, code / template render 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 14 text items (11 of them small type)</li>
+</ul>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.64) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real article screenshot</li>
+<li>Picture: Split: Bloomberg article screenshot on top — &#x27;Nvidia Board to Probe Spying Case After CEO Admits Affair&#x27; — host below. VO: &#x27;Probably not. I&#x27;m not going to rule out anything at this point.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): BloombergNews / Jensen Huang,who said he is fully cooper / Jensen Huang,who said he is fully cooper / Jensen Huang, who said he is fully coope</li>
+<li>Text track (subtitle/middle): the chipmaker&#x27;sCEOpending theresults of  / Photographer:AlexKraus/Bloomberg / the chipmaker&#x27;sCEO pending the results o / the chipmaker&#x27;s CEOpending theresults of</li>
+<li>Text track (subtitle/middle): NvidiaCorp.&#x27;sboardislaunchinganinvestiga / Chief Executive OfficerJensen Huangwas t / espionageplotafterheadmittedtoemployeest / NvidiaCorp.&#x27;sboard islaunchinganinvestig</li>
+<li>Text track (subtitle/middle): unfaithful tohiswife. / USTNG HER / PROBABLY NOT. / unfaithfultohiswife.</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h61%)</li>
+<ul>
+<li>Video prompt: Split: Bloomberg article screenshot on top — &#x27;Nvidia Board to Probe Spying Case After CEO Admits Affair&#x27; — host below. VO: &#x27;Probably not. I&#x27;m not going to rule out anything at this point.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#29 00:59.685–01:01.019 · live action + code / editor overlays (subtitles, title, static sticker); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_029.jpg" alt="shot_029" loading="lazy">
+<ul>
+<li>Probabilities: live action 47%, code / template render 13%, AI-generated video 13%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 37% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 5% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.24, 102 colours, 11% flat blocks</li>
+<li>[spideyyy-agent review] The card is flat vector type built in the editor — the video&#x27;s only code-rendered graphic besides #30</li>
+<li>Picture: Split: code-rendered title card on top — &#x27;THE AI RACE&#x27; in white mono caps on black — host below. VO: &#x27;Because how crazy is this?&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): HOW CRAZY / IS THIS RACE</li>
+<li>Text track (title/top): THE AI RACE</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: code-rendered title card on top — &#x27;THE AI RACE&#x27; in white mono caps on black — host below. VO: &#x27;Because how crazy is this?&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#30 01:01.019–01:04.273 · AI-generated video + code / editor overlays (subtitles, title, static graphics, styled text, static sticker)</summary>
+<img class='sb' src="shots/shot_030.jpg" alt="shot_030" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 52%, 3D render 25%, code / template render 9%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.08, 137 colours, 13% flat blocks</li>
+<li>[spideyyy-agent review] Flat vector graphic, built in the editor; colours are the two flags, not a photo</li>
+<li>Picture: Split: code-rendered graphic on top — blue &#x27;USA&#x27; box vs red &#x27;CHINA&#x27; box, &#x27;WHO BUILDS THE MOST POWERFUL AI?&#x27; below — host below. Captions &#x27;IS THIS RACE / AND CHINA OVER / THE MOST / AND WHO LEADS&#x27;. VO: the race over who builds the most powerful AI and leads the next century.</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): USA / US / CHINA</li>
+<li>Text track (subtitle/middle): AMERICA / AND CHINA OUER / WHO BUILDS / THE MOST</li>
+<li>Text track (subtitle/middle): WHO BUILDS THE MOST / POWERFUL AI?</li>
+<li>Text track (title/top): THE AI RACE</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: code-rendered graphic on top — blue &#x27;USA&#x27; box vs red &#x27;CHINA&#x27; box, &#x27;WHO BUILDS THE MOST POWERFUL AI?&#x27; below — host below. Captions &#x27;IS THIS RACE / AND CHINA OVER / THE MOST / AND WHO LEADS&#x27;. VO: the race over who builds the most powerful AI and leads the next century.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#31 01:04.273–01:06.316 · AI-generated video + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_031.jpg" alt="shot_031" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 55%, 3D render 20%, live action 10%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say AI-generated video, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.34, 248 colours, 3% flat blocks</li>
+<li>[spideyyy-agent review] Real data-centre photo</li>
+<li>Picture: Split: server-rack photo on top (blue data-centre aisle), host below. VO: the race &#x27;relies heavily on Nvidia&#x27;s chips&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): AND WHO LEADS / CENTURY / RELIES HEAUILY</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Split: server-rack photo on top (blue data-centre aisle), host below. VO: the race &#x27;relies heavily on Nvidia&#x27;s chips&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#32 01:06.316–01:07.859 · live action + code / editor overlays (subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_032.jpg" alt="shot_032" loading="lazy">
+<ul>
+<li>Probabilities: live action 62%, AI-generated video 16%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.66, 188 colours, 3% flat blocks</li>
+<li>[spideyyy-agent review] Real macro photo of a chip</li>
+<li>Picture: Split: chip macro photo on top (green die on a board), host below. VO: &#x27;to huge advantage for the US.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): ON NUIDIA&#x27;S / CHIPS</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Split: chip macro photo on top (green die on a board), host below. VO: &#x27;to huge advantage for the US.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#33 01:07.859–01:09.444 · still image + pan/zoom + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_033.jpg" alt="shot_033" loading="lazy">
+<ul>
+<li>Probabilities: still image + pan/zoom 86%, AI-generated video 6%, 2D animation 2%（fused_agent）</li>
+<li>Still source: unknown</li>
+<li>Material: to confirm; real or not, to confirm: photo / image</li>
+<li>Whole frame moves as one rigid transform (98% inliers, 0.06px residual, no local motion) → pan/zoom on a still image: zoom +1.0%/s, pan 3px/s</li>
+<li>Photographic texture: noise σ=0.48, 159 colours, 2% flat blocks</li>
+<li>[spideyyy-agent review] Real Capitol photo — the second full-screen photo beat; the tool&#x27;s still_motion 0.86 is right here</li>
+<li>Picture: FULL-SCREEN still photo (host drops out): US Capitol, daylight, slow push-in. No captions visible in the sampled frames.</li>
+<li>Text track (subtitle/middle): ADUANTAGE / FOR THE U.S.</li>
+<li>Remake: Still-image move: one image + the measured zoom / pan parameters, reproduced exactly with local ffmpeg</li>
+</ul>
+</details>
+<details><summary>#34 01:09.444–01:11.655 · 3D render + code / editor overlays (subtitles, title, static graphics); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_034.jpg" alt="shot_034" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 41%, AI-generated video 36%, code / template render 10%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say 3D render, the image review says live action; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 11 text items (6 of them small type)</li>
+</ul>
+<li>[spideyyy-agent review] Real headline screenshot</li>
+<li>Picture: Split: news headline screenshot on top — &#x27;Nvidia CEO under growing scrutiny amid reported ties to Chinese spy&#x27; (Ben Borkowski) — host below. Captions &#x27;AND THE / HONEYPOT / JUST / LET ME KNOW&#x27;. VO: &#x27;And a Chinese honeypot might have just compromised that.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): reported ties to / Chinese spy</li>
+<li>Text track (subtitle/middle): Ben Berkowitz / Xin / Add Axios on Google / BenBerkowitz</li>
+<li>Text track (subtitle/middle): CHTNESE / Xin /  Add Axios on Google / HONEYPOT</li>
+<li>Text track (title/top): AXIOS / Nov 7, 2026 -Technology / Nov7,2026 -Technology / Nov 7,2026-Technology</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h60%)</li>
+<ul>
+<li>Video prompt: Split: news headline screenshot on top — &#x27;Nvidia CEO under growing scrutiny amid reported ties to Chinese spy&#x27; (Ben Borkowski) — host below. Captions &#x27;AND THE / HONEYPOT / JUST / LET ME KNOW&#x27;. VO: &#x27;And a Chinese honeypot might have just compromised that.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#35 01:11.655–01:13.991 · live action + code / editor overlays (subtitles); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_035.jpg" alt="shot_035" loading="lazy">
+<ul>
+<li>Probabilities: live action 65%, AI-generated video 15%, film / TV footage 5%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Low-light shot: 36% of the frame is near-black but grainy (not a solid fill), flat blocks cover only 3% of the lit part, and there is a face: the flat blocks / small palette come from crushed shadows, not counted as rendered texture</li>
+<li>Photographic texture: noise σ=0.21, 112 colours, 11% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.08) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Full-screen host for the last 2.3s — the B-roll drops away so the CTA lands face to face</li>
+<li>[spideyyy-agent review] The mic pickup is the only prop move in the video</li>
+<li>Picture: CLOSER — full-screen talking head, medium close-up, host picks up the mic, leans into camera. Captions &#x27;LET ME KNOW / I&#x27;LL CATCH YOU / NEXT ONE.&#x27; VO: &#x27;Let me know [what you think] — I&#x27;ll catch you in the next one. Peace.&#x27; His sweater carries a cartoon caricature of Jensen Huang.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): ThInk . / I&#x27;LL CATCH YOU / NEXT ONE. / PEACE.</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: CLOSER — full-screen talking head, medium close-up, host picks up the mic, leans into camera. Captions &#x27;LET ME KNOW / I&#x27;LL CATCH YOU / NEXT ONE.&#x27; VO: &#x27;Let me know [what you think] — I&#x27;ll catch you in the next one. Peace.&#x27; His sweater carries a cartoon caricature of Jensen Huang.</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Lavf62.12.102</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

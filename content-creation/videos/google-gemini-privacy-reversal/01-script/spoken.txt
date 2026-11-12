@@ -1,0 +1,6 @@
+Google promised no human would ever read your Gmail. That promise is gone.
+In twenty twenty-three, Google said this: connect Gmail, Docs and Drive to Gemini, and your content would never be seen by a human reviewer.
+Now Google has quietly reversed it. Its own help page says data from Connected Apps is used and human reviewed. And its guardrails blog, updated October sixteenth, says that data can now train their AI models.
+Google's own warning, on that same page: don't connect apps that hold confidential information you wouldn't want a reviewer to see. Reviewed chats can be kept for up to three years.
+This is personal accounts with Connected Apps turned on. Business and school accounts are exempt.
+So the files you thought were private are now training data, unless you turn Connected Apps off. Google didn't announce it. It just changed the page. Check your settings.

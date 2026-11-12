@@ -1,0 +1,12 @@
+# Banned (Oracle AI risk — live list, grows after every render)
+- "The Wrapper Economy" as on-screen text or in VO
+- Source/credit text on any frame (credits live in the publish pack only)
+- The black-on-#FFD400 flood box behind the active caption word (speedy_devv selection-box only)
+- Animated/moving backgrounds of any kind (ShaderBackground, Pixelfx backdrops, animated gradients, particles, drifting textures)
+- The same transition twice in a row
+- A parked camera in any shot
+- Zoomed screenshots (rebuild evidence as our own readable component)
+- Link/DM promises ("link in the description", "comment X and I'll DM you")
+- Pop scale (1.35x) on near-full-width text blocks — it overflows the frame at pop start (S13 question, S12 bear text, S02 logo all hit this; keep pop targets ≤700px wide or use a smaller scale)
+- Side-by-side 150px Anton numbers — they overflow 1080px; stack vertically or drop to ≤130px
+- Dark Oracle red (#C74634) kinetic type over photos — near-illegible mid-pop; use white or accentLight on photos

@@ -1,0 +1,2015 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 0.0,
+      "t1": 1.1,
+      "text": "looking",
+      "bbox": [
+        0.2889,
+        0.4194,
+        0.5055,
+        0.1736
+      ],
+      "style": {
+        "fill": "#fafbfc",
+        "fill_name": "white",
+        "weight": 0.061
+      },
+      "style_zh": "white text, line height 7.6% (about 55px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 0.5,
+      "t1": 0.6,
+      "text": "foraneditor",
+      "bbox": [
+        0.25,
+        0.4944,
+        0.5083,
+        0.1
+      ],
+      "style": {
+        "fill": "#fafbfc",
+        "fill_name": "white",
+        "weight": 0.106
+      },
+      "style_zh": "white text, line height 10.0% (about 72px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 2.0,
+      "t1": 2.1,
+      "text": "Q Search",
+      "bbox": [
+        0.3139,
+        0.5847,
+        0.1194,
+        0.0417
+      ],
+      "style": {
+        "fill": "#140810",
+        "fill_name": "black",
+        "weight": 0.15
+      },
+      "style_zh": "black text, line height 4.2% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 2.5,
+      "t1": 2.6,
+      "text": "Q Where canI",
+      "bbox": [
+        0.2806,
+        0.6014,
+        0.2014,
+        0.0472
+      ],
+      "style": {
+        "fill": "#54494f",
+        "fill_name": "grey",
+        "weight": 0.058
+      },
+      "style_zh": "grey text, line height 4.7% (about 34px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 3.0,
+      "t1": 3.2,
+      "text": "canI get an editor",
+      "bbox": [
+        0.3889,
+        0.6222,
+        0.3042,
+        0.0458
+      ],
+      "style": {
+        "fill": "#4b4248",
+        "fill_name": "grey",
+        "stroke": "#f6f1f5",
+        "stroke_name": "white",
+        "stroke_ratio": 0.046,
+        "weight": 0.083
+      },
+      "style_zh": "grey text, white outline, line height 4.6% (about 33px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 3.5,
+      "t1": 3.6,
+      "text": "Kreatively I MotionDeo",
+      "bbox": [
+        0.2875,
+        0.5014,
+        0.4278,
+        0.0486
+      ],
+      "style": {
+        "fill": "#5c5c5e",
+        "fill_name": "grey",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, line height 4.9% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 4.0,
+      "t1": 4.1,
+      "text": "1oolk",
+      "bbox": [
+        0.4597,
+        0.5486,
+        0.0931,
+        0.0903
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#9fc1da",
+        "weight": 0.101
+      },
+      "style_zh": "blue text, line height 9.0% (about 65px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 4.5,
+      "t1": 4.7,
+      "text": "Look no",
+      "bbox": [
+        0.4181,
+        0.4389,
+        0.2444,
+        0.0819
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#313e4b",
+        "stroke_name": "blue",
+        "stroke": "#83919f",
+        "stroke_ratio": 0.013,
+        "weight": 0.046
+      },
+      "style_zh": "grey text, blue outline, line height 8.2% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 4.5,
+      "t1": 4.6,
+      "text": "公",
+      "bbox": [
+        0.3694,
+        0.7931,
+        0.1958,
+        0.1625
+      ],
+      "style": {
+        "fill_name": "green",
+        "fill": "#cde6c0",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.211
+      },
+      "style_zh": "green text, keywords highlighted in grey, bold, line height 16.2% (about 117px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 5.0,
+      "t1": 6.1,
+      "text": "Get quality edits",
+      "bbox": [
+        0.2514,
+        0.15,
+        0.6306,
+        0.1431
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0a0d15",
+        "weight": 0.079
+      },
+      "style_zh": "black text, line height 11.0% (about 79px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 5.5,
+      "t1": 6.6,
+      "text": "Book a project",
+      "bbox": [
+        0.2569,
+        0.4097,
+        0.4847,
+        0.1278
+      ],
+      "style": {
+        "fill_name": "red",
+        "fill": "#b5445f",
+        "multicolor": true,
+        "highlight_name": "blue",
+        "weight": 0.094,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "red text, keywords highlighted in blue, line height 8.5% (about 61px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 5.8,
+      "t1": 6.1,
+      "text": "D",
+      "bbox": [
+        0.6597,
+        0.2806,
+        0.2917,
+        0.3
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#a3aab6",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.066
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 30.0% (about 216px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 8.0,
+      "t1": 8.1,
+      "text": "Apply",
+      "bbox": [
+        0.4097,
+        0.4444,
+        0.1986,
+        0.1028
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#6ba4e6",
+        "box": true,
+        "box_name": "white",
+        "box_color": "#ffffff",
+        "weight": 0.052
+      },
+      "style_zh": "blue text, white box, line height 10.3% (about 74px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 8.3,
+      "t1": 8.6,
+      "text": "Booked",
+      "bbox": [
+        0.3917,
+        0.4514,
+        0.2611,
+        0.0792
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f1f7fc",
+        "stroke_name": "blue",
+        "stroke": "#6da6e8",
+        "stroke_ratio": 0.039,
+        "weight": 0.182
+      },
+      "style_zh": "white text, blue outline, line height 7.9% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "RevestaProleot",
+      "bbox": [
+        0.2194,
+        0.1833,
+        0.3264,
+        0.05
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#69a2ea",
+        "weight": 0.106
+      },
+      "style_zh": "blue text, line height 5.0% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "MvsotedEingProleet",
+      "bbox": [
+        0.2403,
+        0.2694,
+        0.2736,
+        0.0389
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#b7b7bb",
+        "weight": 0.098
+      },
+      "style_zh": "grey text, line height 3.9% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "2A045PM",
+      "bbox": [
+        0.2431,
+        0.3014,
+        0.2389,
+        0.0361
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fcfbff",
+        "stroke_name": "white",
+        "stroke": "#cac9cd",
+        "stroke_ratio": 0.053,
+        "weight": 0.147
+      },
+      "style_zh": "white text, white outline, line height 3.6% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "DkeySaas/ImPayress/DomplatedProjects",
+      "bbox": [
+        0.2222,
+        0.3639,
+        0.2042,
+        0.1472
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#808285",
+        "weight": 0.119
+      },
+      "style_zh": "grey text, line height 3.3% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "24hAug19:00PM.",
+      "bbox": [
+        0.2389,
+        0.3917,
+        0.2694,
+        0.0347
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#d3d3d5",
+        "weight": 0.11
+      },
+      "style_zh": "white text, line height 3.5% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "ewAppWorkflow/Conpeed",
+      "bbox": [
+        0.2431,
+        0.5389,
+        0.1958,
+        0.0819
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#94989f",
+        "weight": 0.113
+      },
+      "style_zh": "grey text, line height 2.9% (about 21px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "WetrBhAug",
+      "bbox": [
+        0.2444,
+        0.5681,
+        0.1472,
+        0.0306
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#bfc5cb",
+        "weight": 0.124
+      },
+      "style_zh": "white text, line height 3.1% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "11:45AM.",
+      "bbox": [
+        0.3764,
+        0.5694,
+        0.1208,
+        0.0278
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#d6dde4",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.095
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 2.8% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "HiessteErpainerSAAS",
+      "bbox": [
+        0.2458,
+        0.6528,
+        0.2361,
+        0.0306
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#b4b8be",
+        "weight": 0.124
+      },
+      "style_zh": "grey text, line height 3.1% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "5hA9_913AM",
+      "bbox": [
+        0.2431,
+        0.6792,
+        0.2208,
+        0.0361
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#eef5fb",
+        "weight": 0.147
+      },
+      "style_zh": "white text, line height 3.6% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "aerepnimetien",
+      "bbox": [
+        0.2431,
+        0.7486,
+        0.2042,
+        0.0403
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#c3c7ce",
+        "weight": 0.094
+      },
+      "style_zh": "white text, line height 4.0% (about 29px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "V12307PM",
+      "bbox": [
+        0.2569,
+        0.7833,
+        0.225,
+        0.0319
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#d8dfe8",
+        "weight": 0.119
+      },
+      "style_zh": "white text, line height 3.2% (about 23px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 10.3,
+      "text": "<Home",
+      "bbox": [
+        0.1431,
+        0.3028,
+        0.075,
+        0.0389
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#d4dbf2",
+        "weight": 0.087
+      },
+      "style_zh": "white text, line height 3.1% (about 22px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 9.5,
+      "t1": 10.6,
+      "text": "Client Feedback.",
+      "bbox": [
+        0.2986,
+        0.3403,
+        0.3251,
+        0.0514
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#3d8ceb",
+        "stroke_name": "blue",
+        "stroke": "#1575ea",
+        "stroke_ratio": 0.05,
+        "multicolor": true,
+        "highlight_name": "blue",
+        "weight": 0.11
+      },
+      "style_zh": "blue text, blue outline, keywords highlighted in blue, line height 4.7% (about 33px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 9.5,
+      "t1": 10.1,
+      "text": "Reques",
+      "bbox": [
+        0.1431,
+        0.35,
+        0.15,
+        0.0569
+      ],
+      "style": {
+        "fill_name": "blue",
+        "fill": "#3d81df",
+        "stroke_name": "blue",
+        "stroke": "#a9c4ec",
+        "stroke_ratio": 0.022,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.11,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "blue text, blue outline, keywords highlighted in white, line height 4.9% (about 35px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "NewApplica/YourBook/Fri26thAu",
+      "bbox": [
+        0.1472,
+        0.3931,
+        0.1444,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#8d8a94",
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 3.6% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_032",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 10.6,
+      "text": "Audience Retention",
+      "bbox": [
+        0.3014,
+        0.4,
+        0.2486,
+        0.0361
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#8c8e9b",
+        "stroke_name": "black",
+        "stroke": "#02060d",
+        "stroke_ratio": 0.039,
+        "weight": 0.096
+      },
+      "style_zh": "grey text, black outline, line height 3.3% (about 24px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_033",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "cInProgre",
+      "bbox": [
+        0.1764,
+        0.4958,
+        0.1111,
+        0.0333
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#1e1e1f",
+        "weight": 0.08
+      },
+      "style_zh": "black text, line height 3.3% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "Marketing",
+      "bbox": [
+        0.1722,
+        0.5292,
+        0.1194,
+        0.0417
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#262629",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 4.2% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 10.1,
+      "text": "Wedi24thA",
+      "bbox": [
+        0.1694,
+        0.5611,
+        0.1222,
+        0.0417
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#acadae",
+        "weight": 0.084
+      },
+      "style_zh": "grey text, line height 3.2% (about 23px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "\"InProgre/CompletedR/NewAppV/Wed13thAug11:45AM",
+      "bbox": [
+        0.1528,
+        0.5847,
+        0.2805,
+        0.1903
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#5b5c60",
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.082
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 3.9% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_037",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "Completed",
+      "bbox": [
+        0.1958,
+        0.7653,
+        0.1194,
+        0.0278
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#686b70",
+        "weight": 0.095
+      },
+      "style_zh": "grey text, line height 2.8% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "Website ExplainerSAAS",
+      "bbox": [
+        0.1764,
+        0.8222,
+        0.2417,
+        0.0347
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#979899",
+        "weight": 0.11
+      },
+      "style_zh": "grey text, line height 3.5% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "St5hAug_9:13AM/Completed",
+      "bbox": [
+        0.1778,
+        0.8542,
+        0.2208,
+        0.0555
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fafbfc",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.143
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 3.2% (about 23px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_040",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 9.6,
+      "text": "Launcher Animation/Te2ndAug_Z3:07PM",
+      "bbox": [
+        0.175,
+        0.9222,
+        0.2431,
+        0.0681
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#979899",
+        "stroke_name": "white",
+        "stroke": "#cecfd1",
+        "stroke_ratio": 0.034,
+        "weight": 0.102
+      },
+      "style_zh": "grey text, white outline, line height 3.8% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.9,
+      "t1": 10.3,
+      "text": "New Applicati",
+      "bbox": [
+        0.1431,
+        0.4,
+        0.1514,
+        0.0403
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#5e5e66",
+        "weight": 0.066
+      },
+      "style_zh": "grey text, line height 4.0% (about 29px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.9,
+      "t1": 10.3,
+      "text": "YourBookel/Fri 26th Aug/InProgres",
+      "bbox": [
+        0.1667,
+        0.45,
+        0.1278,
+        0.0889
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fdfbfe",
+        "weight": 0.108
+      },
+      "style_zh": "white text, line height 3.6% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 10.0,
+      "t1": 10.1,
+      "text": "QuickTurnover/Attention to detail",
+      "bbox": [
+        0.3222,
+        0.4653,
+        0.2014,
+        0.1027
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#e5e5e9",
+        "stroke_name": "black",
+        "stroke": "#020305",
+        "stroke_ratio": 0.046,
+        "weight": 0.129
+      },
+      "style_zh": "white text, black outline, line height 3.6% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 10.0,
+      "t1": 10.1,
+      "text": "MarketingS",
+      "bbox": [
+        0.1694,
+        0.5458,
+        0.1208,
+        0.0292
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#4d4d4f",
+        "weight": 0.091
+      },
+      "style_zh": "grey text, line height 2.9% (about 21px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 10.0,
+      "t1": 10.1,
+      "text": "InProgres",
+      "bbox": [
+        0.1667,
+        0.5958,
+        0.1292,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#737475",
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 3.8% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 10.0,
+      "t1": 10.2,
+      "text": "MainPointsCovered/Creative &Trending Visuals",
+      "bbox": [
+        0.3236,
+        0.6042,
+        0.3125,
+        0.1014
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#eeeff1",
+        "weight": 0.076
+      },
+      "style_zh": "white text, line height 3.5% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.9,
+      "t1": 10.3,
+      "text": "Completed Pr",
+      "bbox": [
+        0.1472,
+        0.6583,
+        0.1458,
+        0.0333
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#e1e0e8",
+        "weight": 0.159
+      },
+      "style_zh": "white text, line height 3.3% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.9,
+      "t1": 10.3,
+      "text": "NewAppWonkricw/Completed",
+      "bbox": [
+        0.1694,
+        0.7208,
+        0.1972,
+        0.0834
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f6f7f9",
+        "weight": 0.16
+      },
+      "style_zh": "white text, line height 2.9% (about 21px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.8,
+      "t1": 10.3,
+      "text": "Wed13thAug",
+      "bbox": [
+        0.1681,
+        0.7486,
+        0.1486,
+        0.0347
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#a1a4a3",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, line height 3.5% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_050",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.9,
+      "t1": 10.3,
+      "text": "11:45AM.",
+      "bbox": [
+        0.3014,
+        0.7528,
+        0.125,
+        0.0278
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#6b6b6b",
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.095
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 2.8% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.8,
+      "t1": 10.3,
+      "text": "WebsiteExplainerSAAS/Sat5thAug9:13AM./Completed/LauncherAnimation/Tue 2ndAug23:07PM.",
+      "bbox": [
+        0.1681,
+        0.8375,
+        0.2471,
+        0.1611
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#d5d8da",
+        "weight": 0.091
+      },
+      "style_zh": "white text, line height 3.1% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_052",
+      "kind": "title",
+      "kind_zh": "title",
+      "t0": 11.0,
+      "t1": 11.9,
+      "text": "Project Completed.",
+      "bbox": [
+        0.2472,
+        0.5,
+        0.5056,
+        0.0777
+      ],
+      "style": {
+        "fill": "#5d6067",
+        "fill_name": "grey",
+        "weight": 0.069
+      },
+      "style_zh": "grey text, line height 6.9% (about 50px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 11.0,
+      "t1": 11.9,
+      "text": "Thank you for working with us.",
+      "bbox": [
+        0.2222,
+        0.5806,
+        0.5514,
+        0.061
+      ],
+      "style": {
+        "fill": "#a9abae",
+        "fill_name": "grey",
+        "weight": 0.108
+      },
+      "style_zh": "grey text, line height 5.6% (about 41px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [
+    {
+      "id": "sticker_agent_01",
+      "kind": "static_sticker",
+      "kind_zh": "Laptop icon sticker popping in beside 'an editor'",
+      "t0": 0.9,
+      "t1": 1.6,
+      "bbox": null,
+      "where": "centre-left, beside the hook text",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_02",
+      "kind": "static_sticker",
+      "kind_zh": "Instagram logo (gradient camera icon) with pink glow",
+      "t0": 1.6,
+      "t1": 4.1,
+      "bbox": null,
+      "where": "centre, above the wordmark",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_03",
+      "kind": "static_sticker",
+      "kind_zh": "Emoji stickers: pleading face + fire, under 'Look no further'",
+      "t0": 4.1,
+      "t1": 5.5,
+      "bbox": null,
+      "where": "bottom centre",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_04",
+      "kind": "static_sticker",
+      "kind_zh": "Phone/app mockup cards flying in (3 overlapping cards)",
+      "t0": 5.0,
+      "t1": 6.5,
+      "bbox": null,
+      "where": "centre-right, under 'Get quality edits'",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_05",
+      "kind": "static_sticker",
+      "kind_zh": "Hand cursor clicking a phone mockup",
+      "t0": 5.8,
+      "t1": 6.0,
+      "bbox": null,
+      "where": "centre-right",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_06",
+      "kind": "static_sticker",
+      "kind_zh": "Hand cursor clicking the '+ Apply' pill",
+      "t0": 8.0,
+      "t1": 8.6,
+      "bbox": null,
+      "where": "centre, below the pill",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_07",
+      "kind": "static_sticker",
+      "kind_zh": "Blue circled check badge",
+      "t0": 11.0,
+      "t1": 11.9,
+      "bbox": null,
+      "where": "centre, above 'Project Completed.'",
+      "confidence": "confirmed",
+      "source": "agent"
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.592,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"foraneditor\" appears",
+        "dt": -0.092,
+        "ref": "text_002"
+      }
+    },
+    {
+      "t": 2.415,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Q Where canI\" appears",
+        "dt": 0.085,
+        "ref": "text_005"
+      }
+    },
+    {
+      "t": 2.961,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"canI get an edit\" appears",
+        "dt": 0.039,
+        "ref": "text_006"
+      }
+    },
+    {
+      "t": 4.04,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"1oolk\" appears",
+        "dt": -0.04,
+        "ref": "text_008"
+      }
+    },
+    {
+      "t": 4.458,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"Look no\" appears",
+        "dt": 0.042,
+        "ref": "text_009"
+      }
+    },
+    {
+      "t": 5.248,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 5.782,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"D\" appears",
+        "dt": 0.018,
+        "ref": "text_013"
+      }
+    },
+    {
+      "t": 7.129,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 8.417,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Booked\" appears",
+        "dt": -0.117,
+        "ref": "text_015"
+      }
+    },
+    {
+      "t": 9.114,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"RevestaProleot\" appears",
+        "dt": -0.114,
+        "ref": "text_016"
+      }
+    },
+    {
+      "t": 9.416,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"<Home\" appears",
+        "dt": 0.084,
+        "ref": "text_028"
+      }
+    },
+    {
+      "t": 10.867,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"Project Complete\" appears",
+        "dt": 0.133,
+        "ref": "text_052"
+      }
+    },
+    {
+      "t": 10.948,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"Project Complete\" appears",
+        "dt": 0.052,
+        "ref": "text_052"
+      }
+    },
+    {
+      "t": 11.018,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "title \"Project Complete\" appears",
+        "dt": -0.018,
+        "ref": "text_052"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c10-access",
+  "claim_id": "c10",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog",
+  "date": "Published 2026-11-09",
+  "highlight_text": "muse-ember-1.0",
+  "bbox": [
+    340.3999938964844,
+    721.1500244140625,
+    125.60000610351562,
+    18
+  ],
+  "clip": [
+    0,
+    421.1500244140625,
+    1080,
+    700
+  ],
+  "label": "Availability: Muse Code + Meta Model API as muse-ember-1.0"
+}

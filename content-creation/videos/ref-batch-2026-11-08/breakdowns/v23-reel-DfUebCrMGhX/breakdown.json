@@ -1,0 +1,221 @@
+{
+ "audio": {
+  "bass_share_below_300hz": 0.28,
+  "loudness_profile_10s_blocks": [
+   0.144,
+   0.129,
+   0.139,
+   0.134,
+   0.129,
+   0.135,
+   0.139,
+   0.135,
+   0.144,
+   0.131,
+   0.144,
+   0.128,
+   0.142
+  ],
+  "music_bpm": "to confirm — no periodic beat found by onset autocorrelation (top candidate 64.6 BPM unreliable); low underscore bed under narration",
+  "music_key": "to confirm",
+  "peak": 0.909,
+  "rms": 0.14,
+  "sfx_count": "to confirm — estimated ~40-60 keyword pops + 8 stage-flip whooshes + coin textures under counter; needs separated stems",
+  "spectral_centroid_hz": 1633,
+  "strong_onsets": 341,
+  "voice": "present throughout, single male narrator, continuous (6.6% silence)",
+  "voice_band_energy_share_300_3400hz": 0.54
+ },
+ "b_roll": {
+  "honesty_labels": [
+   "Illustrative (signing machine)",
+   "Sample key, never a real one (private-key plate)",
+   "Real withdrawals, sped up. Really 631 in the hour before, one every ~6 s (counter)"
+  ],
+  "real_sourced": [
+   "FBI statement screenshot ($81M Bangladesh Bank Heist)",
+   "Elliptic article cards ($6.36B)",
+   "Etherscan TetherToken addBlacklist contract source lines 277-278",
+   "missile/Earth photo"
+  ],
+  "rendered_3d": [
+   "Binance diamond (hero/shatter/end card)",
+   "hardware signing machine (IN/OUT slots, signed LCD, private-key window)",
+   "USDT coin + coin piles",
+   "ETH diamond",
+   "phone Send BTC UI"
+  ],
+  "vector_2d": [
+   "cartoon host (red shirt, green sunglasses, ~8 poses, bottom ~25% of frame)",
+   "770-777 number line",
+   "timeline clocks"
+  ]
+ },
+ "captions": {
+  "max_chars_per_phrase": 28,
+  "max_words_per_phrase": 4,
+  "separate_subtitle_track": false,
+  "type": "kinetic word-by-word (narration on screen, key word boxed)"
+ },
+ "codec": "VP9 + AAC",
+ "colour": {
+  "accents": {
+   "gold": "#F0B90B (money/brand)",
+   "host_red": "shirt only",
+   "selection_blue": "#2E6BFF (keyword box)",
+   "usdt_green": "#26A17B"
+  },
+  "grade": "no warm/cool drift; stage flip is the colour change",
+  "stages": [
+   "black #0A0A0A",
+   "white #FFFFFF"
+  ]
+ },
+ "comments": 77,
+ "creator": "@speedy_devv",
+ "cut_pacing": {
+  "avg_scene_length_s": 8.0,
+  "note": "Caption word pops (~0.4-0.8s) are NOT cuts; visual cut rate is slow, word rate is fast.",
+  "scene_cuts_per_min": 7.4,
+  "shots_detected_by_rea_video": 17
+ },
+ "duration_s": 137.0,
+ "fps": 30,
+ "likes": 675,
+ "method": "MANUAL FALLBACK — rea-video decompose stalled in packaging stage (75+ min, load avg ~63); no tool breakdown.json was produced. See report.md 'How this report was made'.",
+ "rea_video_shots_detected": 17,
+ "resolution": "1080x1920",
+ "size_mb": 24.0,
+ "source": "~/workspace/content-creation/references/reel-DfUebCrMGhX.mp4",
+ "stage_flips_s": [
+  21,
+  40,
+  54,
+  61,
+  71,
+  78,
+  113,
+  125
+ ],
+ "strength": {
+  "evidence": "Three-act heist arc with one clarifying punchline at 128-134s ('nobody stole a private key, they got Binance to sign it all away'); mechanism taught 40-53s before the breach; prediction twist 78-112s (Binance 14 counter 18,914,760->18,914,809); USDT-freeze reversal 113-124s.",
+  "single_biggest": "storytelling"
+ },
+ "structure": [
+  {
+   "act": "Hook",
+   "content": "How did North Korea steal $6.3B — gold Binance diamond shatters, NK flag, $6.3B, timer 20:13",
+   "end_s": 7,
+   "stage": "black",
+   "start_s": 0
+  },
+  {
+   "act": "Proof",
+   "content": "FBI $81M Bangladesh Bank Heist + Elliptic $6.36B article cards, missile $2,609M, ten hacks, $6.36B x4 old record",
+   "end_s": 20,
+   "stage": "black",
+   "start_s": 7
+  },
+  {
+   "act": "The question",
+   "content": "How do you steal without the keys? 3D signing machine, phone Send BTC, private key 77 digits",
+   "end_s": 39,
+   "stage": "white",
+   "start_s": 21
+  },
+  {
+   "act": "Crypto 101",
+   "content": "private->public key->address; signing formula s = k^-1(rd+z) mod n; anyone can check with public key",
+   "end_s": 53,
+   "stage": "black",
+   "start_s": 40
+  },
+  {
+   "act": "The vault",
+   "content": "Binance keeps private keys locked inside a signing system",
+   "end_s": 60,
+   "stage": "white",
+   "start_s": 54
+  },
+  {
+   "act": "The breach",
+   "content": "Hacked laptop, POST /sign, withdrawals to own addresses; signing system asks no questions",
+   "end_s": 77,
+   "stage": "black",
+   "start_s": 61
+  },
+  {
+   "act": "The prediction twist",
+   "content": "Binance 14 counter 18,914,760->18,914,809; sign next 50 permissions; 20:21:07->20:24:23, $2.5B in one transaction",
+   "end_s": 112,
+   "stage": "black",
+   "start_s": 78
+  },
+  {
+   "act": "The reversal",
+   "content": "USDT freeze via addBlacklist contract source; $3B frozen; Bitcoin has no company, >$2B gone",
+   "end_s": 124,
+   "stage": "white",
+   "start_s": 113
+  },
+  {
+   "act": "Punchline + CTA",
+   "content": "Nobody stole a private key; Comment HEIST",
+   "end_s": 137,
+   "stage": "black",
+   "start_s": 125
+  }
+ ],
+ "typography": {
+  "caption_font": "bold geometric sans (Inter/Poppins ~700) — exact font to confirm",
+  "caption_position": "top, baseline ~13-17% from top, centred",
+  "caption_size_pct_frame_height": 2.7,
+  "caption_system": "word-by-word kinetic, 1-4 words per phrase, ~0.4-0.8s per phrase, non-key words grey, key word in blue-outlined selection box with corner dots",
+  "counter_size_pct": 4.1,
+  "disclaimer_size_pct": 1.2,
+  "hero_number_size_pct": 8.3,
+  "caption_size_range_pct": "2.0-2.9 (measured across 10 frames, see measure-type.txt)",
+  "formula_size_pct": 3.8,
+  "large_number_graphic_pct": 30.0
+ },
+ "uncertainty": [
+  "Music BPM/key/section changes — needs rea-video audio forensics or stems",
+  "Exact SFX count — needs separated stems",
+  "Whisper word timings — transcription still running at report time",
+  "Exact font — bold geometric sans, not identified from pixels",
+  "Factual claims ($6.3B, 4x old record, Binance 14 framing, 631 withdrawals) — video's own claims, not verified here; needs claim-verifier pass",
+  "Exact shot boundaries — 17 is rea-video's count; 8 hard stage flips measured independently"
+ ],
+ "v20_cross_check": {
+  "different": [
+   "recurring cartoon host in nearly every shot (v20: none)",
+   "timeline/counter graphic as 35s centrepiece act (v20: static layer-22-of-28 diagram)",
+   "3D hero is rack hardware not a phone",
+   "crime/heist narrative arc vs research-paper explainer arc",
+   "longer (137.0s vs 110.7s) with a 35s single-act stretch",
+   "in-scene disclaimers instead of one persistent source footer"
+  ],
+  "identical": [
+   "clean white/black stages alternating per act",
+   "kinetic type with key word in blue selection box with corner dots",
+   "real screenshots as evidence layer (v20: Anthropic/HF; v23: FBI/Elliptic/Etherscan)",
+   "word-chip/number-line diagrams",
+   "3D device frame as hero object (v20: coral Claude/API device; v23: black signing machine)",
+   "source/honesty footer habit"
+  ]
+ },
+ "verdict": {
+  "confidence": "high (manual judgement)",
+  "label": "code/template motion graphics + 3D render",
+  "mix_estimate": {
+   "2d_vector_host": 0.1,
+   "3d_render": 0.45,
+   "ai_video": 0.0,
+   "code_template": 0.4,
+   "live_action": 0.0,
+   "still_pan_zoom": 0.05
+  },
+  "notes": "No flicker, deformation, or anatomy drift across 137 frames; 3D geometry stable; host is one reused vector asset. Real photos are sourced screenshots (FBI, Elliptic, Etherscan)."
+ },
+ "video": "reel-DfUebCrMGhX.mp4"
+}

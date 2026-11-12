@@ -1,0 +1,128 @@
+# Buffer direct-upload pack — Days 3–10, @thewrapper.economy
+# One video per day at 19:00 IST. Each post is an Instagram REEL on the
+# thewrapper.economy channel. Days 1-2 are already scheduled, so these 8 fill
+# the 10-post cap. Do NOT schedule Days 11-14 yet.
+# Caption = the exact text below (body + hashtags). Paste it exactly.
+
+## Day 3 — Thu Nov 12, 2026 — 19:00 IST — Midterms x AI race
+## Video file: midterms-ai-race-final.mp4
+## Caption:
+You think China beat America. It was Singapore.
+
+Democrats took Congress on November 3, and AI was on the ballot. America banned its best chips from China in 2022 — but the chips don't fly straight to Beijing. They go through Singapore, Malaysia, Thailand.
+
+The ban backfired: Nvidia wrote off $4.5 billion, 600,000 H200s sit unsold, Huawei shipped 812,000 Ascend cards.
+
+America didn't lose to China. It lost to the gap in its own rules.
+
+Save this — the chip ban, explained in 60 seconds. Who writes the next rules — and who finds the next gap?
+
+#AI #China #Semiconductors #ChipWars #Geopolitics
+
+## Day 4 — Fri Nov 13, 2026 — 19:00 IST — Dead internet theory
+## Video file: dead-internet-theory-final.mp4
+## Caption:
+Half the internet isn't human anymore. And you can't tell which half.
+
+In 2024 bots passed humans for the first time — 51% of all web traffic. Up to a third of new websites are written with AI.
+
+The conspiracy part? No proof. The bots are real. The plot is not.
+
+So the question isn't whether the internet died. It's whether you can still tell who you're talking to.
+
+Save this and send it to someone who still trusts everything they read. When was the last time you were sure the post you read was written by a person?
+
+#DeadInternetTheory #AI #Bots #Internet #TechExplained
+
+## Day 5 — Sat Nov 14, 2026 — 19:00 IST — Coding-agent harnesses
+## Video file: coding-agent-harnesses-final.mp4
+## Caption:
+The best AI model in the world just failed a simple job. Same model, same task — with a different harness, it built a game you can actually play.
+
+The model is the brain. The harness is everything around it: the loop, the tools, the memory, the tests.
+
+Anthropic proved it. Same model, same prompt: no harness, $9 and broken. Full harness, $200 and it works.
+
+So you're not picking a model anymore. You're picking a harness.
+
+Save this — and the free course is in the description: https://github.com/walkinglabs/learn-harness-engineering
+Which harness are you betting on?
+
+#AIAgents #ClaudeCode #Coding #AI #TechExplained
+
+## Day 6 — Sun Nov 15, 2026 — 19:00 IST — RSI, explained
+## Video file: rsi-recursive-self-improvement-final.mp4
+## Caption:
+What if the best AI in the world ran on your phone?
+
+Recursive self-improvement is the loop behind every intelligence-explosion fear — and it's already happening in pieces. Anthropic says 80% of its code is now written by AI. Google's Gemini 4 Carbon tops the table, but it's the No. 1 model you cannot use.
+
+The vision: a 1-billion-parameter model, 4GB, running on your phone, improving itself — in two years.
+
+The loop still isn't closed. But the pieces are all on the table.
+
+Save this — the loop, explained in 75 seconds. Is the phone the endgame for AI — or just the start of the loop?
+
+#AI #RecursiveSelfImprovement #Gemini #AGI #AIAgents
+
+## Day 7 — Mon Nov 16, 2026 — 19:00 IST — Amazon: no front-end AI lab
+## Video file: amazon-no-frontend-lab-final.mp4
+## Caption:
+You think Amazon lost. It owns the track.
+
+Amazon never built a chatbot. It built the ground everyone else runs on. $8 billion into Anthropic, and AWS became Claude's home — training on Amazon's own Trainium chips.
+
+Then Amazon sells Claude back to you on Bedrock and takes a cut no matter which model wins.
+
+It sells you Claude while building Nova to replace it. Investor, landlord, shop, and competitor — all at once.
+
+Amazon doesn't need a chatbot. It owns the shelf every chatbot sits on. Save this and ask yourself: who owns the shelf in your stack?
+
+#Amazon #AWS #Anthropic #AI #Cloud
+
+## Day 8 — Tue Nov 17, 2026 — 19:00 IST — Apple: Siri becomes an agent
+## Video file: apple-siri-agent-final.mp4
+## Caption:
+Apple's new CEO just told Siri's boss: stop fixing Siri. Build an agent.
+
+John Ternus pressed Craig Federighi behind closed doors — Siri should stop answering and start finishing jobs, possibly as early as next year.
+
+Apple spent $45.8 billion on research, up 32%. But Federighi is the skeptic in the room, and the man running Siri may walk away next year.
+
+Siri spent 15 years answering. Now it has to learn to do the work.
+
+Save this — Siri's next chapter, in 65 seconds. Would you trust an agent that finishes the job — or one that just answers?
+
+#Apple #Siri #AI #AppleIntelligence #TechNews
+
+## Day 9 — Wed Nov 18, 2026 — 19:00 IST — Dot-com bubble
+## Video file: dot-com-bubble-final.mp4
+## Caption:
+Nobody made money selling dog food online. Investors valued it at three hundred million dollars anyway.
+
+In five years the Nasdaq climbed from 750 to over 5,000. Then it popped — down 78%, about $5 trillion gone. Pets.com went from IPO to bankrupt in 268 days.
+
+But the internet didn't die. Amazon fell 94% and survived, turning its first profit the next year.
+
+The bubble wasn't the internet. It was the price.
+
+Save this for the next crash debate. Sound familiar? What rhymes with 2000 in today's market?
+
+#DotComBubble #StockMarket #InternetHistory #Amazon #TechExplained
+
+## Day 10 — Thu Nov 19, 2026 — 19:00 IST — Ecosystem bottleneck
+## Video file: ecosystem-bottleneck-final.mp4
+## Caption:
+SpaceX owns the road to orbit. Google just paid the toll.
+
+The AI race isn't about the best model. It's about who controls the power — and the rockets.
+
+xAI built 100,000 GPUs in 122 days. The grid took 2 years to catch up. Now it's 1.7 gigawatts of compute.
+
+And the next data center is going to space. Google put a TPU up there and it wrote a haiku from orbit. On a SpaceX Falcon 9.
+
+Whoever owns the power owns the AI. Whoever owns the rockets owns the power in space.
+
+Save this — the space data centre race, in 60 seconds. So who wins — the company with the models, or the one with the road?
+
+#SpaceX #Google #AI #DataCenters #TechExplained

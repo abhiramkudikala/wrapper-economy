@@ -1,0 +1,21 @@
+{
+  "id": "c4-help-training",
+  "claim_id": "c4",
+  "url": "https://support.google.com/gemini/answer/16836988",
+  "publisher": "Google \u2014 Gemini Apps Help",
+  "date": "2026-11-10 (page as captured)",
+  "highlight_text": "including by training generative AI models, if your Keep Activity setting is on",
+  "bbox": [
+    99,
+    863,
+    546,
+    72
+  ],
+  "clip": [
+    0,
+    563,
+    1080,
+    700
+  ],
+  "label": "Help page: training use (Keep Activity on)"
+}

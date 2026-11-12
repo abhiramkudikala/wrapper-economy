@@ -1,0 +1,628 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-5.00",
+   "label_probs": {
+    "code_render": 0.7,
+    "cg_3d": 0.2,
+    "still_motion": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat vector fields: 95% of pixels use only 44 colours, 69% flat blocks (tool)",
+    "Giant thumb is a soft-shaded 3D-style illustration, not a photo",
+    "Zuckerberg head is a real B&W photo cut out and composited into the vector scene"
+   ],
+   "description": "Giant skin-toned thumb presses Mark Zuckerberg's B&W photo head down into a purple dome; a red money bag with a China flag rises beside him and a black Manus coin pops out. Karaoke captions: 'China just forced Zuckerberg to give back a $2 billion company. Mid-integration.'",
+   "embedded_assets": [
+    {
+     "kind": "photo",
+     "description": "B&W photo of Mark Zuckerberg's head, cut out, pressed under the thumb",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "5.00-8.01",
+   "label_probs": {
+    "code_render": 0.8,
+    "cg_3d": 0.2
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat vector scene on dark purple; V of green dollar bills (left) vs purple 'manus' tags (right)",
+    "Zipper pull is a soft-shaded white 3D-style object with the blue Meta logo, but it moves on a flat vector path",
+    "No texture, no noise, no deformation anywhere"
+   ],
+   "description": "A giant white zipper pull bearing the blue Meta infinity logo zips upward, joining a V of green dollar bills on the left and purple 'manus' tags on the right. Caption: 'Meta spent $2 billion acquiring Manus'.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "description": "Meta infinity logo (blue) on the white zipper pull",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "8.01-9.09",
+   "label_probs": {
+    "screen_capture": 0.6,
+    "code_render": 0.4
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Legible real X/Twitter UI: post text, avatars, like/repost counts (327K, 1.6K), X chrome",
+    "Real photos of people inside the posts (founder video still)",
+    "The collage itself is assembled and flown in by code, but the picture IS screenshots"
+   ],
+   "description": "Fast collage of real X posts about Manus (ShanghaiPanda, Rowan Cheung, Mr. Chen) and a video still, flying in over dark purple. Caption 'the most viral AI agent of 2025' begins.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "description": "X posts about Manus going viral (ShanghaiPanda, Rowan Cheung, Mr. Chen) plus a video frame",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "9.09-10.39",
+   "label_probs": {
+    "screen_capture": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "One real X post card fills the frame: Rowan Cheung's post, legible tweet text, 579 replies / 3.3K reposts / 17K likes / 2.9M views",
+    "Real photo of the Manus founder (young man with glasses on a sofa) inside the post",
+    "Motion is only a code zoom-out on purple; the picture is the screenshot"
+   ],
+   "description": "The Rowan Cheung X post card ('I think China's second DeepSeek moment is here... Manus') zooms out on a purple field. Caption: 'the most viral AI agent of 2025'.",
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "description": "Rowan Cheung X post about Manus with founder photo, 2.9M views",
+     "is_real_material": true
+    },
+    {
+     "kind": "photo",
+     "description": "Photo of the Manus founder inside the X post",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "10.39-11.89",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Two flat purple hands and a flat purple key tag with the white Manus logo; zero texture",
+    "Simple vector handover motion, no shading or depth"
+   ],
+   "description": "Two flat purple hands pass a purple key tag bearing the Manus logo. Caption: 'The deal closed in December.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "11.89-19.35",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "'WELCOME TO META SINGAPORE' lightbox, flag, moving boxes and watering cans are all flat vector",
+    "Manus logo as a flower head watered by cans labelled Tencent and HongShan (one can in Chinese: HongShan China)"
+   ],
+   "description": "'WELCOME TO META SINGAPORE' lightbox with a Singapore flag; office boxes slide in; the Manus logo becomes a flower watered by cans labelled Tencent and HongShan. Captions: 'The team was already moving into Meta's Singapore offices. Previous investors, including Tencent and HongShan, had already been paid out.'",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "description": "Manus logo as flower head and on watering cans; Tencent / HongShan text on cans",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "19.35-26.40",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Calendar page, hands, coin and wolf silhouettes are flat lilac/purple vector with no shading",
+    "The 'shatter' is a flat white crack overlay, not 3D debris"
+   ],
+   "description": "A calendar page peels to highlight April 27, 2026; two hands pass the black Manus coin; dark wolf silhouettes lunge and the coin shatters. Captions: 'Then, on April 27, 2026, China's NDRC said, give it back. Not because of antitrust, not because of market dominance.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "26.40-28.07",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Tool said cg_3d 55% but the picture is flat 2D vector: hands, coin, Instagram/WhatsApp logos are flat shapes with no 3D geometry or consistent lighting",
+    "The crack/shatter is a 2D white crack overlay on the flat coin",
+    "No texture, no flicker, no deformation"
+   ],
+   "description": "Hands pass the black Manus coin; the Instagram and WhatsApp logos slam in and the coin cracks and shatters. Caption: 'Not because of market dominance. Because AI is now a national security asset' begins.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "description": "Instagram and WhatsApp logos crashing into the coin",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "28.07-31.16",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Flat vector door, lock, key and hand; the red China-flag key tag is a flat shape",
+    "No shading, no texture, no perspective beyond a flat side view"
+   ],
+   "description": "A hand offers the black Manus coin to a door lock; a key with a red China-flag tag hangs from the lock. Caption: 'Because AI is now a national security asset'.",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "description": "Red China-flag key tag (yellow stars) on the door lock",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "31.16-32.79",
+   "label_probs": {
+    "code_render": 0.85,
+    "still_motion": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Near-empty cream frame with a thin skyline strip; only a slide transition and a caption move",
+    "Flat vector, no texture"
+   ],
+   "description": "Slide transition; caption 'and Beijing doesn't care where your HQ is registered' begins over a mostly empty cream frame with a thin skyline strip.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "32.79-38.79",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Office chair, skyline, stickers and gavel are flat purple vector with clean edges",
+    "'Made in China' sticker peels off, 'Made in Singapore' sticker slaps on — a 2D sticker swap, not a 3D object"
+   ],
+   "description": "An office chair with a Manus nameplate against a purple city skyline; the 'Made in China' sticker peels off and a 'Made in Singapore' sticker slaps on; a gavel slams. Captions: 'Manus had Singapore washed, relocated its legal address to avoid Chinese jurisdiction. Didn't matter.'",
+   "embedded_assets": [
+    {
+     "kind": "logo",
+     "description": "Manus nameplate on the chair; 'Made in China' / 'Made in Singapore' stickers",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "38.79-40.04",
+   "label_probs": {
+    "code_render": 0.85,
+    "still_motion": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Same flat vector chair scene; the only motion is a slow horizontal slide across the static illustration",
+    "No object moves independently of the camera slide"
+   ],
+   "description": "Slow horizontal slide across the same chair scene; 'Made in Singapore' sticker and Manus nameplate hold. Caption: 'Didn't matter.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "40.04-44.13",
+   "label_probs": {
+    "code_render": 0.85,
+    "still_motion": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Extreme close-up pan along the chair's base: a purple pipe ending in a chip icon, then a people icon",
+    "One big static vector illustration with a camera pan across it; icons are flat"
+   ],
+   "description": "Close pan along the chair's base: a purple pipe ends in a chip icon, then a people icon. Captions: 'The technology was built in Beijing and Wuhan. The talent was Chinese.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "44.13-45.34",
+   "label_probs": {
+    "code_render": 0.85,
+    "static_hold": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Static chair with 'Made in China' sticker; only the caption types on",
+    "Flat vector, no motion in the picture itself"
+   ],
+   "description": "Static chair with the 'Made in China' sticker and Manus nameplate. Caption: 'So China claimed it.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "45.34-60.73",
+   "label_probs": {
+    "code_render": 0.8,
+    "cg_3d": 0.2
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Rotary phone has soft 3D-style shading and a floor reflection, but the scene is flat vector",
+    "Two real B&W founder heads peek over the purple block (embedded photos)",
+    "Giant U is a flat purple/white shape; company coins and green $ are flat icons; barricade is flat vector"
+   ],
+   "description": "A rotary phone with two founders' real B&W heads peeking behind it; passports appear ('Exit bans issued. They can't leave.'); a giant purple-and-white U fills the frame as company coins roll in and a green $ appears, then a barricade blocks the U. Captions: 'Both founders were summoned to Beijing. Exit bans issued. They can't leave. This just killed the Singapore loophole that hundreds of Chinese startups were using to quietly take US money. Now Moonshot AI and ByteDance are getting government warnings against US capital.'",
+   "embedded_assets": [
+    {
+     "kind": "photo",
+     "description": "B&W photos of the two Manus founders' heads peeking over a purple block behind the rotary phone",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "60.73-61.61",
+   "label_probs": {
+    "code_render": 0.85,
+    "still_motion": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Short transition: a map pin / droplet drops over flat skylines; flat vector, no texture"
+   ],
+   "description": "Transition: a map pin / droplet drops over city skylines. Caption: 'The real message?'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "61.61-65.78",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Laptop with code on screen floats between a Singapore skyline (top) and a Chinese skyline (bottom); all flat vector silhouettes",
+    "No shading, no texture, no deformation"
+   ],
+   "description": "A laptop with code on its screen floats between a Singapore skyline above and a Chinese skyline below. Captions: 'You can change your address. You can't change where your code was born.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "65.78-70.66",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Chessboard in flat perspective, Capitol dome, chess pieces topped with satellite / AI chip / nuclear symbol / tank — all flat purple vector",
+    "Slight perspective on the board only; no 3D materials or lighting"
+   ],
+   "description": "A chessboard in perspective with the US Capitol dome behind; chess pieces topped with a satellite, an AI chip, a nuclear symbol and a tank. Captions: 'AI isn't a product anymore. It's a weapon. And governments are treating it like one.'",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera: all code-rendered vector scenes; motion is pans, slides and zooms across flat illustrations",
+   "gear_guess": "After Effects / Remotion-style motion graphics (vector); no camera"
+  },
+  "lighting": {
+   "lighting_overall": "Flat illustration: no real lighting; soft shading only on the thumb, zipper pull and rotary phone"
+  },
+  "grade": {
+   "grade_overall": "Cream background, deep purple shapes, lilac mid-tones, green money, red China accents; high contrast, cool"
+  },
+  "editing": {
+   "editing": "18 shots in 70.7s (14.4 cuts/min, 3.93s average); 12 hard cuts + 5 jump cuts; long single-scene holds (shot_015 is 15.4s) with internal camera moves instead of cutting"
+  },
+  "format": {
+   "format": "9:16 vertical, 1080x1920, 23.97fps, VP9; karaoke captions throughout"
+  }
+ },
+ "cast": {
+  "style": "Flat-vector motion-graphics explainer, cream + deep-purple palette, karaoke captions throughout; one continuous female narrator, no on-camera host.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Narrator (female voice-over)",
+    "kind": "person",
+    "look": "voice only, never seen",
+    "role": "tells the Meta-vs-Manus national-security story",
+    "voice": "female, ~232 Hz median pitch, brisk ~170 wpm",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Mark Zuckerberg",
+    "kind": "person",
+    "look": "B&W photo head cut out",
+    "role": "the forced seller — a giant thumb presses him down",
+    "voice": "",
+    "shots": [
+     1
+    ]
+   },
+   {
+    "id": "C",
+    "name": "Manus founders",
+    "kind": "person",
+    "look": "B&W photo heads peeking behind a rotary phone",
+    "role": "summoned to Beijing, exit-banned",
+    "voice": "",
+    "shots": [
+     15
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Abstract cream/purple vector stage (no real location)",
+    "when": "2025-2026",
+    "look": "flat cream background, deep-purple shapes, lilac mid-tones, green money, red China accents",
+    "shots": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "X/Twitter screenshots",
+    "when": "March 2025 posts",
+    "look": "real phone screenshots collaged on purple",
+    "shots": [
+     3,
+     4
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Manus coin (black disc, white Manus logo)",
+    "note": "the contested asset: passed hand to hand, then shattered",
+    "shots": [
+     5,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "name": "Zipper with Meta-logo pull (green $ bills vs purple manus tags)",
+    "note": "the $2B acquisition, zipped shut",
+    "shots": [
+     2
+    ]
+   },
+   {
+    "name": "China key tag (red, yellow stars) on a door lock",
+    "note": "Beijing's claim; AI as a locked national-security asset",
+    "shots": [
+     9
+    ]
+   },
+   {
+    "name": "Office chair with 'Made in China' / 'Made in Singapore' stickers + Manus nameplate",
+    "note": "HQ-washing",
+    "shots": [
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "Giant U magnet/door with company coins and green $",
+    "note": "the Singapore loophole",
+    "shots": [
+     15
+    ]
+   },
+   {
+    "name": "Chessboard + Capitol dome; pieces topped with satellite / AI chip / nuke / tank",
+    "note": "AI as a weapon",
+    "shots": [
+     18
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": false,
+    "what": "Chessboard square: false positive, picture content in shot_018, not an overlay"
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": false,
+    "what": "Chessboard square: false positive, picture content in shot_018, not an overlay"
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": false,
+    "what": "Tank-topped chess piece: picture content in shot_018, not an overlay"
+   }
+  ],
+  "text": [],
+  "missed": []
+ }
+}

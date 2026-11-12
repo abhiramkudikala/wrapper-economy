@@ -1,0 +1,21 @@
+{
+  "id": "c4-blog-update",
+  "claim_id": "c4",
+  "url": "https://blog.google/innovation-and-ai/products/our-responsible-approach-to-building-guardrails-for-generative-ai/",
+  "publisher": "Google \u2014 The Keyword (blog)",
+  "date": "Published 2023-10-12; update Oct 16, 2026",
+  "highlight_text": "It can also be subject to human review in limited circumstances",
+  "bbox": [
+    312,
+    690,
+    449.79998779296875,
+    228
+  ],
+  "clip": [
+    0,
+    390,
+    1080,
+    700
+  ],
+  "label": "Blog: Oct 16, 2026 update (training + human review)"
+}

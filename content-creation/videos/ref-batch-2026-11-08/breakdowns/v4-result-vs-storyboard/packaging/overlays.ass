@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,25,&H00F1FBFB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,21,&H00EFFBFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,15,&H00EFFBFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,17,&H00F0FAFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,17,&H00050A0A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,16,&H00EFFBFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,18,&H00EFFBFC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_8,Sans,19,&H00EFFCFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,19,&H00030A08,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_10,Sans,23,&H00020806,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.50,subtitle_1,,0,0,0,,{\pos(198,366)}your
+Dialogue: 0,0:00:00.00,0:00:02.50,subtitle_2,,0,0,0,,{\pos(220,767)}your
+Dialogue: 0,0:00:00.00,0:00:02.50,subtitle_3,,0,0,0,,{\pos(387,821)}brainimage
+Dialogue: 0,0:00:00.00,0:00:02.50,subtitle_4,,0,0,0,,{\pos(382,896)}is notbrokenit's just
+Dialogue: 0,0:00:00.50,0:00:02.10,subtitle_5,,0,0,0,,{\pos(323,498)}is not broken. it's just
+Dialogue: 0,0:00:02.50,0:00:06.10,subtitle_6,,0,0,0,,{\pos(252,787)}quick hits
+Dialogue: 0,0:00:02.50,0:00:06.10,subtitle_7,,0,0,0,,{\pos(493,799)}endless\Nscrolls
+Dialogue: 0,0:00:02.50,0:00:06.10,subtitle_8,,0,0,0,,{\pos(359,928)}noise
+Dialogue: 0,0:00:03.00,0:00:06.10,subtitle_9,,0,0,0,,{\pos(224,367)}quick hits
+Dialogue: 0,0:00:05.00,0:00:06.10,subtitle_10,,0,0,0,,{\pos(374,508)}noise

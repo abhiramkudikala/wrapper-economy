@@ -1,0 +1,1027 @@
+[
+ {
+  "word": "What",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "if",
+  "start": 0.1,
+  "end": 0.2
+ },
+ {
+  "word": "the",
+  "start": 0.2,
+  "end": 0.3
+ },
+ {
+  "word": "best",
+  "start": 0.3,
+  "end": 0.52
+ },
+ {
+  "word": "AI",
+  "start": 0.52,
+  "end": 0.88
+ },
+ {
+  "word": "in",
+  "start": 0.88,
+  "end": 1.12
+ },
+ {
+  "word": "the",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "word": "world",
+  "start": 1.2,
+  "end": 1.46
+ },
+ {
+  "word": "ran",
+  "start": 1.46,
+  "end": 1.74
+ },
+ {
+  "word": "on",
+  "start": 1.74,
+  "end": 1.88
+ },
+ {
+  "word": "your",
+  "start": 1.88,
+  "end": 2.0
+ },
+ {
+  "word": "phone?",
+  "start": 2.0,
+  "end": 2.32
+ },
+ {
+  "word": "An",
+  "start": 2.78,
+  "end": 2.92
+ },
+ {
+  "word": "AI",
+  "start": 2.92,
+  "end": 3.22
+ },
+ {
+  "word": "that",
+  "start": 3.22,
+  "end": 3.58
+ },
+ {
+  "word": "improves",
+  "start": 3.58,
+  "end": 3.92
+ },
+ {
+  "word": "itself,",
+  "start": 3.92,
+  "end": 4.36
+ },
+ {
+  "word": "then",
+  "start": 4.6,
+  "end": 4.82
+ },
+ {
+  "word": "improves",
+  "start": 4.82,
+  "end": 5.22
+ },
+ {
+  "word": "faster",
+  "start": 5.22,
+  "end": 5.76
+ },
+ {
+  "word": "because",
+  "start": 5.76,
+  "end": 6.08
+ },
+ {
+  "word": "it's",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "word": "smarter.",
+  "start": 6.32,
+  "end": 6.6
+ },
+ {
+  "word": "In",
+  "start": 7.34,
+  "end": 7.44
+ },
+ {
+  "word": "1965,",
+  "start": 7.44,
+  "end": 8.22
+ },
+ {
+  "word": "IJ,",
+  "start": 9.0,
+  "end": 9.34
+ },
+ {
+  "word": "good",
+  "start": 9.74,
+  "end": 9.96
+ },
+ {
+  "word": "warned",
+  "start": 9.96,
+  "end": 10.22
+ },
+ {
+  "word": "of",
+  "start": 10.22,
+  "end": 10.38
+ },
+ {
+  "word": "an",
+  "start": 10.38,
+  "end": 10.48
+ },
+ {
+  "word": "intelligence",
+  "start": 10.48,
+  "end": 10.86
+ },
+ {
+  "word": "explosion,",
+  "start": 10.86,
+  "end": 11.58
+ },
+ {
+  "word": "machines",
+  "start": 11.9,
+  "end": 12.2
+ },
+ {
+  "word": "designing",
+  "start": 12.2,
+  "end": 12.78
+ },
+ {
+  "word": "better",
+  "start": 12.78,
+  "end": 13.08
+ },
+ {
+  "word": "machines,",
+  "start": 13.08,
+  "end": 13.52
+ },
+ {
+  "word": "leaving",
+  "start": 13.86,
+  "end": 14.1
+ },
+ {
+  "word": "humanity",
+  "start": 14.1,
+  "end": 14.66
+ },
+ {
+  "word": "behind.",
+  "start": 14.66,
+  "end": 15.08
+ },
+ {
+  "word": "The",
+  "start": 15.84,
+  "end": 15.92
+ },
+ {
+  "word": "labs",
+  "start": 15.92,
+  "end": 16.24
+ },
+ {
+  "word": "published",
+  "start": 16.24,
+  "end": 16.64
+ },
+ {
+  "word": "the",
+  "start": 16.64,
+  "end": 16.88
+ },
+ {
+  "word": "receipts.",
+  "start": 16.88,
+  "end": 17.38
+ },
+ {
+  "word": "DeepMind's",
+  "start": 18.12,
+  "end": 18.76
+ },
+ {
+  "word": "ReSD,",
+  "start": 18.76,
+  "end": 19.26
+ },
+ {
+  "word": "a",
+  "start": 19.76,
+  "end": 19.84
+ },
+ {
+  "word": "model",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "word": "training",
+  "start": 20.08,
+  "end": 20.44
+ },
+ {
+  "word": "itself",
+  "start": 20.44,
+  "end": 20.84
+ },
+ {
+  "word": "on",
+  "start": 20.84,
+  "end": 21.06
+ },
+ {
+  "word": "its",
+  "start": 21.06,
+  "end": 21.18
+ },
+ {
+  "word": "own",
+  "start": 21.18,
+  "end": 21.38
+ },
+ {
+  "word": "best",
+  "start": 21.38,
+  "end": 21.62
+ },
+ {
+  "word": "answers.",
+  "start": 21.62,
+  "end": 22.1
+ },
+ {
+  "word": "AlphaEvolve,",
+  "start": 23.02,
+  "end": 23.66
+ },
+ {
+  "word": "a",
+  "start": 23.78,
+  "end": 23.9
+ },
+ {
+  "word": "kernel",
+  "start": 23.9,
+  "end": 24.14
+ },
+ {
+  "word": "23",
+  "start": 24.14,
+  "end": 24.68
+ },
+ {
+  "word": "%",
+  "start": 24.68,
+  "end": 25.12
+ },
+ {
+  "word": "faster.",
+  "start": 25.12,
+  "end": 25.64
+ },
+ {
+  "word": "Tencents",
+  "start": 26.1,
+  "end": 26.42
+ },
+ {
+  "word": "memory",
+  "start": 26.42,
+  "end": 26.78
+ },
+ {
+  "word": "beyond",
+  "start": 26.78,
+  "end": 27.2
+ },
+ {
+  "word": "recall,",
+  "start": 27.2,
+  "end": 27.6
+ },
+ {
+  "word": "memory",
+  "start": 27.6,
+  "end": 28.0
+ },
+ {
+  "word": "for",
+  "start": 28.0,
+  "end": 28.34
+ },
+ {
+  "word": "agents",
+  "start": 28.34,
+  "end": 28.68
+ },
+ {
+  "word": "that",
+  "start": 28.68,
+  "end": 28.92
+ },
+ {
+  "word": "evolve",
+  "start": 28.92,
+  "end": 29.14
+ },
+ {
+  "word": "themselves.",
+  "start": 29.14,
+  "end": 29.62
+ },
+ {
+  "word": "Adanthropic,",
+  "start": 30.52,
+  "end": 31.04
+ },
+ {
+  "word": "Claude",
+  "start": 31.2,
+  "end": 31.44
+ },
+ {
+  "word": "writes",
+  "start": 31.44,
+  "end": 31.64
+ },
+ {
+  "word": "over",
+  "start": 31.64,
+  "end": 31.86
+ },
+ {
+  "word": "80",
+  "start": 31.86,
+  "end": 32.18
+ },
+ {
+  "word": "%",
+  "start": 32.18,
+  "end": 32.5
+ },
+ {
+  "word": "of",
+  "start": 32.5,
+  "end": 32.64
+ },
+ {
+  "word": "their",
+  "start": 32.64,
+  "end": 32.78
+ },
+ {
+  "word": "code.",
+  "start": 32.78,
+  "end": 33.08
+ },
+ {
+  "word": "Solo",
+  "start": 33.7,
+  "end": 33.92
+ },
+ {
+  "word": "work",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "word": "doubles",
+  "start": 34.24,
+  "end": 34.5
+ },
+ {
+  "word": "every",
+  "start": 34.5,
+  "end": 34.86
+ },
+ {
+  "word": "four",
+  "start": 34.86,
+  "end": 35.1
+ },
+ {
+  "word": "months,",
+  "start": 35.1,
+  "end": 35.38
+ },
+ {
+  "word": "four",
+  "start": 35.52,
+  "end": 35.64
+ },
+ {
+  "word": "minutes,",
+  "start": 35.64,
+  "end": 35.86
+ },
+ {
+  "word": "90",
+  "start": 36.02,
+  "end": 36.22
+ },
+ {
+  "word": "minutes,",
+  "start": 36.22,
+  "end": 36.48
+ },
+ {
+  "word": "12",
+  "start": 36.6,
+  "end": 36.76
+ },
+ {
+  "word": "hours.",
+  "start": 36.76,
+  "end": 37.16
+ },
+ {
+  "word": "Google",
+  "start": 37.7,
+  "end": 37.94
+ },
+ {
+  "word": "was",
+  "start": 37.94,
+  "end": 38.16
+ },
+ {
+  "word": "laughed",
+  "start": 38.16,
+  "end": 38.46
+ },
+ {
+  "word": "at.",
+  "start": 38.46,
+  "end": 38.68
+ },
+ {
+  "word": "Then",
+  "start": 39.16,
+  "end": 39.28
+ },
+ {
+  "word": "Argon,",
+  "start": 39.28,
+  "end": 39.64
+ },
+ {
+  "word": "14",
+  "start": 39.82,
+  "end": 40.04
+ },
+ {
+  "word": "days",
+  "start": 40.04,
+  "end": 40.36
+ },
+ {
+  "word": "later,",
+  "start": 40.36,
+  "end": 40.68
+ },
+ {
+  "word": "Carbon.",
+  "start": 40.78,
+  "end": 41.02
+ },
+ {
+  "word": "Number",
+  "start": 41.38,
+  "end": 41.54
+ },
+ {
+  "word": "one,",
+  "start": 41.54,
+  "end": 41.84
+ },
+ {
+  "word": "beating",
+  "start": 42.0,
+  "end": 42.12
+ },
+ {
+  "word": "Claude,",
+  "start": 42.12,
+  "end": 42.68
+ },
+ {
+  "word": "but",
+  "start": 42.82,
+  "end": 43.0
+ },
+ {
+  "word": "you",
+  "start": 43.0,
+  "end": 43.1
+ },
+ {
+  "word": "can't",
+  "start": 43.1,
+  "end": 43.4
+ },
+ {
+  "word": "use",
+  "start": 43.4,
+  "end": 43.58
+ },
+ {
+  "word": "it.",
+  "start": 43.58,
+  "end": 43.74
+ },
+ {
+  "word": "The",
+  "start": 44.14,
+  "end": 44.22
+ },
+ {
+  "word": "lineup",
+  "start": 44.22,
+  "end": 44.5
+ },
+ {
+  "word": "is",
+  "start": 44.5,
+  "end": 44.76
+ },
+ {
+  "word": "bigger",
+  "start": 44.76,
+  "end": 45.0
+ },
+ {
+  "word": "than",
+  "start": 45.0,
+  "end": 45.24
+ },
+ {
+  "word": "one",
+  "start": 45.24,
+  "end": 45.42
+ },
+ {
+  "word": "model.",
+  "start": 45.42,
+  "end": 45.7
+ },
+ {
+  "word": "Carbon",
+  "start": 46.2,
+  "end": 46.48
+ },
+ {
+  "word": "follows",
+  "start": 46.48,
+  "end": 46.88
+ },
+ {
+  "word": "Argon.",
+  "start": 46.88,
+  "end": 47.36
+ },
+ {
+  "word": "Hydrogen,",
+  "start": 47.9,
+  "end": 48.36
+ },
+ {
+  "word": "the",
+  "start": 48.58,
+  "end": 48.64
+ },
+ {
+  "word": "new",
+  "start": 48.64,
+  "end": 48.8
+ },
+ {
+  "word": "flash",
+  "start": 48.8,
+  "end": 49.18
+ },
+ {
+  "word": "tier.",
+  "start": 49.18,
+  "end": 49.44
+ },
+ {
+  "word": "Krypton,",
+  "start": 49.96,
+  "end": 50.3
+ },
+ {
+  "word": "a",
+  "start": 50.6,
+  "end": 50.66
+ },
+ {
+  "word": "new",
+  "start": 50.66,
+  "end": 50.8
+ },
+ {
+  "word": "checkpoint.",
+  "start": 50.8,
+  "end": 51.1
+ },
+ {
+  "word": "Let's",
+  "start": 51.74,
+  "end": 51.98
+ },
+ {
+  "word": "see",
+  "start": 51.98,
+  "end": 52.08
+ },
+ {
+  "word": "what",
+  "start": 52.08,
+  "end": 52.22
+ },
+ {
+  "word": "it",
+  "start": 52.22,
+  "end": 52.32
+ },
+ {
+  "word": "is.",
+  "start": 52.32,
+  "end": 52.56
+ },
+ {
+  "word": "Not",
+  "start": 52.94,
+  "end": 53.12
+ },
+ {
+  "word": "just",
+  "start": 53.12,
+  "end": 53.3
+ },
+ {
+  "word": "America.",
+  "start": 53.3,
+  "end": 53.64
+ },
+ {
+  "word": "In",
+  "start": 54.26,
+  "end": 54.38
+ },
+ {
+  "word": "25",
+  "start": 54.38,
+  "end": 54.76
+ },
+ {
+  "word": "days,",
+  "start": 54.76,
+  "end": 55.14
+ },
+ {
+  "word": "two",
+  "start": 55.38,
+  "end": 55.5
+ },
+ {
+  "word": "German",
+  "start": 55.5,
+  "end": 55.78
+ },
+ {
+  "word": "labs",
+  "start": 55.78,
+  "end": 56.2
+ },
+ {
+  "word": "shipped",
+  "start": 56.2,
+  "end": 56.48
+ },
+ {
+  "word": "open",
+  "start": 56.48,
+  "end": 56.8
+ },
+ {
+  "word": "models",
+  "start": 56.8,
+  "end": 57.2
+ },
+ {
+  "word": "China",
+  "start": 57.2,
+  "end": 57.86
+ },
+ {
+  "word": "open",
+  "start": 57.86,
+  "end": 58.18
+ },
+ {
+  "word": "sourced",
+  "start": 58.18,
+  "end": 58.62
+ },
+ {
+  "word": "its",
+  "start": 58.62,
+  "end": 58.72
+ },
+ {
+  "word": "best",
+  "start": 58.72,
+  "end": 58.9
+ },
+ {
+  "word": "models.",
+  "start": 58.9,
+  "end": 59.34
+ },
+ {
+  "word": "But",
+  "start": 59.94,
+  "end": 60.1
+ },
+ {
+  "word": "those",
+  "start": 60.1,
+  "end": 60.3
+ },
+ {
+  "word": "scores",
+  "start": 60.3,
+  "end": 60.64
+ },
+ {
+  "word": "are",
+  "start": 60.64,
+  "end": 60.86
+ },
+ {
+  "word": "Google's",
+  "start": 60.86,
+  "end": 61.3
+ },
+ {
+  "word": "own",
+  "start": 61.3,
+  "end": 61.52
+ },
+ {
+  "word": "run",
+  "start": 61.52,
+  "end": 61.92
+ },
+ {
+  "word": "without",
+  "start": 61.92,
+  "end": 62.22
+ },
+ {
+  "word": "guardrails.",
+  "start": 62.22,
+  "end": 62.92
+ },
+ {
+  "word": "Nobody",
+  "start": 63.32,
+  "end": 63.6
+ },
+ {
+  "word": "has",
+  "start": 63.6,
+  "end": 63.88
+ },
+ {
+  "word": "closed",
+  "start": 63.88,
+  "end": 64.16
+ },
+ {
+  "word": "the",
+  "start": 64.16,
+  "end": 64.38
+ },
+ {
+  "word": "loop",
+  "start": 64.38,
+  "end": 64.54
+ },
+ {
+  "word": "yet.",
+  "start": 64.54,
+  "end": 64.78
+ },
+ {
+  "word": "What",
+  "start": 65.28,
+  "end": 65.36
+ },
+ {
+  "word": "if",
+  "start": 65.36,
+  "end": 65.46
+ },
+ {
+  "word": "the",
+  "start": 65.46,
+  "end": 65.56
+ },
+ {
+  "word": "loop",
+  "start": 65.56,
+  "end": 65.74
+ },
+ {
+  "word": "closes?",
+  "start": 65.74,
+  "end": 66.16
+ },
+ {
+  "word": "A",
+  "start": 66.56,
+  "end": 66.64
+ },
+ {
+  "word": "model",
+  "start": 66.64,
+  "end": 66.92
+ },
+ {
+  "word": "better",
+  "start": 66.92,
+  "end": 67.14
+ },
+ {
+  "word": "than",
+  "start": 67.14,
+  "end": 67.34
+ },
+ {
+  "word": "the",
+  "start": 67.34,
+  "end": 67.42
+ },
+ {
+  "word": "best",
+  "start": 67.42,
+  "end": 67.68
+ },
+ {
+  "word": "on",
+  "start": 67.68,
+  "end": 67.9
+ },
+ {
+  "word": "your",
+  "start": 67.9,
+  "end": 68.02
+ },
+ {
+  "word": "phone?",
+  "start": 68.02,
+  "end": 68.3
+ },
+ {
+  "word": "One",
+  "start": 68.82,
+  "end": 69.0
+ },
+ {
+  "word": "billion",
+  "start": 69.0,
+  "end": 69.32
+ },
+ {
+  "word": "parameters,",
+  "start": 69.32,
+  "end": 69.88
+ },
+ {
+  "word": "four",
+  "start": 70.3,
+  "end": 70.5
+ },
+ {
+  "word": "gigabytes.",
+  "start": 70.5,
+  "end": 70.82
+ },
+ {
+  "word": "In",
+  "start": 71.46,
+  "end": 71.58
+ },
+ {
+  "word": "two",
+  "start": 71.58,
+  "end": 71.82
+ },
+ {
+  "word": "years,",
+  "start": 71.82,
+  "end": 72.1
+ },
+ {
+  "word": "if",
+  "start": 72.26,
+  "end": 72.42
+ },
+ {
+  "word": "we",
+  "start": 72.42,
+  "end": 72.54
+ },
+ {
+  "word": "achieve",
+  "start": 72.54,
+  "end": 72.92
+ },
+ {
+  "word": "our",
+  "start": 72.92,
+  "end": 73.16
+ },
+ {
+  "word": "RSI,",
+  "start": 73.16,
+  "end": 73.48
+ },
+ {
+  "word": "what",
+  "start": 74.1,
+  "end": 74.3
+ },
+ {
+  "word": "if",
+  "start": 74.3,
+  "end": 74.4
+ },
+ {
+  "word": "the",
+  "start": 74.4,
+  "end": 74.48
+ },
+ {
+  "word": "best",
+  "start": 74.48,
+  "end": 74.7
+ },
+ {
+  "word": "AI",
+  "start": 74.7,
+  "end": 75.1
+ },
+ {
+  "word": "alive",
+  "start": 75.1,
+  "end": 75.5
+ },
+ {
+  "word": "ran",
+  "start": 75.5,
+  "end": 75.82
+ },
+ {
+  "word": "on",
+  "start": 75.82,
+  "end": 75.96
+ },
+ {
+  "word": "your",
+  "start": 75.96,
+  "end": 76.06
+ },
+ {
+  "word": "phone?",
+  "start": 76.06,
+  "end": 76.32
+ }
+]

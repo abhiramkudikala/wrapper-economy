@@ -1,0 +1,7 @@
+# Corrections — US pause vs China AGI (for the record; build proceeds to FINAL on his blanket order)
+
+1. **You said: "the US will stop AI development." Sources say: no law bans AI today.** The Ban Artificial Superintelligence Act (S.5493 / H.R.10538) is introduced, no hearing, no vote — a proposal, not a law. Any bill faces Trump's veto; override needs two-thirds of both chambers. Script says "a real bill would pause it" — never "America paused AI."
+2. **You said: "the labs are about to achieve superintelligence/AGI." Sources say: nobody has AGI.** Altman, Amodei and Hassabis all predict it — 2026-27, during Trump's term, 2030 — and they disagree with each other. Script frames AGI as the race, with the disagreement as the evidence.
+3. **You said: "China will never pause." Sources say: there is no pause debate in Beijing — and that's the verifiable version.** China's AI Plus plan is deployment (70% adoption by 2027); its 15th Five-Year Plan says "explore development paths for general AI" with no timeline. Script says "China has no pause debate" — not "China will never pause."
+4. **Correction to the frame: last year Congress voted 99-1 to KEEP the right to regulate AI** (July 1, 2025, moratorium stripped). The story isn't "America just discovered regulation" — it's "America argued about whether to regulate, then voted to keep the power, and now wants to use it."
+5. **Meta Superintelligence Labs was formed June 30, 2025** (not June 2026) — $14.3B for 49% of Scale AI, Wang as Chief AI Officer. Muse Spark April 2026, Muse Wonder October 2026.

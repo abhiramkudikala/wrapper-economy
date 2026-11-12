@@ -1,0 +1,1227 @@
+[
+ {
+  "word": "DeepSeq",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "is",
+  "start": 0.56,
+  "end": 0.7
+ },
+ {
+  "word": "a",
+  "start": 0.7,
+  "end": 0.78
+ },
+ {
+  "word": "giant",
+  "start": 0.78,
+  "end": 1.16
+ },
+ {
+  "word": "brain,",
+  "start": 1.16,
+  "end": 1.48
+ },
+ {
+  "word": "but",
+  "start": 1.9,
+  "end": 2.1
+ },
+ {
+  "word": "it",
+  "start": 2.1,
+  "end": 2.22
+ },
+ {
+  "word": "only",
+  "start": 2.22,
+  "end": 2.48
+ },
+ {
+  "word": "wakes",
+  "start": 2.48,
+  "end": 2.76
+ },
+ {
+  "word": "up",
+  "start": 2.76,
+  "end": 2.9
+ },
+ {
+  "word": "a",
+  "start": 2.9,
+  "end": 3.06
+ },
+ {
+  "word": "tiny",
+  "start": 3.06,
+  "end": 3.36
+ },
+ {
+  "word": "part",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "word": "of",
+  "start": 3.68,
+  "end": 3.78
+ },
+ {
+  "word": "itself",
+  "start": 3.78,
+  "end": 4.1
+ },
+ {
+  "word": "to",
+  "start": 4.1,
+  "end": 4.3
+ },
+ {
+  "word": "answer",
+  "start": 4.3,
+  "end": 4.56
+ },
+ {
+  "word": "you.",
+  "start": 4.56,
+  "end": 4.8
+ },
+ {
+  "word": "Most",
+  "start": 5.22,
+  "end": 5.46
+ },
+ {
+  "word": "AI",
+  "start": 5.46,
+  "end": 5.86
+ },
+ {
+  "word": "brains",
+  "start": 5.86,
+  "end": 6.32
+ },
+ {
+  "word": "work",
+  "start": 6.32,
+  "end": 6.66
+ },
+ {
+  "word": "like",
+  "start": 6.66,
+  "end": 6.88
+ },
+ {
+  "word": "this.",
+  "start": 6.88,
+  "end": 7.18
+ },
+ {
+  "word": "One",
+  "start": 7.68,
+  "end": 8.0
+ },
+ {
+  "word": "big",
+  "start": 8.0,
+  "end": 8.26
+ },
+ {
+  "word": "brain,",
+  "start": 8.26,
+  "end": 8.7
+ },
+ {
+  "word": "and",
+  "start": 8.92,
+  "end": 9.0
+ },
+ {
+  "word": "all",
+  "start": 9.0,
+  "end": 9.24
+ },
+ {
+  "word": "of",
+  "start": 9.24,
+  "end": 9.32
+ },
+ {
+  "word": "it",
+  "start": 9.32,
+  "end": 9.42
+ },
+ {
+  "word": "wakes",
+  "start": 9.42,
+  "end": 9.62
+ },
+ {
+  "word": "up",
+  "start": 9.62,
+  "end": 9.82
+ },
+ {
+  "word": "for",
+  "start": 9.82,
+  "end": 10.0
+ },
+ {
+  "word": "every",
+  "start": 10.0,
+  "end": 10.28
+ },
+ {
+  "word": "question,",
+  "start": 10.28,
+  "end": 10.7
+ },
+ {
+  "word": "even",
+  "start": 11.26,
+  "end": 11.54
+ },
+ {
+  "word": "a",
+  "start": 11.54,
+  "end": 11.74
+ },
+ {
+  "word": "tiny",
+  "start": 11.74,
+  "end": 12.02
+ },
+ {
+  "word": "one.",
+  "start": 12.02,
+  "end": 12.3
+ },
+ {
+  "word": "That",
+  "start": 12.72,
+  "end": 12.92
+ },
+ {
+  "word": "is",
+  "start": 12.92,
+  "end": 13.08
+ },
+ {
+  "word": "a",
+  "start": 13.08,
+  "end": 13.2
+ },
+ {
+  "word": "lot",
+  "start": 13.2,
+  "end": 13.32
+ },
+ {
+  "word": "of",
+  "start": 13.32,
+  "end": 13.42
+ },
+ {
+  "word": "work",
+  "start": 13.42,
+  "end": 13.64
+ },
+ {
+  "word": "for",
+  "start": 13.64,
+  "end": 13.82
+ },
+ {
+  "word": "a",
+  "start": 13.82,
+  "end": 13.94
+ },
+ {
+  "word": "small",
+  "start": 13.94,
+  "end": 14.14
+ },
+ {
+  "word": "question.",
+  "start": 14.14,
+  "end": 14.56
+ },
+ {
+  "word": "DeepSeq",
+  "start": 15.36,
+  "end": 15.88
+ },
+ {
+  "word": "has",
+  "start": 15.88,
+  "end": 16.04
+ },
+ {
+  "word": "671",
+  "start": 16.04,
+  "end": 17.36
+ },
+ {
+  "word": "billion",
+  "start": 17.36,
+  "end": 17.74
+ },
+ {
+  "word": "tiny",
+  "start": 17.74,
+  "end": 18.12
+ },
+ {
+  "word": "parts.",
+  "start": 18.12,
+  "end": 18.56
+ },
+ {
+  "word": "If",
+  "start": 19.0,
+  "end": 19.14
+ },
+ {
+  "word": "all",
+  "start": 19.14,
+  "end": 19.36
+ },
+ {
+  "word": "of",
+  "start": 19.36,
+  "end": 19.44
+ },
+ {
+  "word": "them",
+  "start": 19.44,
+  "end": 19.56
+ },
+ {
+  "word": "woke",
+  "start": 19.56,
+  "end": 19.74
+ },
+ {
+  "word": "up",
+  "start": 19.74,
+  "end": 19.86
+ },
+ {
+  "word": "every",
+  "start": 19.86,
+  "end": 20.16
+ },
+ {
+  "word": "time,",
+  "start": 20.16,
+  "end": 20.52
+ },
+ {
+  "word": "answering",
+  "start": 20.86,
+  "end": 21.18
+ },
+ {
+  "word": "would",
+  "start": 21.18,
+  "end": 21.4
+ },
+ {
+  "word": "be",
+  "start": 21.4,
+  "end": 21.54
+ },
+ {
+  "word": "slow",
+  "start": 21.54,
+  "end": 21.98
+ },
+ {
+  "word": "and",
+  "start": 21.98,
+  "end": 22.18
+ },
+ {
+  "word": "expensive,",
+  "start": 22.18,
+  "end": 22.72
+ },
+ {
+  "word": "so",
+  "start": 23.14,
+  "end": 23.4
+ },
+ {
+  "word": "it",
+  "start": 23.4,
+  "end": 23.5
+ },
+ {
+  "word": "does",
+  "start": 23.5,
+  "end": 23.62
+ },
+ {
+  "word": "something",
+  "start": 23.62,
+  "end": 23.88
+ },
+ {
+  "word": "clever.",
+  "start": 23.88,
+  "end": 24.2
+ },
+ {
+  "word": "DeepSeq",
+  "start": 24.9,
+  "end": 25.42
+ },
+ {
+  "word": "is",
+  "start": 25.42,
+  "end": 25.56
+ },
+ {
+  "word": "not",
+  "start": 25.56,
+  "end": 25.78
+ },
+ {
+  "word": "one",
+  "start": 25.78,
+  "end": 26.02
+ },
+ {
+  "word": "brain,",
+  "start": 26.02,
+  "end": 26.34
+ },
+ {
+  "word": "it",
+  "start": 26.72,
+  "end": 26.86
+ },
+ {
+  "word": "is",
+  "start": 26.86,
+  "end": 26.98
+ },
+ {
+  "word": "a",
+  "start": 26.98,
+  "end": 27.1
+ },
+ {
+  "word": "team",
+  "start": 27.1,
+  "end": 27.28
+ },
+ {
+  "word": "of",
+  "start": 27.28,
+  "end": 27.42
+ },
+ {
+  "word": "specialists.",
+  "start": 27.42,
+  "end": 27.84
+ },
+ {
+  "word": "256",
+  "start": 28.92,
+  "end": 29.48
+ },
+ {
+  "word": "tiny",
+  "start": 29.48,
+  "end": 30.04
+ },
+ {
+  "word": "experts,",
+  "start": 30.04,
+  "end": 30.54
+ },
+ {
+  "word": "each",
+  "start": 30.86,
+  "end": 31.1
+ },
+ {
+  "word": "good",
+  "start": 31.1,
+  "end": 31.34
+ },
+ {
+  "word": "at",
+  "start": 31.34,
+  "end": 31.46
+ },
+ {
+  "word": "one",
+  "start": 31.46,
+  "end": 31.64
+ },
+ {
+  "word": "thing,",
+  "start": 31.64,
+  "end": 31.9
+ },
+ {
+  "word": "and",
+  "start": 32.1,
+  "end": 32.26
+ },
+ {
+  "word": "one",
+  "start": 32.26,
+  "end": 32.48
+ },
+ {
+  "word": "helper",
+  "start": 32.48,
+  "end": 32.82
+ },
+ {
+  "word": "who",
+  "start": 32.82,
+  "end": 33.06
+ },
+ {
+  "word": "is",
+  "start": 33.06,
+  "end": 33.2
+ },
+ {
+  "word": "always",
+  "start": 33.2,
+  "end": 33.52
+ },
+ {
+  "word": "awake.",
+  "start": 33.52,
+  "end": 33.86
+ },
+ {
+  "word": "When",
+  "start": 34.52,
+  "end": 34.68
+ },
+ {
+  "word": "a",
+  "start": 34.68,
+  "end": 34.78
+ },
+ {
+  "word": "question",
+  "start": 34.78,
+  "end": 35.06
+ },
+ {
+  "word": "comes",
+  "start": 35.06,
+  "end": 35.48
+ },
+ {
+  "word": "in,",
+  "start": 35.48,
+  "end": 35.72
+ },
+ {
+  "word": "a",
+  "start": 35.92,
+  "end": 36.02
+ },
+ {
+  "word": "little",
+  "start": 36.02,
+  "end": 36.22
+ },
+ {
+  "word": "router",
+  "start": 36.22,
+  "end": 36.58
+ },
+ {
+  "word": "picks",
+  "start": 36.58,
+  "end": 36.9
+ },
+ {
+  "word": "just",
+  "start": 36.9,
+  "end": 37.2
+ },
+ {
+  "word": "eight",
+  "start": 37.2,
+  "end": 37.48
+ },
+ {
+  "word": "experts,",
+  "start": 37.48,
+  "end": 37.96
+ },
+ {
+  "word": "the",
+  "start": 38.3,
+  "end": 38.46
+ },
+ {
+  "word": "right",
+  "start": 38.46,
+  "end": 38.64
+ },
+ {
+  "word": "ones",
+  "start": 38.64,
+  "end": 38.84
+ },
+ {
+  "word": "for",
+  "start": 38.84,
+  "end": 39.06
+ },
+ {
+  "word": "it.",
+  "start": 39.06,
+  "end": 39.2
+ },
+ {
+  "word": "The",
+  "start": 39.58,
+  "end": 39.74
+ },
+ {
+  "word": "rest",
+  "start": 39.74,
+  "end": 39.98
+ },
+ {
+  "word": "stay",
+  "start": 39.98,
+  "end": 40.26
+ },
+ {
+  "word": "asleep.",
+  "start": 40.26,
+  "end": 40.62
+ },
+ {
+  "word": "So",
+  "start": 41.14,
+  "end": 41.28
+ },
+ {
+  "word": "out",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "word": "of",
+  "start": 41.44,
+  "end": 41.56
+ },
+ {
+  "word": "671",
+  "start": 41.56,
+  "end": 42.62
+ },
+ {
+  "word": "billion",
+  "start": 42.62,
+  "end": 42.96
+ },
+ {
+  "word": "parts,",
+  "start": 42.96,
+  "end": 43.36
+ },
+ {
+  "word": "only",
+  "start": 43.8,
+  "end": 44.02
+ },
+ {
+  "word": "37",
+  "start": 44.02,
+  "end": 44.64
+ },
+ {
+  "word": "billion",
+  "start": 44.64,
+  "end": 45.12
+ },
+ {
+  "word": "work.",
+  "start": 45.12,
+  "end": 45.42
+ },
+ {
+  "word": "Like",
+  "start": 45.92,
+  "end": 46.12
+ },
+ {
+  "word": "a",
+  "start": 46.12,
+  "end": 46.2
+ },
+ {
+  "word": "hospital,",
+  "start": 46.2,
+  "end": 46.62
+ },
+ {
+  "word": "you",
+  "start": 47.06,
+  "end": 47.16
+ },
+ {
+  "word": "do",
+  "start": 47.16,
+  "end": 47.26
+ },
+ {
+  "word": "not",
+  "start": 47.26,
+  "end": 47.42
+ },
+ {
+  "word": "wake",
+  "start": 47.42,
+  "end": 47.62
+ },
+ {
+  "word": "up",
+  "start": 47.62,
+  "end": 47.8
+ },
+ {
+  "word": "every",
+  "start": 47.8,
+  "end": 48.08
+ },
+ {
+  "word": "doctor",
+  "start": 48.08,
+  "end": 48.48
+ },
+ {
+  "word": "for",
+  "start": 48.48,
+  "end": 48.72
+ },
+ {
+  "word": "a",
+  "start": 48.72,
+  "end": 48.86
+ },
+ {
+  "word": "cold.",
+  "start": 48.86,
+  "end": 49.1
+ },
+ {
+  "word": "And",
+  "start": 49.58,
+  "end": 49.8
+ },
+ {
+  "word": "DeepSeq",
+  "start": 49.8,
+  "end": 50.3
+ },
+ {
+  "word": "remembers",
+  "start": 50.3,
+  "end": 50.58
+ },
+ {
+  "word": "what",
+  "start": 50.58,
+  "end": 50.96
+ },
+ {
+  "word": "it",
+  "start": 50.96,
+  "end": 51.06
+ },
+ {
+  "word": "read",
+  "start": 51.06,
+  "end": 51.26
+ },
+ {
+  "word": "in",
+  "start": 51.26,
+  "end": 51.44
+ },
+ {
+  "word": "a",
+  "start": 51.44,
+  "end": 51.58
+ },
+ {
+  "word": "tiny",
+  "start": 51.58,
+  "end": 51.86
+ },
+ {
+  "word": "notebook.",
+  "start": 51.86,
+  "end": 52.24
+ },
+ {
+  "word": "Other",
+  "start": 52.88,
+  "end": 53.14
+ },
+ {
+  "word": "brains",
+  "start": 53.14,
+  "end": 53.5
+ },
+ {
+  "word": "write",
+  "start": 53.5,
+  "end": 53.82
+ },
+ {
+  "word": "down",
+  "start": 53.82,
+  "end": 54.1
+ },
+ {
+  "word": "every",
+  "start": 54.1,
+  "end": 54.4
+ },
+ {
+  "word": "word,",
+  "start": 54.4,
+  "end": 54.68
+ },
+ {
+  "word": "a",
+  "start": 54.94,
+  "end": 55.04
+ },
+ {
+  "word": "huge",
+  "start": 55.04,
+  "end": 55.32
+ },
+ {
+  "word": "notebook.",
+  "start": 55.32,
+  "end": 55.76
+ },
+ {
+  "word": "DeepSeq",
+  "start": 56.46,
+  "end": 56.94
+ },
+ {
+  "word": "squeezes",
+  "start": 56.94,
+  "end": 57.42
+ },
+ {
+  "word": "it",
+  "start": 57.42,
+  "end": 57.54
+ },
+ {
+  "word": "into",
+  "start": 57.54,
+  "end": 57.72
+ },
+ {
+  "word": "a",
+  "start": 57.72,
+  "end": 57.88
+ },
+ {
+  "word": "small",
+  "start": 57.88,
+  "end": 58.16
+ },
+ {
+  "word": "one",
+  "start": 58.16,
+  "end": 58.46
+ },
+ {
+  "word": "it",
+  "start": 58.46,
+  "end": 58.58
+ },
+ {
+  "word": "can",
+  "start": 58.58,
+  "end": 58.74
+ },
+ {
+  "word": "rebuild",
+  "start": 58.74,
+  "end": 58.98
+ },
+ {
+  "word": "from.",
+  "start": 58.98,
+  "end": 59.34
+ },
+ {
+  "word": "Same",
+  "start": 59.9,
+  "end": 60.18
+ },
+ {
+  "word": "memory,",
+  "start": 60.18,
+  "end": 60.58
+ },
+ {
+  "word": "much",
+  "start": 60.98,
+  "end": 61.14
+ },
+ {
+  "word": "smaller",
+  "start": 61.14,
+  "end": 61.64
+ },
+ {
+  "word": "notebook.",
+  "start": 61.64,
+  "end": 61.96
+ },
+ {
+  "word": "That",
+  "start": 62.58,
+  "end": 62.7
+ },
+ {
+  "word": "is",
+  "start": 62.7,
+  "end": 62.82
+ },
+ {
+  "word": "MLA.",
+  "start": 62.82,
+  "end": 63.24
+ },
+ {
+  "word": "Then",
+  "start": 63.86,
+  "end": 64.0
+ },
+ {
+  "word": "DeepSeq",
+  "start": 64.0,
+  "end": 64.62
+ },
+ {
+  "word": "learned",
+  "start": 64.62,
+  "end": 64.8
+ },
+ {
+  "word": "to",
+  "start": 64.8,
+  "end": 65.0
+ },
+ {
+  "word": "think.",
+  "start": 65.0,
+  "end": 65.2
+ },
+ {
+  "word": "It",
+  "start": 65.68,
+  "end": 65.8
+ },
+ {
+  "word": "practices",
+  "start": 65.8,
+  "end": 66.14
+ },
+ {
+  "word": "like",
+  "start": 66.14,
+  "end": 66.5
+ },
+ {
+  "word": "a",
+  "start": 66.5,
+  "end": 66.58
+ },
+ {
+  "word": "kid",
+  "start": 66.58,
+  "end": 66.82
+ },
+ {
+  "word": "doing",
+  "start": 66.82,
+  "end": 67.08
+ },
+ {
+  "word": "sums.",
+  "start": 67.08,
+  "end": 67.48
+ },
+ {
+  "word": "Try,",
+  "start": 67.94,
+  "end": 68.2
+ },
+ {
+  "word": "check,",
+  "start": 68.44,
+  "end": 68.62
+ },
+ {
+  "word": "and",
+  "start": 68.82,
+  "end": 68.88
+ },
+ {
+  "word": "if",
+  "start": 68.88,
+  "end": 69.0
+ },
+ {
+  "word": "it",
+  "start": 69.0,
+  "end": 69.08
+ },
+ {
+  "word": "is",
+  "start": 69.08,
+  "end": 69.2
+ },
+ {
+  "word": "wrong,",
+  "start": 69.2,
+  "end": 69.46
+ },
+ {
+  "word": "try",
+  "start": 69.7,
+  "end": 69.86
+ },
+ {
+  "word": "again",
+  "start": 69.86,
+  "end": 70.22
+ },
+ {
+  "word": "until",
+  "start": 70.22,
+  "end": 70.62
+ },
+ {
+  "word": "it",
+  "start": 70.62,
+  "end": 70.78
+ },
+ {
+  "word": "gets",
+  "start": 70.78,
+  "end": 70.96
+ },
+ {
+  "word": "it",
+  "start": 70.96,
+  "end": 71.1
+ },
+ {
+  "word": "right.",
+  "start": 71.1,
+  "end": 71.28
+ },
+ {
+  "word": "That",
+  "start": 71.94,
+  "end": 72.18
+ },
+ {
+  "word": "is",
+  "start": 72.18,
+  "end": 72.38
+ },
+ {
+  "word": "how",
+  "start": 72.38,
+  "end": 72.58
+ },
+ {
+  "word": "R1",
+  "start": 72.58,
+  "end": 73.06
+ },
+ {
+  "word": "learned",
+  "start": 73.06,
+  "end": 73.32
+ },
+ {
+  "word": "to",
+  "start": 73.32,
+  "end": 73.52
+ },
+ {
+  "word": "reason,",
+  "start": 73.52,
+  "end": 73.76
+ },
+ {
+  "word": "so",
+  "start": 74.12,
+  "end": 74.28
+ },
+ {
+  "word": "the",
+  "start": 74.28,
+  "end": 74.38
+ },
+ {
+  "word": "trick",
+  "start": 74.38,
+  "end": 74.62
+ },
+ {
+  "word": "is",
+  "start": 74.62,
+  "end": 74.78
+ },
+ {
+  "word": "not",
+  "start": 74.78,
+  "end": 74.96
+ },
+ {
+  "word": "a",
+  "start": 74.96,
+  "end": 75.08
+ },
+ {
+  "word": "bigger",
+  "start": 75.08,
+  "end": 75.28
+ },
+ {
+  "word": "brain.",
+  "start": 75.28,
+  "end": 75.66
+ },
+ {
+  "word": "It",
+  "start": 76.14,
+  "end": 76.28
+ },
+ {
+  "word": "is",
+  "start": 76.28,
+  "end": 76.4
+ },
+ {
+  "word": "a",
+  "start": 76.4,
+  "end": 76.5
+ },
+ {
+  "word": "smarter",
+  "start": 76.5,
+  "end": 76.72
+ },
+ {
+  "word": "team.",
+  "start": 76.72,
+  "end": 77.08
+ },
+ {
+  "word": "The",
+  "start": 77.64,
+  "end": 77.76
+ },
+ {
+  "word": "right",
+  "start": 77.76,
+  "end": 77.92
+ },
+ {
+  "word": "experts,",
+  "start": 77.92,
+  "end": 78.4
+ },
+ {
+  "word": "a",
+  "start": 78.68,
+  "end": 78.74
+ },
+ {
+  "word": "tiny",
+  "start": 78.74,
+  "end": 79.02
+ },
+ {
+  "word": "notebook",
+  "start": 79.02,
+  "end": 79.42
+ },
+ {
+  "word": "and",
+  "start": 79.42,
+  "end": 79.72
+ },
+ {
+  "word": "lots",
+  "start": 79.72,
+  "end": 79.96
+ },
+ {
+  "word": "of",
+  "start": 79.96,
+  "end": 80.1
+ },
+ {
+  "word": "practice.",
+  "start": 80.1,
+  "end": 80.46
+ },
+ {
+  "word": "Follow",
+  "start": 81.12,
+  "end": 81.46
+ },
+ {
+  "word": "for",
+  "start": 81.46,
+  "end": 81.68
+ },
+ {
+  "word": "more",
+  "start": 81.68,
+  "end": 81.88
+ },
+ {
+  "word": "AI,",
+  "start": 81.88,
+  "end": 82.28
+ },
+ {
+  "word": "explain",
+  "start": 82.7,
+  "end": 83.02
+ },
+ {
+  "word": "simply.",
+  "start": 83.02,
+  "end": 83.46
+ }
+]

@@ -1,0 +1,298 @@
+{
+ "beats": 11,
+ "duration_s": 76.6,
+ "format": "9:16, 1080x1920, 30fps",
+ "project": "rsi-recursive-self-improvement",
+ "shots": [
+  {
+   "beat": 1,
+   "components": [
+    "ShaderBackground",
+    "a04-header-art"
+   ],
+   "end": 2.32,
+   "id": "S01",
+   "on_screen": "WHAT IF THE BEST AI RAN ON YOUR PHONE?",
+   "proof": "n/a — question. Visual: Google's official Carbon art (a04).",
+   "start": 0.0,
+   "transition_in": "cold open",
+   "transition_out": "aurora cross-dissolve",
+   "voice": "What if the best AI in the world ran on your phone?"
+  },
+  {
+   "beat": 2,
+   "components": [
+    "RsiLoopMachine",
+    "ShaderBackground"
+   ],
+   "end": 6.6,
+   "id": "S02",
+   "on_screen": "RECURSIVE SELF-IMPROVEMENT",
+   "proof": "The loop diagram IS the explanation (anatomy machine).",
+   "start": 2.76,
+   "transition_in": "push-in continues",
+   "transition_out": "push-in continues",
+   "voice": "An AI that improves itself — then improves faster, because it's smarter."
+  },
+  {
+   "beat": 3,
+   "components": [
+    "PaperCard"
+   ],
+   "end": 15.06,
+   "highlight": {
+    "at": 10.88,
+    "text": "INTELLIGENCE EXPLOSION"
+   },
+   "id": "S03",
+   "on_screen": "1965 · INTELLIGENCE EXPLOSION",
+   "proof": "Good 1965 paper citation card (C1).",
+   "start": 7.32,
+   "transition_in": "slide-left",
+   "transition_out": "slide-left",
+   "voice": "In 1965, I.J. Good warned of an intelligence explosion — machines designing better machines, leaving humanity behind."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "PaperCard"
+   ],
+   "end": 19.34,
+   "highlight": {
+    "at": 19.34,
+    "text": "Reinforced Self-Training (ReST)"
+   },
+   "id": "S04",
+   "on_screen": "Paper card: Reinforced Self-Training (ReST) — Google DeepMind, 2023",
+   "proof": "ReST paper card (C17).",
+   "start": 15.84,
+   "transition_in": "match-cut",
+   "transition_out": "match-cut",
+   "voice": "The labs published the receipts. DeepMind's ReST —"
+  },
+  {
+   "beat": 4,
+   "components": [
+    "PaperCard",
+    "LoopDiagram"
+   ],
+   "end": 22.08,
+   "id": "S05",
+   "on_screen": "GROW → IMPROVE → GROW loop labels",
+   "proof": "ReST method diagram (C17).",
+   "start": 19.74,
+   "transition_in": "match-cut",
+   "transition_out": "slide-left",
+   "voice": "a model training itself on its own best answers."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "PaperCard",
+    "CountUp",
+    "PixelfxEffect"
+   ],
+   "end": 25.62,
+   "highlight": {
+    "at": 22.65,
+    "text": "AlphaEvolve"
+   },
+   "id": "S06",
+   "on_screen": "23% FASTER KERNEL",
+   "proof": "AlphaEvolve paper card + the 23% kernel number (C2/C18).",
+   "start": 22.65,
+   "transition_in": "slide-left",
+   "transition_out": "slide-left",
+   "voice": "AlphaEvolve — a kernel 23 percent faster."
+  },
+  {
+   "beat": 4,
+   "components": [
+    "PaperCard"
+   ],
+   "end": 29.6,
+   "highlight": {
+    "at": 26.54,
+    "text": "Memory Beyond Recall"
+   },
+   "id": "S07",
+   "on_screen": "Three paper cards fanned: ReST / AlphaEvolve / Memory Beyond Recall",
+   "proof": "Memory Beyond Recall paper card (C19).",
+   "start": 26.14,
+   "transition_in": "slide-left",
+   "transition_out": "pull-out",
+   "voice": "Tencent's Memory Beyond Recall — memory for agents that evolve themselves."
+  },
+  {
+   "beat": 5,
+   "components": [
+    "CountUp",
+    "PixelfxEffect",
+    "HorizonChart"
+   ],
+   "end": 37.14,
+   "id": "S08",
+   "on_screen": "80% · 4 MIN → 1.5 HRS → 12 HRS",
+   "proof": "80% (Anthropic essay) + METR horizon chart (C3, C4).",
+   "start": 30.28,
+   "transition_in": "slide-left",
+   "transition_out": "slide-left",
+   "voice": "At Anthropic, Claude writes over 80 percent of their code. Solo work doubles every four months — four minutes, ninety minutes, twelve hours."
+  },
+  {
+   "beat": 6,
+   "components": [
+    "CountUp",
+    "TimelineChips"
+   ],
+   "end": 43.74,
+   "id": "S09",
+   "on_screen": "14 DAYS · #1 · INVITE-ONLY",
+   "proof": "Date chips + #1 from Google's official blog (C6, C7, C8, C14).",
+   "start": 37.68,
+   "transition_in": "slide-left",
+   "transition_out": "match-cut",
+   "voice": "Google was laughed at. Then Argon — fourteen days later, Carbon. Number one, beating Claude. But you can't use it."
+  },
+  {
+   "beat": 6,
+   "components": [
+    "LineupCard"
+   ],
+   "end": 52.6,
+   "highlights": [
+    {
+     "at": 46.2,
+     "text": "Carbon follows Argon"
+    },
+    {
+     "at": 47.88,
+     "text": "Hydrogen, the new Flash tier"
+    },
+    {
+     "at": 49.96,
+     "text": "Krypton — a new checkpoint (? chip, never a checkmark)"
+    }
+   ],
+   "id": "S10",
+   "on_screen": "Lineup image (a03-google-lineup.jpg) as document card",
+   "proof": "The lineup image IS the report (C21).",
+   "start": 44.12,
+   "transition_in": "match-cut",
+   "transition_out": "pull-out",
+   "voice": "The lineup is bigger than one model. Carbon follows Argon. Hydrogen, the new Flash tier. Krypton — a new checkpoint. Let's see what it is."
+  },
+  {
+   "beat": 7,
+   "components": [
+    "SpecChips",
+    "QuoteCard"
+   ],
+   "end": 59.34,
+   "id": "S11",
+   "on_screen": "25 DAYS · 2 GERMAN LABS · OPEN SOURCE",
+   "proof": "Kolibri + FLUX 3 spec chips (C11, C12) + DeepSeek Wuzhen quote (C13).",
+   "start": 52.94,
+   "transition_in": "pull-out",
+   "transition_out": "black-cut",
+   "voice": "Not just America. In twenty-five days, two German labs shipped open models — China open-sourced its best models."
+  },
+  {
+   "beat": 8,
+   "components": [
+    "EvidenceTable"
+   ],
+   "end": 64.78,
+   "highlights": [
+    {
+     "at": 60.86,
+     "text": "Carbon row (59)"
+    },
+    {
+     "at": 62.22,
+     "text": "NO GUARDRAILS stamp"
+    },
+    {
+     "at": 63.88,
+     "text": "rival-win rows (Astra 65.5%, Opus 87.2%)"
+    }
+   ],
+   "id": "S12",
+   "on_screen": "GOOGLE'S OWN NUMBERS · NO GUARDRAILS",
+   "proof": "Official benchmark table itself (C7, C9, C10).",
+   "start": 60.0,
+   "transition_in": "black-cut (stage flips black — pattern interrupt)",
+   "transition_out": "black-cut out",
+   "voice": "But those scores are Google's own, run without guardrails. Nobody has closed the loop yet."
+  },
+  {
+   "beat": 9,
+   "components": [
+    "RsiLoopMachine",
+    "ShaderBackground"
+   ],
+   "end": 68.3,
+   "id": "S13",
+   "on_screen": "WHAT IF THE LOOP CLOSES?",
+   "proof": "n/a — hypothetical (C16 vision).",
+   "start": 65.24,
+   "transition_in": "aurora returns",
+   "transition_out": "push-in continues",
+   "voice": "What if the loop closes? A model better than the best — on your phone?"
+  },
+  {
+   "beat": 9,
+   "components": [
+    "PhoneHero",
+    "CountUp",
+    "PixelfxEffect"
+   ],
+   "end": 69.9,
+   "id": "S14",
+   "on_screen": "1 BILLION PARAMETERS",
+   "proof": "Real phone photo a05 (hero object is real, never drawn).",
+   "start": 68.84,
+   "transition_in": "match-cut",
+   "transition_out": "match-cut",
+   "voice": "One billion parameters."
+  },
+  {
+   "beat": 9,
+   "components": [
+    "PhoneHero",
+    "CountUp",
+    "PixelfxEffect"
+   ],
+   "end": 73.46,
+   "id": "S15",
+   "on_screen": "4GB · IN TWO YEARS · IF WE ACHIEVE RSI",
+   "proof": "n/a — vision (C16, framed with 'if').",
+   "start": 70.3,
+   "transition_in": "match-cut",
+   "transition_out": "aurora cross-dissolve",
+   "voice": "Four gigabytes. In two years — if we achieve RSI."
+  },
+  {
+   "beat": 10,
+   "components": [
+    "ShaderBackground",
+    "a04-header-art"
+   ],
+   "end": 76.32,
+   "id": "S16",
+   "on_screen": "WHAT IF THE BEST AI ALIVE RAN ON YOUR PHONE?",
+   "proof": "n/a — echo of the hook.",
+   "start": 74.14,
+   "transition_in": "aurora cross-dissolve",
+   "transition_out": "fade to black",
+   "voice": "What if the best AI alive ran on your phone?"
+  }
+ ],
+ "stage": "Dark neural stage (#0A0E1A, aurora shader, paper evidence cards)",
+ "vo": {
+  "duration_s": 76.6,
+  "file": "03-assets/audio/vo_full.wav",
+  "transcript_ratio": 0.958,
+  "words": 215
+ }
+}

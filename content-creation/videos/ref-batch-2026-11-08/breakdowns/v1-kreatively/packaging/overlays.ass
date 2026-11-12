@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: title_1,Sans,48,&H004B3E31,&H0000FFFF,&H009F9183,&H00000000,0,0,0,0,100,100,0,3,1,1,0,5,0,0,0,1
+Style: huazi_2,Sans,111,&H00C0E6CD,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,8,1,0,0,5,0,0,0,1
+Style: title_3,Sans,51,&H00150D0A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: title_4,Sans,48,&H005F44B5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_5,Sans,205,&H00B6AAA3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_6,Sans,55,&H00E6A46B,&H0000FFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,-4,3,8,0,5,0,0,0,1
+Style: label_7,Sans,54,&H00FCF7F1,&H0000FFFF,&H00E8A66D,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: title_8,Sans,32,&H00EAA269,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_9,Sans,21,&H00BBB7B7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_10,Sans,25,&H00FFFBFC,&H0000FFFF,&H00CDC9CA,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_11,Sans,17,&H00858280,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_12,Sans,24,&H00D5D3D3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_13,Sans,20,&H009F9894,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_14,Sans,21,&H00CBC5BF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_15,Sans,19,&H00E4DDD6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_16,Sans,17,&H00BEB8B4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_17,Sans,25,&H00FBF5EE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_18,Sans,22,&H00CEC7C3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_19,Sans,22,&H00E8DFD8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_20,Sans,21,&H00F2DBD4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: title_21,Sans,28,&H00EB8C3D,&H0000FFFF,&H00EA7515,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: title_22,Sans,33,&H00DF813D,&H0000FFFF,&H00ECC4A9,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_23,Sans,20,&H00948A8D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_24,Sans,19,&H009B8E8C,&H0000FFFF,&H000D0602,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_25,Sans,17,&H001F1E1E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_26,Sans,18,&H00292626,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-3,1,0,0,5,0,0,0,1
+Style: label_27,Sans,19,&H00AEADAC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_28,Sans,23,&H00605C5B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_29,Sans,18,&H00706B68,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_30,Sans,16,&H00999897,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_31,Sans,22,&H00FCFBFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_32,Sans,19,&H00999897,&H0000FFFF,&H00D1CFCE,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_33,Sans,20,&H00A3A4A1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_34,Sans,17,&H00DAD8D5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_35,Sans,16,&H00665E5E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_36,Sans,15,&H00FEFBFD,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_37,Sans,17,&H00E8E0E1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_38,Sans,19,&H00F9F7F6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_39,Sans,19,&H006B6B6B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_40,Sans,15,&H00E9E5E5,&H0000FFFF,&H00050302,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_41,Sans,17,&H004F4D4D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_42,Sans,20,&H00757473,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_43,Sans,17,&H00F1EFEE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,25,&H00AEABA9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:04.50,0:00:04.70,title_1,,0,0,0,,{\pos(389,345)}Look no
+Dialogue: 1,0:00:04.50,0:00:04.60,huazi_2,,0,0,0,,{\pos(336,630)}公
+Dialogue: 1,0:00:05.00,0:00:06.10,title_3,,0,0,0,,{\pos(408,160)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Get quality edits
+Dialogue: 1,0:00:05.50,0:00:06.60,title_4,,0,0,0,,{\pos(359,341)\fad(200,200)}Book a project
+Dialogue: 1,0:00:05.80,0:00:06.10,label_5,,0,0,0,,{\pos(580,310)\fad(200,200)}D
+Dialogue: 1,0:00:08.00,0:00:08.10,label_6,,0,0,0,,{\pos(366,357)}Apply
+Dialogue: 1,0:00:08.30,0:00:08.60,label_7,,0,0,0,,{\pos(376,354)}Booked
+Dialogue: 1,0:00:09.00,0:00:09.10,title_8,,0,0,0,,{\pos(275,150)}RevestaProleot
+Dialogue: 1,0:00:09.00,0:00:09.10,label_9,,0,0,0,,{\pos(272,208)}MvsotedEingProleet
+Dialogue: 1,0:00:09.00,0:00:09.10,label_10,,0,0,0,,{\pos(261,230)}2A045PM
+Dialogue: 1,0:00:09.00,0:00:09.10,label_11,,0,0,0,,{\pos(233,315)}DkeySaas\NImPayress\NDomplatedProjects
+Dialogue: 1,0:00:09.00,0:00:09.10,label_12,,0,0,0,,{\pos(269,295)}24hAug19:00PM.
+Dialogue: 1,0:00:09.00,0:00:09.10,label_13,,0,0,0,,{\pos(246,417)}ewAppWorkflow\NConpeed
+Dialogue: 1,0:00:09.00,0:00:09.10,label_14,,0,0,0,,{\pos(229,420)}WetrBhAug
+Dialogue: 1,0:00:09.00,0:00:09.10,label_15,,0,0,0,,{\pos(314,420)}11:45AM.
+Dialogue: 1,0:00:09.00,0:00:09.10,label_16,,0,0,0,,{\pos(262,481)}HiessteErpainerSAAS
+Dialogue: 1,0:00:09.00,0:00:09.10,label_17,,0,0,0,,{\pos(255,502)}5hA9_913AM
+Dialogue: 1,0:00:09.00,0:00:09.10,label_18,,0,0,0,,{\pos(249,554)}aerepnimetien
+Dialogue: 1,0:00:09.00,0:00:09.10,label_19,,0,0,0,,{\pos(266,575)}V12307PM
+Dialogue: 1,0:00:09.50,0:00:10.30,label_20,,0,0,0,,{\pos(130,232)}<Home
+Dialogue: 1,0:00:09.50,0:00:10.60,title_21,,0,0,0,,{\pos(332,264)\fad(200,200)}Client Feedback.
+Dialogue: 1,0:00:09.50,0:00:10.10,title_22,,0,0,0,,{\pos(157,272)}Reques
+Dialogue: 1,0:00:09.50,0:00:09.60,label_23,,0,0,0,,{\pos(158,323)}NewApplica\NYourBook\NFri26thAu
+Dialogue: 1,0:00:09.50,0:00:10.60,label_24,,0,0,0,,{\pos(307,301)\fad(200,200)}Audience Retention
+Dialogue: 1,0:00:09.50,0:00:09.60,label_25,,0,0,0,,{\pos(167,369)}cInProgre
+Dialogue: 1,0:00:09.50,0:00:09.60,label_26,,0,0,0,,{\pos(167,396)}Marketing
+Dialogue: 1,0:00:09.50,0:00:10.10,label_27,,0,0,0,,{\pos(166,419)}Wedi24thA
+Dialogue: 1,0:00:09.50,0:00:09.60,label_28,,0,0,0,,{\pos(211,489)}"InProgre\NCompletedR\NNewAppV\NWed13thAug11:45AM
+Dialogue: 1,0:00:09.50,0:00:09.60,label_29,,0,0,0,,{\pos(184,561)}Completed
+Dialogue: 1,0:00:09.50,0:00:09.60,label_30,,0,0,0,,{\pos(214,604)}Website ExplainerSAAS
+Dialogue: 1,0:00:09.50,0:00:09.60,label_31,,0,0,0,,{\pos(208,635)}St5hAug_9:13AM\NCompleted
+Dialogue: 1,0:00:09.50,0:00:09.60,label_32,,0,0,0,,{\pos(214,688)}Launcher Animation\NTe2ndAug_Z3:07PM
+Dialogue: 1,0:00:09.80,0:00:10.30,label_33,,0,0,0,,{\pos(175,551)}Wed13thAug
+Dialogue: 1,0:00:09.80,0:00:10.30,label_34,,0,0,0,,{\pos(210,661)}WebsiteExplainerSAAS\NSat5thAug9:13AM.\NCompleted\NLauncherAnimation\NTue 2ndAug23:07PM.
+Dialogue: 1,0:00:09.90,0:00:10.30,label_35,,0,0,0,,{\pos(158,303)}New Applicati
+Dialogue: 1,0:00:09.90,0:00:10.30,label_36,,0,0,0,,{\pos(166,356)}YourBookel\NFri 26th Aug\NInProgres
+Dialogue: 1,0:00:09.90,0:00:10.30,label_37,,0,0,0,,{\pos(158,486)}Completed Pr
+Dialogue: 1,0:00:09.90,0:00:10.30,label_38,,0,0,0,,{\pos(193,549)}NewAppWonkricw\NCompleted
+Dialogue: 1,0:00:09.90,0:00:10.30,label_39,,0,0,0,,{\pos(262,552)}11:45AM.
+Dialogue: 1,0:00:10.00,0:00:10.10,label_40,,0,0,0,,{\pos(304,372)}QuickTurnover\NAttention to detail
+Dialogue: 1,0:00:10.00,0:00:10.10,label_41,,0,0,0,,{\pos(165,403)}MarketingS
+Dialogue: 1,0:00:10.00,0:00:10.10,label_42,,0,0,0,,{\pos(167,442)}InProgres
+Dialogue: 1,0:00:10.00,0:00:10.20,label_43,,0,0,0,,{\pos(345,472)}MainPointsCovered\NCreative &Trending Visuals
+Dialogue: 0,0:00:11.00,0:00:11.90,subtitle_44,,0,0,0,,{\pos(358,440)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Thank you for working with us.

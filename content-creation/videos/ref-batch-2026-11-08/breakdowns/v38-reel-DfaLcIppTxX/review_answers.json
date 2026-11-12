@@ -1,0 +1,203 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-29.37",
+   "label_probs": {
+    "code_render": 0.6,
+    "cg_3d": 0.4
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; the opening image is a 2D CARICATURE of Sam Altman (grey hair, glasses, running with an armful of RAM sticks past a desk) labelled 'Illustration' bottom-left — a drawn/AI illustration, not a photo",
+    "Giant '$113', the '43.8%' chip grid ('Each chip = 1% of world DRAM sales, 2024 - TrendForce') and the wafer disc are code/3D compositions; the wafer looks like a real photo composited in",
+    "Host appears only from ~19.5s (peace sign, shrug) — the caricature carries the hook alone for the first ~20 seconds"
+   ],
+   "description": "Hook (29.4s): 'Why — so fast — comes from three — called wafers:' A caricature of Sam Altman stealing RAM opens the video; then $113, a 43.8% chip grid, and a silicon wafer. The question is the hook; the wafer is the answer's first word.",
+   "embedded_assets": [
+    "Sam Altman caricature illustration (drawn, labelled 'Illustration')",
+    "Wafer photo (real)",
+    "Chip grid 3D render"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "29.37-30.37",
+   "label_probs": {
+    "cg_3d": 0.5,
+    "code_render": 0.5
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "A 1-second zoom transition through the chip/wafer grid — the camera dives INTO the wafer; kinetic captions 'called wafers: / trillions / trillions of tiny'",
+    "Host shrugging, then hand on chin — the zoom is the transition, not a cut"
+   ],
+   "description": "The dive: a 1s zoom through the wafer grid ('trillions of tiny') — the video literally enters the chip. No cut; the zoom is the edit.",
+   "embedded_assets": [
+    "Wafer/chip grid 3D render"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "30.37-104.47",
+   "label_probs": {
+    "code_render": 0.5,
+    "cg_3d": 0.3,
+    "screen_capture": 0.2
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Black code stage; the 74-second shot is ONE continuous zoom/drift through the chip texture, with scenes changing inside it: 'So AI' (a server rack), 'as much as 1,700' (54 TB VERA RUBIN NVL72 vs 1,700 PCs WITH 32 GB — 'Same RAM as flagship phones - Micron'), then a Micron press-release card ('Micron Announces Exit from Crucial Consumer Business ... the Crucial journey for the last 29 years', investors.micron.com, Dec 3, 2025) with a giant '29 years'",
+    "The tool called this screen_capture 46% — wrong: it is a code/3D zoom with a press-release document card embedded (the card is a screenshot-like document, which is where the screen_capture reading comes from). Host: hand on chin, pointing, hands on cheeks, hand on chest"
+   ],
+   "description": "The one-shot middle (74.1s, the longest single shot in the set): a continuous zoom through the chip carries the whole argument — AI's RAM appetite (1,700 PCs' worth), then the Micron exit (29 years of Crucial, ended Dec 3, 2025). The camera never cuts; the diagram moves instead.",
+   "embedded_assets": [
+    "Server rack 3D render",
+    "Micron press-release card (document screenshot)",
+    "Chip texture 3D render"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "104.47-109.30",
+   "label_probs": {
+    "cg_3d": 0.5,
+    "code_render": 0.5
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; the Micron ID1 Boise, Idaho $15 BILLION factory is a 3D-ish illustration (building + crane over desert), with a timeline SEPT 2022 → 2030 along the bottom",
+    "Kinetic captions 'about five years,' / 'the shortage until 2030.'; a quote card 'demand exceeds supply through 2030' (SK hynix, Oct 28, 2026); host: hand on chest, waving, hand on chin, arms crossed"
+   ],
+   "description": "The timeline beat: a factory illustration + a 2022→2030 timeline — 'about five years' to build, 'the shortage until 2030'. Time itself is drawn as a diagram.",
+   "embedded_assets": [
+    "Micron factory illustration (3D-ish)",
+    "Timeline diagram 2022–2030",
+    "Quote card recreation (SK hynix)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "109.30-120.33",
+   "label_probs": {
+    "code_render": 0.6,
+    "screen_capture": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Black code stage; the SK hynix operating-loss chart ('lost 7.7 trillion won ... in three months', -7.73 trillion won, 12 MONTHS vs 3 MONTHS, JUL TO SEP 2026, '83.3 trillion won' bar) is a flat code composition",
+    "The final frames embed a REAL Instagram share sheet (@speedy_devv, 'Why is Sam Altman going after th...', Send to Sofia / Mei / Daniel / Lucas) — real app UI pixels; host: arms crossed, hand on chin, HOLDING CASH (new prop), waving"
+   ],
+   "description": "The closer: SK hynix lost 7.7 trillion won in three months — the cost of the shortage — then a real Instagram share sheet: send this video to a friend. A distribution CTA, not a comment CTA. Host holds cash.",
+   "embedded_assets": [
+    "SK hynix loss chart (code composition)",
+    "Real Instagram share-sheet screenshot",
+    "Cash prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera — fully code-rendered stage with 3D-rendered devices, a real wafer photo, a real press-release document and a real Instagram share sheet composited in; fixed 9:16 composition with diagram middle, host bottom.",
+   "gear_guess": "None — built in code with AI (getkeyframes.com per the caption: 'entirely generated by code with AI using my own tool: getkeyframes.com')."
+  },
+  "lighting": {
+   "lighting_overall": "No lighting — flat vector; the 3D renders have baked-in studio shading; the wafer photo and documents have their own light."
+  },
+  "grade": {
+   "grade_overall": "Flat/dark: black stage throughout, white kinetic type, dark-blue selection boxes, red host shirt; the wafer/chip renders carry their own metallic colour; high saturation on the renders, normal contrast."
+  },
+  "editing": {
+   "editing": "5 shots in 120.3s, 2.0 cuts/min, 24.07s average shot — the slowest-paced video in the set. Shot 3 runs 74.1s in a single take: a continuous zoom/drift through the chip texture with scenes changing inside it. Transitions: the 1s wafer zoom (shot 2) is the edit between hook and middle; otherwise hard cuts on narration boundaries. No camera movement (fixed code stage); the DIAGRAM moves instead — the zoom is the motion. No persistent nav; continuity comes from the timeline diagram (2022→2030) and the returning SK hynix thread."
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 120.33s."
+  }
+ },
+ "cast": {
+  "style": "Code-rendered flat-vector explainer on a clean BLACK stage throughout (no white/black flips this time — one stage, one mood); one persistent 2D cartoon host bottom-frame (absent from the hook's first ~20s — a drawn caricature of Sam Altman carries it); a 74-second continuous zoom through the chip as the middle; kinetic type with selection-box keyword highlights; real photos (wafer), real documents (Micron press release) and real app UI (Instagram share sheet) embedded in the code stage; NO persistent nav — a news/economics story, carried by a timeline diagram and a loss chart.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Host",
+    "kind": "2D cartoon character (code-drawn)",
+    "look": "Young man, brown hair, green mirrored visor sunglasses, red t-shirt; poses: peace sign, shrug, hand on chin, pointing, hands on cheeks, hand on chest, waving, arms crossed, holding cash",
+    "role": "Presenter/reactor — stands bottom-frame, arrives only after the hook (~19.5s in); reacts to each number; voice-over only",
+    "voice": "Male voice-over, calm teacher pace (TTS per audio forensics)",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005"
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Sam Altman caricature",
+    "kind": "2D drawn illustration (AI-generated, labelled 'Illustration' on screen)",
+    "look": "Grey-haired man with glasses, dark top, blue jeans, white sneakers, running while carrying an armful of RAM sticks, past a desk with two other people",
+    "role": "The hook's hero — the only character in the first ~20 seconds; the video's question ('Why is Sam Altman going after the RAM in your computer?') made visual: Altman as a RAM thief",
+    "voice": "None",
+    "shots": [
+     "shot_001"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Black solid stage",
+    "when": "shots 1–5 (whole video)",
+    "set": "One clean black stage for the entire 120s — no white flips, no grey shift; the mood is set by the diagrams (wafer, chip grid, factory, charts) and the host; kinetic type white with selection-box keywords (dark-blue box)"
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "missed": [
+   "Sam Altman caricature illustration (shot 1, labelled 'Illustration') — a drawn/AI caricature of a real person, the hook's hero",
+   "Cash prop in the host's hand (shot 5) — drawn prop",
+   "Real Instagram share-sheet screenshot embedded in the final frames (shot 5) — a distribution CTA",
+   "Real wafer photo (shot 1) and real Micron press-release document card (shot 3)"
+  ]
+ }
+}

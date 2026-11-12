@@ -1,0 +1,42 @@
+{
+  "video": "reel-Dd6U-v6MMiY.mp4",
+  "duration_s": 110.7,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "method": "manual fallback — hand-built from 1 fps frames + luminance analysis",
+  "stages": [
+    {"start_s": 0, "end_s": 3, "stage": "black", "mean_lum": 33.1},
+    {"start_s": 4, "end_s": 23, "stage": "white", "mean_lum": 241.7},
+    {"start_s": 24, "end_s": 49, "stage": "black", "mean_lum": 23.1},
+    {"start_s": 50, "end_s": 64, "stage": "white", "mean_lum": 241.3},
+    {"start_s": 65, "end_s": 92, "stage": "black", "mean_lum": 27.6},
+    {"start_s": 93, "end_s": 110, "stage": "white", "mean_lum": 244.5}
+  ],
+  "stage_flips_s": [4, 24, 50, 65, 93],
+  "transitions": [
+    {"at_s": 4, "type": "hard cut", "from": "black", "to": "white"},
+    {"at_s": 24, "type": "hard cut", "from": "white", "to": "black"},
+    {"at_s": 50, "type": "hard cut", "from": "black", "to": "white"},
+    {"at_s": 64, "type": "cross-dissolve ~1.5s", "from": "white", "to": "black"},
+    {"at_s": 93, "type": "hard cut", "from": "black", "to": "white"}
+  ],
+  "acts": [
+    {"act": "Hook", "start_s": 0, "end_s": 3, "stage": "black", "content": "How do Chinese AI companies copy Anthropic models? Particle-burst asterisk, counter rolls to 151,000,000 EXCHANGES."},
+    {"act": "Proof", "start_s": 4, "end_s": 23, "stage": "white", "content": "Anthropic report Sep 2026 (GTG 16005), 151M exchanges May-July, Distillation app UI (Collect/Filter/Train, Claude Opus 4.7 teacher, loss 2.63 to 0.19)."},
+    {"act": "How a model learns", "start_s": 24, "end_s": 49, "stage": "black", "content": "Weights 235,000,000,000; tokens to numbers; layer 1 of 28; numbers x weights; attention arc diagram; next-token probability bars, picks practice 31.3%."},
+    {"act": "Distillation loop", "start_s": 50, "end_s": 64, "stage": "white", "content": "Teacher answer 'The best way to learn is to teach.'; low-probability pick adjusts weights; step 1 to 11 bars, teach 5.3% to 82.5% green."},
+    {"act": "The catch", "start_s": 65, "end_s": 92, "stage": "black", "content": "Hidden states stay inside; coral Claude/API device, padlock, 151,036 possible next tokens; layer-by-layer bars 24/26/27/28; how-it-got-there branches; chain-of-thought card; only a summary shown. Footer: measured on an open model - Qwen3 0.6B."},
+    {"act": "Overfitting + test + CTA", "start_s": 93, "end_s": 110, "stage": "white", "content": "Hugging Face Qwen3-0.6B model card; Eval 3/3 training, new problem never seen = overfitting; held-out test 'Actions speak louder than wo?'; follow CTA, Follow to Following."}
+  ],
+  "key_visuals": [
+    {"at_s": 2, "what": "Rolling counter 123,476,248 EXCHANGES, particle-burst Claude asterisk, boxed keyword 'copy'"},
+    {"at_s": 40, "what": "Word-chip arc diagram: 7 chips, 6 coloured arcs, 'looks back / thicker line = matters more'"},
+    {"at_s": 45, "what": "Next-token probability bars: practice 31.3% picked (purple fill)"},
+    {"at_s": 59, "what": "Training-run bars step 11 of 11: teach 82.5% green"},
+    {"at_s": 67, "what": "Hidden-states cube, 'hidden states - 1,024 numbers'"},
+    {"at_s": 72, "what": "Coral Claude/API 3D device, screen shows cube, output strip '...is to [practice]', footer 'measured on an open model - Qwen3 0.6B'"},
+    {"at_s": 77, "what": "Layer 24 of 28 bars: practice 78%, learn 17%"},
+    {"at_s": 95, "what": "Hugging Face Qwen3-0.6B model card, 596,049,920 params"},
+    {"at_s": 107, "what": "Instagram profile card speedy_devv, Follow button clicked to Following"}
+  ]
+}

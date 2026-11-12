@@ -1,0 +1,22 @@
+name: local_webapp_testing
+title: Local webapp testing
+description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_webapp_testing:b9ce8a33338848b62ace2c2e94ec07b61d47dd87a273f9aa1ad6bbf6f5a4341c
+  - AGENTS.md:headless-browser-screenshots-in-this-sandbox-2026-09-27
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Any local webapp testing run in the window launches Firefox rather than headless Chromium, and no run stalls on a React app stuck on SSR HTML or on a blocked localhost navigation.
+    window_days: 21
+  rationale: 'local_webapp_testing tells workers to always launch Chromium in headless mode, but the sandbox lesson recorded in AGENTS.md on 2026-09-27 says system Chromium cannot hydrate React 19 apps in headless mode here (DOM commits never land, page stays on SSR HTML) and Chrome blocks direct navigation to 127.0.0.1:3000, with Firefox as the working browser and a local forward proxy on 127.0.0.1:18080 passed via the Playwright launch proxy parameter as the fix. A worker following the skill as written would test a React app that never hydrates. The proposal preserves the rest of the method and changes only the browser choice, the example launch call, and the operating rules. Consolidation was reviewed first: the 12 active learned skills have no mergeable pair without losing a distinct method, the design cluster is complementary by design (local_frontend_design pairs with local_ui_ux_pro_max for the searchable database and checklist, local_theme_factory styles artifacts, local_webapp_testing tests apps), as the 2026-10-31 audit already found. The deterministic repeated-handoff-suppression candidates were rejected as policy, not skill, evidence: 0 recurring, validation, or replay failures and 0 failed cron runs in the window. The single browser_open tool failure (runtime-child:821556d7-3a34-5c84-b7f8-29b0325c9528) is isolated with no reusable pattern.'
+  review_after: 2026-11-27T09:56:45.337129+00:00
+  reviewed_at: 2026-11-06T09:56:45.337129+00:00
+  run_id: sirun_3aa7513b968e486281284881c4986743

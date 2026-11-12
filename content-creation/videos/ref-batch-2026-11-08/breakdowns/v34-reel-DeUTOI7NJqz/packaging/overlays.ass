@@ -1,0 +1,256 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,33,&H00727374,&H0000FFFF,&H00E2E5E3,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_2,Sans,30,&H00979DA3,&H0000FFFF,&H00DDE2E7,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_3,Sans,62,&H0054565A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,34,&H002D3134,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,22,&H0091999E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,37,&H006B6F72,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,30,&H0090959A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_8,Sans,42,&H00121516,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_9,Sans,74,&H0012161B,&H0000FFFF,&H00C4CBCF,&H00000000,0,0,0,0,100,100,0,3,1,1,0,5,0,0,0,1
+Style: subtitle_10,Sans,78,&H001F252A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,5,1,0,0,5,0,0,0,1
+Style: subtitle_11,Sans,43,&H00DAE1E5,&H0000FFFF,&H00121516,&H00121516,0,0,0,0,100,100,0,3,3,8,0,5,0,0,0,1
+Style: subtitle_12,Sans,84,&H00101418,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_13,Sans,34,&H00EEEEEE,&H0000FFFF,&H00292A2B,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_14,Sans,27,&H00757677,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_15,Sans,24,&H007A7E7D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_16,Sans,33,&H009DA8AA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_17,Sans,34,&H0010161A,&H0000FFFF,&H00BAC1C4,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_18,Sans,38,&H000F1618,&H0000FFFF,&H00C1C8CC,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_19,Sans,51,&H00989A9B,&H0000FFFF,&H00E5E7E8,&H00000000,0,0,0,0,100,100,0,3,1,1,0,5,0,0,0,1
+Style: subtitle_20,Sans,24,&H00A9ACAE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_21,Sans,128,&H00474A4B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-4,1,0,0,5,0,0,0,1
+Style: subtitle_22,Sans,51,&H00A7ABAA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: subtitle_23,Sans,90,&H00101213,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_24,Sans,28,&H00F4F6F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_25,Sans,34,&H00ABADAC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_26,Sans,43,&H00A6A9AB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_27,Sans,23,&H00838688,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_28,Sans,24,&H008E9193,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_29,Sans,25,&H001C1F20,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_30,Sans,31,&H0017191B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_31,Sans,30,&H001B1E1F,&H0000FFFF,&H00D3D7D8,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_32,Sans,27,&H007988BE,&H0000FFFF,&H00D6DFF4,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_33,Sans,24,&H0085909E,&H0000FFFF,&H005D6D7D,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_34,Sans,23,&H003A3B3C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_35,Sans,30,&H00272A2B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_36,Sans,33,&H001A1D1E,&H0000FFFF,&H00CDD1D3,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_37,Sans,23,&H00888B8D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_38,Sans,24,&H00787878,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_39,Sans,28,&H00D7DCDB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_40,Sans,21,&H00E2E6EC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_41,Sans,20,&H00AFB7BE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_42,Sans,24,&H00191A1C,&H0000FFFF,&H00D3D7D8,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_43,Sans,33,&H0014171C,&H0000FFFF,&H00BFC6CA,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_44,Sans,42,&H00DDE6EA,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_45,Sans,24,&H00B3B5B6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_46,Sans,30,&H00A9A9B1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_47,Sans,24,&H00C8CAC8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_48,Sans,25,&H00C4C6C7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_49,Sans,30,&H00858687,&H0000FFFF,&H00222426,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_50,Sans,24,&H00F4F6F5,&H0000FFFF,&H00B8B9BA,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_51,Sans,35,&H00D1D1D1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_52,Sans,43,&H00EEEFEC,&H0000FFFF,&H00313034,&H00000000,0,0,0,0,100,100,0,-2,1,1,0,5,0,0,0,1
+Style: subtitle_53,Sans,24,&H001E2127,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_54,Sans,24,&H00686A6A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_55,Sans,28,&H00E3E6E2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_56,Sans,26,&H00848586,&H0000FFFF,&H00252829,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_57,Sans,42,&H00888D90,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_58,Sans,36,&H006796C8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_59,Sans,97,&H00131617,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_60,Sans,68,&H00383C3E,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: subtitle_61,Sans,28,&H007C7D7B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_62,Sans,23,&H007C8488,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_63,Sans,30,&H00B9C2C6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_64,Sans,28,&H0015171B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_65,Sans,36,&H00161517,&H0000FFFF,&H00D3D5D3,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_66,Sans,28,&H00DDE8EE,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_67,Sans,33,&H00868886,&H0000FFFF,&H00121516,&H00121516,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: subtitle_68,Sans,28,&H007F8CBB,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_69,Sans,27,&H008C8D8E,&H0000FFFF,&H0029272A,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_70,Sans,24,&H00212023,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_71,Sans,24,&H00F1F2F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_72,Sans,76,&H00141718,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: subtitle_73,Sans,37,&H007E7F80,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_74,Sans,24,&H00C8CACA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_75,Sans,38,&H00131617,&H0000FFFF,&H00C6C9CB,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_76,Sans,24,&H00808280,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_77,Sans,33,&H0071797D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_78,Sans,24,&H00F4F6F7,&H0000FFFF,&H00BBBDBD,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_79,Sans,24,&H001D2328,&H0000FFFF,&H00BBC2C5,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_80,Sans,24,&H007F8BC4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_81,Sans,31,&H001B2125,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_82,Sans,28,&H007B7B7B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_83,Sans,27,&H00777E87,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_84,Sans,23,&H00393C42,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_85,Sans,24,&H00C3C5C6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_86,Sans,28,&H009EA1A3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_87,Sans,37,&H00131519,&H0000FFFF,&H00B8C0C3,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_88,Sans,28,&H007F8286,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_89,Sans,34,&H0015161B,&H0000FFFF,&H00C2C9CF,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_90,Sans,28,&H00222326,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_91,Sans,24,&H00B2B4B5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_92,Sans,37,&H00141518,&H0000FFFF,&H00C6C9CB,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_93,Sans,35,&H00131518,&H0000FFFF,&H00BFC8CD,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_94,Sans,33,&H00181719,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_95,Sans,36,&H0019191C,&H0000FFFF,&H00D2D6D5,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: subtitle_96,Sans,24,&H00ACB7C0,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_97,Sans,46,&H00121316,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_98,Sans,27,&H00858585,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_99,Sans,56,&H00949899,&H0000FFFF,&H00E8ECEE,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_100,Sans,26,&H003F3F48,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_101,Sans,75,&H00141718,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_102,Sans,28,&H00AFB3B3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_103,Sans,28,&H001B1B20,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_104,Sans,24,&H00B9BBB9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_105,Sans,28,&H00ACAEAF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_106,Sans,24,&H00DDDEDF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_107,Sans,23,&H003A3B3C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_108,Sans,26,&H002A313B,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_109,Sans,42,&H00A7ABAA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_110,Sans,28,&H00A4A7A5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: subtitle_111,Sans,23,&H00B3B5B6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_112,Sans,62,&H002C2F31,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_113,Sans,24,&H001D252A,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_114,Sans,28,&H00959796,&H0000FFFF,&H00242626,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_115,Sans,24,&H00C8CACA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_116,Sans,63,&H00697BC6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,3,1,0,0,5,0,0,0,1
+Style: subtitle_117,Sans,25,&H00787B7D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_118,Sans,75,&H00141718,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: subtitle_119,Sans,46,&H00121516,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: subtitle_120,Sans,24,&H00EDE0D9,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_121,Sans,30,&H00E9EBEC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_122,Sans,33,&H0021292D,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: subtitle_123,Sans,70,&H00131617,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:17.10,subtitle_1,,0,0,0,,{\pos(262,243)}AI INTERVIEW PREP
+Dialogue: 0,0:00:00.00,0:00:17.10,subtitle_2,,0,0,0,,{\pos(254,793)}RESUME
+Dialogue: 0,0:00:00.00,0:00:17.10,subtitle_3,,0,0,0,,{\pos(402,867)}API Engineer
+Dialogue: 0,0:00:00.70,0:00:17.10,subtitle_4,,0,0,0,,{\pos(182,535)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}CTRL+F
+Dialogue: 0,0:00:00.70,0:00:05.00,subtitle_5,,0,0,0,,{\pos(841,538)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Find...
+Dialogue: 0,0:00:02.00,0:00:17.10,subtitle_6,,0,0,0,,{\pos(424,539)}BackendDeveloper
+Dialogue: 0,0:00:05.30,0:00:16.60,subtitle_7,,0,0,0,,{\pos(814,540)}0results
+Dialogue: 0,0:00:05.30,0:00:17.10,subtitle_8,,0,0,0,,{\pos(265,655)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}No results found!
+Dialogue: 0,0:00:07.70,0:00:17.10,subtitle_9,,0,0,0,,{\pos(506,1025)}REJECTED
+Dialogue: 0,0:00:17.10,0:00:17.90,subtitle_10,,0,0,0,,{\pos(351,398)}mb
+Dialogue: 0,0:00:17.10,0:00:21.10,subtitle_11,,0,0,0,,{\pos(246,1015)}CTRL+F
+Dialogue: 0,0:00:18.90,0:00:21.10,subtitle_12,,0,0,0,,{\pos(506,403)}Ja...?
+Dialogue: 0,0:00:22.50,0:00:28.50,subtitle_13,,0,0,0,,{\pos(224,463)}AI FRESHER
+Dialogue: 0,0:00:22.50,0:00:28.50,subtitle_14,,0,0,0,,{\pos(217,503)\fad(200,200)}HR SHORTLIST
+Dialogue: 0,0:00:22.50,0:00:29.30,subtitle_15,,0,0,0,,{\pos(205,587)\fad(200,200)}JOINED YESTERDAY
+Dialogue: 0,0:00:23.80,0:00:28.50,subtitle_16,,0,0,0,,{\pos(636,442)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}RESUME
+Dialogue: 0,0:00:23.80,0:00:29.30,subtitle_17,,0,0,0,,{\pos(692,499)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}API Engineer
+Dialogue: 0,0:00:24.40,0:00:29.30,subtitle_18,,0,0,0,,{\pos(657,814)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}1SEC
+Dialogue: 0,0:00:25.50,0:00:29.30,subtitle_19,,0,0,0,,{\pos(667,892)}SHORTLISTED
+Dialogue: 0,0:00:27.10,0:00:28.50,subtitle_20,,0,0,0,,{\pos(126,505)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}BOT
+Dialogue: 0,0:00:27.70,0:00:28.50,subtitle_21,,0,0,0,,{\pos(275,1117)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Vector
+Dialogue: 0,0:00:28.10,0:00:29.30,subtitle_22,,0,0,0,,{\pos(311,892)}SHORTLISTED
+Dialogue: 0,0:00:28.80,0:00:29.30,subtitle_23,,0,0,0,,{\pos(60,1118)}or
+Dialogue: 0,0:00:29.10,0:00:29.20,subtitle_24,,0,0,0,,{\pos(278,441)}RESUME
+Dialogue: 0,0:00:29.10,0:00:29.20,subtitle_25,,0,0,0,,{\pos(334,499)}API Engineer
+Dialogue: 0,0:00:29.10,0:00:29.20,subtitle_26,,0,0,0,,{\pos(301,814)}1SEC
+Dialogue: 0,0:00:29.60,0:00:35.90,subtitle_27,,0,0,0,,{\pos(197,262)}* AI INTERVIEWS
+Dialogue: 0,0:00:29.60,0:00:32.10,subtitle_28,,0,0,0,,{\pos(142,729)}LAST VIDE0
+Dialogue: 0,0:00:29.70,0:00:35.10,subtitle_29,,0,0,0,,{\pos(141,709)}RAG√\NLAST VIDE0
+Dialogue: 0,0:00:31.00,0:00:35.10,subtitle_30,,0,0,0,,{\pos(499,697)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}VECTORDB
+Dialogue: 0,0:00:32.90,0:00:35.90,subtitle_31,,0,0,0,,{\pos(859,693)}END
+Dialogue: 0,0:00:33.60,0:00:35.90,subtitle_32,,0,0,0,,{\pos(758,510)}TRICK QUESTION
+Dialogue: 0,0:00:34.70,0:00:35.90,subtitle_33,,0,0,0,,{\pos(856,244)}VECTORDB-01CTRL+F
+Dialogue: 0,0:00:35.70,0:00:35.80,subtitle_34,,0,0,0,,{\pos(284,510)}TRICK QUESTION
+Dialogue: 0,0:00:35.70,0:00:35.80,subtitle_35,,0,0,0,,{\pos(385,692)}END
+Dialogue: 0,0:00:35.70,0:00:35.80,subtitle_36,,0,0,0,,{\pos(62,695)}TORDB
+Dialogue: 0,0:00:35.70,0:00:35.80,subtitle_37,,0,0,0,,{\pos(65,731)}OT QUESTION
+Dialogue: 0,0:00:36.30,0:00:45.60,subtitle_38,,0,0,0,,{\pos(243,301)}*WHATDIDTHEAIDO?
+Dialogue: 0,0:00:38.30,0:00:45.80,subtitle_39,,0,0,0,,{\pos(230,661)}LAKHSOFRESUMES
+Dialogue: 0,0:00:40.30,0:00:45.00,subtitle_40,,0,0,0,,{\pos(127,867)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}CACHE
+Dialogue: 0,0:00:41.00,0:00:44.40,subtitle_41,,0,0,0,,{\pos(127,1094)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}PROFILE
+Dialogue: 0,0:00:41.00,0:00:45.80,subtitle_42,,0,0,0,,{\pos(490,1272)}CRORESOFCHUNKS
+Dialogue: 0,0:00:41.60,0:00:45.80,subtitle_43,,0,0,0,,{\pos(624,455)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}QuERY:BackendDeveloper
+Dialogue: 0,0:00:42.90,0:00:43.20,subtitle_44,,0,0,0,,{\pos(505,1166)}API\NEngineer
+Dialogue: 0,0:00:44.60,0:00:45.80,subtitle_45,,0,0,0,,{\pos(778,242)}VECTOR:DB-01CTRL+F.O2 MEANING
+Dialogue: 0,0:00:44.60,0:00:45.70,subtitle_46,,0,0,0,,{\pos(88,456)}ndDeveloper
+Dialogue: 0,0:00:45.60,0:00:45.70,subtitle_47,,0,0,0,,{\pos(175,244)}03SPEED·O4INTERVIEW
+Dialogue: 0,0:00:45.60,0:00:45.70,subtitle_48,,0,0,0,,{\pos(17,1418)}P
+Dialogue: 0,0:00:46.20,0:00:50.60,subtitle_49,,0,0,0,,{\pos(221,517)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}SQL
+Dialogue: 0,0:00:46.60,0:00:50.60,subtitle_50,,0,0,0,,{\pos(241,244)}VECTORDB-01CTRL+F
+Dialogue: 0,0:00:47.60,0:00:50.30,subtitle_51,,0,0,0,,{\pos(485,647)}BackendDeveloper
+Dialogue: 0,0:00:47.60,0:00:50.60,subtitle_52,,0,0,0,,{\pos(215,794)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}θrows
+Dialogue: 0,0:00:48.10,0:00:50.70,subtitle_53,,0,0,0,,{\pos(215,910)}EXACT WORDS ONLY
+Dialogue: 0,0:00:52.80,0:01:00.60,subtitle_54,,0,0,0,,{\pos(210,401)}WORDS
+Dialogue: 0,0:00:53.50,0:01:00.60,subtitle_55,,0,0,0,,{\pos(580,401)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}MEANING
+Dialogue: 0,0:00:57.50,0:01:00.60,subtitle_56,,0,0,0,,{\pos(180,726)}NUMBERS LIST
+Dialogue: 0,0:00:57.50,0:00:57.60,subtitle_57,,0,0,0,,{\pos(172,801)}[0.12
+Dialogue: 0,0:00:57.90,0:01:00.60,subtitle_58,,0,0,0,,{\pos(404,802)}[0.12,-0.48,0.91,0.07,
+Dialogue: 0,0:00:58.80,0:01:00.60,subtitle_59,,0,0,0,,{\pos(318,987)}Embedding
+Dialogue: 0,0:00:58.90,0:01:00.60,subtitle_60,,0,0,0,,{\pos(229,1199)}= Vector
+Dialogue: 0,0:01:00.80,0:01:19.80,subtitle_61,,0,0,0,,{\pos(208,301)}*VECTOR=ARROW
+Dialogue: 0,0:01:00.80,0:01:19.80,subtitle_62,,0,0,0,,{\pos(190,461)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}MEANING SPACE
+Dialogue: 0,0:01:02.60,0:01:19.80,subtitle_63,,0,0,0,,{\pos(640,631)}RESTAPIDeveloper
+Dialogue: 0,0:01:02.70,0:01:19.80,subtitle_64,,0,0,0,,{\pos(770,664)}APIEngineer
+Dialogue: 0,0:01:04.10,0:01:12.80,subtitle_65,,0,0,0,,{\pos(353,1181)}Samemeaning→samedirection
+Dialogue: 0,0:01:04.70,0:01:19.80,subtitle_66,,0,0,0,,{\pos(678,1028)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}GraphicDesigner
+Dialogue: 0,0:01:05.40,0:01:19.40,subtitle_67,,0,0,0,,{\pos(305,380)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}QUERY·BackendDeveLoper
+Dialogue: 0,0:01:11.70,0:01:19.80,subtitle_68,,0,0,0,,{\pos(485,771)}SMALL ANGL
+Dialogue: 0,0:01:16.60,0:01:18.00,subtitle_69,,0,0,0,,{\pos(185,380)}QUERY·
+Dialogue: 0,0:01:19.90,0:01:32.90,subtitle_70,,0,0,0,,{\pos(222,301)}*BRUTEFORCECOST
+Dialogue: 0,0:01:20.30,0:01:23.00,subtitle_71,,0,0,0,,{\pos(244,244)}VECTOR DB-01CTRL+F
+Dialogue: 0,0:01:21.00,0:01:33.00,subtitle_72,,0,0,0,,{\pos(672,394)}Speed?
+Dialogue: 0,0:01:21.90,0:01:32.60,subtitle_73,,0,0,0,,{\pos(252,1057)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}40\N1,00,00,000
+Dialogue: 0,0:01:24.30,0:01:28.20,subtitle_74,,0,0,0,,{\pos(247,244)}VECTORDB-O1CTRL+F
+Dialogue: 0,0:01:29.70,0:01:33.00,subtitle_75,,0,0,0,,{\pos(237,1204)}Smart algorithm:
+Dialogue: 0,0:01:33.00,0:01:38.40,subtitle_76,,0,0,0,,{\pos(236,301)}*HNSW=MAPZOOM-IN
+Dialogue: 0,0:01:33.10,0:01:38.40,subtitle_77,,0,0,0,,{\pos(141,392)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}MAPS
+Dialogue: 0,0:01:34.20,0:01:38.40,subtitle_78,,0,0,0,,{\pos(865,243)}.O4INTERVIEW
+Dialogue: 0,0:01:34.50,0:01:38.40,subtitle_79,,0,0,0,,{\pos(295,469)\fad(200,200)}HYDERABAD
+Dialogue: 0,0:01:35.10,0:01:38.40,subtitle_80,,0,0,0,,{\pos(570,1057)}BANGALORE·FLAT
+Dialogue: 0,0:01:37.60,0:01:38.40,subtitle_81,,0,0,0,,{\pos(299,1299)}LANES FIRST?
+Dialogue: 0,0:01:38.40,0:01:49.40,subtitle_82,,0,0,0,,{\pos(160,301)}*3LAYERS
+Dialogue: 0,0:01:38.40,0:02:02.10,subtitle_83,,0,0,0,,{\pos(124,474)}TOP
+Dialogue: 0,0:01:38.40,0:01:49.40,subtitle_84,,0,0,0,,{\pos(825,518)\fad(200,200)}BANGALORE
+Dialogue: 0,0:01:41.40,0:01:44.80,subtitle_85,,0,0,0,,{\pos(865,244)}.O4INTERVIEW
+Dialogue: 0,0:01:42.40,0:02:02.10,subtitle_86,,0,0,0,,{\pos(143,795)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}MIDDLE
+Dialogue: 0,0:01:43.70,0:01:49.40,subtitle_87,,0,0,0,,{\pos(197,885)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Mainroads
+Dialogue: 0,0:01:45.70,0:02:02.20,subtitle_88,,0,0,0,,{\pos(144,1115)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}BOTTOM
+Dialogue: 0,0:01:46.80,0:01:49.40,subtitle_89,,0,0,0,,{\pos(196,1201)}Streetlevel
+Dialogue: 0,0:01:48.30,0:01:49.40,subtitle_90,,0,0,0,,{\pos(843,1390)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}STOP
+Dialogue: 0,0:01:48.70,0:02:02.20,subtitle_91,,0,0,0,,{\pos(865,242)}.O4INTERVIEW
+Dialogue: 0,0:01:49.40,0:02:02.10,subtitle_92,,0,0,0,,{\pos(202,880)}Morenodes
+Dialogue: 0,0:01:49.40,0:02:02.10,subtitle_93,,0,0,0,,{\pos(190,1200)}All chunks
+Dialogue: 0,0:01:49.70,0:01:51.70,subtitle_94,,0,0,0,,{\pos(561,324)}W
+Dialogue: 0,0:01:58.90,0:02:02.20,subtitle_95,,0,0,0,,{\pos(139,1405)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}CRORES
+Dialogue: 0,0:02:00.20,0:02:01.60,subtitle_96,,0,0,0,,{\pos(609,481)}QUERY.
+Dialogue: 0,0:02:04.80,0:02:11.20,subtitle_97,,0,0,0,,{\pos(340,645)}alwaystheexact\Nnearestneighbour?
+Dialogue: 0,0:02:07.50,0:02:11.20,subtitle_98,,0,0,0,,{\pos(164,860)}MOST PEOPLE
+Dialogue: 0,0:02:07.90,0:02:11.20,subtitle_99,,0,0,0,,{\pos(188,952)}YES
+Dialogue: 0,0:02:12.80,0:02:20.80,subtitle_100,,0,0,0,,{\pos(682,607)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}FOUND
+Dialogue: 0,0:02:15.40,0:02:20.10,subtitle_101,,0,0,0,,{\pos(292,876)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Approximate
+Dialogue: 0,0:02:18.70,0:02:20.80,subtitle_102,,0,0,0,,{\pos(790,1110)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}a little less
+Dialogue: 0,0:02:18.70,0:02:20.10,subtitle_103,,0,0,0,,{\pos(146,1113)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}ACCURACY
+Dialogue: 0,0:02:19.70,0:02:20.90,subtitle_104,,0,0,0,,{\pos(771,244)}VECTOR DB-01 CTRL+F.02 MEANING
+Dialogue: 0,0:02:20.00,0:02:20.10,subtitle_105,,0,0,0,,{\pos(121,1274)}SPEED
+Dialogue: 0,0:02:20.70,0:02:20.80,subtitle_106,,0,0,0,,{\pos(173,244)}3SPEED.04INTERVIEW
+Dialogue: 0,0:02:20.70,0:02:20.80,subtitle_107,,0,0,0,,{\pos(14,462)}ED
+Dialogue: 0,0:02:20.70,0:02:20.80,subtitle_108,,0,0,0,,{\pos(39,601)}FOUND
+Dialogue: 0,0:02:20.70,0:02:20.80,subtitle_109,,0,0,0,,{\pos(22,1007)}ir
+Dialogue: 0,0:02:20.70,0:02:20.80,subtitle_110,,0,0,0,,{\pos(146,1111)}a little less
+Dialogue: 0,0:02:21.10,0:02:29.00,subtitle_111,,0,0,0,,{\pos(244,243)}VECTORDB-O1CTRL+F
+Dialogue: 0,0:02:21.40,0:02:29.40,subtitle_112,,0,0,0,,{\pos(322,379)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}A vector DB for
+Dialogue: 0,0:02:24.70,0:02:29.40,subtitle_113,,0,0,0,,{\pos(242,722)}FEW THOUSAND CHUNKS
+Dialogue: 0,0:02:26.00,0:02:29.40,subtitle_114,,0,0,0,,{\pos(179,841)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}POSTGRES
+Dialogue: 0,0:02:27.30,0:02:29.40,subtitle_115,,0,0,0,,{\pos(226,1072)}PGVECTOR·ENOUGH√
+Dialogue: 0,0:02:27.80,0:02:29.40,subtitle_116,,0,0,0,,{\pos(428,1225)}DON'TOVER-ENGINEERIT
+Dialogue: 0,0:02:29.70,0:02:33.70,subtitle_117,,0,0,0,,{\pos(184,262)}* BOTTOM LINE
+Dialogue: 0,0:02:32.50,0:02:33.70,subtitle_118,,0,0,0,,{\pos(347,857)}Speed → roads.
+Dialogue: 0,0:02:33.90,0:02:38.50,subtitle_119,,0,0,0,,{\pos(418,331)}Preparing for Al interviews?
+Dialogue: 0,0:02:34.00,0:02:34.90,subtitle_120,,0,0,0,,{\pos(487,760)}SHARE
+Dialogue: 0,0:02:34.00,0:02:34.90,subtitle_121,,0,0,0,,{\pos(502,922)}Send
+Dialogue: 0,0:02:35.10,0:02:38.50,subtitle_122,,0,0,0,,{\pos(487,656)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}SHARE
+Dialogue: 0,0:02:37.00,0:02:38.50,subtitle_123,,0,0,0,,{\pos(276,1281)}Stay tuned.

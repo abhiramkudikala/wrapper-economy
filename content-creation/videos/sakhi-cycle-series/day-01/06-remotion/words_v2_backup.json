@@ -1,0 +1,917 @@
+[
+ {
+  "word": "Nobody",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "word": "tells",
+  "start": 0.38,
+  "end": 0.78
+ },
+ {
+  "word": "you",
+  "start": 0.78,
+  "end": 0.92
+ },
+ {
+  "word": "period",
+  "start": 0.92,
+  "end": 1.22
+ },
+ {
+  "word": "pain",
+  "start": 1.22,
+  "end": 1.68
+ },
+ {
+  "word": "isn't",
+  "start": 1.68,
+  "end": 2.02
+ },
+ {
+  "word": "stomach",
+  "start": 2.02,
+  "end": 2.38
+ },
+ {
+  "word": "pain.",
+  "start": 2.38,
+  "end": 2.9
+ },
+ {
+  "word": "On",
+  "start": 3.34,
+  "end": 3.42
+ },
+ {
+  "word": "a",
+  "start": 3.42,
+  "end": 3.6
+ },
+ {
+  "word": "woke",
+  "start": 3.6,
+  "end": 3.66
+ },
+ {
+  "word": "up",
+  "start": 3.66,
+  "end": 3.84
+ },
+ {
+  "word": "to",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "a",
+  "start": 4.0,
+  "end": 4.12
+ },
+ {
+  "word": "cramp",
+  "start": 4.12,
+  "end": 4.3
+ },
+ {
+  "word": "this",
+  "start": 4.3,
+  "end": 4.52
+ },
+ {
+  "word": "morning,",
+  "start": 4.52,
+  "end": 4.92
+ },
+ {
+  "word": "not",
+  "start": 5.24,
+  "end": 5.3
+ },
+ {
+  "word": "her",
+  "start": 5.3,
+  "end": 5.5
+ },
+ {
+  "word": "stomach.",
+  "start": 5.5,
+  "end": 5.84
+ },
+ {
+  "word": "Her",
+  "start": 6.28,
+  "end": 6.38
+ },
+ {
+  "word": "uterus",
+  "start": 6.38,
+  "end": 6.9
+ },
+ {
+  "word": "doing",
+  "start": 6.9,
+  "end": 7.16
+ },
+ {
+  "word": "its",
+  "start": 7.16,
+  "end": 7.42
+ },
+ {
+  "word": "job.",
+  "start": 7.42,
+  "end": 7.8
+ },
+ {
+  "word": "Her",
+  "start": 8.22,
+  "end": 8.38
+ },
+ {
+  "word": "uterus",
+  "start": 8.38,
+  "end": 8.8
+ },
+ {
+  "word": "is",
+  "start": 8.8,
+  "end": 9.04
+ },
+ {
+  "word": "a",
+  "start": 9.04,
+  "end": 9.1
+ },
+ {
+  "word": "muscle",
+  "start": 9.1,
+  "end": 9.36
+ },
+ {
+  "word": "in",
+  "start": 9.36,
+  "end": 9.6
+ },
+ {
+  "word": "a",
+  "start": 9.6,
+  "end": 9.72
+ },
+ {
+  "word": "hard",
+  "start": 9.72,
+  "end": 9.9
+ },
+ {
+  "word": "workout.",
+  "start": 9.9,
+  "end": 10.4
+ },
+ {
+  "word": "Squeezing,",
+  "start": 10.98,
+  "end": 11.56
+ },
+ {
+  "word": "releasing,",
+  "start": 11.9,
+  "end": 12.22
+ },
+ {
+  "word": "squeezing",
+  "start": 12.62,
+  "end": 12.92
+ },
+ {
+  "word": "to",
+  "start": 12.92,
+  "end": 13.22
+ },
+ {
+  "word": "push",
+  "start": 13.22,
+  "end": 13.44
+ },
+ {
+  "word": "the",
+  "start": 13.44,
+  "end": 13.66
+ },
+ {
+  "word": "old",
+  "start": 13.66,
+  "end": 13.82
+ },
+ {
+  "word": "lining",
+  "start": 13.82,
+  "end": 14.1
+ },
+ {
+  "word": "out.",
+  "start": 14.1,
+  "end": 14.68
+ },
+ {
+  "word": "Tiny",
+  "start": 14.98,
+  "end": 15.14
+ },
+ {
+  "word": "messengers",
+  "start": 15.14,
+  "end": 15.72
+ },
+ {
+  "word": "called",
+  "start": 15.72,
+  "end": 16.14
+ },
+ {
+  "word": "Prostiglandins",
+  "start": 16.14,
+  "end": 17.12
+ },
+ {
+  "word": "tell",
+  "start": 17.12,
+  "end": 17.4
+ },
+ {
+  "word": "her",
+  "start": 17.4,
+  "end": 17.74
+ },
+ {
+  "word": "uterus",
+  "start": 17.74,
+  "end": 18.06
+ },
+ {
+  "word": "to",
+  "start": 18.06,
+  "end": 18.26
+ },
+ {
+  "word": "squeeze.",
+  "start": 18.26,
+  "end": 18.7
+ },
+ {
+  "word": "They",
+  "start": 19.18,
+  "end": 19.42
+ },
+ {
+  "word": "peek",
+  "start": 19.42,
+  "end": 19.64
+ },
+ {
+  "word": "in",
+  "start": 19.64,
+  "end": 19.84
+ },
+ {
+  "word": "the",
+  "start": 19.84,
+  "end": 19.96
+ },
+ {
+  "word": "first",
+  "start": 19.96,
+  "end": 20.24
+ },
+ {
+  "word": "48",
+  "start": 20.24,
+  "end": 20.7
+ },
+ {
+  "word": "hours,",
+  "start": 20.7,
+  "end": 21.36
+ },
+ {
+  "word": "so",
+  "start": 21.64,
+  "end": 21.76
+ },
+ {
+  "word": "day",
+  "start": 21.76,
+  "end": 21.98
+ },
+ {
+  "word": "one",
+  "start": 21.98,
+  "end": 22.24
+ },
+ {
+  "word": "squeezes",
+  "start": 22.24,
+  "end": 22.8
+ },
+ {
+  "word": "hardest.",
+  "start": 22.8,
+  "end": 23.2
+ },
+ {
+  "word": "Each",
+  "start": 23.74,
+  "end": 23.96
+ },
+ {
+  "word": "squeeze",
+  "start": 23.96,
+  "end": 24.3
+ },
+ {
+  "word": "is",
+  "start": 24.3,
+  "end": 24.56
+ },
+ {
+  "word": "so",
+  "start": 24.56,
+  "end": 24.88
+ },
+ {
+  "word": "strong",
+  "start": 24.88,
+  "end": 25.18
+ },
+ {
+  "word": "it",
+  "start": 25.18,
+  "end": 25.36
+ },
+ {
+  "word": "pinches",
+  "start": 25.36,
+  "end": 25.66
+ },
+ {
+  "word": "off",
+  "start": 25.66,
+  "end": 25.94
+ },
+ {
+  "word": "its",
+  "start": 25.94,
+  "end": 26.16
+ },
+ {
+  "word": "blood",
+  "start": 26.16,
+  "end": 26.4
+ },
+ {
+  "word": "supply.",
+  "start": 26.4,
+  "end": 26.94
+ },
+ {
+  "word": "In",
+  "start": 27.36,
+  "end": 27.64
+ },
+ {
+  "word": "bad",
+  "start": 27.64,
+  "end": 27.92
+ },
+ {
+  "word": "cramps,",
+  "start": 27.92,
+  "end": 28.34
+ },
+ {
+  "word": "that",
+  "start": 28.54,
+  "end": 28.72
+ },
+ {
+  "word": "pressure",
+  "start": 28.72,
+  "end": 29.0
+ },
+ {
+  "word": "can",
+  "start": 29.0,
+  "end": 29.26
+ },
+ {
+  "word": "top",
+  "start": 29.26,
+  "end": 29.46
+ },
+ {
+  "word": "400",
+  "start": 29.46,
+  "end": 30.04
+ },
+ {
+  "word": "about",
+  "start": 30.04,
+  "end": 30.8
+ },
+ {
+  "word": "20",
+  "start": 30.8,
+  "end": 31.16
+ },
+ {
+  "word": "times",
+  "start": 31.16,
+  "end": 31.54
+ },
+ {
+  "word": "its",
+  "start": 31.54,
+  "end": 31.78
+ },
+ {
+  "word": "resting",
+  "start": 31.78,
+  "end": 32.06
+ },
+ {
+  "word": "level.",
+  "start": 32.06,
+  "end": 32.48
+ },
+ {
+  "word": "No",
+  "start": 33.06,
+  "end": 33.34
+ },
+ {
+  "word": "flow,",
+  "start": 33.34,
+  "end": 33.74
+ },
+ {
+  "word": "no",
+  "start": 33.94,
+  "end": 34.22
+ },
+ {
+  "word": "oxygen,",
+  "start": 34.22,
+  "end": 34.52
+ },
+ {
+  "word": "that",
+  "start": 34.94,
+  "end": 35.16
+ },
+ {
+  "word": "moment",
+  "start": 35.16,
+  "end": 35.48
+ },
+ {
+  "word": "is",
+  "start": 35.48,
+  "end": 35.76
+ },
+ {
+  "word": "the",
+  "start": 35.76,
+  "end": 35.96
+ },
+ {
+  "word": "cramp.",
+  "start": 35.96,
+  "end": 36.2
+ },
+ {
+  "word": "All",
+  "start": 36.68,
+  "end": 36.84
+ },
+ {
+  "word": "that",
+  "start": 36.84,
+  "end": 37.12
+ },
+ {
+  "word": "shedding,",
+  "start": 37.12,
+  "end": 37.46
+ },
+ {
+  "word": "just",
+  "start": 37.92,
+  "end": 38.14
+ },
+ {
+  "word": "30",
+  "start": 38.14,
+  "end": 38.52
+ },
+ {
+  "word": "to",
+  "start": 38.52,
+  "end": 38.68
+ },
+ {
+  "word": "40",
+  "start": 38.68,
+  "end": 39.0
+ },
+ {
+  "word": "milliliters",
+  "start": 39.0,
+  "end": 39.42
+ },
+ {
+  "word": "of",
+  "start": 39.42,
+  "end": 39.68
+ },
+ {
+  "word": "blood",
+  "start": 39.68,
+  "end": 39.86
+ },
+ {
+  "word": "for",
+  "start": 39.86,
+  "end": 40.04
+ },
+ {
+  "word": "the",
+  "start": 40.04,
+  "end": 40.16
+ },
+ {
+  "word": "whole",
+  "start": 40.16,
+  "end": 40.36
+ },
+ {
+  "word": "period,",
+  "start": 40.36,
+  "end": 40.78
+ },
+ {
+  "word": "two",
+  "start": 41.16,
+  "end": 41.32
+ },
+ {
+  "word": "to",
+  "start": 41.32,
+  "end": 41.46
+ },
+ {
+  "word": "three",
+  "start": 41.46,
+  "end": 41.74
+ },
+ {
+  "word": "tablespoons.",
+  "start": 41.74,
+  "end": 42.24
+ },
+ {
+  "word": "Quick",
+  "start": 42.98,
+  "end": 43.18
+ },
+ {
+  "word": "check,",
+  "start": 43.18,
+  "end": 43.5
+ },
+ {
+  "word": "babe,",
+  "start": 43.68,
+  "end": 43.8
+ },
+ {
+  "word": "press",
+  "start": 43.98,
+  "end": 44.08
+ },
+ {
+  "word": "your",
+  "start": 44.08,
+  "end": 44.28
+ },
+ {
+  "word": "lower",
+  "start": 44.28,
+  "end": 44.48
+ },
+ {
+  "word": "belly,",
+  "start": 44.48,
+  "end": 44.8
+ },
+ {
+  "word": "that",
+  "start": 45.14,
+  "end": 45.3
+ },
+ {
+  "word": "tight",
+  "start": 45.3,
+  "end": 45.54
+ },
+ {
+  "word": "ache.",
+  "start": 45.54,
+  "end": 45.9
+ },
+ {
+  "word": "That's",
+  "start": 46.12,
+  "end": 46.42
+ },
+ {
+  "word": "the",
+  "start": 46.42,
+  "end": 46.52
+ },
+ {
+  "word": "muscle",
+  "start": 46.52,
+  "end": 46.86
+ },
+ {
+  "word": "mid",
+  "start": 46.86,
+  "end": 47.06
+ },
+ {
+  "word": "workout.",
+  "start": 47.06,
+  "end": 47.52
+ },
+ {
+  "word": "Onus,",
+  "start": 48.1,
+  "end": 48.38
+ },
+ {
+  "word": "not",
+  "start": 48.58,
+  "end": 48.66
+ },
+ {
+  "word": "being",
+  "start": 48.66,
+  "end": 48.86
+ },
+ {
+  "word": "dramatic",
+  "start": 48.86,
+  "end": 49.22
+ },
+ {
+  "word": "and",
+  "start": 49.22,
+  "end": 49.76
+ },
+ {
+  "word": "neither",
+  "start": 49.76,
+  "end": 50.04
+ },
+ {
+  "word": "are",
+  "start": 50.04,
+  "end": 50.38
+ },
+ {
+  "word": "you.",
+  "start": 50.38,
+  "end": 50.56
+ },
+ {
+  "word": "Her",
+  "start": 51.0,
+  "end": 51.18
+ },
+ {
+  "word": "body",
+  "start": 51.18,
+  "end": 51.48
+ },
+ {
+  "word": "isn't",
+  "start": 51.48,
+  "end": 51.84
+ },
+ {
+  "word": "broken.",
+  "start": 51.84,
+  "end": 52.22
+ },
+ {
+  "word": "It's",
+  "start": 52.64,
+  "end": 52.9
+ },
+ {
+  "word": "a",
+  "start": 52.9,
+  "end": 52.98
+ },
+ {
+  "word": "muscle",
+  "start": 52.98,
+  "end": 53.24
+ },
+ {
+  "word": "doing",
+  "start": 53.24,
+  "end": 53.52
+ },
+ {
+  "word": "a",
+  "start": 53.52,
+  "end": 53.8
+ },
+ {
+  "word": "hard",
+  "start": 53.8,
+  "end": 54.0
+ },
+ {
+  "word": "workout",
+  "start": 54.0,
+  "end": 54.44
+ },
+ {
+  "word": "on",
+  "start": 54.44,
+  "end": 54.84
+ },
+ {
+  "word": "schedule.",
+  "start": 54.84,
+  "end": 55.18
+ },
+ {
+  "word": "She",
+  "start": 55.6,
+  "end": 55.86
+ },
+ {
+  "word": "explains",
+  "start": 55.86,
+  "end": 56.26
+ },
+ {
+  "word": "your",
+  "start": 56.26,
+  "end": 56.54
+ },
+ {
+  "word": "body",
+  "start": 56.54,
+  "end": 56.8
+ },
+ {
+  "word": "one",
+  "start": 56.8,
+  "end": 57.06
+ },
+ {
+  "word": "day",
+  "start": 57.06,
+  "end": 57.3
+ },
+ {
+  "word": "at",
+  "start": 57.3,
+  "end": 57.46
+ },
+ {
+  "word": "a",
+  "start": 57.46,
+  "end": 57.6
+ },
+ {
+  "word": "time.",
+  "start": 57.6,
+  "end": 58.16
+ },
+ {
+  "word": "Follow",
+  "start": 58.68,
+  "end": 58.8
+ },
+ {
+  "word": "tomorrow,",
+  "start": 58.8,
+  "end": 59.34
+ },
+ {
+  "word": "Onu",
+  "start": 59.72,
+  "end": 59.9
+ },
+ {
+  "word": "wakes",
+  "start": 59.9,
+  "end": 60.08
+ },
+ {
+  "word": "up",
+  "start": 60.08,
+  "end": 60.32
+ },
+ {
+  "word": "to",
+  "start": 60.32,
+  "end": 60.46
+ },
+ {
+  "word": "day",
+  "start": 60.46,
+  "end": 60.64
+ },
+ {
+  "word": "two.",
+  "start": 60.64,
+  "end": 61.14
+ },
+ {
+  "word": "The",
+  "start": 61.46,
+  "end": 61.56
+ },
+ {
+  "word": "lining",
+  "start": 61.56,
+  "end": 61.78
+ },
+ {
+  "word": "keeps",
+  "start": 61.78,
+  "end": 62.14
+ },
+ {
+  "word": "shedding,",
+  "start": 62.14,
+  "end": 62.5
+ },
+ {
+  "word": "her",
+  "start": 62.78,
+  "end": 62.98
+ },
+ {
+  "word": "flow",
+  "start": 62.98,
+  "end": 63.26
+ },
+ {
+  "word": "at",
+  "start": 63.26,
+  "end": 63.48
+ },
+ {
+  "word": "its",
+  "start": 63.48,
+  "end": 63.62
+ },
+ {
+  "word": "heaviest,",
+  "start": 63.62,
+  "end": 64.1
+ },
+ {
+  "word": "her",
+  "start": 64.36,
+  "end": 64.54
+ },
+ {
+  "word": "first",
+  "start": 64.54,
+  "end": 64.86
+ },
+ {
+  "word": "hormone",
+  "start": 64.86,
+  "end": 65.24
+ },
+ {
+  "word": "shift",
+  "start": 65.24,
+  "end": 65.66
+ },
+ {
+  "word": "underway.",
+  "start": 65.66,
+  "end": 66.04
+ }
+]

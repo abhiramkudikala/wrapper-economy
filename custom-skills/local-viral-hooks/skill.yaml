@@ -1,0 +1,24 @@
+name: local_viral_hooks
+title: Hook writing and hook formulas
+description: 'Write the opening line that earns the next beat for any Wrapper Economy post: mine the material for its strongest true element, generate candidates across mechanisms, pull variants from a 100-formula bank, then score and ship the strongest. Use for thread openers, carousel covers, reel first frames, LinkedIn first two lines, and caption first lines.'
+category: Writing
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_hook_writer:781a40a681dc28e9876124521e1a70c071df85f9d52a0332695b0e0bc657de23
+  - load_evidence:skill_inventory:local_viral_hooks:d4e24485fcf1eeba0a43d2f9d2514f0f4342a1f224ff88829e699902a864433c
+  - run_brief:wake_reason:learned_skills_consolidation
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Content-drafting objective runs (wrapper-daily-draft, wrapper-evening-signal) keep their 7-day pre-merge success baseline across the window, and no run in the window invokes the retired local_hook_writer name.
+    window_days: 21
+  rationale: 'Two managed skills teach the same job: local_hook_writer (recovered, rev 781a40a6) generates mechanism-driven hook candidates, and local_viral_hooks (rev d4e24485) generates hooks from its 100-formula bank and explicitly calls itself ''the formula bank behind hook-writer''. Both are discovery-visible with include_in_prompt: true, so a worker choosing hooks faces two near-identical entries. The merge folds the mechanism workflow into local_viral_hooks, retires local_hook_writer, and fixes the two cross-references to hook-writer in local_caption_writer and local_cross_platform_repurposing. Evidence: skill inventory revisions in the load_evidence corpus; run brief wake reason learned_skills_consolidation (19 active learned skills).'
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce
+  status: active

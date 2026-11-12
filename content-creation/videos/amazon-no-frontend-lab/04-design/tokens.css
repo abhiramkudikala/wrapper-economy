@@ -1,0 +1,17 @@
+:root {
+  --bg: #131921;          /* Amazon black */
+  --bg-dark: #232F3E;     /* Amazon dark navy */
+  --bg-white: #FFFFFF;
+  --paper: #F2EAD9;       /* v21 paper cards */
+  --text: #F5F5F2;
+  --ink: #0A0908;
+  --amazon-orange: #FF9900;
+  --accent: #FFD400;      /* rationed to the two punchlines */
+  --azure: #0078D4;
+  --google: #4285F4;
+  --claude: #D97757;
+  --twist: #E8442A;
+  --muted: #9AA0A6;
+  --good: #3DDC97;
+  --bad: #FF4D4D;
+}

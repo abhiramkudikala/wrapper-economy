@@ -1,0 +1,25 @@
+{
+  "name": "China \u2014 power advantage + space dominance (geopolitics)",
+  "slug": "china-power-space",
+  "stage": "done",
+  "title": "China \u2014 power advantage + space dominance",
+  "assumptions": [],
+  "decisions": [
+    "Batch order (his order 'All four, in order' 2026-11-09 02:56 IST + blessing 'you have the skills, you can take the decisions on your own' voice note upload-41 02:58 IST): Ecosystem -> Amazon -> China power/space -> US pause vs China AGI -> labs' election spending. China built to FINAL, no Gate A/B stop.",
+    "Raw thought: voice note upload-39 (2026-11-09 02:48 IST) \u2014 China has the power/electricity advantage; China is trying for space dominance; geopolitics angle. Banked as IDEAS-BANK #4.",
+    "Decoded line 'China was able to achieve AGI' is his THESIS to verify, not a fact \u2014 the transcriber mishears AGI as RSA/RSI. No AGI achievement may be presented as fact."
+  ],
+  "final": {
+    "file": "out/final.mp4",
+    "duration_s": 76.1,
+    "bytes": 19865645,
+    "md5": "fd9fbc94af9972737d29ed2a7c7d7ee7",
+    "loudness_lufs": -14.5,
+    "true_peak_db": -1.65
+  },
+  "light": {
+    "file": "out/final-light.mp4",
+    "bytes": 11603960,
+    "md5": "412946c32038368cad89083c62b85534"
+  }
+}

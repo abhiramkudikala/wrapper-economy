@@ -1,0 +1,46 @@
+{
+ "assumptions": [],
+ "decisions": [
+  "Hook H1 per task brief: \"America has the biggest AI companies. But China might be competing on a completely different level.\"",
+  "Research question answered in-video: China strongest in layers 2-3 (open-weight adoption: Qwen 1B+ downloads, overtook Llama Oct 2025; industrial deployment: 295,000 robots vs 34,200, ~9x). US still clearly ahead in frontier capital + model production: 23x private investment ($285.9B vs $12.4B), 50 vs 30 notable models.",
+  "Never claims China 'won' \u2014 closer is a question. Different measures kept separate (gap %, robot counts, investment $ are different races).",
+  "Evidence rebuilt as our own components, never zoomed screenshots (NVIDIA rule). Gap chart, investment bars rebuilt in Remotion.",
+  "Continuity device: 4-layer diagram (MODELS / OPEN WEIGHTS / FACTORIES / PLAN + ENERGY) lights up layer by layer, returns full in closer.",
+  "Robot photo is a KUKA arm (art installation), not a Chinese factory \u2014 no licensed Chinese factory robot photo on Commons; VO claim is about counts, not the pictured factory. Solar photo swapped in stills round: first pick was an industrial tank farm, replaced with Panda Solar Plant satellite view (caption bar cropped).",
+  "Fix loop 1 used: sequences made contiguous to kill 7 inter-shot dead gaps (blackdetect 8 events -> 0).",
+  "Gate A/B waived by the task's explicit build order ('treat the concept as approved direction and build. Do NOT wait for approval').",
+  "Voice: Chatterbox TTS default (locked narrator voice, Abhiram 2026-11-11). Re-voiced 2026-11-11: sentence-by-sentence render (single-shot generate() OOM-kills on this VM), new whisper timings + captions + timing-derived composition values; script/visuals/storyboard unchanged. Kokoro files preserved as *-kokoro.*."
+ ],
+ "duration_s": 70.8,
+ "fix_loops_used": 1,
+ "hook": "America has the biggest AI companies. But China might be competing on a completely different level.",
+ "known_issues": [
+  "KUKA robot photo is an art-installation arm, not a Chinese factory floor (see decisions).",
+  "Claim c6 (52 mentions) rests on two independent T3 analyses, not the plan text itself.",
+  "20 of 24 sync pairs not individually eyeballed (4 highest-risk verified + stills round).",
+  "Closer shot is diagram-only for ~7s while VO asks the closing questions (intentional).",
+  "Re-voice 2026-11-11: 0 fix loops used. S02 layer-1 light lands exactly on the shot boundary (litAt == shot length) so it never renders in S02 \u2014 pre-existing quirk, same in Kokoro build. Script is 179 words, not 183 as previously recorded."
+ ],
+ "loudness_lufs": -14.37,
+ "md5_final": "16610a8fa0550d8439cf8ae02fc8a738",
+ "md5_final_light": "419d295718e33ec907af7f017d5b05df",
+ "md5_thumbnail": "9d02f609f4c255ddd1f712e76c594f78",
+ "qa_black_events": 0,
+ "qa_freeze_events": 0,
+ "qa_sync": "24/24 extracted; 7 pairs visually verified PASS (LEVEL, 2.7% hero, 295,000, 52, FOUR LAYERS DEEP, 2026 bar, S09 bars); S02 layer-1 light N/A by design (lands on shot boundary)",
+ "qa_transcript_ratio": 0.9888,
+ "script_words": 179,
+ "slug": "china-different-model",
+ "stage": "done",
+ "status": "DONE - NOT published, NOT queued",
+ "target_duration_s": 77,
+ "title": "China isn't just catching up in AI \u2014 building a different competitive model",
+ "true_peak_db": -1.6,
+ "revoice": {
+  "date": "2026-11-11",
+  "voice": "Chatterbox TTS default",
+  "vo_duration_s": 70.6,
+  "vo_md5": "05bb61840ed6c3623a5139686b61fbba",
+  "fix_loops_used": 0
+ }
+}

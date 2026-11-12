@@ -1,0 +1,35 @@
+{
+ "assumptions": [],
+ "bank_id": 14,
+ "decisions": [
+  "Hook H1 picked (73.0 STRONG) over H2 (80.8) on the hold-the-reveal rule \u2014 H2 names the theory's claim as fact in the hook; H1 names nothing",
+  "Proof = Imperva 51%/37% (2024) + arXiv 35% new sites AI-written-or-assisted + Europol 90% prediction; Gartner attribution corrected to Europol",
+  "53% bot figure (2025 data) NOT used \u2014 would mix years with the 51% (2024) figure",
+  "Reveal: 'dead internet theory' name lands in S02 only, never frame 1",
+  "Build route: Remotion 4.0.541 + GSAP, copied from coding-agent-harnesses (reference build)"
+ ],
+ "gate_a": "approved 2026-11-09 23:45 IST by his 'Make those videos man what's stopping you' (Gate A/B stops waived \u2014 build to final)",
+ "gate_b": "waived by the same explicit build order \u2014 build to final, storyboard internal",
+ "hook": "Half the internet isn't human anymore. And the scariest part? You can't tell which half.",
+ "script_words": 168,
+ "slug": "dead-internet-theory",
+ "stage": "done",
+ "target_duration_s": 66,
+ "title": "The Internet Isn't Dead. It's Just Crowded.",
+ "verify_before_build": [
+  "C1 Agora Road 2021 origin vs Atlantic / Live Science",
+  "C2 Imperva 51%/37% (2024) vs Imperva 2025 report + Infosecurity Magazine",
+  "C3 arXiv 2604.26965 35% new sites vs paper",
+  "C4 Europol 90% prediction vs Europol 2022 report (NOT Gartner)"
+ ],
+ "duration_s": 61.27,
+ "fix_loops_used": 0,
+ "loudness_lufs": -14.3,
+ "md5_final": "bd31b93f8afabba7ae3a259d709af88a",
+ "md5_final_light": "c9c80b360c1f5cfb794eb218001d94f4",
+ "qa_sync": "22/22",
+ "qa_transcript_ratio": 0.982,
+ "status": "DONE \u2014 2026-11-09. NOT published, NOT queued.",
+ "true_peak_db": -1.52,
+ "vo_words": 168
+}

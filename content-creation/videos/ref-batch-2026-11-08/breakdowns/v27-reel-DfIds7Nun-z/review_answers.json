@@ -1,0 +1,488 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-61.90",
+   "label_probs": {
+    "code_render": 0.55,
+    "cg_3d": 0.33,
+    "ai_video": 0.06,
+    "live_action": 0.03,
+    "still_motion": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Background is pixel-frozen near-black (#0c0f0e): 37% flat colour blocks, 95% of pixels use only 21 colours, 15% axis-aligned edges; noise_sigma 0.05 (far below live-action >1)",
+    "Whole scene is vector UI: bold rounded-sans text stack, pill tags, counters, lime rays — a template/motion-graphics composition, not a filmed set (no hands, table, camera shake; static virtual camera)",
+    "Playing cards are geometrically perfect and stable for 61.9s with zero deformation, flicker or texture drift; the floating ring arrangement is physically impossible as a live shoot — 3D-rendered card assets composited inside the code-rendered scene",
+    "Encoder Lavf62.12.102 (ffmpeg export), 60fps, no camera metadata",
+    "Tool's AI-video share (16%) is too high in my judgement: no morphing, no flicker, no anatomy/text errors anywhere in 80s — AI video of this length with zero artefacts is unlikely; I put ai_video at 0.06"
+   ],
+   "description": "0.0-61.9s: one continuous motion-graphics scene on a near-black stage. A ring of 52 playing cards (face-up, fanned in a circle, slowly rotating) is the single central visual. Opens with a centre stack O(n)/O(n^2)/O(log n) with the active item in lime; karaoke captions run across the top (past words grey, current word lime, upcoming white). Three experiments run on the same ring: Test 1 O(n) linear scan for the 2 of diamonds (52 looks worst case, 104 with a doubled deck, pill becomes 'O(n) x2'); Test 2 O(n^2) bubble sort comparing neighbours (1,298 comparisons, ~5,300 doubled, pill 'O(n^2) x4', ring interior fills with a dense lime all-pairs web and the deck ends sorted); Test 3 O(log n) binary search on the now-sorted deck (6 looks, 7 doubled, pill 'O(log n) +1', wrong halves dim and split apart). A big centre counter (looks/comparisons) and thin lime rays track the work done.",
+   "embedded_assets": [
+    "52 standard playing-card faces (Bicycle-style) arranged as a ring; red diamond-pattern card backs for the doubled deck"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "Top-down motion-graphics explainer on a near-black stage: a ring of 52 playing cards slowly rotating, bold rounded-sans karaoke captions across the top (lime = current word), three pill tags O(n) / O(n^2) / O(log n) under the captions, a big centre counter counting looks/comparisons, thin lime lines fanning from the centre card to each checked card"
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "61.90-80.15",
+   "label_probs": {
+    "code_render": 0.55,
+    "cg_3d": 0.33,
+    "ai_video": 0.06,
+    "live_action": 0.03,
+    "still_motion": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Same frozen near-black stage: 39% flat colour blocks, 95% of pixels use only 15 colours, 17% axis-aligned edges; noise_sigma 0.047",
+    "Finale is pure vector/data-viz: the card ring becomes a 1,000,000-card hair-ring, then splits into three small stacked rings (O(log n) 20 / O(n) 1,000,000 / O(n^2) 500,000,000,000) with count-up numbers — a code-built chart, not footage",
+    "Recap returns to the opening composition with the results baked into the centre stack (O(n) x2 / O(n^2) x4 / O(log n) +1), then a slow push-in through the ring; end card is a static logo lockup (chip icon + UNDER THE SILICON + LIKE / +FOLLOW pills)",
+    "Same no-artefact argument as shot 1 against AI video: perfect geometry, no flicker, no deformation"
+   ],
+   "description": "61.9-80.15s: finale and outro, same code-rendered scene. The ring scales to a million cards (dense hair-ring, '1,000,000 cards'), then splits into three stacked mini-rings that fill in one by one: O(log n) 20 looks (a few lime rays), O(n) 1,000,000 (disc glows lime), O(n^2) 500,000,000,000 (dense lime web, counter visibly counts up through 219,109,463,722). A small coffee-cup illustration appears bottom-right as a visual joke ('Go make...'). Recap: opening ring + centre stack now reading O(n) x2 / O(n^2) x4 / O(log n) +1 while the voice lands the thesis ('So O isn't how fast your [algorithm is]. It's [about how the work grows] when the list gets big'), camera pushes into the ring, then a static end card: Under the Silicon chip logo, LIKE (dark pill) and + FOLLOW (solid lime pill).",
+   "embedded_assets": [
+    "Under the Silicon logo (chip icon, lime lower half, three dots)",
+    "small white coffee-cup illustration (finale joke, ~71s)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "Same near-black stage: the card ring becomes a dense hair-ring of a million cards, then splits into three small stacked rings labelled O(log n) 20, O(n) 1,000,000, O(n^2) 500,000,000,000 with count-up numbers; then recap of the opening ring with results in the centre stack and a slow push-in; static end card with chip logo and LIKE / FOLLOW pills"
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "Locked-off virtual top-down camera for the whole video; no real camera or gear. One slow push-in through the ring at ~77s (recap). Ring itself rotates slowly throughout.",
+   "gear_guess": "No camera — code/3D motion graphics (Remotion/After Effects-style), exported via ffmpeg (Lavf62.12.102)"
+  },
+  "lighting": {
+   "lighting_overall": "Flat digital lighting, no real lights: even illumination on the card faces, soft drop shadows under cards, near-black stage #0c0f0e. Eliminated halves of the ring are dimmed to grey to show binary-search halving."
+  },
+  "grade": {
+   "grade_overall": "Near-black stage (#0c0f0e) with a strict three-colour system: white text, mid-grey for spent/upcoming words, lime accent ~#c1ee3a for the active word, active pill, rays and payoff numbers. Card faces supply the only red/black/colour. High contrast, no grade shifts between sections."
+  },
+  "editing": {
+   "editing": "Zero hard cuts: 2 shots in 80.15s (0.7 cuts/min, 40.1s average). All 'cuts' are morphs inside one continuous animation: centre stack -> pill scoreboard, deck spiral-in to double the ring, ring splitting into halves / into three rings, push-in. Caption phrases change ~every 1.5-3s; counters run the fastest motion (count-ups over ~3-4s). One dissolve at 61.9s into the finale."
+  },
+  "format": {
+   "format": "9:16 vertical, 1080x1920, 60fps, VP9; 80.15s; Instagram reel. End card holds ~2s."
+  }
+ },
+ "cast": {
+  "style": "Faceless motion-graphics explainer; no presenter on screen. Single male voice-over (pitch ~118 Hz per tool forensics; TTS vs human recording undecided 43/43 — to confirm).",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Narrator (voice only)",
+    "kind": "voice-over",
+    "look": "never seen",
+    "role": "Runs three card experiments (linear scan, bubble sort, binary search) to show how work scales with input size",
+    "voice": "male, ~118 Hz, calm explanatory, direct address",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Dark stage with a single ring of playing cards",
+    "when": "entire video (0-80s)",
+    "look": "near-black #0c0f0e, lime/white/grey bold type, card ring centre-frame, pill scoreboard under the captions",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "52-card deck in a ring",
+    "note": "Face-up, fanned in a circle, slowly rotating; doubles to 104 red backs (spiral-in); becomes a 1,000,000-card hair-ring in the finale",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Target card (2 of diamonds)",
+    "note": "Shown face-down in a dashed outline at ring centre, then face-up with a lime border when found; the binary-search midpoint probe is the King of diamonds",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Pill scoreboard: O(n) / O(n^2) / O(log n)",
+    "note": "Active pill gets a lime outline; each pill accumulates its scaling result: x2, x4, +1",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Centre counter",
+    "note": "Big white number + small grey unit (look / looks / comparison / comparisons / cards); lime rays fan from centre to each checked card; O(n^2) test fills the ring with a dense all-pairs lime web",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Coffee-cup illustration",
+    "note": "Small white mug with steam, bottom-right ~71s — visual joke that the O(n^2) sort takes so long you can go make coffee",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Under the Silicon end card",
+    "note": "Chip icon (white outline, lime lower half, three dots) + 'UNDER THE SILICON' + LIKE (dark pill) and + FOLLOW (solid lime pill)",
+    "shots": [
+     "shot_002"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "label"
+   },
+   {
+    "id": "text_003",
+    "kind": "label"
+   },
+   {
+    "id": "text_004",
+    "kind": "label"
+   },
+   {
+    "id": "text_005",
+    "kind": "label"
+   },
+   {
+    "id": "text_006",
+    "kind": "label"
+   },
+   {
+    "id": "text_008",
+    "kind": "label"
+   },
+   {
+    "id": "text_009",
+    "kind": "label"
+   },
+   {
+    "id": "text_010",
+    "kind": "label"
+   },
+   {
+    "id": "text_011",
+    "kind": "label"
+   },
+   {
+    "id": "text_012",
+    "kind": "label"
+   },
+   {
+    "id": "text_013",
+    "kind": "label"
+   },
+   {
+    "id": "text_014",
+    "kind": "label"
+   },
+   {
+    "id": "text_015",
+    "kind": "label"
+   },
+   {
+    "id": "text_016",
+    "kind": "label"
+   },
+   {
+    "id": "text_017",
+    "kind": "label"
+   },
+   {
+    "id": "text_021",
+    "kind": "label"
+   },
+   {
+    "id": "text_024",
+    "kind": "scene"
+   },
+   {
+    "id": "text_025",
+    "kind": "label"
+   },
+   {
+    "id": "text_027",
+    "kind": "label"
+   },
+   {
+    "id": "text_029",
+    "kind": "label"
+   },
+   {
+    "id": "text_030",
+    "kind": "label"
+   },
+   {
+    "id": "text_032",
+    "kind": "label"
+   },
+   {
+    "id": "text_034",
+    "kind": "label"
+   },
+   {
+    "id": "text_035",
+    "kind": "label"
+   },
+   {
+    "id": "text_037",
+    "kind": "label"
+   },
+   {
+    "id": "text_038",
+    "kind": "scene"
+   },
+   {
+    "id": "text_039",
+    "kind": "label"
+   },
+   {
+    "id": "text_040",
+    "kind": "label"
+   },
+   {
+    "id": "text_041",
+    "kind": "scene"
+   },
+   {
+    "id": "text_043",
+    "kind": "label"
+   },
+   {
+    "id": "text_044",
+    "kind": "label"
+   },
+   {
+    "id": "text_047",
+    "kind": "scene"
+   },
+   {
+    "id": "text_049",
+    "kind": "label"
+   },
+   {
+    "id": "text_050",
+    "kind": "label"
+   },
+   {
+    "id": "text_051",
+    "kind": "label"
+   },
+   {
+    "id": "text_052",
+    "kind": "label"
+   },
+   {
+    "id": "text_053",
+    "kind": "scene"
+   },
+   {
+    "id": "text_054",
+    "kind": "label"
+   },
+   {
+    "id": "text_055",
+    "kind": "label"
+   },
+   {
+    "id": "text_057",
+    "kind": "label"
+   },
+   {
+    "id": "text_056",
+    "kind": "label"
+   },
+   {
+    "id": "text_058",
+    "kind": "label"
+   },
+   {
+    "id": "text_061",
+    "kind": "scene"
+   },
+   {
+    "id": "text_063",
+    "kind": "label"
+   },
+   {
+    "id": "text_064",
+    "kind": "scene"
+   },
+   {
+    "id": "text_065",
+    "kind": "label"
+   },
+   {
+    "id": "text_067",
+    "kind": "scene"
+   },
+   {
+    "id": "text_073",
+    "kind": "label"
+   },
+   {
+    "id": "text_077",
+    "kind": "label"
+   },
+   {
+    "id": "text_078",
+    "kind": "scene"
+   },
+   {
+    "id": "text_079",
+    "kind": "label"
+   },
+   {
+    "id": "text_080",
+    "kind": "label"
+   },
+   {
+    "id": "text_081",
+    "kind": "scene"
+   },
+   {
+    "id": "text_084",
+    "kind": "label"
+   },
+   {
+    "id": "text_085",
+    "kind": "label"
+   },
+   {
+    "id": "text_086",
+    "kind": "label"
+   },
+   {
+    "id": "text_087",
+    "kind": "label"
+   },
+   {
+    "id": "text_088",
+    "kind": "label"
+   },
+   {
+    "id": "text_089",
+    "kind": "label"
+   },
+   {
+    "id": "text_090",
+    "kind": "label"
+   },
+   {
+    "id": "text_091",
+    "kind": "scene"
+   },
+   {
+    "id": "text_092",
+    "kind": "label"
+   },
+   {
+    "id": "text_093",
+    "kind": "label"
+   },
+   {
+    "id": "text_096",
+    "kind": "label"
+   },
+   {
+    "id": "text_097",
+    "kind": "label"
+   },
+   {
+    "id": "text_098",
+    "kind": "scene"
+   },
+   {
+    "id": "text_099",
+    "kind": "label"
+   },
+   {
+    "id": "text_100",
+    "kind": "label"
+   },
+   {
+    "id": "text_101",
+    "kind": "label"
+   },
+   {
+    "id": "text_102",
+    "kind": "label"
+   },
+   {
+    "id": "text_103",
+    "kind": "label"
+   },
+   {
+    "id": "text_104",
+    "kind": "scene"
+   },
+   {
+    "id": "text_105",
+    "kind": "label"
+   },
+   {
+    "id": "text_106",
+    "kind": "label"
+   },
+   {
+    "id": "text_107",
+    "kind": "scene"
+   },
+   {
+    "id": "text_109",
+    "kind": "label"
+   },
+   {
+    "id": "text_110",
+    "kind": "label"
+   },
+   {
+    "id": "text_113",
+    "kind": "scene"
+   },
+   {
+    "id": "text_115",
+    "kind": "scene"
+   },
+   {
+    "id": "text_117",
+    "kind": "scene"
+   }
+  ],
+  "missed": [
+   "Coffee-cup illustration bottom-right ~71s (finale visual joke, not text)",
+   "LIKE (dark pill) and + FOLLOW (solid lime pill) end-card buttons ~78-80s",
+   "Lime ray fan / all-pairs web inside the ring (the work visualisation, not text)",
+   "The pill scoreboard multipliers (x2 / x4 / +1) are persistent on-screen results, not caption words"
+  ]
+ }
+}

@@ -1,0 +1,292 @@
+[
+ {
+  "beat": "HOOK",
+  "caption_mode": "word-highlight",
+  "end": 2.08,
+  "highlight": {
+   "claim": "c1",
+   "start": 2.33,
+   "text": "is gone"
+  },
+  "motion": [
+   "pop",
+   "push-in"
+  ],
+  "on_screen": [
+   "THE MAN WHO BUILT / THE AI BOOM",
+   "IS GONE"
+  ],
+  "sfx": [],
+  "shot": "S01",
+  "start": 0.0,
+  "state": "locked",
+  "transition_in": "none",
+  "visual": {
+   "asset": "none",
+   "framing": "centered push-in",
+   "type": "kinetic-text"
+  },
+  "vo": "The man who built the AI boom is gone."
+ },
+ {
+  "beat": "ANNOUNCEMENT",
+  "caption_mode": "word-highlight",
+  "end": 9.46,
+  "highlight": {
+   "claim": "c1",
+   "start": 5.33,
+   "text": "resigned"
+  },
+  "motion": [
+   "pop",
+   "marker-sweep"
+  ],
+  "on_screen": [
+   "Nvidia announced today that Jensen Huang has resigned as president, CEO, and board member, effective immediately.",
+   "NVIDIA \u00b7 12 NOV 2026"
+  ],
+  "sfx": [],
+  "shot": "S02",
+  "start": 2.08,
+  "state": "locked",
+  "transition_in": "punch",
+  "visual": {
+   "asset": "evidence-card",
+   "framing": "centered",
+   "type": "card"
+  },
+  "vo": "Nvidia announced today that Jensen Huang has resigned as president, CEO, and board member, effective immediately."
+ },
+ {
+  "beat": "MEETING",
+  "caption_mode": "word-highlight",
+  "end": 12.88,
+  "highlight": {
+   "claim": "c2",
+   "start": 10.33,
+   "text": "Huang was out"
+  },
+  "motion": [
+   "pop",
+   "drift"
+  ],
+  "on_screen": [
+   "MET LAST NIGHT",
+   "HUANG WAS OUT"
+  ],
+  "sfx": [],
+  "shot": "S03",
+  "start": 9.46,
+  "state": "locked",
+  "transition_in": "slide",
+  "visual": {
+   "asset": "none",
+   "framing": "centered",
+   "type": "mono-tags"
+  },
+  "vo": "The board met last night. Today, Huang was out."
+ },
+ {
+  "beat": "TENURE",
+  "caption_mode": "word-highlight",
+  "end": 22.28,
+  "highlight": {
+   "claim": "c6",
+   "start": 14.67,
+   "text": "33 years"
+  },
+  "motion": [
+   "push-in",
+   "count-up"
+  ],
+  "on_screen": [
+   "33 YEARS",
+   "FOUNDED 1993"
+  ],
+  "sfx": [],
+  "shot": "S04",
+  "start": 12.88,
+  "state": "locked",
+  "transition_in": "whip",
+  "visual": {
+   "asset": "images/jensen-huang-2024.jpg",
+   "framing": "push-in",
+   "type": "photo-card"
+  },
+  "vo": "Huang founded Nvidia in 1993. He has run it for 33 years. He built it into the most valuable company of the AI era."
+ },
+ {
+  "beat": "KRESS",
+  "caption_mode": "word-highlight",
+  "end": 31.24,
+  "highlight": {
+   "claim": "c3",
+   "start": 22.33,
+   "text": "interim CEO"
+  },
+  "motion": [
+   "pop",
+   "push-in"
+  ],
+  "on_screen": [
+   "COLETTE KRESS",
+   "INTERIM CEO",
+   "CFO SINCE 2013",
+   "NVIDIA \u00b7 12 NOV 2026"
+  ],
+  "sfx": [],
+  "shot": "S05",
+  "start": 22.28,
+  "state": "locked",
+  "transition_in": "fade",
+  "visual": {
+   "asset": "images/colette-kress.jpg",
+   "framing": "push-in",
+   "type": "photo-card"
+  },
+  "vo": "Colette Kress, Nvidia's chief financial officer since 2013, is interim CEO while the board searches for a permanent one."
+ },
+ {
+  "beat": "SUCCESSION",
+  "caption_mode": "word-highlight",
+  "end": 34.42,
+  "highlight": {
+   "claim": "c8",
+   "start": 27.0,
+   "text": "does not believe in succession planning"
+  },
+  "motion": [
+   "pop"
+  ],
+  "on_screen": [
+   "DOES NOT BELIEVE IN / SUCCESSION PLANNING"
+  ],
+  "sfx": [],
+  "shot": "S06",
+  "start": 31.24,
+  "state": "locked",
+  "transition_in": "slide",
+  "visual": {
+   "asset": "none",
+   "framing": "centered",
+   "type": "mono-tags"
+  },
+  "vo": "Huang has said he does not believe in succession planning."
+ },
+ {
+  "beat": "PROXY",
+  "caption_mode": "word-highlight",
+  "end": 41.4,
+  "highlight": {
+   "claim": "c9",
+   "start": 31.67,
+   "text": "highly dependent"
+  },
+  "motion": [
+   "pop",
+   "marker-sweep"
+  ],
+  "on_screen": [
+   "highly dependent on the services of our longstanding executive team",
+   "NVIDIA PROXY STATEMENT"
+  ],
+  "sfx": [],
+  "shot": "S07",
+  "start": 34.42,
+  "state": "locked",
+  "transition_in": "punch",
+  "visual": {
+   "asset": "evidence-card",
+   "framing": "centered",
+   "type": "card"
+  },
+  "vo": "Nvidia's own proxy statement warns the company is highly dependent on its longstanding executive team."
+ },
+ {
+  "beat": "MARKET",
+  "caption_mode": "word-highlight",
+  "end": 48.14,
+  "highlight": {
+   "claim": "c10",
+   "start": 37.33,
+   "text": "8 percent"
+  },
+  "motion": [
+   "zoom-punch",
+   "count-up"
+  ],
+  "on_screen": [
+   "-8.6% AFTER HOURS",
+   "FELL FURTHER / AFTER THE ANNOUNCEMENT"
+  ],
+  "sfx": [],
+  "shot": "S08",
+  "start": 41.4,
+  "state": "locked",
+  "transition_in": "whip",
+  "visual": {
+   "asset": "evidence/nvda-chart.png",
+   "framing": "large chart + numbers",
+   "type": "chart-broll"
+  },
+  "vo": "The market is already pricing it in. Shares fell about 8 percent after hours, and fell further after the announcement."
+ },
+ {
+  "beat": "FACE",
+  "caption_mode": "word-highlight",
+  "end": 57.14,
+  "highlight": {
+   "claim": "c1",
+   "start": 46.0,
+   "text": "face of the AI boom"
+  },
+  "motion": [
+   "push-in",
+   "pop"
+  ],
+  "on_screen": [
+   "THE FACE OF / THE AI BOOM",
+   "THE MAN WHO SAW IT / BEFORE ANYONE ELSE"
+  ],
+  "sfx": [],
+  "shot": "S09",
+  "start": 48.14,
+  "state": "locked",
+  "transition_in": "slide",
+  "visual": {
+   "asset": "images/jensen-huang-2024.jpg",
+   "framing": "push-in",
+   "type": "photo-fullbleed"
+  },
+  "vo": "This is not a normal CEO exit. Huang is not just a CEO. He is the face of the AI boom. The man who saw it before anyone else."
+ },
+ {
+  "beat": "CLOSE",
+  "caption_mode": "word-highlight",
+  "end": 66.3,
+  "highlight": {
+   "claim": "c1",
+   "start": 55.33,
+   "text": "build a plan"
+  },
+  "motion": [
+   "pop",
+   "push-in"
+  ],
+  "on_screen": [
+   "BUILD A PLAN FOR A WORLD / WITHOUT JENSEN HUANG",
+   "Nvidia logo"
+  ],
+  "sfx": [],
+  "shot": "S10",
+  "start": 57.14,
+  "state": "locked",
+  "transition_in": "punch",
+  "visual": {
+   "asset": "logos/nvidia-eye-green.png",
+   "framing": "centered",
+   "type": "logo-reveal"
+  },
+  "vo": "Nvidia is the most valuable company in the AI era. And it now has to build a plan for a world without Jensen Huang."
+ }
+]

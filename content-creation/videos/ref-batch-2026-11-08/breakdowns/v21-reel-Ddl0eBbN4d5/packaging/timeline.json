@@ -1,0 +1,180 @@
+{
+  "method": "manual (1 fps frames + partial scdet + transcript)",
+  "shots": [
+    {
+      "end": 1.5,
+      "label": "composite still + type",
+      "n": 1,
+      "start": 0.0,
+      "text": "Fink portrait over skyscraper, 'This company / BlackRock' banner"
+    },
+    {
+      "end": 3.4,
+      "label": "composite still + type",
+      "n": 2,
+      "start": 1.5,
+      "text": "Red field, 'MOST EVIL COMPANY', Fink with glowing red eyes over globe"
+    },
+    {
+      "end": 5.0,
+      "label": "3D render",
+      "n": 3,
+      "start": 3.4,
+      "text": "Single 3D cash stack on paper"
+    },
+    {
+      "end": 6.5,
+      "label": "3D render + type",
+      "n": 4,
+      "start": 5.0,
+      "text": "'$10 TRILLION. / In assets' over 3D cash pallets + loose bundles"
+    },
+    {
+      "end": 10.5,
+      "label": "code/template motion graphic",
+      "n": 5,
+      "start": 6.5,
+      "text": "NVIDIA logo, red donut arc draws, legend 'BLACKROCK SHARES'"
+    },
+    {
+      "end": 12.5,
+      "label": "code/template motion graphic",
+      "n": 6,
+      "start": 10.5,
+      "text": "Microsoft logo, two arcs (red BlackRock vs brown Bill Gates), Gates photo legend"
+    },
+    {
+      "end": 14.5,
+      "label": "kinetic type card",
+      "n": 7,
+      "start": 12.5,
+      "text": "'They are the TOP share holders', giant red TOP"
+    },
+    {
+      "end": 16.5,
+      "label": "photo cards",
+      "n": 8,
+      "start": 14.5,
+      "text": "Google + SpaceX HQ photos, 'In every major US company'"
+    },
+    {
+      "end": 20.3,
+      "label": "kinetic type card",
+      "n": 9,
+      "start": 16.5,
+      "text": "'Even though they have never made a physical product. And it all started with ... a devastating humiliation.' No hard cut for ~17s"
+    },
+    {
+      "end": 22.0,
+      "label": "film footage",
+      "n": 10,
+      "start": 20.3,
+      "text": "1980s street, period cars, 'back in the 1980s' pill caption"
+    },
+    {
+      "end": 26.0,
+      "label": "film footage + pill captions",
+      "n": 11,
+      "start": 22.0,
+      "text": "Trading floor, binders 'MORTGAGES / MORTGAGE-BACKED SECURITIES', 'mortgages / into bonds.'"
+    },
+    {
+      "end": 28.0,
+      "label": "film footage + pill captions",
+      "n": 12,
+      "start": 26.0,
+      "text": "Fink arms crossed, 'machine / untouchable'"
+    },
+    {
+      "end": 32.0,
+      "label": "film footage + pill captions",
+      "n": 13,
+      "start": 28.0,
+      "text": "'U.S. INTEREST RATES' board, red falling line, head-in-hands, WSJ 'Interest Rates Fall'"
+    },
+    {
+      "end": 34.5,
+      "label": "film footage + kinetic type",
+      "n": 14,
+      "start": 32.0,
+      "text": "Extreme close-up, 'HE LOST ABOUT $100 MILLION' on the face"
+    },
+    {
+      "end": 39.8,
+      "label": "film footage + pill captions",
+      "n": 15,
+      "start": 34.5,
+      "text": "Fink thinking at desk, 'and that loss / that Wall / at predicting'"
+    },
+    {
+      "end": 41.5,
+      "label": "title card",
+      "n": 16,
+      "start": 39.8,
+      "text": "'So in 1988', small gold serif + red year"
+    },
+    {
+      "end": 43.5,
+      "label": "treated archival photo + type",
+      "n": 17,
+      "start": 41.5,
+      "text": "B&W young-Fink photo, red translucent square over face, 'he co-founded BLACKROCK'"
+    },
+    {
+      "end": 46.0,
+      "label": "3D render + type",
+      "n": 18,
+      "start": 43.5,
+      "text": "Red 3D cube 'ALLADIN PLATFORM' (on-screen spelling), system caption above"
+    },
+    {
+      "end": 48.0,
+      "label": "type card + photo collage",
+      "n": 19,
+      "start": 46.0,
+      "text": "'AND IT / at prediction' + newspaper collage '2008 CRISIS HIT'"
+    },
+    {
+      "end": 51.0,
+      "label": "archival/dramatized still + pill",
+      "n": 20,
+      "start": 48.0,
+      "text": "Obama on the phone, binders 'ECONOMY / Bailout Plan / Jobs', 'US government / Blackrock in'"
+    },
+    {
+      "end": 53.5,
+      "label": "film footage + pill captions",
+      "n": 21,
+      "start": 51.0,
+      "text": "Fink on the phone in BlackRock office, 'to figure out / assets / And once'"
+    },
+    {
+      "end": 55.5,
+      "label": "photo + type",
+      "n": 22,
+      "start": 53.5,
+      "text": "Capitol photo, 'ONCE WASHINGTON TRUSTED THEM, / EVERY DOOR opened.'"
+    },
+    {
+      "end": 58.0,
+      "label": "kinetic type card",
+      "n": 23,
+      "start": 55.5,
+      "text": "'SO NOW / YOU BUY AN / S&P 500 FUND like theirs' word-by-word"
+    },
+    {
+      "end": 62.5,
+      "label": "type + photo cards",
+      "n": 24,
+      "start": 58.0,
+      "text": "'YOUR MONEY FLOWS STRAIGHT INTO AMERICA'S BIGGEST COMPANIES,' + Microsoft / Meta / Tesla HQ photos"
+    },
+    {
+      "end": 64.0,
+      "label": "composite portrait + type",
+      "n": 25,
+      "start": 62.5,
+      "text": "Fink smoking a cigar, 'BLACKROCK ENDS UP / HOLDING THE SHARES.'"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "assumptions": [],
+ "bank_id": 18,
+ "decisions": [
+  "Hook H4 per task brief: \"Number one in the world. And $26.54 a task. The most expensive win in AI.\" Paid off in S07 (the dealt moment).",
+  "FIRST FOCUS = Fermat per his upload-79: the theorem explained first (S01), 357 years / Wiles 1994 (S02), then the 30-hour Lean formalisation as the proof it works (S03). Formalised, NEVER proved, for the AI.",
+  "Two sources never mixed on screen: beats 4-5 labelled 'ANTHROPIC'S OWN BENCHMARKS' (vendor-run); beat 7 labelled 'ARTIFICIAL ANALYSIS, INDEPENDENT' (AA Index v5.0.1: Fable 5.2 max #1 at 65, 5 clear of Carbon 60, $26.54/task most expensive, outside the 'most attractive quadrant').",
+  "Honest losses stay in: Gemini wins AutomationBench, Opus leads AA-Briefcase Elo 1800 vs 1785. Cost catch stays in. Never claim RSI achieved (METR: 'approaching'). Never call the AA 65 a percentage.",
+  "Taste-dials applied (test file): variance 7 / motion 5 / density 6 \u2014 no two beats share a layout; the $26.54 reveal is the one dealt moment.",
+  "Evidence images a01-a08 are SOURCE ONLY \u2014 all figures rebuilt as our own readable components, never zoomed as screenshots (his NVIDIA feedback rule).",
+  "Reveal: 'FABLE 5.2' name lands in S04 when the VO first says it; frame 1 is the Fermat equation only.",
+  "Build route: Remotion 4.0.541 + GSAP, copied from ai-bubble (reference build, post-upload-77: static solid stages, SelectionBox captions, no ShaderBackground/Pixelfx)."
+ ],
+ "gate_a": "waived by his 2026-11-10 03:21 IST 'Make the videos bro what's stopping you' (Gate A/B stops waived \u2014 build to final)",
+ "gate_b": "waived by the same explicit build order \u2014 build to final, storyboard internal",
+ "hook": "Number one in the world. And $26.54 a task. The most expensive win in AI.",
+ "script_words": 166,
+ "slug": "claude-fable-5-2",
+ "stage": "done",
+ "target_duration_s": 60,
+ "title": "Number One. And the Priciest Win in AI.",
+ "status": "DONE - NOT published, NOT queued",
+ "duration_s": 67.17,
+ "fix_loops_used": 2,
+ "loudness_lufs": -14.32,
+ "true_peak_db": -1.72,
+ "lra": 1.4,
+ "md5_final": "73e6c9559d555b949ee18072810e2c1e",
+ "md5_final_light": "a2ded5f248a95aa3dd8dfedbe02a95b6",
+ "md5_thumbnail": "512222cf6ae9d53270d4588dff1e6e28",
+ "qa_sync": "37/37 PASS",
+ "qa_transcript_ratio": 0.933,
+ "qa_freeze_events": 1,
+ "qa_black_events": 0,
+ "known_issues": [
+  "Freeze 0.50s at 0.00-0.50 (S01 opening, detector-bound: freezedetect measures mean frame difference; thin drawing lines and small text do not move it; visually the big 1637 + drawing underline are alive).",
+  "Black 0.50s at 21.80-22.30 (S03 VO pause between \"hours.\" and \"Not\"; detector-bound, landed \"30 HOURS\" + drawing underline visible).",
+  "EVERY STEP VERIFIED card is mid-pop (half off-frame left) at +0.1s in the sync after-frame; settles fully visible within 0.22s.",
+  "qa_sync.py bug found and fixed during QA: storyboard times are shot-local; the first run used them as global. Fixed, re-ran, 37/37 verified."
+ ]
+}

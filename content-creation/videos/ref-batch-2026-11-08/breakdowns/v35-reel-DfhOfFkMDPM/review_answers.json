@@ -1,0 +1,384 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-2.20",
+   "label_probs": {
+    "cg_3d": 0.85,
+    "code_render": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Stacked-disc device with GitHub logo is a clean 3D render with studio lighting and reflections, not a photo; labels (load balancers, Ruby on Rails, MySQL, Kafka, Actions, Spokes 5 copies) are crisp vector type composited around it",
+    "No camera noise, no real-world texture; disc edges perfectly smooth"
+   ],
+   "description": "Hook: 3D hero device — a stack of discs topped by the GitHub octocat, on a black stage with a green pixel grid. Kinetic title 'Let's design GitHub.' builds into the stack with labelled layers.",
+   "embedded_assets": [
+    "GitHub octocat logo (3D disc top)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "2.20-7.97",
+   "label_probs": {
+    "code_render": 0.7,
+    "screen_capture": 0.3
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage with the persistent 5-node pipeline nav (FRONT DOOR/STORAGE/APP/ACTIONS/AGENTS) and the cartoon host bottom-frame — a built stage, not a screen recording",
+    "Giant kinetic numbers (1,000,000,000 repos, 225,000,000 developers, 124,000,000 Actions jobs/day) with selection-box keyword highlights; profile/PR cards are stylised recreations with flat vector styling, not raw screenshots"
+   ],
+   "description": "Scale beat: three giant numbers land one by one — 1B repositories, 225M developers (avatar grid), 124M Actions jobs a day — each with a selection-boxed keyword. Host reacts bottom-frame (thumbs-up, pointing).",
+   "embedded_assets": [
+    "GitHub profile card recreation (Ines Okafor)",
+    "Pull-request card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "7.97-12.97",
+   "label_probs": {
+    "code_render": 0.65,
+    "screen_capture": 0.35
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Same built white stage + nav + host as shot 2; terminal window, PR checks card and CI test card are flat recreations with uniform type and no OS chrome",
+    "No mouse cursor, no real screen texture"
+   ],
+   "description": "One push's journey: a git push in a terminal window, then the PR checks card (Fix double-booked seats on the 7:40 ferry #482) and CI test results. Host points at the cards.",
+   "embedded_assets": [
+    "Terminal window recreation (git push)",
+    "PR checks card recreation",
+    "CI test card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "12.97-30.90",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; load-balancer and server-rack diagrams are flat vector with mono labels; kinetic captions 'First,', 'It hits the load balancers,', \"GitHub's login\" with selection-box keywords",
+    "No real footage anywhere in the shot"
+   ],
+   "description": "Pipeline node 1 (FRONT DOOR): the push hits the load balancers, then GitHub login (ines-okafor / kestrelferry/booking-api) and branch-protection rules. Host points up. Longest shot (17.9s) — the diagram moves instead of cutting.",
+   "embedded_assets": [
+    "Load-balancer diagram",
+    "Branch-protection rules card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "30.90-44.07",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; Spokes server-rack diagrams are identical flat vector modules (5 copies, 'live on just one', 'on five different machines'), counters and mono labels",
+    "Stage flips white after the black shot 4 — a solid-to-solid pattern interrupt"
+   ],
+   "description": "Pipeline node 2 (STORAGE): Spokes git storage — one app lives on just one machine, then five copies on five different machines. Host: arms crossed, hand-up stop, waving.",
+   "embedded_assets": [
+    "Spokes server-rack diagram (5 copies)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "44.07-51.33",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; repo/branch cards and Spokes racks are flat recreations; a gold padlock prop appears in the host's hand — a drawn prop, not a photo",
+    "Nav nodes fill green left to right as the pipeline advances"
+   ],
+   "description": "Pipeline node 3 (APP): so the website all sees the whole repository — main branch, Spokes 2 of 5 / 3 of 5, branch protection. Host holds a gold padlock prop.",
+   "embedded_assets": [
+    "Branch-protection card recreation",
+    "Gold padlock prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "51.33-66.63",
+   "label_probs": {
+    "code_render": 0.85,
+    "screen_capture": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; webhook delivery card and Rails code card are flat recreations with mono type; '60+ jobs per push' label top-right",
+    "Host poses change per beat (pointing, hand on chest, thumbs-up)"
+   ],
+   "description": "Pipeline node 4 (ACTIONS): webhooks — 'Then, webhooks posts on its...' — recent-deliveries card, Rails code card, workflow-run card. Host thumbs-up.",
+   "embedded_assets": [
+    "Webhook delivery card recreation",
+    "Rails code card recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "66.63-71.23",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; workflow YAML file and test-runner cards are flat recreations with avatar + 'test' pills; kinetic caption 'so it can never touch anyone else's.' with selection-boxed 'else's.'",
+    "No real screen pixels"
+   ],
+   "description": "Pipeline node 4 continued: a workflow — booking-api ci.yml steps, test runners (Run npm test, Run cargo test) in parallel, so a bad push can never touch anyone else's code. Host: both thumbs up.",
+   "embedded_assets": [
+    "Workflow YAML card recreation",
+    "Test-runner cards recreation"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "71.23-87.40",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; runner machine card (ubuntu-latest, 2 CPU, 8 GB RAM) and job-step checklist are flat vector; 'Every / Inside / runs each step' kinetic captions",
+    "Host hand-on-chin thinking pose"
+   ],
+   "description": "Pipeline node 4 continued: every job runs on a fresh machine — 'Inside runs each step' — runner setup, checkout, npm test, complete job. Host thinking pose.",
+   "embedded_assets": [
+    "Runner machine card recreation (ubuntu-latest)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "87.40-94.00",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "White code stage; architecture recap panel (FRONT DOOR / babeld / Spokes / Kafka / runners) is the same flat vector system as shots 4-6",
+    "Kinetic captions 'five copies that vote', 'one app that fans it out', 'and a fresh machine for every job'"
+   ],
+   "description": "Recap beat: 'So GitHub is five copies that vote, one app that fans it out, and a fresh machine for every job.' The whole pipeline diagram reassembles. Host pointing, waving.",
+   "embedded_assets": [
+    "Architecture recap diagram"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "94.00-121.27",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Black code stage; Spokes GitHub-data-center vs Microsoft-Azure racks, '17.9' counter and lock icons are flat vector; '25 ms round trip' label",
+    "Host: both-hands-up shock, peace sign, wiping sweat — the most expressive poses in the video"
+   ],
+   "description": "The failure mode: 'But — and pushes hit 17.9 ... sit in ...' — Spokes copies sit in GitHub data center and Microsoft Azure; the 25 ms round-trip beat. Host wipes sweat.",
+   "embedded_assets": [
+    "Spokes data-center vs Azure diagram"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "121.27-125.93",
+   "label_probs": {
+    "code_render": 0.6,
+    "screen_capture": 0.4
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "White code stage + host as before, but the first frame embeds a real Instagram phone screenshot (@speedy_devv profile, 'How does GitHub really work und...', Follow button) — real app UI pixels inside a phone frame",
+    "Share sheet (Minjun, Priya, Callum) and Actions queue cards are flat recreations"
+   ],
+   "description": "CTA: 'Follow and share it — whose Actions are stuck in the queue.' Real Instagram profile screenshot in a phone frame, share sheet, then the stuck Actions queue (Fix timezone offset bug, 14:02 Queued). Host holds a gold hourglass prop and points.",
+   "embedded_assets": [
+    "Real Instagram profile screenshot (@speedy_devv) in phone frame",
+    "Share-sheet card recreation",
+    "Actions queue card recreation",
+    "Gold hourglass prop (drawn)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No camera — fully code-rendered stage; framing is a fixed 9:16 composition with nav top, diagram middle, host bottom.",
+   "gear_guess": "None — built in code (getkeyframes.com per creator bio/captions)."
+  },
+  "lighting": {
+   "lighting_overall": "No lighting — flat vector; the 3D hero device in shot 1 has soft studio shading baked into the render."
+  },
+  "grade": {
+   "grade_overall": "Natural/flat: white stage #F5F5F2, black stage near-#0B0D10, green #2E9E6B nav fill, blue selection boxes, red host shirt; no grade or film look — pure flat vector."
+  },
+  "editing": {
+   "editing": "12 shots in 125.9s, 5.2 cuts/min, 10.5s average shot — very long holds; motion lives INSIDE the diagrams (counters, nav fills, card swaps) not between cuts. Transitions are hard cuts on narration boundaries; stage flips white<->black at shots 4, 5, 7, 8, 11, 12 act as pattern interrupts. No camera movement (fixed code stage); the host pose changes per beat instead."
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 125.93s."
+  }
+ },
+ "cast": {
+  "style": "Code-rendered flat-vector explainer on clean solid stages (white/black flip per beat); one persistent 2D cartoon host bottom-frame; persistent 5-node pipeline nav; kinetic type with selection-box keyword highlights; giant numbers as proof.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Host",
+    "kind": "2D cartoon character (code-drawn)",
+    "look": "Young man, brown hair, green mirrored visor sunglasses, red t-shirt; ~14 poses across the video: thumbs-up, pointing up, arms crossed, hand-up stop, waving, hand on chest, hand on chin (thinking), both thumbs up, both hands up (shock), peace sign, wiping sweat, holding gold padlock, holding gold hourglass, pointing at wrist",
+    "role": "Presenter/reactor — stands bottom-frame in nearly every shot, reacts to each number and diagram; never speaks on camera (voice-over only)",
+    "voice": "Male voice-over, calm teacher pace (TTS-leaning per audio forensics, to confirm)",
+    "shots": [
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_007",
+     "shot_008",
+     "shot_009",
+     "shot_010",
+     "shot_011",
+     "shot_012"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "White solid stage",
+    "when": "shots 2,3,5,6,8,9,10,12",
+    "set": "Clean white #F5F5F2-ish stage, black kinetic type, mono grey labels, giant black numbers, selection-box keywords (light blue box on white); persistent 5-node nav top; host bottom-frame"
+   },
+   {
+    "id": "S2",
+    "where": "Black solid stage",
+    "when": "shots 1,4,7,11",
+    "set": "Clean black stage, white kinetic type, green accent (nav fill, pixel grid), dark server-rack diagrams; same nav + host; stage flips white-black are the pattern interrupts"
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": false,
+    "what": "NOT a sticker — crop of the host pointing at his wrist (a host pose)"
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": false,
+    "what": "NOT a sticker — crop of the host waving (a host pose)"
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": false,
+    "what": "NOT a sticker — crop of the host pointing up (a host pose)"
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": false,
+    "what": "NOT a sticker — crop of the host scratching his head (a host pose)"
+   }
+  ],
+  "missed": [
+   "Gold padlock prop in the host's hand (shot 6) and gold hourglass prop (shot 12) — drawn props, not stickers",
+   "Real Instagram profile screenshot embedded in a phone frame (shot 12)"
+  ]
+ }
+}

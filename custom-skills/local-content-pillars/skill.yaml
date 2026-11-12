@@ -1,0 +1,22 @@
+name: local_content_pillars
+title: Local content pillars
+description: Define or review the 3–5 recurring themes The Wrapper Economy owns — the strategic layer between brand identity and what gets posted this week. Use when the feed feels random, before planning at scale, or to audit the existing pillar set.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: retired
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_content_pillars:2e396b048e4a18218b3378741ef1225be3abbe79349176b784d3b32cb840f0b9
+  - run_brief:learned_skills_consolidation:15_active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window references local_content_pillars; pillar work proceeds through local_content_strategy with no regression.
+    window_days: 21
+  rationale: Retirement of local_content_pillars, superseded by the merged local_content_strategy under the same finding. Its pillar test and per-pillar definition method is preserved as the third section of the merged skill.
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

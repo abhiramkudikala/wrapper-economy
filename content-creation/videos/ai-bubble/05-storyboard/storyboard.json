@@ -1,0 +1,201 @@
+{
+ "caption_grammar": "speedy_devv: active word = bold yellow #FFD400 keyword on restrained selection tint rgba(255,212,0,0.16); NO solid box (upload-77)",
+ "project": "ai-bubble",
+ "recut_note": "RE-CUT 2026-11-10 (upload-77): ShaderBackground/Pixelfx removed; solid static stages; caption active-word box -> selection tint; WordChip accent text #111111 on yellow; camera drift strengthened on all shots (scale 1.08-1.12 + translate) to keep pixels moving without the shader; S04 $216B count-up starts at shot start (lands 27.30) + label as separate MonoTag on Nvidia word 26.54.",
+ "shots": [
+  {
+   "beat": "BEAT 1",
+   "caption_mode": "word-highlight",
+   "end": 4.28,
+   "motion": [
+    "word-pop",
+    "push-in"
+   ],
+   "on_screen": [
+    "SEVEN HUNDRED BILLION DOLLARS A YEAR. (at 0.00, word 'Seven')",
+    "AND NOBODY KNOWS IF IT PAYS. (at 2.24, word 'And')",
+    "DATA CENTRE PHOTO (at 0.00, frame 1)"
+   ],
+   "shot": "S01",
+   "start": 0.0,
+   "state": "locked",
+   "transition_in": "cold open",
+   "visual": {
+    "asset": "a01-datacenter.jpg",
+    "framing": "hero text + photo push-in",
+    "type": "image"
+   },
+   "vo": "Seven hundred billion dollars a year. And nobody knows if it pays."
+  },
+  {
+   "beat": "BEAT 2",
+   "caption_mode": "word-highlight",
+   "end": 14.96,
+   "motion": [
+    "word-pop",
+    "bars grow",
+    "push-in"
+   ],
+   "on_screen": [
+    "THE AI BUBBLE reveal (at 5.50, word 'bubble')",
+    "2024 $251B BAR (at 6.32, word 'Four')",
+    "2025 $411B BAR (at 7.58, word '$411')",
+    "2026 $700B+ GUIDANCE BAR (at 13.22, word '$700')"
+   ],
+   "shot": "S02",
+   "start": 4.28,
+   "state": "locked",
+   "transition_in": "slide",
+   "visual": {
+    "asset": "code diagram",
+    "framing": "reveal title + 3 capex bars",
+    "type": "diagram"
+   },
+   "vo": "Here's the case that it's a bubble. Four tech giants spent four hundred eleven billion dollars on data centres last year. Next year, they plan to spend over seven hundred billion."
+  },
+  {
+   "beat": "BEAT 2",
+   "caption_mode": "word-highlight",
+   "end": 24.58,
+   "motion": [
+    "card pop",
+    "tag",
+    "loop arrow",
+    "push-in"
+   ],
+   "on_screen": [
+    "H100 GPU PHOTO (at 14.96, word 'OpenAI')",
+    "OPENAI $1.25T VALUATION REPORTED card (at 14.96, word 'OpenAI')",
+    "NVIDIA FIRST $5T COMPANY tag (at 20.10, word 'Nvidia')",
+    "NVDA -> OPENAI LOOP $30B + $105B (at 22.56, word 'funding')"
+   ],
+   "shot": "S03",
+   "start": 14.96,
+   "state": "locked",
+   "transition_in": "whip",
+   "visual": {
+    "asset": "a02-gpu.png",
+    "framing": "GPU photo + OpenAI card + loop diagram",
+    "type": "image"
+   },
+   "vo": "OpenAI was reportedly valued at one point two five trillion dollars. And Nvidia, the company selling the chips, is funding the companies buying them."
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "end": 38.74,
+   "motion": [
+    "count-up",
+    "chip pop",
+    "bars grow",
+    "push-in"
+   ],
+   "on_screen": [
+    "$216B COUNT-UP from shot start 24.58, LANDS 27.30 on word 'two hundred sixteen'",
+    "NVIDIA REVENUE \u00b7 FISCAL 2026 label (at 26.54, word 'Nvidia')",
+    "+65% IN ONE YEAR chip (at 30.24, word 'sixty-five') \u2014 dark text on yellow",
+    "PeBars NVIDIA ~24x (at 32.68) / CISCO 2000 ~240x (at 37.06)",
+    "P/E AS OF NOV 6, 2026 tag (at 32.68)"
+   ],
+   "shot": "S04",
+   "start": 24.58,
+   "state": "locked (re-cut 2026-11-10)",
+   "transition_in": "black-cut",
+   "visual": {
+    "asset": "code diagram",
+    "framing": "black stage, big number + P/E bars",
+    "type": "diagram"
+   },
+   "vo": "Here's the case that it isn't. Nvidia made two hundred sixteen billion dollars last year, up sixty-five percent. It trades at about twenty-four times its earnings. In two thousand, Cisco traded at two hundred forty times."
+  },
+  {
+   "beat": "BEAT 3",
+   "caption_mode": "word-highlight",
+   "end": 45.88,
+   "motion": [
+    "card pop",
+    "count-up",
+    "push-in"
+   ],
+   "on_screen": [
+    "OPENAI $13B REVENUE card (at 38.90, word 'OpenAI')",
+    "1B WEEKLY USERS count-up (at 42.84, word 'billion')"
+   ],
+   "shot": "S05",
+   "start": 38.74,
+   "state": "locked",
+   "transition_in": "fade",
+   "visual": {
+    "asset": "code diagram",
+    "framing": "$13B card + 1B count-up",
+    "type": "diagram"
+   },
+   "vo": "And OpenAI made thirteen billion dollars in real revenue, with around a billion people using ChatGPT every week."
+  },
+  {
+   "beat": "BEAT 4",
+   "caption_mode": "word-highlight",
+   "end": 56.7,
+   "motion": [
+    "count-up",
+    "chip pop",
+    "push-in"
+   ],
+   "on_screen": [
+    "TRADING FLOOR PHOTO (at 45.88, word 'In')",
+    "NASDAQ MAR 2000 -> OCT 2002 tag (at 46.96, word 'Nasdaq')",
+    "-78% count-up (at 47.58, word '78%')",
+    "APPROX $5 TRILLION LOST ESTIMATED chip (at 48.78, word '$5')",
+    "AMAZON -94% FIRST PROFIT Q4 2001 tag (at 52.22, word '94')"
+   ],
+   "shot": "S06",
+   "start": 45.88,
+   "state": "locked",
+   "transition_in": "slide",
+   "visual": {
+    "asset": "a03-trading-floor.jpg",
+    "framing": "photo + -78% + $5T chip + Amazon tag",
+    "type": "image"
+   },
+   "vo": "In two thousand, the Nasdaq fell seventy-eight percent. Five trillion dollars vanished. Amazon fell ninety-four percent \u2014 and survived. It turned its first profit the next year."
+  },
+  {
+   "beat": "BEAT 5",
+   "caption_mode": "word-highlight",
+   "end": 62.69,
+   "motion": [
+    "word-pop",
+    "push-in"
+   ],
+   "on_screen": [
+    "MAYBE THE PRICE IS. (at 57.82, word 'Maybe')",
+    "THE IDEA ISN'T. (at 59.36, word 'idea')",
+    "BUBBLES POP. THE INTERNET DIDN'T. (at 60.48, word 'Bubbles')",
+    "DATA CENTRE PHOTO (at 60.48, word 'Bubbles')"
+   ],
+   "shot": "S07",
+   "start": 56.7,
+   "state": "locked",
+   "transition_in": "punch",
+   "visual": {
+    "asset": "a01-datacenter.jpg",
+    "framing": "payoff lines + photo low in frame",
+    "type": "image"
+   },
+   "vo": "So is it a bubble? Maybe the price is. The idea isn't. Bubbles pop. The internet didn't."
+  }
+ ],
+ "stage": "static solid #0B0D10; S04 pure black; NO animated background (upload-77 re-cut, 2026-11-10)",
+ "title": "Bubbles Pop. The Internet Didn't.",
+ "transitions": [
+  "cold open",
+  "slide",
+  "whip",
+  "black-cut",
+  "fade",
+  "slide",
+  "punch"
+ ],
+ "vo_duration_s": 62.69,
+ "vo_words": 165
+}

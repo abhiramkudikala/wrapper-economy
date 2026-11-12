@@ -1,0 +1,892 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 0.1,
+      "text": "here's",
+      "bbox": [
+        0.1528,
+        0.0719,
+        0.175,
+        0.0414
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#434244",
+        "weight": 0.072
+      },
+      "style_zh": "grey text, line height 4.1% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_002",
+        "text": "here's the branding secret",
+        "rel": "before",
+        "dt": 0.5,
+        "word": "heres"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.5,
+      "t1": 2.5,
+      "text": "here's the branding secret",
+      "bbox": [
+        0.2181,
+        0.1336,
+        0.543,
+        0.0586
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fcfdff",
+        "stroke_name": "black",
+        "stroke": "#28292a",
+        "stroke_ratio": 0.069,
+        "weight": 0.129
+      },
+      "style_zh": "white text, black outline, line height 3.1% (about 40px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 1.0,
+      "t1": 1.2,
+      "text": "no",
+      "bbox": [
+        0.1583,
+        0.2016,
+        0.1389,
+        0.0461
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#2f3031",
+        "weight": 0.097
+      },
+      "style_zh": "black text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 1.5,
+      "t1": 2.1,
+      "text": "no one tells you",
+      "bbox": [
+        0.1236,
+        0.1875,
+        0.7667,
+        0.0742
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#020305",
+        "weight": 0.088
+      },
+      "style_zh": "black text, line height 7.0% (about 90px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 2.5,
+      "t1": 2.6,
+      "text": "no/",
+      "bbox": [
+        0.0,
+        0.2023,
+        0.1639,
+        0.0578
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#0a0b0d",
+        "stroke_name": "grey",
+        "stroke": "#68696a",
+        "stroke_ratio": 0.014,
+        "weight": 0.077
+      },
+      "style_zh": "black text, grey outline, line height 5.8% (about 74px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 2.5,
+      "t1": 2.6,
+      "text": "The highesi-status",
+      "bbox": [
+        0.5514,
+        0.2094,
+        0.4333,
+        0.0289
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#c4c4c4",
+        "weight": 0.155
+      },
+      "style_zh": "grey text, line height 2.9% (about 37px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 3.0,
+      "t1": 4.7,
+      "text": "The highest-status brands",
+      "bbox": [
+        0.2056,
+        0.2055,
+        0.6347,
+        0.0352
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fdfdfd",
+        "stroke_name": "black",
+        "stroke": "#060707",
+        "stroke_ratio": 0.039,
+        "weight": 0.227
+      },
+      "style_zh": "white text, black outline, bold, line height 3.2% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 5.0,
+      "t1": 5.8,
+      "text": "They set standards",
+      "bbox": [
+        0.1958,
+        0.4609,
+        0.6083,
+        0.0648
+      ],
+      "style": {
+        "fill_name": "red",
+        "fill": "#d31e20",
+        "stroke_name": "brown",
+        "stroke": "#380b0a",
+        "stroke_ratio": 0.019,
+        "multicolor": true,
+        "highlight_name": "black",
+        "weight": 0.076,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "red text, brown outline, keywords highlighted in black, line height 5.3% (about 68px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 6.0,
+      "t1": 8.7,
+      "text": "When a brand is clear about",
+      "bbox": [
+        0.2764,
+        0.1547,
+        0.4639,
+        0.0274
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fcfdff",
+        "stroke_name": "black",
+        "stroke": "#28292a",
+        "stroke_ratio": 0.069,
+        "weight": 0.188
+      },
+      "style_zh": "white text, black outline, line height 2.7% (about 34px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 7.9,
+      "t1": 8.7,
+      "text": "who it",
+      "bbox": [
+        0.2931,
+        0.8102,
+        0.2,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#060606",
+        "weight": 0.075
+      },
+      "style_zh": "black text, line height 4.0% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.5,
+      "t1": 8.7,
+      "text": "and",
+      "bbox": [
+        0.1264,
+        0.4945,
+        0.1389,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#121212",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.063
+      },
+      "style_zh": "black text, keywords highlighted in grey, line height 4.8% (about 61px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.2,
+      "t1": 9.6,
+      "text": "people",
+      "bbox": [
+        0.1111,
+        0.4992,
+        0.25,
+        0.0531
+      ],
+      "style": {
+        "fill_name": "red",
+        "fill": "#b31418",
+        "stroke_name": "black",
+        "stroke": "#360505",
+        "stroke_ratio": 0.015,
+        "weight": 0.084
+      },
+      "style_zh": "red text, black outline, line height 5.3% (about 68px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 10.0,
+      "t1": 11.1,
+      "text": "peoplerespect itmore",
+      "bbox": [
+        0.125,
+        0.4828,
+        0.7542,
+        0.0578
+      ],
+      "style": {
+        "fill": "#ea2527",
+        "fill_name": "red",
+        "stroke": "#2e1c1b",
+        "stroke_name": "black",
+        "stroke_ratio": 0.017,
+        "weight": 0.077
+      },
+      "style_zh": "red text, black outline, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 11.5,
+      "t1": 11.6,
+      "text": "Constantly trying",
+      "bbox": [
+        0.0889,
+        0.0789,
+        0.3944,
+        0.0594
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fefefe",
+        "stroke_name": "black",
+        "stroke": "#313131",
+        "stroke_ratio": 0.021,
+        "weight": 0.098
+      },
+      "style_zh": "white text, black outline, line height 5.9% (about 76px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_018",
+        "text": "Constantly trying to please everyone",
+        "rel": "before",
+        "dt": 0.5,
+        "word": "constantlytrying"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 12.0,
+      "t1": 13.6,
+      "text": "Constantly trying to please everyone",
+      "bbox": [
+        0.1444,
+        0.1305,
+        0.7153,
+        0.0742
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fcfdff",
+        "stroke_name": "black",
+        "stroke": "#28292a",
+        "stroke_ratio": 0.069,
+        "weight": 0.143
+      },
+      "style_zh": "white text, black outline, line height 3.0% (about 38px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 12.7,
+      "t1": 13.2,
+      "text": "perception",
+      "bbox": [
+        0.5167,
+        0.2023,
+        0.4264,
+        0.0508
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fdfdfd",
+        "stroke_name": "grey",
+        "stroke": "#5f5f5f",
+        "stroke_ratio": 0.032,
+        "weight": 0.198
+      },
+      "style_zh": "white text, grey outline, line height 5.1% (about 65px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 12.9,
+      "t1": 13.4,
+      "text": "weakens",
+      "bbox": [
+        0.1083,
+        0.2031,
+        0.3667,
+        0.0445
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#040404",
+        "weight": 0.115
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 13.1,
+      "t1": 14.2,
+      "text": "weakens perception",
+      "bbox": [
+        0.1056,
+        0.2062,
+        0.7875,
+        0.0484
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#030303",
+        "weight": 0.106
+      },
+      "style_zh": "black text, line height 4.8% (about 62px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 14.0,
+      "t1": 15.6,
+      "text": "kayn.",
+      "bbox": [
+        0.2167,
+        0.4102,
+        0.6,
+        0.1406
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fefefe",
+        "weight": 0.108
+      },
+      "style_zh": "white text, line height 13.0% (about 166px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_018",
+        "text": "Constantly trying to please everyone",
+        "rel": "after",
+        "dt": 0.4,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 14.0,
+      "t1": 15.1,
+      "text": "TM",
+      "bbox": [
+        0.7542,
+        0.4328,
+        0.0431,
+        0.0133
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#929292",
+        "multicolor": true,
+        "highlight_name": "white"
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 1.1% (about 13px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_018",
+        "text": "Constantly trying to please everyone",
+        "rel": "after",
+        "dt": 0.4,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 14.5,
+      "t1": 16.0,
+      "text": "Followfor more branding secrets",
+      "bbox": [
+        0.2403,
+        0.5398,
+        0.5194,
+        0.0289
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000000",
+        "stroke_name": "white",
+        "stroke": "#f2f6f7",
+        "stroke_ratio": 0.049,
+        "weight": 0.159
+      },
+      "style_zh": "black text, white outline, line height 2.5% (about 32px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 15.5,
+      "t1": 15.6,
+      "text": "1M",
+      "bbox": [
+        0.7486,
+        0.4406,
+        0.0194,
+        0.0062
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#020608",
+        "multicolor": true,
+        "highlight_name": "white"
+      },
+      "style_zh": "black text, keywords highlighted in white, line height 0.6% (about 8px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 1.033,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"no\" appears",
+        "dt": -0.033,
+        "ref": "text_003"
+      }
+    },
+    {
+      "t": 1.521,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"no one tells you\" appears",
+        "dt": -0.021,
+        "ref": "text_004"
+      }
+    },
+    {
+      "t": 3.123,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"The highest-stat\" appears",
+        "dt": -0.123,
+        "ref": "text_007"
+      }
+    },
+    {
+      "t": 5.062,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"They set standar\" appears",
+        "dt": -0.062,
+        "ref": "text_009"
+      }
+    },
+    {
+      "t": 9.253,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"people\" appears",
+        "dt": -0.053,
+        "ref": "text_015"
+      }
+    },
+    {
+      "t": 10.136,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"peoplerespect it\" appears",
+        "dt": -0.136,
+        "ref": "text_016"
+      }
+    },
+    {
+      "t": 13.909,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "styled text \"kayn.\" appears",
+        "dt": 0.091,
+        "ref": "text_022"
+      }
+    },
+    {
+      "t": 15.511,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"1M\" appears",
+        "dt": -0.011,
+        "ref": "text_025"
+      }
+    }
+  ]
+}

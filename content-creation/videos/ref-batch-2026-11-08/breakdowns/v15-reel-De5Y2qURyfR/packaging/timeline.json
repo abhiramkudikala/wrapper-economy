@@ -1,0 +1,3129 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 1.6,
+      "text": "Why do period",
+      "bbox": [
+        0.2542,
+        0.1617,
+        0.4819,
+        0.0539
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#fbf7f6",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.082,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 4.5% (about 57px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.9,
+      "t1": 2.0,
+      "text": "cramps hurt",
+      "bbox": [
+        0.2611,
+        0.2125,
+        0.3931,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f8f8fe",
+        "stroke_name": "purple",
+        "stroke": "#332139",
+        "stroke_ratio": 0.043,
+        "weight": 0.13
+      },
+      "style_zh": "white text, purple outline, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.0,
+      "t1": 2.7,
+      "text": "much?",
+      "bbox": [
+        0.3903,
+        0.1664,
+        0.2208,
+        0.0422
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "box": true,
+        "box_name": "red",
+        "box_color": "#9c3235",
+        "weight": 0.106
+      },
+      "style_zh": "white text, red box, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.0,
+      "t1": 4.1,
+      "text": "It's not your",
+      "bbox": [
+        0.3097,
+        0.1672,
+        0.3875,
+        0.0469
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1f070d",
+        "stroke_ratio": 0.025,
+        "weight": 0.071
+      },
+      "style_zh": "white text, black outline, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.5,
+      "t1": 4.7,
+      "text": "stomach.",
+      "bbox": [
+        0.2722,
+        0.2141,
+        0.2875,
+        0.0336
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#19060a",
+        "stroke_ratio": 0.023,
+        "weight": 0.133
+      },
+      "style_zh": "white text, black outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 4.5,
+      "t1": 6.6,
+      "text": "muscle choking",
+      "bbox": [
+        0.2486,
+        0.1633,
+        0.5069,
+        0.0508
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "black",
+        "stroke": "#1b050a",
+        "stroke_ratio": 0.028,
+        "weight": 0.09
+      },
+      "style_zh": "white text, black outline, line height 5.0% (about 64px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.4,
+      "t1": 6.9,
+      "text": "itself!",
+      "bbox": [
+        0.4056,
+        0.2117,
+        0.1889,
+        0.0367
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#210d20",
+        "stroke_ratio": 0.036,
+        "weight": 0.122
+      },
+      "style_zh": "white text, black outline, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 6.9,
+      "t1": 8.1,
+      "text": "Every month, your",
+      "bbox": [
+        0.2111,
+        0.168,
+        0.5834,
+        0.0446
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "grey",
+        "stroke": "#645259",
+        "stroke_ratio": 0.022,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.068,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, grey outline, keywords highlighted in white, line height 4.4% (about 56px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.9,
+      "t1": 8.3,
+      "text": "uterus",
+      "bbox": [
+        0.3972,
+        0.2156,
+        0.2097,
+        0.0336
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#19060a",
+        "stroke_ratio": 0.029,
+        "weight": 0.133
+      },
+      "style_zh": "white text, black outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 8.5,
+      "t1": 10.2,
+      "text": "builds a soft, thick",
+      "bbox": [
+        0.2097,
+        0.168,
+        0.5806,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "brown",
+        "stroke": "#4b131a",
+        "stroke_ratio": 0.03,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.092
+      },
+      "style_zh": "white text, brown outline, keywords highlighted in white, line height 3.8% (about 48px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 9.5,
+      "t1": 10.1,
+      "text": "lining.",
+      "bbox": [
+        0.3917,
+        0.2078,
+        0.2167,
+        0.0508
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f6eef0",
+        "stroke_name": "purple",
+        "stroke": "#45304f",
+        "stroke_ratio": 0.043,
+        "weight": 0.091
+      },
+      "style_zh": "white text, purple outline, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 10.5,
+      "t1": 11.1,
+      "text": "ready for a baby.",
+      "bbox": [
+        0.225,
+        0.1656,
+        0.5445,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "grey",
+        "stroke": "#83797d",
+        "stroke_ratio": 0.019,
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.093
+      },
+      "style_zh": "white text, grey outline, keywords highlighted in grey, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 11.5,
+      "t1": 12.6,
+      "text": "No baby? Then",
+      "bbox": [
+        0.1833,
+        0.1695,
+        0.482,
+        0.0391
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f5ebe9",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.146,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 3.8% (about 48px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 12.9,
+      "t1": 13.7,
+      "text": "No baby? Then that",
+      "bbox": [
+        0.1847,
+        0.1711,
+        0.6292,
+        0.0367
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#817c81",
+        "multicolor": true,
+        "highlight_name": "red",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, keywords highlighted in red, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 12.6,
+      "t1": 13.7,
+      "text": "lining",
+      "bbox": [
+        0.3444,
+        0.2094,
+        0.1847,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.063
+      },
+      "style_zh": "white text, keywords highlighted in white, line height 4.8% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 14.0,
+      "t1": 14.1,
+      "text": "out.",
+      "bbox": [
+        0.5625,
+        0.1719,
+        0.1375,
+        0.0359
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f8f8fe",
+        "stroke_name": "blue",
+        "stroke": "#251e3b",
+        "stroke_ratio": 0.046,
+        "weight": 0.125
+      },
+      "style_zh": "white text, blue outline, line height 3.6% (about 46px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 13.9,
+      "t1": 15.1,
+      "text": "So it floods",
+      "bbox": [
+        0.2556,
+        0.1672,
+        0.3652,
+        0.0406
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#837a82",
+        "multicolor": true,
+        "highlight_name": "brown",
+        "weight": 0.116
+      },
+      "style_zh": "grey text, keywords highlighted in brown, line height 3.8% (about 49px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.1,
+      "t1": 16.2,
+      "text": "So it floods the",
+      "bbox": [
+        0.2611,
+        0.1688,
+        0.4875,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "black",
+        "stroke": "#1d0811",
+        "stroke_ratio": 0.017,
+        "weight": 0.08
+      },
+      "style_zh": "white text, black outline, line height 3.8% (about 48px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.1,
+      "t1": 15.8,
+      "text": "uterus",
+      "bbox": [
+        0.3167,
+        0.2141,
+        0.2111,
+        0.0352
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#24090d",
+        "stroke_ratio": 0.028,
+        "weight": 0.127
+      },
+      "style_zh": "white text, black outline, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "slide out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.6,
+      "t1": 16.2,
+      "text": "tiny",
+      "bbox": [
+        0.2278,
+        0.1656,
+        0.1444,
+        0.0484
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "weight": 0.092
+      },
+      "style_zh": "white text, line height 4.8% (about 62px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 16.5,
+      "t1": 17.1,
+      "text": "tiny messengers",
+      "bbox": [
+        0.2333,
+        0.168,
+        0.5375,
+        0.0476
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#270a0f",
+        "stroke_ratio": 0.022,
+        "weight": 0.16
+      },
+      "style_zh": "white text, black outline, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.0,
+      "t1": 17.1,
+      "text": "called",
+      "bbox": [
+        0.4014,
+        0.2117,
+        0.1972,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#2d0d0e",
+        "stroke_ratio": 0.037,
+        "weight": 0.112
+      },
+      "style_zh": "white text, black outline, line height 4.0% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.5,
+      "t1": 18.7,
+      "text": "prostaglandins.",
+      "bbox": [
+        0.2639,
+        0.1719,
+        0.4694,
+        0.0352
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "grey",
+        "stroke": "#433045",
+        "stroke_ratio": 0.034,
+        "weight": 0.127
+      },
+      "style_zh": "white text, grey outline, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.5,
+      "t1": 18.7,
+      "text": "And",
+      "bbox": [
+        0.2097,
+        0.1688,
+        0.1375,
+        0.0383
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "weight": 0.117
+      },
+      "style_zh": "white text, line height 3.8% (about 49px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 19.0,
+      "t1": 20.1,
+      "text": "And they give one",
+      "bbox": [
+        0.2097,
+        0.1664,
+        0.5847,
+        0.0461
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#633133",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.086
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 19.5,
+      "t1": 20.4,
+      "text": "order:",
+      "bbox": [
+        0.3986,
+        0.2125,
+        0.2,
+        0.0383
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#2a0a0f",
+        "stroke_ratio": 0.05,
+        "weight": 0.13
+      },
+      "style_zh": "white text, black outline, line height 3.5% (about 44px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 20.5,
+      "t1": 21.6,
+      "text": "squeeze!",
+      "bbox": [
+        0.3556,
+        0.1719,
+        0.2819,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.118
+      },
+      "style_zh": "white text, keywords highlighted in white, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 21.1,
+      "t1": 21.6,
+      "text": "The",
+      "bbox": [
+        0.1708,
+        0.1664,
+        0.1361,
+        0.043
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1e060c",
+        "stroke_ratio": 0.035,
+        "weight": 0.104
+      },
+      "style_zh": "white text, black outline, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.0,
+      "t1": 23.5,
+      "text": "The uterus squeezes",
+      "bbox": [
+        0.1778,
+        0.1695,
+        0.65,
+        0.0414
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1e060c",
+        "stroke_ratio": 0.028,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.075
+      },
+      "style_zh": "white text, black outline, keywords highlighted in white, line height 4.0% (about 51px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.7,
+      "t1": 23.5,
+      "text": "ashard",
+      "bbox": [
+        0.3347,
+        0.2109,
+        0.2431,
+        0.0383
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fbf9f9",
+        "weight": 0.117
+      },
+      "style_zh": "white text, line height 3.8% (about 49px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 23.5,
+      "t1": 24.6,
+      "text": "your",
+      "bbox": [
+        0.2111,
+        0.1664,
+        0.3486,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#f5f6fc",
+        "weight": 0.073
+      },
+      "style_zh": "grey text, line height 4.1% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_032",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 24.0,
+      "t1": 24.6,
+      "text": "heart/blood.",
+      "bbox": [
+        0.3556,
+        0.1727,
+        0.2458,
+        0.0765
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "blue",
+        "stroke": "#1d1e3b",
+        "stroke_ratio": 0.051,
+        "weight": 0.128
+      },
+      "style_zh": "white text, blue outline, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_033",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 23.8,
+      "t1": 25.0,
+      "text": "pumps",
+      "bbox": [
+        0.5556,
+        0.1734,
+        0.2278,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7f7d82",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 3.8% (about 48px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "counter",
+      "kind_zh": "counter",
+      "t0": 23.9,
+      "t1": 25.1,
+      "text": "120",
+      "bbox": [
+        0.3375,
+        0.6906,
+        0.1722,
+        0.0492
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#6d4e4e",
+        "stroke_name": "white",
+        "stroke": "#f9d4d3",
+        "stroke_ratio": 0.042,
+        "box": true,
+        "box_name": "black",
+        "box_color": "#200d12",
+        "weight": 0.182
+      },
+      "style_zh": "grey text, white outline, black box, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_032",
+        "text": "heart/blood.",
+        "rel": "during",
+        "dt": 0.0,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 23.9,
+      "t1": 25.1,
+      "text": "mmHg",
+      "bbox": [
+        0.5014,
+        0.7062,
+        0.1653,
+        0.0367
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f1cfd0",
+        "stroke_name": "brown",
+        "stroke": "#472e30",
+        "stroke_ratio": 0.042,
+        "weight": 0.109
+      },
+      "style_zh": "white text, brown outline, line height 3.6% (about 46px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "counter",
+      "kind_zh": "counter",
+      "t0": 25.0,
+      "t1": 26.7,
+      "text": "So hard that it",
+      "bbox": [
+        0.2681,
+        0.168,
+        0.461,
+        0.0399
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#fbf6f7",
+        "multicolor": true,
+        "highlight_name": "red",
+        "weight": 0.114
+      },
+      "style_zh": "grey text, keywords highlighted in red, line height 3.9% (about 50px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_032",
+        "text": "heart/blood.",
+        "rel": "after",
+        "dt": 0.4,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_037",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 26.0,
+      "t1": 26.4,
+      "text": "pinches",
+      "bbox": [
+        0.3278,
+        0.2117,
+        0.2528,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "weight": 0.112
+      },
+      "style_zh": "white text, line height 4.0% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 25.5,
+      "t1": 26.7,
+      "text": "own",
+      "bbox": [
+        0.2125,
+        0.175,
+        0.1403,
+        0.0297
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f6e9ec",
+        "stroke_name": "black",
+        "stroke": "#1d070c",
+        "stroke_ratio": 0.028,
+        "weight": 0.151
+      },
+      "style_zh": "white text, black outline, line height 3.0% (about 38px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 26.9,
+      "t1": 28.5,
+      "text": "own blood vessels",
+      "bbox": [
+        0.2125,
+        0.1703,
+        0.575,
+        0.0352
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "multicolor": true,
+        "highlight_name": "grey",
+        "weight": 0.103
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_040",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 27.5,
+      "t1": 28.5,
+      "text": "shut.",
+      "bbox": [
+        0.4153,
+        0.2133,
+        0.1583,
+        0.036
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "purple",
+        "stroke": "#33203a",
+        "stroke_ratio": 0.055,
+        "weight": 0.129
+      },
+      "style_zh": "white text, purple outline, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 28.5,
+      "t1": 30.6,
+      "text": "No blood means no",
+      "bbox": [
+        0.1861,
+        0.1695,
+        0.6236,
+        0.0383
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#8c7f84",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.13
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 3.7% (about 47px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.9,
+      "t1": 30.7,
+      "text": "oxygen,",
+      "bbox": [
+        0.3042,
+        0.218,
+        0.2597,
+        0.0352
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#3c0a11",
+        "weight": 0.127
+      },
+      "style_zh": "white text, brown box, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 31.0,
+      "t1": 33.3,
+      "text": "muscle without",
+      "bbox": [
+        0.2708,
+        0.1672,
+        0.5042,
+        0.0391
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#faf6f9",
+        "weight": 0.103
+      },
+      "style_zh": "grey text, line height 3.5% (about 45px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 30.8,
+      "t1": 32.4,
+      "text": "a",
+      "bbox": [
+        0.2347,
+        0.1828,
+        0.0278,
+        0.018
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#483049",
+        "stroke_name": "grey",
+        "stroke": "#7a788d",
+        "stroke_ratio": 0.121,
+        "weight": 0.119
+      },
+      "style_zh": "grey text, grey outline, line height 1.8% (about 23px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 31.3,
+      "t1": 33.3,
+      "text": "oxygen hurts.",
+      "bbox": [
+        0.2806,
+        0.2125,
+        0.4361,
+        0.0422
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "purple",
+        "stroke": "#2b2040",
+        "stroke_ratio": 0.029,
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#4d0d12",
+        "multicolor": true,
+        "highlight_name": "purple",
+        "weight": 0.126,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, purple outline, brown box, keywords highlighted in purple, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "counter",
+      "kind_zh": "counter",
+      "t0": 33.3,
+      "t1": 34.1,
+      "text": "Squeeze your fist as",
+      "bbox": [
+        0.1806,
+        0.1695,
+        0.6472,
+        0.0438
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#818087",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.07
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 4.3% (about 55px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "counter",
+      "kind_zh": "counter",
+      "t0": 34.5,
+      "t1": 35.1,
+      "text": "you can for a",
+      "bbox": [
+        0.1542,
+        0.168,
+        0.4291,
+        0.0469
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f5edf5",
+        "weight": 0.092
+      },
+      "style_zh": "white text, line height 4.4% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "counter",
+      "kind_zh": "counter",
+      "t0": 35.0,
+      "t1": 35.1,
+      "text": "0:13",
+      "bbox": [
+        0.4083,
+        0.6602,
+        0.1861,
+        0.0453
+      ],
+      "style": {
+        "fill_name": "orange",
+        "fill": "#f9e9cc",
+        "stroke_name": "grey",
+        "stroke": "#5c4b3f",
+        "stroke_ratio": 0.037,
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#3b2e25",
+        "weight": 0.142
+      },
+      "style_zh": "orange text, grey outline, brown box, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_049",
+        "text": "you can for a minute,",
+        "rel": "before",
+        "dt": 0.3,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.3,
+      "t1": 35.8,
+      "text": "you can for a minute,",
+      "bbox": [
+        0.1556,
+        0.1656,
+        0.6792,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "weight": 0.063
+      },
+      "style_zh": "white text, line height 4.8% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_050",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.5,
+      "t1": 35.6,
+      "text": "ind",
+      "bbox": [
+        0.4528,
+        0.2219,
+        0.1,
+        0.0211
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#53424c",
+        "weight": 0.141
+      },
+      "style_zh": "grey text, line height 2.1% (about 27px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.5,
+      "t1": 35.6,
+      "text": "0:44",
+      "bbox": [
+        0.3972,
+        0.6609,
+        0.2083,
+        0.0445
+      ],
+      "style": {
+        "fill_name": "orange",
+        "fill": "#f9e8c9",
+        "stroke_name": "grey",
+        "stroke": "#675746",
+        "stroke_ratio": 0.027,
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#403028",
+        "weight": 0.168
+      },
+      "style_zh": "orange text, grey outline, brown box, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_052",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 35.9,
+      "t1": 37.5,
+      "text": "it starts to",
+      "bbox": [
+        0.2431,
+        0.1695,
+        0.3374,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7e7d84",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.0,
+      "t1": 37.5,
+      "text": "1:00",
+      "bbox": [
+        0.4042,
+        0.6602,
+        0.1931,
+        0.0453
+      ],
+      "style": {
+        "fill_name": "orange",
+        "fill": "#fbe7c7",
+        "stroke_name": "brown",
+        "stroke": "#fbe7c7",
+        "stroke_ratio": 0.038,
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#3e261f",
+        "weight": 0.16
+      },
+      "style_zh": "orange text, brown outline, brown box, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.5,
+      "t1": 37.5,
+      "text": "burn.",
+      "bbox": [
+        0.5875,
+        0.1742,
+        0.1639,
+        0.0312
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f6f8fc",
+        "weight": 0.143
+      },
+      "style_zh": "white text, line height 3.1% (about 40px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_055",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 37.5,
+      "t1": 38.6,
+      "text": "Now imagine that",
+      "bbox": [
+        0.2167,
+        0.168,
+        0.5722,
+        0.0438
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#847b83",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 4.2% (about 54px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "fade out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_056",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 38.5,
+      "t1": 38.6,
+      "text": "deep",
+      "bbox": [
+        0.3111,
+        0.2094,
+        0.175,
+        0.0477
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "brown",
+        "stroke": "#472a2e",
+        "stroke_ratio": 0.022,
+        "weight": 0.094
+      },
+      "style_zh": "white text, brown outline, line height 4.8% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_057",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 39.0,
+      "t1": 40.1,
+      "text": "your belly, again",
+      "bbox": [
+        0.1639,
+        0.1672,
+        0.5334,
+        0.0469
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "brown",
+        "stroke": "#51262c",
+        "stroke_ratio": 0.03,
+        "multicolor": true,
+        "highlight_name": "red",
+        "weight": 0.099,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, brown outline, keywords highlighted in red, line height 4.5% (about 58px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_058",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 40.1,
+      "t1": 41.3,
+      "text": "your belly, again and",
+      "bbox": [
+        0.1694,
+        0.1672,
+        0.6597,
+        0.0446
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "multicolor": true,
+        "highlight_name": "brown",
+        "weight": 0.076
+      },
+      "style_zh": "white text, keywords highlighted in brown, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_059",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 40.7,
+      "t1": 41.3,
+      "text": "again,",
+      "bbox": [
+        0.3986,
+        0.2125,
+        0.1972,
+        0.043
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "brown",
+        "stroke": "#6b3b40",
+        "stroke_ratio": 0.012,
+        "weight": 0.104
+      },
+      "style_zh": "white text, brown outline, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_060",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 41.5,
+      "t1": 42.1,
+      "text": "for days.",
+      "bbox": [
+        0.3542,
+        0.1648,
+        0.2903,
+        0.0492
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "pink",
+        "stroke": "#53344c",
+        "stroke_ratio": 0.048,
+        "multicolor": true,
+        "highlight_name": "blue",
+        "weight": 0.103
+      },
+      "style_zh": "white text, pink outline, keywords highlighted in blue, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_061",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.5,
+      "t1": 42.1,
+      "text": "DAY 3",
+      "bbox": [
+        0.3583,
+        0.3141,
+        0.2875,
+        0.0422
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7d5a58",
+        "stroke_name": "red",
+        "stroke": "#f4d4ce",
+        "stroke_ratio": 0.038,
+        "box": true,
+        "box_name": "brown",
+        "box_color": "#4c262c",
+        "weight": 0.19
+      },
+      "style_zh": "grey text, red outline, brown box, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "fade in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_062",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 42.0,
+      "t1": 42.1,
+      "text": "forl",
+      "bbox": [
+        0.3583,
+        0.1695,
+        0.1167,
+        0.0359
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "multicolor": true,
+        "highlight_name": "red",
+        "weight": 0.083
+      },
+      "style_zh": "white text, keywords highlighted in red, line height 3.6% (about 46px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_063",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 42.5,
+      "t1": 43.6,
+      "text": "Some bodies make",
+      "bbox": [
+        0.1944,
+        0.1664,
+        0.6001,
+        0.0445
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1d0508",
+        "stroke_ratio": 0.04,
+        "weight": 0.101
+      },
+      "style_zh": "white text, black outline, line height 3.8% (about 48px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_064",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 43.5,
+      "t1": 44.2,
+      "text": "about",
+      "bbox": [
+        0.3444,
+        0.2133,
+        0.1931,
+        0.0367
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "weight": 0.122
+      },
+      "style_zh": "white text, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_065",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 44.0,
+      "t1": 45.6,
+      "text": "times more",
+      "bbox": [
+        0.3139,
+        0.168,
+        0.368,
+        0.0414
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7c7d84",
+        "weight": 0.081
+      },
+      "style_zh": "grey text, line height 3.7% (about 47px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_064",
+        "text": "about",
+        "rel": "during",
+        "dt": 0.5,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_066",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 43.9,
+      "t1": 48.3,
+      "text": "×10",
+      "bbox": [
+        0.0847,
+        0.4992,
+        0.1917,
+        0.0555
+      ],
+      "style": {
+        "fill_name": "yellow",
+        "fill": "#fbd378",
+        "stroke_name": "brown",
+        "stroke": "#452f1e",
+        "stroke_ratio": 0.028,
+        "box": true,
+        "box_name": "black",
+        "box_color": "#180a0e",
+        "weight": 0.143
+      },
+      "style_zh": "yellow text, brown outline, black box, line height 5.5% (about 71px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_064",
+        "text": "about",
+        "rel": "during",
+        "dt": 0.4,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_067",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 44.5,
+      "t1": 45.6,
+      "text": "prostaglandins,",
+      "bbox": [
+        0.2125,
+        0.1703,
+        0.4792,
+        0.0836
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7f7d82",
+        "weight": 0.113
+      },
+      "style_zh": "grey text, line height 3.9% (about 50px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_068",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 46.0,
+      "t1": 47.6,
+      "text": "their",
+      "bbox": [
+        0.1583,
+        0.168,
+        0.1653,
+        0.0398
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1d0508",
+        "stroke_ratio": 0.043,
+        "weight": 0.112
+      },
+      "style_zh": "white text, black outline, line height 4.0% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_069",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 46.5,
+      "t1": 47.6,
+      "text": "their cramps are way",
+      "bbox": [
+        0.1653,
+        0.1695,
+        0.6667,
+        0.0422
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#817e85",
+        "stroke_name": "black",
+        "stroke": "#1f060c",
+        "stroke_ratio": 0.036,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.071
+      },
+      "style_zh": "grey text, black outline, keywords highlighted in white, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_070",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 47.0,
+      "t1": 48.1,
+      "text": "worse.",
+      "bbox": [
+        0.3931,
+        0.2188,
+        0.2139,
+        0.0305
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "grey",
+        "stroke": "#765f67",
+        "stroke_ratio": 0.017,
+        "weight": 0.139
+      },
+      "style_zh": "white text, grey outline, line height 2.9% (about 38px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_071",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 48.0,
+      "t1": 49.6,
+      "text": "That's why ibuprofen",
+      "bbox": [
+        0.1625,
+        0.1625,
+        0.6792,
+        0.0523
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#b8a7b1",
+        "stroke_name": "grey",
+        "stroke": "#61555f",
+        "stroke_ratio": 0.028,
+        "weight": 0.084
+      },
+      "style_zh": "grey text, grey outline, line height 4.1% (about 52px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_072",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 49.0,
+      "t1": 49.6,
+      "text": "ibuprofen",
+      "bbox": [
+        0.5111,
+        0.168,
+        0.3264,
+        0.0406
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f5fafd",
+        "stroke_name": "blue",
+        "stroke": "#182042",
+        "stroke_ratio": 0.047,
+        "weight": 0.114
+      },
+      "style_zh": "white text, blue outline, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_073",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 48.5,
+      "t1": 49.8,
+      "text": "helps: it",
+      "bbox": [
+        0.3681,
+        0.2117,
+        0.2666,
+        0.0438
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f2f8fd",
+        "stroke_name": "black",
+        "stroke": "#200d1d",
+        "stroke_ratio": 0.027,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.087,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, black outline, keywords highlighted in white, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_074",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 50.0,
+      "t1": 51.1,
+      "text": "stops the/messengers before",
+      "bbox": [
+        0.1958,
+        0.1688,
+        0.6083,
+        0.0866
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#faf7fc",
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.077,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "grey text, keywords highlighted in white, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_075",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 50.5,
+      "t1": 50.6,
+      "text": "messengers",
+      "bbox": [
+        0.1972,
+        0.2188,
+        0.3819,
+        0.0336
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "weight": 0.133
+      },
+      "style_zh": "white text, line height 3.4% (about 43px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_076",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 51.5,
+      "t1": 52.5,
+      "text": "the squeeze.",
+      "bbox": [
+        0.2986,
+        0.1695,
+        0.4028,
+        0.043
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fbf7fa",
+        "weight": 0.104
+      },
+      "style_zh": "white text, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_077",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 52.5,
+      "t1": 53.2,
+      "text": "So",
+      "bbox": [
+        0.2222,
+        0.1648,
+        0.1056,
+        0.0461
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fbf7fa",
+        "weight": 0.097
+      },
+      "style_zh": "white text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_078",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 52.8,
+      "t1": 54.5,
+      "text": "So cramps aren't",
+      "bbox": [
+        0.2278,
+        0.1688,
+        0.5417,
+        0.0414
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#7f7d82",
+        "stroke_name": "black",
+        "stroke": "#1e060c",
+        "stroke_ratio": 0.035,
+        "weight": 0.072
+      },
+      "style_zh": "grey text, black outline, line height 4.1% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_079",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 53.5,
+      "t1": 54.1,
+      "text": "your stomach.",
+      "bbox": [
+        0.2681,
+        0.2109,
+        0.4569,
+        0.043
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1e060c",
+        "stroke_ratio": 0.021,
+        "weight": 0.104
+      },
+      "style_zh": "white text, black outline, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_080",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 54.5,
+      "t1": 56.1,
+      "text": "They're your uterus",
+      "bbox": [
+        0.1847,
+        0.1648,
+        0.6305,
+        0.05
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#1f060a",
+        "stroke_ratio": 0.025,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.08,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, black outline, keywords highlighted in white, line height 4.5% (about 58px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_081",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 55.5,
+      "t1": 56.3,
+      "text": "squeezing",
+      "bbox": [
+        0.3347,
+        0.2148,
+        0.325,
+        0.0406
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#210a0b",
+        "stroke_ratio": 0.018,
+        "weight": 0.11
+      },
+      "style_zh": "white text, black outline, line height 4.1% (about 52px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_082",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 56.5,
+      "t1": 58.1,
+      "text": "so hard it chokes",
+      "bbox": [
+        0.2278,
+        0.1672,
+        0.5472,
+        0.0422
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "black",
+        "stroke": "#240a0d",
+        "stroke_ratio": 0.029,
+        "multicolor": true,
+        "highlight_name": "white",
+        "weight": 0.168,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "white text, black outline, keywords highlighted in white, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_083",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 57.5,
+      "t1": 58.1,
+      "text": "itself.",
+      "bbox": [
+        0.4069,
+        0.2117,
+        0.1847,
+        0.0375
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "weight": 0.123
+      },
+      "style_zh": "white text, line height 3.6% (about 47px)",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "slide in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_084",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 58.5,
+      "t1": 59.1,
+      "text": "so hard it chokes/itself.",
+      "bbox": [
+        0.2264,
+        0.1664,
+        0.5514,
+        0.0828
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#faf6f5",
+        "stroke_name": "purple",
+        "stroke": "#392c52",
+        "stroke_ratio": 0.035,
+        "multicolor": true,
+        "highlight_name": "pink",
+        "weight": 0.112
+      },
+      "style_zh": "white text, purple outline, keywords highlighted in pink, line height 3.9% (about 50px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 2.81,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"It's not your\" appears",
+        "dt": 0.19,
+        "ref": "text_004"
+      }
+    },
+    {
+      "t": 3.947,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 9.265,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 9.532,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"lining.\" appears",
+        "dt": -0.032,
+        "ref": "text_011"
+      }
+    },
+    {
+      "t": 12.945,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"No baby? Then th\" appears",
+        "dt": -0.045,
+        "ref": "text_014"
+      }
+    },
+    {
+      "t": 14.013,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"out.\" appears",
+        "dt": -0.013,
+        "ref": "text_017"
+      }
+    },
+    {
+      "t": 19.992,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 22.303,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 22.732,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"ashard\" appears",
+        "dt": -0.032,
+        "ref": "text_030"
+      }
+    },
+    {
+      "t": 23.94,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "counter_in",
+        "what": "counter \"120\" appears",
+        "dt": -0.04,
+        "ref": "text_034"
+      }
+    },
+    {
+      "t": 24.961,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "counter_in",
+        "what": "counter \"So hard that it\" appears",
+        "dt": 0.039,
+        "ref": "text_036"
+      }
+    },
+    {
+      "t": 29.768,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"oxygen,\" appears",
+        "dt": 0.132,
+        "ref": "text_042"
+      }
+    },
+    {
+      "t": 30.755,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"a\" appears",
+        "dt": 0.045,
+        "ref": "text_044"
+      }
+    },
+    {
+      "t": 41.494,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"for days.\" appears",
+        "dt": 0.006,
+        "ref": "text_060"
+      }
+    },
+    {
+      "t": 53.278,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 57.017,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 57.377,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"itself.\" appears",
+        "dt": 0.123,
+        "ref": "text_083"
+      }
+    }
+  ]
+}

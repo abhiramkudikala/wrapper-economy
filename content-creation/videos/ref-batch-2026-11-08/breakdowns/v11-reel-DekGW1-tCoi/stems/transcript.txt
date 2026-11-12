@@ -1,0 +1,9 @@
+Whisper-small transcription (~/whispenv, faster-whisper), reel-DekGW1-tCoi.mp4
+[0.0-3.6] Your content is invisible, and it's not an editing problem.
+[4.6-5.7] It's a structure problem.
+[6.5-9.6] If your script is weak, motion design is useless.
+[10.1-11.9] Over-editing hides the problem.
+[12.8-14.0] Structure solves it.
+[14.8-16.0] Want my script framework?
+[16.5-17.2] Comment structure.
+LANG: en prob: 1

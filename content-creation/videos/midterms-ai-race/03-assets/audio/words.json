@@ -1,0 +1,862 @@
+[
+ {
+  "word": "You",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "think",
+  "start": 0.1,
+  "end": 0.26
+ },
+ {
+  "word": "China",
+  "start": 0.26,
+  "end": 0.58
+ },
+ {
+  "word": "beat",
+  "start": 0.58,
+  "end": 0.86
+ },
+ {
+  "word": "America?",
+  "start": 0.86,
+  "end": 1.16
+ },
+ {
+  "word": "It",
+  "start": 1.64,
+  "end": 1.74
+ },
+ {
+  "word": "was",
+  "start": 1.74,
+  "end": 1.84
+ },
+ {
+  "word": "Singapore.",
+  "start": 1.84,
+  "end": 2.14
+ },
+ {
+  "word": "On",
+  "start": 2.88,
+  "end": 3.02
+ },
+ {
+  "word": "November",
+  "start": 3.02,
+  "end": 3.2
+ },
+ {
+  "word": "3rd,",
+  "start": 3.2,
+  "end": 3.76
+ },
+ {
+  "word": "America",
+  "start": 3.78,
+  "end": 3.98
+ },
+ {
+  "word": "voted",
+  "start": 3.98,
+  "end": 4.4
+ },
+ {
+  "word": "and",
+  "start": 4.4,
+  "end": 4.72
+ },
+ {
+  "word": "the",
+  "start": 4.72,
+  "end": 4.84
+ },
+ {
+  "word": "AI",
+  "start": 4.84,
+  "end": 5.14
+ },
+ {
+  "word": "race",
+  "start": 5.14,
+  "end": 5.58
+ },
+ {
+  "word": "just",
+  "start": 5.58,
+  "end": 5.76
+ },
+ {
+  "word": "got",
+  "start": 5.76,
+  "end": 5.94
+ },
+ {
+  "word": "a",
+  "start": 5.94,
+  "end": 6.06
+ },
+ {
+  "word": "new",
+  "start": 6.06,
+  "end": 6.18
+ },
+ {
+  "word": "referee.",
+  "start": 6.18,
+  "end": 6.5
+ },
+ {
+  "word": "Democrats",
+  "start": 7.12,
+  "end": 7.46
+ },
+ {
+  "word": "took",
+  "start": 7.46,
+  "end": 7.82
+ },
+ {
+  "word": "both",
+  "start": 7.82,
+  "end": 8.06
+ },
+ {
+  "word": "chambers.",
+  "start": 8.06,
+  "end": 8.48
+ },
+ {
+  "word": "House,",
+  "start": 9.14,
+  "end": 9.4
+ },
+ {
+  "word": "228",
+  "start": 9.84,
+  "end": 10.66
+ },
+ {
+  "word": "seats.",
+  "start": 10.66,
+  "end": 10.92
+ },
+ {
+  "word": "Senate,",
+  "start": 11.6,
+  "end": 11.88
+ },
+ {
+  "word": "54.",
+  "start": 12.2,
+  "end": 12.54
+ },
+ {
+  "word": "Seven",
+  "start": 13.14,
+  "end": 13.46
+ },
+ {
+  "word": "Republican",
+  "start": 13.46,
+  "end": 13.92
+ },
+ {
+  "word": "seats",
+  "start": 13.92,
+  "end": 14.42
+ },
+ {
+  "word": "flipped",
+  "start": 14.42,
+  "end": 14.72
+ },
+ {
+  "word": "in",
+  "start": 14.72,
+  "end": 14.96
+ },
+ {
+  "word": "one",
+  "start": 14.96,
+  "end": 15.16
+ },
+ {
+  "word": "night.",
+  "start": 15.16,
+  "end": 15.44
+ },
+ {
+  "word": "Voters",
+  "start": 16.08,
+  "end": 16.38
+ },
+ {
+  "word": "were",
+  "start": 16.38,
+  "end": 16.58
+ },
+ {
+  "word": "angry",
+  "start": 16.58,
+  "end": 16.92
+ },
+ {
+  "word": "about",
+  "start": 16.92,
+  "end": 17.22
+ },
+ {
+  "word": "prices,",
+  "start": 17.22,
+  "end": 17.64
+ },
+ {
+  "word": "tariffs,",
+  "start": 17.96,
+  "end": 18.24
+ },
+ {
+  "word": "AI",
+  "start": 18.62,
+  "end": 18.86
+ },
+ {
+  "word": "data",
+  "start": 18.86,
+  "end": 19.18
+ },
+ {
+  "word": "centers",
+  "start": 19.18,
+  "end": 19.56
+ },
+ {
+  "word": "and",
+  "start": 19.56,
+  "end": 19.98
+ },
+ {
+  "word": "the",
+  "start": 19.98,
+  "end": 20.1
+ },
+ {
+  "word": "Iran",
+  "start": 20.1,
+  "end": 20.4
+ },
+ {
+  "word": "War.",
+  "start": 20.4,
+  "end": 20.64
+ },
+ {
+  "word": "AI",
+  "start": 21.22,
+  "end": 21.54
+ },
+ {
+  "word": "was",
+  "start": 21.54,
+  "end": 21.96
+ },
+ {
+  "word": "on",
+  "start": 21.96,
+  "end": 22.12
+ },
+ {
+  "word": "the",
+  "start": 22.12,
+  "end": 22.24
+ },
+ {
+  "word": "ballot.",
+  "start": 22.24,
+  "end": 22.5
+ },
+ {
+  "word": "Since",
+  "start": 22.98,
+  "end": 23.16
+ },
+ {
+  "word": "2022,",
+  "start": 23.16,
+  "end": 23.92
+ },
+ {
+  "word": "America",
+  "start": 24.58,
+  "end": 24.94
+ },
+ {
+  "word": "has",
+  "start": 24.94,
+  "end": 25.24
+ },
+ {
+  "word": "banned",
+  "start": 25.24,
+  "end": 25.54
+ },
+ {
+  "word": "its",
+  "start": 25.54,
+  "end": 25.7
+ },
+ {
+  "word": "best",
+  "start": 25.7,
+  "end": 25.94
+ },
+ {
+  "word": "chips",
+  "start": 25.94,
+  "end": 26.24
+ },
+ {
+  "word": "from",
+  "start": 26.24,
+  "end": 26.46
+ },
+ {
+  "word": "China.",
+  "start": 26.46,
+  "end": 26.8
+ },
+ {
+  "word": "But",
+  "start": 27.3,
+  "end": 27.52
+ },
+ {
+  "word": "the",
+  "start": 27.52,
+  "end": 27.62
+ },
+ {
+  "word": "chips",
+  "start": 27.62,
+  "end": 27.84
+ },
+ {
+  "word": "don't",
+  "start": 27.84,
+  "end": 28.12
+ },
+ {
+  "word": "fly",
+  "start": 28.12,
+  "end": 28.34
+ },
+ {
+  "word": "straight",
+  "start": 28.34,
+  "end": 28.68
+ },
+ {
+  "word": "to",
+  "start": 28.68,
+  "end": 28.88
+ },
+ {
+  "word": "Beijing.",
+  "start": 28.88,
+  "end": 29.14
+ },
+ {
+  "word": "They",
+  "start": 29.6,
+  "end": 29.92
+ },
+ {
+  "word": "go",
+  "start": 29.92,
+  "end": 30.08
+ },
+ {
+  "word": "through",
+  "start": 30.08,
+  "end": 30.28
+ },
+ {
+  "word": "Singapore,",
+  "start": 30.28,
+  "end": 30.64
+ },
+ {
+  "word": "Malaysia,",
+  "start": 31.08,
+  "end": 31.4
+ },
+ {
+  "word": "Thailand",
+  "start": 31.9,
+  "end": 32.2
+ },
+ {
+  "word": "and",
+  "start": 32.2,
+  "end": 32.46
+ },
+ {
+  "word": "Singapore",
+  "start": 32.46,
+  "end": 32.88
+ },
+ {
+  "word": "doesn't",
+  "start": 32.88,
+  "end": 33.38
+ },
+ {
+  "word": "enforce",
+  "start": 33.38,
+  "end": 33.74
+ },
+ {
+  "word": "American",
+  "start": 33.74,
+  "end": 34.14
+ },
+ {
+  "word": "rules.",
+  "start": 34.14,
+  "end": 34.58
+ },
+ {
+  "word": "The",
+  "start": 35.34,
+  "end": 35.38
+ },
+ {
+  "word": "ban",
+  "start": 35.38,
+  "end": 35.62
+ },
+ {
+  "word": "backfired.",
+  "start": 35.62,
+  "end": 36.24
+ },
+ {
+  "word": "Nvidia",
+  "start": 36.8,
+  "end": 37.1
+ },
+ {
+  "word": "lost",
+  "start": 37.1,
+  "end": 37.6
+ },
+ {
+  "word": "the",
+  "start": 37.6,
+  "end": 37.78
+ },
+ {
+  "word": "China",
+  "start": 37.78,
+  "end": 38.08
+ },
+ {
+  "word": "market,",
+  "start": 38.08,
+  "end": 38.42
+ },
+ {
+  "word": "a",
+  "start": 38.78,
+  "end": 38.94
+ },
+ {
+  "word": "$4",
+  "start": 38.94,
+  "end": 39.46
+ },
+ {
+  "word": ".5",
+  "start": 39.46,
+  "end": 40.12
+ },
+ {
+  "word": "billion",
+  "start": 40.12,
+  "end": 40.52
+ },
+ {
+  "word": "write",
+  "start": 40.52,
+  "end": 40.8
+ },
+ {
+  "word": "-off.",
+  "start": 40.8,
+  "end": 41.06
+ },
+ {
+  "word": "600",
+  "start": 41.76,
+  "end": 42.06
+ },
+ {
+  "word": ",000",
+  "start": 42.06,
+  "end": 42.74
+ },
+ {
+  "word": "H",
+  "start": 42.74,
+  "end": 42.96
+ },
+ {
+  "word": "-200",
+  "start": 42.96,
+  "end": 43.34
+ },
+ {
+  "word": "chips",
+  "start": 43.34,
+  "end": 43.82
+ },
+ {
+  "word": "are",
+  "start": 43.82,
+  "end": 44.04
+ },
+ {
+  "word": "sitting",
+  "start": 44.04,
+  "end": 44.3
+ },
+ {
+  "word": "in",
+  "start": 44.3,
+  "end": 44.54
+ },
+ {
+  "word": "Hong",
+  "start": 44.54,
+  "end": 44.76
+ },
+ {
+  "word": "Kong,",
+  "start": 44.76,
+  "end": 45.22
+ },
+ {
+  "word": "unsold.",
+  "start": 45.48,
+  "end": 45.98
+ },
+ {
+  "word": "Huawei",
+  "start": 46.54,
+  "end": 46.76
+ },
+ {
+  "word": "shipped",
+  "start": 46.76,
+  "end": 47.16
+ },
+ {
+  "word": "812",
+  "start": 47.16,
+  "end": 47.96
+ },
+ {
+  "word": ",000",
+  "start": 47.96,
+  "end": 48.44
+ },
+ {
+  "word": "of",
+  "start": 48.44,
+  "end": 48.54
+ },
+ {
+  "word": "its",
+  "start": 48.54,
+  "end": 48.66
+ },
+ {
+  "word": "own",
+  "start": 48.66,
+  "end": 48.86
+ },
+ {
+  "word": "Ascend",
+  "start": 48.86,
+  "end": 49.18
+ },
+ {
+  "word": "cards",
+  "start": 49.18,
+  "end": 49.44
+ },
+ {
+  "word": "last",
+  "start": 49.44,
+  "end": 49.76
+ },
+ {
+  "word": "year.",
+  "start": 49.76,
+  "end": 50.06
+ },
+ {
+  "word": "Now",
+  "start": 50.54,
+  "end": 50.78
+ },
+ {
+  "word": "the",
+  "start": 50.78,
+  "end": 50.94
+ },
+ {
+  "word": "new",
+  "start": 50.94,
+  "end": 51.08
+ },
+ {
+  "word": "Congress",
+  "start": 51.08,
+  "end": 51.44
+ },
+ {
+  "word": "writes",
+  "start": 51.44,
+  "end": 51.76
+ },
+ {
+  "word": "the",
+  "start": 51.76,
+  "end": 52.0
+ },
+ {
+  "word": "next",
+  "start": 52.0,
+  "end": 52.2
+ },
+ {
+  "word": "rules.",
+  "start": 52.2,
+  "end": 52.54
+ },
+ {
+  "word": "The",
+  "start": 53.12,
+  "end": 53.26
+ },
+ {
+  "word": "two",
+  "start": 53.26,
+  "end": 53.46
+ },
+ {
+  "word": "big",
+  "start": 53.46,
+  "end": 53.7
+ },
+ {
+  "word": "bills",
+  "start": 53.7,
+  "end": 54.0
+ },
+ {
+  "word": "are",
+  "start": 54.0,
+  "end": 54.2
+ },
+ {
+  "word": "bipartisan,",
+  "start": 54.2,
+  "end": 54.66
+ },
+ {
+  "word": "a",
+  "start": 55.26,
+  "end": 55.38
+ },
+ {
+  "word": "Republican",
+  "start": 55.38,
+  "end": 55.74
+ },
+ {
+  "word": "and",
+  "start": 55.74,
+  "end": 56.2
+ },
+ {
+  "word": "a",
+  "start": 56.2,
+  "end": 56.32
+ },
+ {
+  "word": "Democrat",
+  "start": 56.32,
+  "end": 56.68
+ },
+ {
+  "word": "together,",
+  "start": 56.68,
+  "end": 57.16
+ },
+ {
+  "word": "keeping",
+  "start": 57.68,
+  "end": 58.0
+ },
+ {
+  "word": "China",
+  "start": 58.0,
+  "end": 58.4
+ },
+ {
+  "word": "two",
+  "start": 58.4,
+  "end": 58.7
+ },
+ {
+  "word": "generations",
+  "start": 58.7,
+  "end": 59.16
+ },
+ {
+  "word": "behind.",
+  "start": 59.16,
+  "end": 59.72
+ },
+ {
+  "word": "America",
+  "start": 60.34,
+  "end": 60.7
+ },
+ {
+  "word": "didn't",
+  "start": 60.7,
+  "end": 61.14
+ },
+ {
+  "word": "lose",
+  "start": 61.14,
+  "end": 61.32
+ },
+ {
+  "word": "to",
+  "start": 61.32,
+  "end": 61.5
+ },
+ {
+  "word": "China.",
+  "start": 61.5,
+  "end": 61.82
+ },
+ {
+  "word": "It",
+  "start": 62.36,
+  "end": 62.42
+ },
+ {
+  "word": "lost",
+  "start": 62.42,
+  "end": 62.72
+ },
+ {
+  "word": "to",
+  "start": 62.72,
+  "end": 62.9
+ },
+ {
+  "word": "the",
+  "start": 62.9,
+  "end": 62.98
+ },
+ {
+  "word": "gap",
+  "start": 62.98,
+  "end": 63.2
+ },
+ {
+  "word": "in",
+  "start": 63.2,
+  "end": 63.38
+ },
+ {
+  "word": "its",
+  "start": 63.38,
+  "end": 63.5
+ },
+ {
+  "word": "own",
+  "start": 63.5,
+  "end": 63.68
+ },
+ {
+  "word": "rules",
+  "start": 63.68,
+  "end": 64.02
+ },
+ {
+  "word": "and",
+  "start": 64.02,
+  "end": 64.58
+ },
+ {
+  "word": "Asia",
+  "start": 64.58,
+  "end": 64.94
+ },
+ {
+  "word": "is",
+  "start": 64.94,
+  "end": 65.2
+ },
+ {
+  "word": "filling",
+  "start": 65.2,
+  "end": 65.4
+ },
+ {
+  "word": "it.",
+  "start": 65.4,
+  "end": 65.66
+ },
+ {
+  "word": "Singapore,",
+  "start": 66.24,
+  "end": 66.62
+ },
+ {
+  "word": "follow",
+  "start": 67.18,
+  "end": 67.5
+ },
+ {
+  "word": "for",
+  "start": 67.5,
+  "end": 67.74
+ },
+ {
+  "word": "what",
+  "start": 67.74,
+  "end": 67.9
+ },
+ {
+  "word": "happens",
+  "start": 67.9,
+  "end": 68.24
+ },
+ {
+  "word": "next.",
+  "start": 68.24,
+  "end": 68.58
+ }
+]

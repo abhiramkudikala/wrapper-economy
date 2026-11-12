@@ -1,0 +1,79 @@
+{
+ "assets": [
+  {
+   "claim_id": "c6",
+   "credit": "Amy Osborne / European Union (European Parliament photo, 2026-05-28)",
+   "height": 1307,
+   "id": "a01-ternus",
+   "license": "European-Parliament",
+   "notes": "Portrait crop; displayed at ~520px wide in the turn beat \u2014 within resolution. Ternus is a public figure.",
+   "path": "03-assets/images/a01-ternus.jpg",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/John_Ternus_-_20260528_%28EP-206032A%29_%28cropped%29.jpg",
+   "type": "image",
+   "width": 867
+  },
+  {
+   "claim_id": "c10",
+   "credit": "UploadVR (press photo, fair-use commentary)",
+   "height": 675,
+   "id": "a03-rockwell",
+   "license": "press / fair-use-commentary",
+   "notes": "Mike Rockwell introducing Vision Pro, 1200x675. Small card in the friction beat; below 1600px gate, accepted knowingly.",
+   "path": "03-assets/images/a03-rockwell.jpg",
+   "publisher": "UploadVR",
+   "source_url": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2025/03/Mike-Rockwell-introducing-Vision-Pro.jpg",
+   "type": "image",
+   "width": 1200
+  },
+  {
+   "claim_id": null,
+   "credit": "Wikimedia Commons (Apple logo, black)",
+   "height": 1573,
+   "id": "a04-apple-logo",
+   "license": "public domain (textlogo) \u2014 trademark Apple Inc.",
+   "notes": "Black logo with alpha; inverted to white via CSS filter on dark stage.",
+   "path": "03-assets/images/a04-apple-logo.png",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+   "type": "image",
+   "width": 1280
+  },
+  {
+   "claim_id": null,
+   "credit": "Wikimedia Commons (Apple iOS Siri 2024 logo)",
+   "height": 1279,
+   "id": "a05-siri-logo",
+   "license": "public domain (textlogo) \u2014 trademark Apple Inc.",
+   "notes": "Official Siri 2024 logo mark, black on transparent; used on light cards / inverted on dark.",
+   "path": "03-assets/images/a05-siri-logo.png",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Logo_Apple_iOS_Siri_2024_black.svg",
+   "type": "image",
+   "width": 1280
+  },
+  {
+   "claim_id": "c3",
+   "credit": "Wikimedia Commons, CC-BY-SA-4.0 (reused from RSI project, same credit)",
+   "height": 1440,
+   "id": "a06-iphone",
+   "license": "CC-BY-SA-4.0",
+   "notes": "Four Apple iPhone 15 Pro (2023). Hero object in the hook shot \u2014 real photo, never a drawn phone.",
+   "path": "03-assets/images/a06-iphone.jpg",
+   "publisher": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro.jpg",
+   "type": "image",
+   "width": 1920
+  }
+ ],
+ "audio_note": "VO: Kokoro TTS af_heart (placeholder). SFX: locally synthesised (make_sfx.py pattern from RSI). Music: none \u2014 VO + SFX only (v21 person/company special grammar; music out is the default for explainers).",
+ "evidence_note": "No browser capture was run (permission cards denied ~12:32 IST during the Harness build; no Playwright/browser capture in this build). Evidence cards are rebuilt components from verified claim text (Bloomberg Power On Nov 8, 2026; Apple Form 10-K FY2026) \u2014 per the permanent rule: never just zoom a screenshot; rebuild its text as our own component.",
+ "gaps": [],
+ "cut_assets": [
+  {
+   "id": "a02-federighi",
+   "reason": "CUT in lab-loop round 1: the Commons file '2021 - Centre Stage HM1 1567' is a wide stage shot \u2014 a slide quoting Steve Jobs and a speaker seen from behind, not a Federighi portrait. Showing it as Federighi would misidentify the person. Replaced by a paper name card on the S07 desk; S12 is type-only on black.",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_HM1_1567_(51653059530).jpg"
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-De5Y2qURyfR.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-De5Y2qURyfR.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 3D render 84% + AI-generated video 16%; overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); audio: voice + 17 sound effects; packaging: 68 subtitle lines, styled text ×2, text labels ×9, 11 sound effects land on text / sticker pops</p>
+<ul>
+<li>59.267s · 720×1280 · 30.0fps · 9:16; 16 shots, 3.7s average; transitions: cut×10, dissolve×3, jump cut×2</li>
+<li>Confidence (duration-weighted) 74%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 16/16 shots by eye; merged into the verdict</li>
+<li>Remake: 13 3D render shots + 3 AI video shots → 12 generation units, 12 Seedance 2.5 calls (see “Remake plan”)</li>
+<li>⚠️ 3 open questions, see “Open questions” first: Shot #7 (25.1–32.3s): AI or live action, to confirm: only a sharpness rhythm, no…</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.84;background:rgb(14,165,233)' title='3D render'>3D render 84%</div><div class='bar' style='flex:0.16;background:rgb(217,70,239)' title='AI-generated video'>AI-generated video 16%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>The uterus (hero 3D model)</td><td>other</td><td>Stylised pink/red ribbed 3D uterus with fallopian tubes and ovaries; glows and pulses; radiating white pain lines when it squeezes</td><td>Protagonist: the thing the whole explanation is about; shown in every act</td><td>None (narrated over)</td><td>—</td></tr><tr><td>B</td><td>Narrator</td><td>other</td><td>Never seen</td><td>Explains the mechanism in plain second-person language; TTS-leaning female voice</td><td>Female voice-over, present 71% of duration, TTS-leaning per tool (0.64 TTS vs 0.</td><td>—</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Abstract dark-red 3D space (the uterus)</td><td>Throughout</td><td>Near-black background, deep red/pink models, glowing accents</td><td>—</td></tr><tr><td>S2</td><td>Muscle-fibre wall with blood vessel (microscopic view)</td><td>25-33s</td><td>Parallel red fibres, central vessel with red blood cells, shift to purple</td><td>—</td></tr><tr><td>S3</td><td>Fist analogy (stylised hand on dark background)</td><td>33-37s</td><td>Toon-shaded 3D fist, timer chip 1:00, reddening ramp</td><td>—</td></tr><tr><td>S4</td><td>Neon body outline</td><td>37-43s</td><td>Glowing pink outline of a human figure, uterus glowing in pelvis</td><td>—</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>Prostaglandin particles (golden glowing dots): Flood the uterus cavity in shot 5; rise from the pill in shot 14 — the visual shorthand for the chemical messengers</li>
+<li>Counter graphics: &#x27;120 mmHg&#x27;, timers &#x27;0:13 / 0:44 / 1:00&#x27;, &#x27;: Flat overlay numbers that turn abstract claims into visible quantities — pressure, duration, days, multiplier</li>
+<li>Ibuprofen pill: White pill in a glowing ring above the uterus — the payoff visual for the solution</li>
+<li>Stomach model: Appears once as the callback to the opening correction (&#x27;not your stomach&#x27;)</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -17.8 dBFS, peak -0.5 dBFS; sound runs across cuts, laid in post as one bed (background changes 16.7dB at cuts vs 11.1dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>71% of the duration; pitch about 225.0Hz (female-leaning)</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (17)</p>
+<details><summary>all 17 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>2.81s</td><td>ding</td><td>—</td><td>subtitle &quot;It&#x27;s not your&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>3.95s</td><td>hit</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>9.27s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>9.53s</td><td>ding</td><td>text label &quot;lining.&quot; appears</td><td>text label &quot;lining.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.95s</td><td>hit</td><td>text label &quot;No baby? Then th&quot; appears</td><td>text label &quot;No baby? Then th&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.01s</td><td>hit</td><td>text label &quot;out.&quot; appears</td><td>text label &quot;out.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>19.99s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>22.30s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>22.73s</td><td>whoosh</td><td>—</td><td>subtitle &quot;ashard&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>23.94s</td><td>ding</td><td>counter &quot;120&quot; appears</td><td>counter &quot;120&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.96s</td><td>whoosh</td><td>—</td><td>counter &quot;So hard that it&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>29.77s</td><td>pop</td><td>—</td><td>subtitle &quot;oxygen,&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>30.75s</td><td>ding</td><td>text label &quot;a&quot; appears</td><td>text label &quot;a&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>41.49s</td><td>whoosh</td><td>text label &quot;DAY 3&quot; appears</td><td>subtitle &quot;for days.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>53.28s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>57.02s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>57.38s</td><td>ding</td><td>—</td><td>subtitle &quot;itself.&quot; appears</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Faceless 3D medical explainer: no human on screen, one narrator voice, one hero 3D asset (the uterus) plus supporting models (muscle fibres, blood vessel, fist, body outline, stomach, pill)</li>
+<li>Framing: shot size medium close-up 54%, medium shot 24%, close-up 22%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 70%, moving camera (gimbal / handheld pan) 27%, handheld 3%; typical move pull-out</li>
+<li>Lighting: night / low-light ambient, no dedicated fill. Key light frontal (from the camera side; both sides of the subject about equally bright), from below (screen / desk bounce / low source); lighting ratio about 1.2:1 (0.3 stops); hard light (sharp shadow edge); colour temperature neutral (about 5000K); lower half of the subject is brighter: likely light from below (screen, desk bounce); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: natural (close to the original colours); high saturation, normal contrast, normal blacks, overall neutral</li>
+<li>Editing: 15.2 cuts per minute, 3.7s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>fixed camera (tripod / mount / on the desk)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>No real camera: all virtual. Virtual camera does slow push-ins / pull-outs and lateral glides through the 3D scene; no handheld shake. One continuous 3D scene re-framed across the tool&#x27;s 16 &#x27;shots&#x27; — real edit pace is ~7 distinct scenes, not 16 cuts.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>3D animation package (Blender / Cinema 4D style medical animation); no camera gear</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>hard light (sharp shadow edge)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>neutral (about 5000K)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>In-picture lighting is soft frontal key with a warm glow from the model itself (uterus/pain lines emit light); deep red/pink palette on near-black background throughout; the purple shift in shot 7 is a scripted colour change, not a lighting change</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>High saturation, deep reds/pinks/magentas on near-black; consistent grade across all shots (same scene); captions white with dark outline so they read on any frame</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>68 subtitle lines (middle/top, up to 2 rows): white text, black outline, keywords highlighted in white, line height 4.0%; entrance: hard in×23, type-on×11, scale pop×6, fade in×6, slide in×4; keywords change colour as they are spoken</li>
+<li>styled text ×2 (moves with the picture, no outline or box, large size, yellow fill): &quot;times more&quot;, &quot;×10&quot;</li>
+<li>text label ×9: &quot;lining.&quot;, &quot;No baby? Then&quot;, &quot;No baby? Then &quot;, &quot;out.&quot;, &quot;mmHg&quot;, &quot;No blood means&quot; …</li>
+<li>counter ×5: &quot;120&quot;, &quot;So hard that i&quot;, &quot;Squeeze your f&quot;, &quot;you can for a&quot;, &quot;0:13&quot;</li>
+<li>SFX hits on: subtitle in ×5, text label in ×4, counter_in ×2</li>
+<li>Placed by spoken line ×5 (with new wording they follow the line, not the old second): counter &quot;120&quot; → 0.0s into &quot;heart blood.&quot;, counter &quot;So hard that i&quot; → 0.4s after &quot;heart blood.&quot;, counter &quot;0:13&quot; → 0.3s before &quot;you can for a minu&quot; …</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (84 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–1.60s</td><td>subtitle</td><td>Why do period</td><td>grey text, keywords highlighted in white, line height 4.5% (about 57px)</td><td>(bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.90–2.00s</td><td>subtitle · follows an object</td><td>cramps hurt</td><td>white text, purple outline, line height 3.5% (about 45px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>2.00–2.70s</td><td>subtitle</td><td>much?</td><td>white text, red box, line height 4.2% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.00–4.10s</td><td>subtitle</td><td>It&#x27;s not your</td><td>white text, black outline, line height 4.2% (about 54px)</td><td>pop / hard out</td><td>ding</td></tr><tr><td>3.50–4.70s</td><td>subtitle</td><td>stomach.</td><td>white text, black outline, line height 3.4% (about 43px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>4.50–6.60s</td><td>subtitle · follows an object</td><td>muscle choking</td><td>white text, black outline, line height 5.0% (about 64px)</td><td>hard out</td><td>—</td></tr><tr><td>5.40–6.90s</td><td>subtitle</td><td>itself!</td><td>white text, black outline, line height 3.7% (about 47px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>6.90–8.10s</td><td>subtitle · follows an object</td><td>Every month, your</td><td>white text, grey outline, keywords highlighted in white, line height 4.4% (about 56px)</td><td>—</td><td>—</td></tr><tr><td>7.90–8.30s</td><td>subtitle</td><td>uterus</td><td>white text, black outline, line height 3.4% (about 43px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.50–10.20s</td><td>subtitle · follows an object</td><td>builds a soft, thick</td><td>white text, brown outline, keywords highlighted in white, line height 3.8% (about 48px)</td><td>type-on / slide out</td><td>—</td></tr><tr><td>9.50–10.10s</td><td>text label</td><td>lining.</td><td>white text, purple outline, line height 4.9% (about 63px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>10.50–11.10s</td><td>subtitle · follows an object</td><td>ready for a baby.</td><td>white text, grey outline, keywords highlighted in grey, line height 4.7% (about 60px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>11.50–12.60s</td><td>text label</td><td>No baby? Then</td><td>white text, keywords highlighted in grey, line height 3.8% (about 48px)</td><td>hard out</td><td>—</td></tr><tr><td>12.60–13.70s</td><td>subtitle</td><td>lining</td><td>white text, keywords highlighted in white, line height 4.8% (about 61px)</td><td>hard in</td><td>—</td></tr><tr><td>12.90–13.70s</td><td>text label</td><td>No baby? Then that</td><td>grey text, keywords highlighted in red, line height 3.7% (about 47px)</td><td>hard in / hard out</td><td>hit</td></tr><tr><td>13.90–15.10s</td><td>subtitle</td><td>So it floods</td><td>grey text, keywords highlighted in brown, line height 3.8% (about 49px)</td><td>type-on (bounces / changes colour midway)</td><td>—</td></tr><tr><td>14.00–14.10s</td><td>text label</td><td>out.</td><td>white text, blue outline, line height 3.6% (about 46px)</td><td>hard in / hard out</td><td>hit</td></tr><tr><td>15.10–16.20s</td><td>subtitle</td><td>So it floods the</td><td>white text, black outline, line height 3.8% (about 48px)</td><td>hard out</td><td>—</td></tr><tr><td>15.10–15.80s</td><td>subtitle</td><td>uterus</td><td>white text, black outline, line height 3.5% (about 45px)</td><td>slide in / slide out</td><td>—</td></tr><tr><td>15.60–16.20s</td><td>subtitle</td><td>tiny</td><td>white text, line height 4.8% (about 62px)</td><td>hard out</td><td>—</td></tr><tr><td>16.50–17.10s</td><td>subtitle</td><td>tiny messengers</td><td>white text, black outline, line height 4.7% (about 60px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>17.00–17.10s</td><td>subtitle</td><td>called</td><td>white text, black outline, line height 4.0% (about 51px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.50–18.70s</td><td>subtitle</td><td>prostaglandins.</td><td>white text, grey outline, line height 3.5% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.50–18.70s</td><td>subtitle</td><td>And</td><td>white text, line height 3.8% (about 49px)</td><td>hard out</td><td>—</td></tr><tr><td>19.00–20.10s</td><td>subtitle</td><td>And they give one</td><td>grey text, keywords highlighted in grey, line height 4.4% (about 56px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>19.50–20.40s</td><td>subtitle</td><td>order:</td><td>white text, black outline, line height 3.5% (about 44px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>20.50–21.60s</td><td>subtitle</td><td>squeeze!</td><td>white text, keywords highlighted in white, line height 3.7% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.10–21.60s</td><td>subtitle</td><td>The</td><td>white text, black outline, line height 4.3% (about 55px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>22.00–23.50s</td><td>subtitle</td><td>The uterus squeezes</td><td>white text, black outline, keywords highlighted in white, line height 4.0% (about 51px)</td><td>hard out</td><td>—</td></tr><tr><td>22.70–23.50s</td><td>subtitle</td><td>ashard</td><td>white text, line height 3.8% (about 49px)</td><td>fade in / hard out</td><td>whoosh</td></tr><tr><td>23.50–24.60s</td><td>subtitle</td><td>your</td><td>grey text, line height 4.1% (about 53px)</td><td>hard out</td><td>—</td></tr><tr><td>23.80–25.00s</td><td>subtitle</td><td>pumps</td><td>grey text, line height 3.8% (about 48px)</td><td>type-on</td><td>—</td></tr><tr><td>23.90–25.10s</td><td>counter</td><td>120</td><td>grey text, white outline, black box, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>23.90–25.10s</td><td>text label</td><td>mmHg</td><td>white text, brown outline, line height 3.6% (about 46px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>24.00–24.60s</td><td>subtitle</td><td>heart ⏎ blood.</td><td>white text, blue outline, line height 3.5% (about 45px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>25.00–26.70s</td><td>counter</td><td>So hard that it</td><td>grey text, keywords highlighted in red, line height 3.9% (about 50px)</td><td>fade out</td><td>whoosh</td></tr><tr><td>25.50–26.70s</td><td>subtitle</td><td>own</td><td>white text, black outline, line height 3.0% (about 38px)</td><td>hard out</td><td>—</td></tr><tr><td>26.00–26.40s</td><td>subtitle</td><td>pinches</td><td>white text, line height 4.0% (about 51px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>26.90–28.50s</td><td>subtitle</td><td>own blood vessels</td><td>white text, keywords highlighted in grey, line height 3.5% (about 45px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>27.50–28.50s</td><td>subtitle</td><td>shut.</td><td>white text, purple outline, line height 3.5% (about 45px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>28.50–30.60s</td><td>text label</td><td>No blood means no</td><td>grey text, keywords highlighted in white, line height 3.7% (about 47px)</td><td>fade out</td><td>—</td></tr><tr><td>29.90–30.70s</td><td>subtitle</td><td>oxygen,</td><td>white text, brown box, line height 3.5% (about 45px)</td><td>fade in / fade out</td><td>pop</td></tr><tr><td>30.80–32.40s</td><td>text label</td><td>a</td><td>grey text, grey outline, line height 1.8% (about 23px)</td><td>hard in / shrink out</td><td>ding</td></tr><tr><td>31.00–33.30s</td><td>text label</td><td>muscle without</td><td>grey text, line height 3.5% (about 45px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>31.30–33.30s</td><td>subtitle · follows an object</td><td>oxygen hurts.</td><td>white text, purple outline, brown box, keywords highlighted in purple, line height 3.9% (about 50px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>33.30–34.10s</td><td>counter</td><td>Squeeze your fist as</td><td>grey text, keywords highlighted in white, line height 4.3% (about 55px)</td><td>hard out</td><td>—</td></tr><tr><td>34.50–35.10s</td><td>counter</td><td>you can for a</td><td>white text, line height 4.4% (about 57px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.00–35.10s</td><td>counter</td><td>0:13</td><td>orange text, grey outline, brown box, line height 4.5% (about 58px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.30–35.80s</td><td>subtitle</td><td>you can for a minute,</td><td>white text, line height 4.8% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.50–35.60s</td><td>subtitle</td><td>ind</td><td>grey text, line height 2.1% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.50–35.60s</td><td>subtitle</td><td>0:44</td><td>orange text, grey outline, brown box, line height 4.5% (about 57px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.90–37.50s</td><td>subtitle</td><td>it starts to</td><td>grey text, line height 3.7% (about 47px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>36.00–37.50s</td><td>subtitle</td><td>1:00</td><td>orange text, brown outline, brown box, line height 4.5% (about 58px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>36.50–37.50s</td><td>subtitle</td><td>burn.</td><td>white text, line height 3.1% (about 40px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>37.50–38.60s</td><td>subtitle</td><td>Now imagine that</td><td>grey text, keywords highlighted in white, line height 4.2% (about 54px)</td><td>fade out</td><td>—</td></tr><tr><td>38.50–38.60s</td><td>subtitle</td><td>deep</td><td>white text, brown outline, line height 4.8% (about 61px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.00–40.10s</td><td>subtitle · follows an object</td><td>your belly, again</td><td>white text, brown outline, keywords highlighted in red, line height 4.5% (about 58px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>40.10–41.30s</td><td>subtitle</td><td>your belly, again and</td><td>white text, keywords highlighted in brown, line height 4.4% (about 56px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>40.70–41.30s</td><td>subtitle</td><td>again,</td><td>white text, brown outline, line height 4.3% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.50–42.10s</td><td>subtitle · follows an object</td><td>for days.</td><td>white text, pink outline, keywords highlighted in blue, line height 4.7% (about 60px)</td><td>pop / hard out</td><td>whoosh</td></tr><tr><td>41.50–42.10s</td><td>text label</td><td>DAY 3</td><td>grey text, red outline, brown box, line height 4.2% (about 54px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>42.00–42.10s</td><td>subtitle</td><td>forl</td><td>white text, keywords highlighted in red, line height 3.6% (about 46px)</td><td>hard in</td><td>—</td></tr><tr><td>42.50–43.60s</td><td>subtitle · follows an object</td><td>Some bodies make</td><td>white text, black outline, line height 3.8% (about 48px)</td><td>—</td><td>—</td></tr><tr><td>43.50–44.20s</td><td>subtitle</td><td>about</td><td>white text, line height 3.7% (about 47px)</td><td>hard in</td><td>—</td></tr><tr><td>43.90–48.30s</td><td>styled text</td><td>×10</td><td>yellow text, brown outline, black box, line height 5.5% (about 71px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>44.00–45.60s</td><td>styled text</td><td>times more</td><td>grey text, line height 3.7% (about 47px)</td><td>—</td><td>—</td></tr><tr><td>44.50–45.60s</td><td>subtitle</td><td>prostaglandins,</td><td>grey text, line height 3.9% (about 50px)</td><td>hard out</td><td>—</td></tr><tr><td>46.00–47.60s</td><td>subtitle</td><td>their</td><td>white text, black outline, line height 4.0% (about 51px)</td><td>hard in</td><td>—</td></tr><tr><td>46.50–47.60s</td><td>subtitle · follows an object</td><td>their cramps are way</td><td>grey text, black outline, keywords highlighted in white, line height 4.2% (about 54px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>47.00–48.10s</td><td>subtitle</td><td>worse.</td><td>white text, grey outline, line height 2.9% (about 38px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>48.00–49.60s</td><td>subtitle · follows an object</td><td>That&#x27;s why ibuprofen</td><td>grey text, grey outline, line height 4.1% (about 52px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>48.50–49.80s</td><td>subtitle</td><td>helps: it</td><td>white text, black outline, keywords highlighted in white, line height 4.3% (about 55px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>49.00–49.60s</td><td>subtitle</td><td>ibuprofen</td><td>white text, blue outline, line height 3.9% (about 50px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>50.00–51.10s</td><td>subtitle</td><td>stops the ⏎ messengers before</td><td>grey text, keywords highlighted in white, line height 4.3% (about 55px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>50.50–50.60s</td><td>subtitle</td><td>messengers</td><td>white text, line height 3.4% (about 43px)</td><td>—</td><td>—</td></tr><tr><td>51.50–52.50s</td><td>subtitle</td><td>the squeeze.</td><td>white text, line height 4.3% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>52.50–53.20s</td><td>subtitle</td><td>So</td><td>white text, line height 4.6% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>52.80–54.50s</td><td>subtitle · follows an object</td><td>So cramps aren&#x27;t</td><td>grey text, black outline, line height 4.1% (about 53px)</td><td>hard out</td><td>—</td></tr><tr><td>53.50–54.10s</td><td>subtitle</td><td>your stomach.</td><td>white text, black outline, line height 4.3% (about 55px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>54.50–56.10s</td><td>subtitle · follows an object</td><td>They&#x27;re your uterus</td><td>white text, black outline, keywords highlighted in white, line height 4.5% (about 58px)</td><td>—</td><td>—</td></tr><tr><td>55.50–56.30s</td><td>subtitle</td><td>squeezing</td><td>white text, black outline, line height 4.1% (about 52px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>56.50–58.10s</td><td>subtitle · follows an object</td><td>so hard it chokes</td><td>white text, black outline, keywords highlighted in white, line height 3.9% (about 50px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>57.50–58.10s</td><td>subtitle</td><td>itself.</td><td>white text, line height 3.6% (about 47px)</td><td>slide in / hard out</td><td>ding</td></tr><tr><td>58.50–59.10s</td><td>subtitle</td><td>so hard it chokes ⏎ itself.</td><td>white text, purple outline, keywords highlighted in pink, line height 3.9% (about 50px)</td><td>hard out</td><td>—</td></tr></tbody></table>
+</details>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>23.90s</td><td>counter &quot;120&quot;</td><td>0.0s into &quot;heart blood.&quot;</td></tr><tr><td>25.00s</td><td>counter &quot;So hard that i&quot;</td><td>0.4s after &quot;heart blood.&quot;</td></tr><tr><td>35.00s</td><td>counter &quot;0:13&quot;</td><td>0.3s before &quot;you can for a minu&quot;</td></tr><tr><td>43.90s</td><td>styled text &quot;×10&quot;</td><td>0.4s into &quot;about&quot;</td></tr><tr><td>44.00s</td><td>styled text &quot;times more&quot;</td><td>0.5s into &quot;about&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>13 3D render shots + 3 AI video shots → 12 generation units, 12 Seedance 2.5 calls</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 16 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 12 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, counter, styled text on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1–#3</td><td>0.0–6.9s</td><td>6.9s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#4</td><td>6.9–12.1s</td><td>5.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 4&#x27;s first frame (shots/shot_004_first.jpg)</td></tr><tr><td>G3</td><td>#5</td><td>12.1–21.7s</td><td>9.6s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 5&#x27;s first frame (shots/shot_005_first.jpg)</td></tr><tr><td>G4</td><td>#6</td><td>21.7–25.1s</td><td>3.4s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 6&#x27;s first frame (shots/shot_006_first.jpg)</td></tr><tr><td>G5</td><td>#7–#8</td><td>25.1–33.3s</td><td>8.2s</td><td>multi-shot</td><td>first frame = last frame of G4, continue the action</td></tr><tr><td>G6</td><td>#9</td><td>33.3–37.5s</td><td>4.2s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 9&#x27;s first frame (shots/shot_009_first.jpg)</td></tr><tr><td>G7</td><td>#10</td><td>37.5–40.0s</td><td>2.5s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 10&#x27;s first frame (shots/shot_010_first.jpg)</td></tr><tr><td>G8</td><td>#11</td><td>40.0–41.1s</td><td>1.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 11&#x27;s first frame (shots/shot_011_first.jpg)</td></tr><tr><td>G9</td><td>#12</td><td>41.1–42.7s</td><td>1.6s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 12&#x27;s first frame (shots/shot_012_first.jpg)</td></tr><tr><td>G10</td><td>#13</td><td>42.7–49.1s</td><td>6.4s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 13&#x27;s first frame (shots/shot_013_first.jpg)</td></tr><tr><td>G11</td><td>#14–#15</td><td>49.1–58.0s</td><td>8.9s</td><td>multi-shot</td><td>first frame = last frame of G10, continue the action</td></tr><tr><td>G12</td><td>#16</td><td>58.0–59.3s</td><td>1.3s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 16&#x27;s first frame (shots/shot_016_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #1, #2, #3 · 6.9s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 0.0–6.9s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–1.0s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (1.0–2.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 3 (2.2–6.9s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-1.0s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (1.0-2.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 3 (2.2-6.9s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G2 · 3D render · shots #4 · 5.1s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 6.9–12.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G3 · 3D render · shots #5 · 9.6s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 12.1–21.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G4 · 3D render · shots #6 · 3.4s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 21.7–25.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Generate 4s and trim to 3.4s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G5 · AI-generated video · shots #7, #8 · 8.2s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 25.1–33.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–7.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (7.2–8.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-7.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (7.2-8.2s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G6 · 3D render · shots #9 · 4.2s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 33.3–37.5s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G7 · 3D render · shots #10 · 2.5s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 37.5–40.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Generate 4s and trim to 2.5s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G8 · 3D render · shots #11 · 1.1s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 40.0–41.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Generate 4s and trim to 1.1s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G9 · 3D render · shots #12 · 1.6s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 41.1–42.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Generate 4s and trim to 1.6s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G10 · 3D render · shots #13 · 6.4s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 42.7–49.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G11 · 3D render · shots #14, #15 · 8.9s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 49.1–58.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–8.3s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (8.3–8.9s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-8.3s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+Shot 2 (8.3-8.9s): Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+<p><b>G12 · AI-generated video · shots #16 · 1.3s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 58.0–59.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Generate 4s and trim to 1.3s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, hard light (sharp shadow edge), warm (about 3000–4000K), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s
+</pre>
+</details>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>1.00s</td><td>3D render 70%</td><td>rendered by the creator</td><td>—</td><td>smooth move</td><td>Hook flash: extreme close-up of a glowin…</td><td>AI generation / 3D render · G1</td></tr><tr><td>2</td><td>00:01.000</td><td>1.17s</td><td>3D render 78%</td><td>rendered by the creator</td><td>subtitle, title</td><td>static</td><td>Title shot: 3D uterus model centre-frame…</td><td>AI generation / 3D render · G1</td></tr><tr><td>3</td><td>00:02.167</td><td>4.77s</td><td>3D render 85%</td><td>rendered by the creator</td><td>subtitle, title</td><td>static (subject moves)</td><td>Same uterus scene, slow push-in: &#x27;It&#x27;s n…</td><td>AI generation / 3D render · G1</td></tr><tr><td>4</td><td>00:06.933</td><td>5.13s</td><td>3D render 80%</td><td>rendered by the creator</td><td>subtitle, title</td><td>smooth move</td><td>Camera travels into the uterus wall: &#x27;Ev…</td><td>AI generation / 3D render · G2</td></tr><tr><td>5</td><td>00:12.067</td><td>9.63s</td><td>3D render 63%</td><td>rendered by the creator</td><td>subtitle</td><td>static (subject moves)</td><td>Cross-section payoff: the lining peels a…</td><td>AI generation / 3D render · G3</td></tr><tr><td>6</td><td>00:21.700</td><td>3.43s</td><td>3D render 85%</td><td>rendered by the creator</td><td>subtitle, graphic</td><td>static (subject moves)</td><td>The whole uterus squeezes: &#x27;The uterus s…</td><td>AI generation / 3D render · G4</td></tr><tr><td>7</td><td>00:25.133</td><td>7.17s</td><td>AI-generated video 50%</td><td>AI-generated</td><td>subtitle, title</td><td>static</td><td>Mechanism close-up: muscle fibres pinch …</td><td>AI generation (first / last frame) · G5</td></tr><tr><td>8</td><td>00:32.300</td><td>1.03s</td><td>AI-generated video 67%</td><td>AI-generated</td><td>text, title</td><td>static</td><td>Flash/transition beat: the uterus-with-p…</td><td>AI generation (first / last frame) · G5</td></tr><tr><td>9</td><td>00:33.333</td><td>4.17s</td><td>3D render 87%</td><td>rendered by the creator</td><td>subtitle, text, title</td><td>static (subject moves)</td><td>The analogy demo: a 3D fist squeezes and…</td><td>AI generation / 3D render · G6</td></tr><tr><td>10</td><td>00:37.500</td><td>2.50s</td><td>3D render 84%</td><td>rendered by the creator</td><td>—</td><td>smooth move</td><td>Scale-up: a neon body outline with the u…</td><td>AI generation / 3D render · G7</td></tr><tr><td>11</td><td>00:40.000</td><td>1.13s</td><td>3D render 71%</td><td>rendered by the creator</td><td>text, title</td><td>handheld shake</td><td>Continuation of the body-outline shot: s…</td><td>AI generation / 3D render · G8</td></tr><tr><td>12</td><td>00:41.133</td><td>1.60s</td><td>3D render 73%</td><td>rendered by the creator</td><td>subtitle</td><td>static</td><td>Same push-in ends on the uterus filling …</td><td>AI generation / 3D render · G9</td></tr><tr><td>13</td><td>00:42.733</td><td>6.37s</td><td>3D render 84%</td><td>rendered by the creator</td><td>subtitle, styled text</td><td>smooth move</td><td>Comparison: two uterus models stacked, g…</td><td>AI generation / 3D render · G10</td></tr><tr><td>14</td><td>00:49.100</td><td>8.30s</td><td>3D render 85%</td><td>rendered by the creator</td><td>subtitle</td><td>static</td><td>The fix: an ibuprofen pill glows in a ri…</td><td>AI generation / 3D render · G11</td></tr><tr><td>15</td><td>00:57.400</td><td>0.60s</td><td>3D render 68%</td><td>rendered by the creator</td><td>text, title</td><td>handheld shake</td><td>Bookend: the squeezing uterus returns fo…</td><td>AI generation / 3D render · G11</td></tr><tr><td>16</td><td>00:58.000</td><td>1.27s</td><td>AI-generated video 53%</td><td>AI-generated</td><td>text, title</td><td>smooth move</td><td>Final beat: the uterus squeeze flash hol…</td><td>AI generation (first / last frame) · G12</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #7 (25.1–32.3s): AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Shot #8 (32.3–33.3s): AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Shot #16 (58.0–59.3s): AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:01.000 · 3D render</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 66%, AI-generated video 18%, live action 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 5 frames, correlation 0.19) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Extreme close-up of glowing white starburst/pain flash over red muscle tissue; hard radial light streaks, no deformation across the 1s flash</li>
+<li>Picture: Hook flash: extreme close-up of a glowing white pain starburst over red muscle fibres; caption &#x27;Why&#x27; top-left. One second, then cuts to the uterus.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame right, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); medium-soft</li>
+<li>Text track (title/top): Why / Why do period</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:01.000–00:02.167 · 3D render + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 74%, AI-generated video 12%, live action 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same 3D uterus model as shots 3/6/13/14/16: identical shape, fallopian tubes, ovaries, pink ribbed shading; white radiating pain lines pulse from its centre; title text overlaid</li>
+<li>Picture: Title shot: 3D uterus model centre-frame with pulsing white pain lines radiating out; on-screen title &#x27;Why do period cramps hurt so much?&#x27; with &#x27;cramps&#x27; keyword-highlighted.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): cramps / cramps hurt</li>
+<li>Text track (title/top): Why dQ period / Why do period / much?</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:02.167–00:06.933 · 3D render + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 81%, AI-generated video 8%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 4.27s</li>
+<li>Rendered texture: 43% flat colour blocks, 95% of pixels use only 32 colours, 20% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.02) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same uterus model, continuous camera move from shot 2 (no cut in the model, only a reframing); pain lines keep pulsing with stable geometry; muscle surface shading consistent</li>
+<li>Picture: Same uterus scene, slow push-in: &#x27;It&#x27;s not your stomach. It&#x27;s a muscle choking itself!&#x27; The pain lines pulse in time with the words.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.6:1 (0.6 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): stomach. / itself!</li>
+<li>Text track (title/top): It&#x27;s not your / muscle / muscle choking</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:06.933–00:12.067 · 3D render + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 75%, AI-generated video 13%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 7.70s</li>
+<li>Rendered texture: 27% flat colour blocks, 95% of pixels use only 53 colours, 15% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 5 frames, correlation 0.01) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Camera glides along the uterus wall into the lining; layered tissue strata move with smooth parallax, no warping; same pink/red palette as the rest</li>
+<li>Picture: Camera travels into the uterus wall: &#x27;Every month, your uterus builds a soft, thick lining, ready for a baby.&#x27; Layered lining strata slide past with smooth parallax.</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.8:1 (0.8 stops); medium-soft</li>
+<li>Text track (subtitle/middle): uterus / lining. / lining,</li>
+<li>Text track (title/top): Every month, / Every month, your / builds a / builds a soft,</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:12.067–00:21.700 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 59%, AI-generated video 30%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.32, 54 colours, 9% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.06) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Uterus cross-section: lining visibly peels/shedds in a clean animated wipe; golden prostaglandin particles flood in as discrete glowing dots with stable trajectories; geometry of the cavity is identical at 12.1s and 21.6s — no AI morphing, only scripted motion. Tool said ai_video 53%: I disagree, the cross-shot model consistency and particle behaviour read as a 3D particle system, but smooth gradients leave residual doubt, hence 0.25 ai_video</li>
+<li>Picture: Cross-section payoff: the lining peels away (&#x27;No baby? Then out.&#x27;) and golden glowing prostaglandin particles flood the cavity (&#x27;tiny messengers called prostaglandins... one order: squeeze!&#x27;). Longest shot, 9.6s.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): lining / uterus / called / order:</li>
+<li>Text track (title/top): No baby? Then / No baby? Then that / to come / out.</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:21.700–00:25.133 · 3D render + code / editor overlays (subtitles, static graphics)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 80%, AI-generated video 9%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 42% flat colour blocks, 95% of pixels use only 41 colours, 20% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 5 frames, correlation 0.07) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Full uterus model contracts visibly (scale/squash motion); counter &#x27;120&#x27; + label &#x27;mmHg&#x27; appear bottom-centre as flat overlay graphics; same model as shots 2/3</li>
+<li>Picture: The whole uterus squeezes: &#x27;The uterus squeezes as hard as a heart pumps blood.&#x27; Counter graphic &#x27;120 mmHg&#x27; pops in bottom-centre — the pressure number made visible.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): 120 / mmHg</li>
+<li>Text track (subtitle/middle): ashard / blood.</li>
+<li>Text track (title/top): The uterus squeezes / your heart / yourl / heart</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:25.133–00:32.300 · AI-generated video + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 50%, live action 21%, 3D render 17%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Material: AI-generated</li>
+<li>Motion beats within the shot: 28.50s</li>
+<li>Photographic texture: noise σ=0.35, 109 colours, 1% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.13) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Procedural muscle-fibre wall: parallel fibres contract and pinch the central blood vessel shut, red blood cells stall above the pinch; fibres then shift red-to-purple (oxygen starvation) as a clean colour grade change, not a texture morph. Fibre geometry is identical across all four frames in the sheet — no flicker or boiling. Tool said ai_video 50%: I disagree for the same consistency reasons as shot 5, keeping 0.25 ai_video for the residual recompression doubt</li>
+<li>Picture: Mechanism close-up: muscle fibres pinch their own blood vessel shut, blood cells stop flowing, fibres turn purple. &#x27;So it pinches its own blood vessels shut. No blood means no oxygen, and a muscle without oxygen hurts.&#x27;</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): pinches / shut. / oxygen, / oxygen</li>
+<li>Text track (title/top): So hard that / So hard that it / own / own blood vessels</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 00:32.300–00:33.333 · AI-generated video + code / editor overlays (text labels, title)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 67%, live action 19%, AI avatar (talking head) 4%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.37, 233 colours, 2% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.51) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] 1.03s flash frame: same uterus model with radiating pain lines as shots 2/3 — a transition beat, not new material; geometry matches shot 3 exactly. Tool said ai_video 67% but this is the same asset reused, so 3D; ai_video share kept only because the frame is short and heavily graded</li>
+<li>Picture: Flash/transition beat: the uterus-with-pain-lines image flashes back for ~1s as the narration pivots to the fist analogy.</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); coloured ambient light (RGB lights / neon); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): oxygen hurts.</li>
+<li>Text track (title/top): muscle without</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#9 00:33.333–00:37.500 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 83%, AI-generated video 6%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 41% flat colour blocks, 95% of pixels use only 44 colours, 36% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.02) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Stylised 3D fist: four fingers + thumb with clean toon shading; thumb presses in, a flat &#x27;1:00&#x27; timer chip appears, fist reddens progressively (scripted colour ramp); fingers keep exact shape/count across all four frames — no AI hand deformation, which is the classic AI failure and is absent here</li>
+<li>Picture: The analogy demo: a 3D fist squeezes and holds while a &#x27;1:00&#x27; timer counts; the fist slowly turns red. &#x27;Squeeze your fist... hold it... it starts to burn.&#x27; The viewer feels the mechanism in their own hand.</li>
+<li>Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.5 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): 0:13 / 0:44 / 1:00</li>
+<li>Text track (text/middle): ind</li>
+<li>Text track (title/top): Squeeze your / Squeeze your fist as / you / you can for a</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#10 00:37.500–00:40.000 · 3D render</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 80%, AI-generated video 9%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 35% flat colour blocks, 95% of pixels use only 53 colours, 37% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Flat neon-outline human body, uterus glowing in the pelvis; same uterus asset miniaturised; clean vector-like 3D outline, no texture noise</li>
+<li>Picture: Scale-up: a neon body outline with the uterus glowing in the pelvis. &#x27;Now imagine that deep in your belly, again and again, for days.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); hard light (sharp shadow edge)</li>
+<li>Text track (text/middle): deep</li>
+<li>Text track (title/top): Now imagine / Now imagine that / your / your belly,</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#11 00:40.000–00:41.133 · 3D render + code / editor overlays (text labels, title)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 66%, AI-generated video 13%, live action 8%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same body-outline scene as shot 10, camera pushing in on the pelvis; uterus asset identical; low tool confidence (31%) is a framing artefact of the dark background, not a different production method</li>
+<li>Picture: Continuation of the body-outline shot: slow push-in on the glowing uterus as &#x27;again and again&#x27; repeats.</li>
+<li>Camera / lighting: medium shot; handheld; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/middle): again,</li>
+<li>Text track (title/top): your belly, again / your belly, again and</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#12 00:41.133–00:42.733 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 67%, AI-generated video 14%, live action 6%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.04) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same scene as 10/11, now the uterus fills the frame; &#x27;DAY 3&#x27; label appears; stable geometry throughout</li>
+<li>Picture: Same push-in ends on the uterus filling the frame; &#x27;DAY 3&#x27; label lands — the multi-day duration made concrete.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/middle): DAY 2 / DAY 3</li>
+<li>Text track (title/top): for days. / forl / days. / Some</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#13 00:42.733–00:49.100 · 3D render + code / editor overlays (subtitles, styled text)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 80%, AI-generated video 9%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 44% flat colour blocks, 95% of pixels use only 55 colours, 16% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.04) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Two identical uterus models stacked vertically for comparison; huge yellow &#x27;×10&#x27; graphic mid-frame; same asset duplicated, which is a 3D-scene operation, not a generated image</li>
+<li>Picture: Comparison: two uterus models stacked, giant yellow &#x27;×10&#x27; between them. &#x27;Some bodies make about 10× more prostaglandins, so their cramps are way worse.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): about / prostaglandins / prostaglandins, / worse.</li>
+<li>Text track (subtitle/middle): ×10 / x10</li>
+<li>Text track (title/top): Some bodies / Some bodies make / times / times more</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#14 00:49.100–00:57.400 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 81%, AI-generated video 8%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 52.50s, 54.50s</li>
+<li>Rendered texture: 45% flat colour blocks, 95% of pixels use only 32 colours, 18% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] White ibuprofen pill in a glowing ring over the uterus, golden particles rising; a stomach model appears as the &#x27;not your stomach&#x27; callback; all assets match the earlier shots&#x27; style and palette</li>
+<li>Picture: The fix: an ibuprofen pill glows in a ring above the uterus, particles rising. &#x27;That&#x27;s why ibuprofen helps: it stops the messengers before the squeeze.&#x27; A stomach model flashes as the callback to &#x27;not your stomach&#x27;.</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/middle): helps: it / messengers / messengers before / your stomach.</li>
+<li>Text track (title/top): That&#x27;s whyli / ibuprofen / stops the / the squeeze.</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#15 00:57.400–00:58.000 · 3D render + code / editor overlays (text labels, title)</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 64%, AI-generated video 16%, live action 7%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>[spideyyy-agent review] Uterus squeeze close-up, same model and pain-line treatment as the hook (shots 1-3) — a deliberate bookend; short 0.6s beat, low tool confidence is a duration artefact</li>
+<li>Picture: Bookend: the squeezing uterus returns for the closing line — &#x27;So cramps aren&#x27;t your stomach. They&#x27;re your uterus squeezing...&#x27;</li>
+<li>Camera / lighting: medium close-up; handheld; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); medium-soft</li>
+<li>Text track (text/middle): itself.</li>
+<li>Text track (title/top): so hard it chokes</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<details><summary>#16 00:58.000–00:59.267 · AI-generated video + code / editor overlays (text labels, title)</summary>
+<img class='sb' src="shots/shot_016.jpg" alt="shot_016" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 53%, live action 22%, 3D render 15%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.19, 121 colours, 14% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.56) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Final squeeze flash, same uterus asset with radiating pain lines as the opening; geometry matches shots 2/3/8. Tool said ai_video 53%; same reuse argument as shot 8, residual 0.30 ai_video for the heavy grade + short duration</li>
+<li>Picture: Final beat: the uterus squeeze flash holds under &#x27;...so hard it chokes itself.&#x27; End of reel.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.6:1 (0.6 stops); medium-soft</li>
+<li>Text track (text/middle): itself.</li>
+<li>Text track (title/top): so hard it chokes</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>First-frame image prompt: 3D medical animation still, stylised uterus / muscle-fibre model, deep red and pink palette on near-black background, soft studio lighting, clean toon-shaded 3D render (Blender-style), no photorealism</li>
+<li>Video prompt: Slow push-in on the 3D model; one scripted motion per shot (squeeze, pinch, colour shift, particle flood); hold each beat 3-7s</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>AVC Coding</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

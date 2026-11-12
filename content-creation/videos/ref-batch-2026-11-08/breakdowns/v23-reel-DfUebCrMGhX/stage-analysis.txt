@@ -1,0 +1,38 @@
+frames: 137  mean lum overall: 92.7
+stage runs (start_s-end_s, B=black/W=white/m=mid, mean lum):
+    0-  3s  B  lum=24.4
+    4-  7s  m  lum=71.8
+    8- 12s  B  lum=30.9
+   13- 14s  m  lum=72.9
+   15- 20s  B  lum=32.0
+   21- 39s  W  lum=198.7
+   40- 53s  B  lum=28.8
+   54- 60s  W  lum=198.8
+   61- 70s  B  lum=28.2
+   71- 77s  W  lum=206.1
+   78-112s  B  lum=36.1
+  113-124s  W  lum=226.9
+  125-127s  m  lum=63.3
+  128-136s  B  lum=39.5
+top 20 frame-diff jumps (between s and s+1):
+    3->  4s  diff=54.2  lum 19->63
+    4->  5s  diff=45.0  lum 63->76
+    5->  6s  diff=55.9  lum 76->88
+    6->  7s  diff=51.1  lum 88->60
+    7->  8s  diff=68.1  lum 60->50
+   12-> 13s  diff=51.6  lum 26->71
+   14-> 15s  diff=55.8  lum 75->30
+   20-> 21s  diff=139.7  lum 33->164
+   26-> 27s  diff=50.2  lum 194->236
+   32-> 33s  diff=52.6  lum 219->182
+   35-> 36s  diff=51.8  lum 185->180
+   39-> 40s  diff=161.3  lum 185->26
+   53-> 54s  diff=165.8  lum 30->193
+   60-> 61s  diff=173.1  lum 196->25
+   70-> 71s  diff=155.3  lum 35->188
+   71-> 72s  diff=50.6  lum 188->221
+   77-> 78s  diff=177.8  lum 196->26
+  112->113s  diff=203.9  lum 32->235
+  124->125s  diff=184.4  lum 235->62
+  127->128s  diff=43.5  lum 66->41
+median diff: 11.98  mean diff: 26.01

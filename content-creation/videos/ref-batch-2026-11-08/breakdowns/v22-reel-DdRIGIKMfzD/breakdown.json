@@ -1,0 +1,624 @@
+{
+ "video": {
+  "file": "reel-DdRIGIKMfzD.mp4",
+  "source": "Instagram @asylum_decoded",
+  "duration_s": 74.35,
+  "size": "1916x1078",
+  "fps": 60,
+  "codec": "VP9",
+  "aspect": "16:9 landscape",
+  "likes": 77612,
+  "comments": 160
+ },
+ "method": "MANUAL FALLBACK: rea-video decompose OOM-killed (exit 137) after 1h56m in the sample-collection loop (79 shots detected, packaging OCR completed); manual frame-by-frame breakdown instead. 1fps frames (74), ffmpeg scdet cuts, whisper-tiny transcription with word timings, numpy/scipy audio forensics, thresholded glyph measurement.",
+ "cuts": {
+  "raw_scdet_hits": 69,
+  "merged_cuts": 52,
+  "shots": 53,
+  "cuts_per_min": 42.0,
+  "mean_shot_s": 1.4,
+  "median_shot_s": 1.18,
+  "min_shot_s": 0.33,
+  "max_shot_s": 3.95,
+  "note": "rea-video detected 79 shots (over-segmentation of flash frames); merged scdet clusters <0.30s apart"
+ },
+ "shots": [
+  {
+   "id": "shot_01",
+   "start": 0.0,
+   "end": 1.17,
+   "dur": 1.17,
+   "frame": "manual-frames/f001.jpg",
+   "label": "live_action",
+   "description": "Jensen Huang keynote, black stage, caption 'Nvidia'",
+   "still": "shots/shot_01.jpg"
+  },
+  {
+   "id": "shot_02",
+   "start": 1.17,
+   "end": 1.58,
+   "dur": 0.42,
+   "frame": "manual-frames/f002.jpg",
+   "label": "live_action",
+   "description": "Jensen walking stage, caption '86X'",
+   "still": "shots/shot_02.jpg"
+  },
+  {
+   "id": "shot_03",
+   "start": 1.58,
+   "end": 2.08,
+   "dur": 0.5,
+   "frame": "manual-frames/f002.jpg",
+   "label": "live_action",
+   "description": "Jensen close, caption word (inferred 'times')",
+   "still": "shots/shot_03.jpg"
+  },
+  {
+   "id": "shot_04",
+   "start": 2.08,
+   "end": 2.92,
+   "dur": 0.83,
+   "frame": "manual-frames/f003.jpg",
+   "label": "live_action",
+   "description": "Jensen, caption 'revenue'",
+   "still": "shots/shot_04.jpg"
+  },
+  {
+   "id": "shot_05",
+   "start": 2.92,
+   "end": 4.92,
+   "dur": 2.0,
+   "frame": "manual-frames/f004.jpg",
+   "label": "live_action",
+   "description": "Jensen holding chip, caption 'chips'",
+   "still": "shots/shot_05.jpg"
+  },
+  {
+   "id": "shot_06",
+   "start": 4.92,
+   "end": 5.72,
+   "dur": 0.8,
+   "frame": "manual-frames/f006.jpg",
+   "label": "composite",
+   "description": "Top-down desk: marble, clipboard, notebook 'AI MODELS PEOPLE POSSIBILITIES', plant, laptop, magazine 'The Next Chapter in AI'",
+   "still": "shots/shot_06.jpg"
+  },
+  {
+   "id": "shot_07",
+   "start": 5.72,
+   "end": 9.1,
+   "dur": 3.38,
+   "frame": "manual-frames/f008.jpg",
+   "label": "composite",
+   "description": "Document close-up: count-up $12,80,65,22,050 -> $12,90,00,00,000, green VERIFIED stamp, Jensen Huang signature, OCT 2025",
+   "still": "shots/shot_07.jpg"
+  },
+  {
+   "id": "shot_08",
+   "start": 9.1,
+   "end": 10.83,
+   "dur": 1.73,
+   "frame": "manual-frames/f010.jpg",
+   "label": "code_render",
+   "description": "White card 'Started in' -> giant 'in 2016.' panning",
+   "still": "shots/shot_08.jpg"
+  },
+  {
+   "id": "shot_09",
+   "start": 10.83,
+   "end": 11.83,
+   "dur": 1.0,
+   "frame": "manual-frames/f012.jpg",
+   "label": "code_render",
+   "description": "Giant 'in 2016.' continues panning",
+   "still": "shots/shot_09.jpg"
+  },
+  {
+   "id": "shot_10",
+   "start": 11.83,
+   "end": 13.47,
+   "dur": 1.63,
+   "frame": "manual-frames/f013.jpg",
+   "label": "screen_capture",
+   "description": "Dark UI screen recording: file upload 'Drop your files here'",
+   "still": "shots/shot_10.jpg"
+  },
+  {
+   "id": "shot_11",
+   "start": 13.47,
+   "end": 14.17,
+   "dur": 0.7,
+   "frame": "manual-frames/f014.jpg",
+   "label": "screen_capture",
+   "description": "Dark UI: 'Files uploaded'",
+   "still": "shots/shot_11.jpg"
+  },
+  {
+   "id": "shot_12",
+   "start": 14.17,
+   "end": 15.05,
+   "dur": 0.88,
+   "frame": "manual-frames/f015.jpg",
+   "label": "code_render",
+   "description": "GitHub mark fades in on dark",
+   "still": "shots/shot_12.jpg"
+  },
+  {
+   "id": "shot_13",
+   "start": 15.05,
+   "end": 16.85,
+   "dur": 1.8,
+   "frame": "manual-frames/f016.jpg",
+   "label": "screen_capture",
+   "description": "Hugging Face model list screen recording, '2 million models'",
+   "still": "shots/shot_13.jpg"
+  },
+  {
+   "id": "shot_14",
+   "start": 16.85,
+   "end": 19.73,
+   "dur": 2.88,
+   "frame": "manual-frames/f019.jpg",
+   "label": "code_render",
+   "description": "White cards: 'And here's why this' -> 'And here's why this deal is insane.'",
+   "still": "shots/shot_14.jpg"
+  },
+  {
+   "id": "shot_15",
+   "start": 19.73,
+   "end": 21.97,
+   "dur": 2.23,
+   "frame": "manual-frames/f021.jpg",
+   "label": "code_render",
+   "description": "Giant 'in 2023' panning",
+   "still": "shots/shot_15.jpg"
+  },
+  {
+   "id": "shot_16",
+   "start": 21.97,
+   "end": 23.48,
+   "dur": 1.52,
+   "frame": "manual-frames/f023.jpg",
+   "label": "screen_capture",
+   "description": "The Verge headline screenshot, '$4' blue highlight, rest blurred, Aug 24 2023",
+   "still": "shots/shot_16.jpg"
+  },
+  {
+   "id": "shot_17",
+   "start": 23.48,
+   "end": 24.15,
+   "dur": 0.67,
+   "frame": "manual-frames/f024.jpg",
+   "label": "code_render",
+   "description": "Google 'G' logo node on cream grid",
+   "still": "shots/shot_17.jpg"
+  },
+  {
+   "id": "shot_18",
+   "start": 24.15,
+   "end": 25.13,
+   "dur": 0.98,
+   "frame": "manual-frames/f025.jpg",
+   "label": "code_render",
+   "description": "NVIDIA eye logo node on cream grid",
+   "still": "shots/shot_18.jpg"
+  },
+  {
+   "id": "shot_19",
+   "start": 25.13,
+   "end": 25.97,
+   "dur": 0.83,
+   "frame": "manual-frames/f026.jpg",
+   "label": "code_render",
+   "description": "Node diagram: Hugging Face centre, Google/Microsoft/NVIDIA nodes",
+   "still": "shots/shot_19.jpg"
+  },
+  {
+   "id": "shot_20",
+   "start": 25.97,
+   "end": 27.22,
+   "dur": 1.25,
+   "frame": "manual-frames/f027.jpg",
+   "label": "code_render",
+   "description": "White card 'Then last year,'",
+   "still": "shots/shot_20.jpg"
+  },
+  {
+   "id": "shot_21",
+   "start": 27.22,
+   "end": 27.88,
+   "dur": 0.67,
+   "frame": "manual-frames/f028.jpg",
+   "label": "composite",
+   "description": "Cartoon-sky table scene: hooded figure, face = black circle + Hugging Face logo",
+   "still": "shots/shot_21.jpg"
+  },
+  {
+   "id": "shot_22",
+   "start": 27.88,
+   "end": 31.17,
+   "dur": 3.28,
+   "frame": "manual-frames/f030.jpg",
+   "label": "composite",
+   "description": "POV clipboard 'INVESTMENT PROPOSAL $500 million / $7 billion', slow push-in",
+   "still": "shots/shot_22.jpg"
+  },
+  {
+   "id": "shot_23",
+   "start": 31.17,
+   "end": 32.8,
+   "dur": 1.63,
+   "frame": "manual-frames/f032.jpg",
+   "label": "composite",
+   "description": "Hugging Face figure, palm out, captions 'said.' / 'No.'",
+   "still": "shots/shot_23.jpg"
+  },
+  {
+   "id": "shot_24",
+   "start": 32.8,
+   "end": 34.13,
+   "dur": 1.33,
+   "frame": "manual-frames/f034.jpg",
+   "label": "code_render",
+   "description": "White card 'Now, months'",
+   "still": "shots/shot_24.jpg"
+  },
+  {
+   "id": "shot_25",
+   "start": 34.13,
+   "end": 35.38,
+   "dur": 1.25,
+   "frame": "manual-frames/f035.jpg",
+   "label": "composite",
+   "description": "Two logo-face figures (NVIDIA eye vs Hugging Face) in office with skyline",
+   "still": "shots/shot_25.jpg"
+  },
+  {
+   "id": "shot_26",
+   "start": 35.38,
+   "end": 37.63,
+   "dur": 2.25,
+   "frame": "manual-frames/f037.jpg",
+   "label": "composite",
+   "description": "Clipboard close-up: 'NVIDIA is back offering $12.9 billion.' yellow highlighter, slow push-in",
+   "still": "shots/shot_26.jpg"
+  },
+  {
+   "id": "shot_27",
+   "start": 37.63,
+   "end": 39.72,
+   "dur": 2.08,
+   "frame": "manual-frames/f039.jpg",
+   "label": "code_render",
+   "description": "White card 'Why would they do that?'",
+   "still": "shots/shot_27.jpg"
+  },
+  {
+   "id": "shot_28",
+   "start": 39.72,
+   "end": 42.8,
+   "dur": 3.08,
+   "frame": "manual-frames/f042.jpg",
+   "label": "screen_capture",
+   "description": "Hugging Face Spaces UI screen recording ('about / It's / survival')",
+   "still": "shots/shot_28.jpg"
+  },
+  {
+   "id": "shot_29",
+   "start": 42.8,
+   "end": 43.55,
+   "dur": 0.75,
+   "frame": "manual-frames/f044.jpg",
+   "label": "code_render",
+   "description": "White card 'Right now,'",
+   "still": "shots/shot_29.jpg"
+  },
+  {
+   "id": "shot_30",
+   "start": 43.55,
+   "end": 44.63,
+   "dur": 1.08,
+   "frame": "manual-frames/f045.jpg",
+   "label": "code_render",
+   "description": "OpenAI logo on black card",
+   "still": "shots/shot_30.jpg"
+  },
+  {
+   "id": "shot_31",
+   "start": 44.63,
+   "end": 46.55,
+   "dur": 1.92,
+   "frame": "manual-frames/f046.jpg",
+   "label": "live_action",
+   "description": "Google Gemini phone commercial (hand + Pixel, 'Press to imagine')",
+   "still": "shots/shot_31.jpg"
+  },
+  {
+   "id": "shot_32",
+   "start": 46.55,
+   "end": 47.05,
+   "dur": 0.5,
+   "frame": "manual-frames/f047.jpg",
+   "label": "live_action",
+   "description": "Chip macro close-up, caption 'chips'",
+   "still": "shots/shot_32.jpg"
+  },
+  {
+   "id": "shot_33",
+   "start": 47.05,
+   "end": 47.8,
+   "dur": 0.75,
+   "frame": "manual-frames/f048.jpg",
+   "label": "live_action",
+   "description": "Jensen with laptop on stage, caption 'Nvidia.'",
+   "still": "shots/shot_33.jpg"
+  },
+  {
+   "id": "shot_34",
+   "start": 47.8,
+   "end": 48.8,
+   "dur": 1.0,
+   "frame": "manual-frames/f049.jpg",
+   "label": "composite",
+   "description": "NVIDIA-eye figure in library, caption 'Nvidia'",
+   "still": "shots/shot_34.jpg"
+  },
+  {
+   "id": "shot_35",
+   "start": 48.8,
+   "end": 49.88,
+   "dur": 1.08,
+   "frame": "manual-frames/f050.jpg",
+   "label": "composite",
+   "description": "NVIDIA-eye figure holds white Hugging Face circle, caption 'Face,'",
+   "still": "shots/shot_35.jpg"
+  },
+  {
+   "id": "shot_36",
+   "start": 49.88,
+   "end": 50.92,
+   "dur": 1.03,
+   "frame": "manual-frames/f051.jpg",
+   "label": "live_action",
+   "description": "CNBC news clip: OpenAI CEO speaks to CNBC",
+   "still": "shots/shot_36.jpg"
+  },
+  {
+   "id": "shot_37",
+   "start": 50.92,
+   "end": 52.47,
+   "dur": 1.55,
+   "frame": "manual-frames/f052.jpg",
+   "label": "live_action",
+   "description": "Jensen on blue stage, captions 'Nvidia' / 'wins.'",
+   "still": "shots/shot_37.jpg"
+  },
+  {
+   "id": "shot_38",
+   "start": 52.47,
+   "end": 54.05,
+   "dur": 1.58,
+   "frame": "manual-frames/f054.jpg",
+   "label": "live_action",
+   "description": "Jensen dark stage, caption 'not an'",
+   "still": "shots/shot_38.jpg"
+  },
+  {
+   "id": "shot_39",
+   "start": 54.05,
+   "end": 54.38,
+   "dur": 0.33,
+   "frame": "manual-frames/f055.jpg",
+   "label": "live_action",
+   "description": "Flash cut: Jensen garden, caption 'it's'",
+   "still": "shots/shot_39.jpg"
+  },
+  {
+   "id": "shot_40",
+   "start": 54.38,
+   "end": 54.8,
+   "dur": 0.42,
+   "frame": "manual-frames/f055.jpg",
+   "label": "live_action",
+   "description": "Flash cut: Jensen stage, caption 'insurance.'",
+   "still": "shots/shot_40.jpg"
+  },
+  {
+   "id": "shot_41",
+   "start": 54.8,
+   "end": 55.63,
+   "dur": 0.83,
+   "frame": "manual-frames/f056.jpg",
+   "label": "live_action",
+   "description": "Jensen stage continues, 'insurance.'",
+   "still": "shots/shot_41.jpg"
+  },
+  {
+   "id": "shot_42",
+   "start": 55.63,
+   "end": 56.55,
+   "dur": 0.92,
+   "frame": "manual-frames/f057.jpg",
+   "label": "live_action",
+   "description": "Jensen stage, Microsoft logo visible in background",
+   "still": "shots/shot_42.jpg"
+  },
+  {
+   "id": "shot_43",
+   "start": 56.55,
+   "end": 57.95,
+   "dur": 1.4,
+   "frame": "manual-frames/f058.jpg",
+   "label": "composite",
+   "description": "Clipboard 'cheap.' $500 million / $7 billion, caption 'cheap,' overlaid",
+   "still": "shots/shot_43.jpg"
+  },
+  {
+   "id": "shot_44",
+   "start": 57.95,
+   "end": 59.13,
+   "dur": 1.18,
+   "frame": "manual-frames/f059.jpg",
+   "label": "composite",
+   "description": "Hugging Face figure, palm out, caption 'rejected.'",
+   "still": "shots/shot_44.jpg"
+  },
+  {
+   "id": "shot_45",
+   "start": 59.13,
+   "end": 59.55,
+   "dur": 0.42,
+   "frame": "manual-frames/f060.jpg",
+   "label": "screen_capture",
+   "description": "Hugging Face Spaces UI, caption 'forced'",
+   "still": "shots/shot_45.jpg"
+  },
+  {
+   "id": "shot_46",
+   "start": 59.55,
+   "end": 61.05,
+   "dur": 1.5,
+   "frame": "manual-frames/f061.jpg",
+   "label": "screen_capture",
+   "description": "Hugging Face Spaces UI, 'entire H3-World' / 'ecosystem'",
+   "still": "shots/shot_46.jpg"
+  },
+  {
+   "id": "shot_47",
+   "start": 61.05,
+   "end": 62.63,
+   "dur": 1.58,
+   "frame": "manual-frames/f062.jpg",
+   "label": "screen_capture",
+   "description": "Hugging Face Spaces UI continues, 'ecosystem'",
+   "still": "shots/shot_47.jpg"
+  },
+  {
+   "id": "shot_48",
+   "start": 62.63,
+   "end": 64.88,
+   "dur": 2.25,
+   "frame": "manual-frames/f064.jpg",
+   "label": "code_render",
+   "description": "Giant 'billion.' on white, panning",
+   "still": "shots/shot_48.jpg"
+  },
+  {
+   "id": "shot_49",
+   "start": 64.88,
+   "end": 67.67,
+   "dur": 2.78,
+   "frame": "manual-frames/f067.jpg",
+   "label": "composite",
+   "description": "Suited Hugging Face figure, NYC skyline window, 'Question is' / 'say no again?'",
+   "still": "shots/shot_49.jpg"
+  },
+  {
+   "id": "shot_50",
+   "start": 67.67,
+   "end": 68.55,
+   "dur": 0.88,
+   "frame": "manual-frames/f069.jpg",
+   "label": "film_clip",
+   "description": "Jim Carrey typing (Bruce Almighty), letterboxed, caption 'accepted'",
+   "still": "shots/shot_50.jpg"
+  },
+  {
+   "id": "shot_51",
+   "start": 68.55,
+   "end": 70.0,
+   "dur": 1.45,
+   "frame": "manual-frames/f070.jpg",
+   "label": "film_clip",
+   "description": "Jim Carrey typing continues, caption 'this'",
+   "still": "shots/shot_51.jpg"
+  },
+  {
+   "id": "shot_52",
+   "start": 70.0,
+   "end": 70.4,
+   "dur": 0.4,
+   "frame": "manual-frames/f071.jpg",
+   "label": "film_clip",
+   "description": "Vintage anime clip begins, letterboxed, caption 'proving'",
+   "still": "shots/shot_52.jpg"
+  },
+  {
+   "id": "shot_53",
+   "start": 70.4,
+   "end": 74.35,
+   "dur": 3.95,
+   "frame": "manual-frames/f073.jpg",
+   "label": "film_clip",
+   "description": "Vintage anime clip, captions 'chips / things / light' to end",
+   "still": "shots/shot_53.jpg"
+  }
+ ],
+ "audio": {
+  "voice": "male narrator, continuous, EN (whisper-tiny, lang prob 1.0)",
+  "music": "dark cinematic underscore bed, no clear beat; onset-autocorrelation best candidate ~99 BPM (acf 0.05, unreliable); key indeterminate from mixed track, weak best fit D minor (r=0.41) - to confirm",
+  "rms_db_median": -18.2,
+  "peak": 0.741,
+  "onsets_total": 213,
+  "onsets_within_0.15s_of_cut": 57,
+  "cuts_with_onset_within_0.15s": "42 of 52",
+  "sfx_note": "213 spectral-flux onsets are voice+music+SFX mixed; dedicated SFX count cannot be isolated without stems - to confirm. Audible design: whoosh/impact on cuts and on display-card entrances."
+ },
+ "transcript_source": "whisper-transcript.txt (whisper tiny, word timestamps)",
+ "typography": {
+  "caption": "white high-contrast serif italic (Playfair-Display-like), one content word at a time, centred mid-frame, cap height ~16-19%H (x-height ~8%H), no outline/pill/shadow",
+  "display": "same serif, black on white, cap height ~50-55%H, cropped by frame edges, horizontal pan",
+  "card": "same serif italic, black on white, ~12-16%H",
+  "highlight": "yellow marker box behind '$12.9 billion.' on clipboard; blue highlight behind '$4' in Verge headline",
+  "document": "black serif on paper, offer number ~11-20%H on cream highlight strip"
+ },
+ "colour": {
+  "grade": "alternating near-monochrome black/white acts (hook lum 0.17, white cards 0.64-0.71, punchline 0.14); saturation very low (0.02-0.10) except purple Spaces UI and blue cartoon sky; cool-blue cast in offer/thesis acts",
+  "palette": [
+   "#000000 black stage/cards",
+   "#FFFFFF white cards",
+   "#F5F1E8 cream paper/grid",
+   "#FFD400 yellow highlighter",
+   "#76B900 NVIDIA green",
+   "#00C853 verified-stamp green",
+   "#2E5BFF Verge blue highlight"
+  ]
+ },
+ "verdict": {
+  "mix": {
+   "live_action": "19.9% runtime (14.8s, 15 shots: Jensen keynotes, CNBC, Gemini ad, chip macro)",
+   "composite_photo_graphic_ai": "27.8% (20.7s, 12 shots: desk top-down, clipboard POVs, logo-face figures; flat cartoon sky + too-perfect desk read as AI-generated stills, hands/office/skyline photographic - judgement, moderate confidence)",
+   "code_render": "26.8% (19.9s, 14 shots: white cards, giant years, node diagram, logo cards)",
+   "screen_capture": "16.4% (12.2s, 8 shots: Hugging Face site, GitHub, Verge, Spaces UI)",
+   "film_anime_clip": "9.0% (6.7s, 4 shots: Bruce Almighty typing, vintage anime, letterboxed)"
+  },
+  "confidence": "moderate-high for the mix; the AI-image component is the uncertain part (desk/clipboard plates and cartoon sky: AI still vs staged photo undecidable from pixels alone after Instagram recompression)",
+  "not_ai_video": "This is NOT primarily an AI video. It is a mixed-media documentary explainer assembled from real footage, screen captures, staged composites and code-rendered graphics.",
+  "counts": {
+   "live_action_shots": 15,
+   "composite_shots": 12,
+   "code_render_shots": 14,
+   "screen_capture_shots": 8,
+   "film_clip_shots": 4
+  }
+ },
+ "story": {
+  "hook": "0-5s 'Nvidia is paying 86 times revenue for a company that doesn't even make chips.'",
+  "arc": "hook 0-5s -> reveal $12.9B document 5-11s -> origin 2016/GitHub analogy 11-18s -> 2023 $4.5B valuation 18-25s -> $500M/$7B offer rejected 25-32s -> $12.9B return offer 32-40s -> thesis: survival, rivals building own chips 40-49s -> 'insurance' reframe 49-56s -> 'tried to buy it cheap, got rejected' 56-64s -> question 64-68s -> twist: deal accepted 68-70s -> punchline 'light speed' over meme clips 70-74s"
+ },
+ "fact_check": {
+  "central_claim": "NVIDIA agreed to buy Hugging Face for $12.9B - VERIFIED by web search: The Information Aug 24 2026, Reuters, NVIDIA confirmation Sep 3 2026 ($12.93B = $11.9B + ~$1B retention), close expected H1 2027, DOJ inquiry Oct 28 2026",
+  "supporting": "86x multiple = $12.9B / ~$150M ARR (The Information); $4.5B Aug 2023 Series D (Verge headline genuine); $500M investment at $7B valuation turned down late 2025 (Futurum/Bloomberg); '2 million models' in video vs ~3M in late-2026 reporting - video figure is older/rounded"
+ },
+ "strength": "storytelling",
+ "strength_evidence": "Hook states the absurd multiple in 5s; the offer escalates $4.5B -> $7B (rejected) -> $12.9B ('almost double'); the 40s thesis flip ('isn't about a website, it's about survival') reframes the whole deal as 'insurance' (54-56s); the twist ('deal was accepted while we were making this video', 68s) lands on a meme clip; the punchline ('aren't the only things operating at light speed', 70.5-74s) pays off the chip motif from 0s.",
+ "build_rules": {
+  "framing": "16:9 landscape. Desk shots: straight top-down (90 deg), subject centred, props in all four corners (plant top-left, laptop top-right, notebook left, magazine bottom-right), dark marble. Clipboard POV: hands bottom corners holding clipboard centre-frame, subject's logo-face across the table. Logo-face figures: black circle (logo) over the head, torso centre-frame, skyline/office background.",
+  "captions": "one content word at a time, white serif italic, centred, cap height 16-19%H, appears exactly on its spoken instant, replaced by next word; function words skipped",
+  "display_type": "giant black serif on white, 50-55%H, wider than frame, slow horizontal pan with motion blur at edges, fine horizontal scanline texture inside glyphs",
+  "cut_pacing": "42 cuts/min, mean shot 1.40s, median 1.18s; longest holds are the evidence shots (clipboard 3.28s, document 3.38s, anime end 3.95s); 42/52 cuts land within 0.15s of an audio onset",
+  "music": "dark unmetered cinematic bed under continuous narration; no beat to cut to - cut on narration syllables/onsets instead",
+  "sfx": "whoosh/impact on cuts and display-card entrances (count not isolable from mixed track - to confirm)",
+  "evidence_device": "documents as proof: every money claim appears as a physical document (count-up offer, VERIFIED stamp, clipboard proposal, Verge headline) before the narrator states it"
+ }
+}

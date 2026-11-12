@@ -1,0 +1,10 @@
+name: local_theme_factory
+title: Local theme factory
+description: Toolkit for styling artifacts with a theme. 10 pre-set professional themes with colors/fonts to apply to any artifact (slides, docs, HTML pages), or generate a new theme on-the-fly.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

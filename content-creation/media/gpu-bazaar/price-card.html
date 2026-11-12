@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 675px; background: #0a0a0f; display: flex; align-items: center; justify-content: center; font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+  .card { width: 1080px; }
+  h1 { color: #fff; font-size: 44px; font-weight: 800; text-align: center; margin-bottom: 8px; letter-spacing: -0.5px; }
+  .sub { color: #8b8b9e; font-size: 22px; text-align: center; margin-bottom: 44px; }
+  .rows { display: flex; flex-direction: column; gap: 18px; }
+  .row { display: flex; align-items: center; background: #14141c; border: 1px solid #262633; border-radius: 16px; padding: 24px 32px; }
+  .row .label { color: #c9c9d6; font-size: 24px; font-weight: 600; flex: 1; }
+  .row .price { font-size: 40px; font-weight: 800; }
+  .row.cheap .price { color: #4ade80; }
+  .row.mid .price { color: #fbbf24; }
+  .row.exp .price { color: #f87171; }
+  .row .per { color: #8b8b9e; font-size: 20px; margin-left: 8px; font-weight: 400; }
+  .foot { color: #5b5b6e; font-size: 18px; text-align: center; margin-top: 36px; }
+  .foot b { color: #a5a5b8; }
+</style></head>
+<body>
+<div class="card">
+  <h1>Same GPU. 45x price difference.</h1>
+  <div class="sub">8x NVIDIA B300 &mdash; hourly rental, October 2026</div>
+  <div class="rows">
+    <div class="row cheap"><div class="label">IndiaAI pool <span style="color:#5b5b6e;font-weight:400">(subsidized)</span></div><div class="price">&lt;&#8377;100<span class="per">/hr</span></div></div>
+    <div class="row mid"><div class="label">Modal <span style="color:#5b5b6e;font-weight:400">(global neocloud)</span></div><div class="price">~$57<span class="per">/hr</span></div></div>
+    <div class="row exp"><div class="label">Cyfuture AI <span style="color:#5b5b6e;font-weight:400">(India cloud)</span></div><div class="price">&#8377;4,560<span class="per">/hr</span></div></div>
+  </div>
+  <div class="foot">Sources: <b>Cyfuture AI</b> published pricing &middot; <b>Modal</b> Sept 2026 rates &middot; <b>PIB / IndiaAI</b> factsheet &middot; @AbhiAbhyyy559</div>
+</div>
+</body></html>

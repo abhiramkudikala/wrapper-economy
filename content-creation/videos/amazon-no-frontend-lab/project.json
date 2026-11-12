@@ -1,0 +1,17 @@
+{
+ "assumptions": [],
+ "decisions": [
+  "Batch order (his order 'All four, in order' 2026-11-09 02:56 IST + blessing 'you have the skills, you can take the decisions on your own' voice note upload-41 02:58 IST): Ecosystem -> Amazon -> China power/space -> US pause vs China AGI -> labs' election spending. Amazon built to FINAL, no Gate B stop.",
+  "Script LOCKED (Gate A draft, 177 words, hook 77.8 STRONG): 'You think Amazon lost. It owns the track.'",
+  "VO is Kokoro af_heart placeholder (71.09s, 177 words); his own voice is the plan for finals.",
+  "Style: v21 person/company special (cinematic documentary) + v20 speedy_devv elements. Real S-1 cover screenshot from SEC EDGAR (CIK 2130357, filed Oct 26, 2026) as the document-as-evidence shot.",
+  "Hero-object rule applied throughout (his permanent rule from the midterms feedback, 2026-11-09): every hero object is a real photo/PNG \u2014 Spheres (a01), Trainium2 chip official AWS press render (a02), S-1 cover (e01). Code graphics only for diagrams (track, shelf, circle, debt bars).",
+  "a04 fulfillment center is a stand-in for Amazon's physical footprint, never captioned as Rainier (no public Rainier photo). No Bedrock console screenshot in the public domain \u2014 shelf is a code-rendered diagram.",
+  "Pattern interrupt at S11, 37.44s (52%): stage flip white->dark + zoom punch + hit on 'stranger.'",
+  "QA PASS 2026-11-09: final.mp4 71.20s, md5 d3d3f1a7750e5ecb2a217b0f989a0874; loudness -14.09 LUFS / TP -1.51 dB; sync 35/35; transcript ratio 0.906 (whisper artifacts only). Fix loop 1: VO compressed before mix (raw Kokoro crest factor clipped the first loudnorm pass, TP +3.32 dB)."
+ ],
+ "name": "Why Amazon Doesn't Have a Singular Front-End AI Lab",
+ "slug": "amazon-no-frontend-lab",
+ "stage": "done",
+ "title": "Why Amazon Doesn't Have a Singular Front-End AI Lab"
+}

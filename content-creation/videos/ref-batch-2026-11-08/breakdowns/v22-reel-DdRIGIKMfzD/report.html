@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>v22 — @asylum_decoded: NVIDIA buys Hugging Face for $12.9B — breakdown</title>
+<style>
+body{font-family:Georgia,serif;max-width:980px;margin:40px auto;padding:0 24px;color:#111;line-height:1.55;background:#fff}
+h1{font-size:28px;line-height:1.25}h2{font-size:20px;border-bottom:2px solid #111;padding-bottom:4px;margin-top:36px}
+h3{font-size:16px;margin-top:24px}
+.strength{background:#FFF7CC;border:2px solid #FFD400;padding:16px 20px;font-size:18px}
+.method{background:#F2F2F2;padding:12px 16px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}
+th,td{border:1px solid #ccc;padding:5px 8px;text-align:left;vertical-align:top}
+th{background:#111;color:#fff}
+code{background:#eee;padding:1px 5px;font-size:13px}
+.meta{color:#555;font-size:14px}
+.tag{display:inline-block;background:#111;color:#fff;padding:2px 8px;font-size:12px;border-radius:10px;margin-right:4px}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid #999;vertical-align:middle;margin-right:4px}
+footer{color:#777;font-size:13px;margin-top:40px;border-top:1px solid #ccc;padding-top:12px}
+</style></head><body>
+<h1>v22 — @asylum_decoded: “NVIDIA buys Hugging Face for $12.9B” — breakdown</h1>
+<p class="meta">reel-DdRIGIKMfzD.mp4 · 74.35 s · 1916×1078 · <b>16:9 LANDSCAPE</b> · 60 fps · VP9 · 77,612 likes · 160 comments · Instagram @asylum_decoded</p>
+<p>NVIDIA's $12.9B acquisition of Hugging Face — $4.5B valuation (2023) → $500M/$7B offer rejected (late 2025) → $12.9B return offer, framed as “insurance” against OpenAI / Anthropic / Google building their own chips. Ends on the twist that the deal was accepted while the video was being made.</p>
+
+<div class="strength"><b>SINGLE BIGGEST STRENGTH: STORYTELLING.</b> Hook states the absurd multiple in 5 s (“86 times revenue for a company that doesn't even make chips”); the offer escalates $4.5B → $7B (rejected) → $12.9B (“almost double”); the 40 s thesis flip (“isn't about a website, it's about survival”) reframes the deal as “insurance” (54–56 s); the twist (“deal was accepted while we were making this video”, 68 s) lands on a meme clip; the punchline (“aren't the only things operating at light speed”, 70.5–74 s) pays off the chip motif from second 0. The story is also true and sourced — the facts are genuinely dramatic, so the video never has to invent stakes.</div>
+
+<h2>Method — read first</h2>
+<div class="method"><b>rea-video FAILED: manual fallback.</b> <code>rea-video decompose --no-stems --workers 1</code> ran 1 h 56 m (79 shots detected, packaging OCR completed) and was <b>OOM-killed (exit 137)</b> in the sample-collection loop, which holds all 79 shots' frames in RAM while ~7 sibling decomposes ran on the same 7.7 GB machine. A retry would face the same deterministic memory growth plus the same contention, so the manual breakdown was done instead: 1 fps frames (74), ffmpeg scdet cuts, Whisper-tiny transcription with word timings, numpy/scipy audio forensics, thresholded glyph measurement. Whisper-small was also OOM-killed; Whisper-tiny succeeded.</div>
+
+<h2>Structure / arc</h2>
+<table><tr><th>Beat</th><th>Time</th><th>What happens</th></tr>
+<tr><td>Hook</td><td>0.0–4.7</td><td>Jensen keynote, captions “Nvidia / 86X / revenue / chips”: 86× revenue, no chips</td></tr>
+<tr><td>Reveal</td><td>4.9–10.5</td><td>Top-down desk → document close-up, number counts up to $12,90,00,00,000, VERIFIED stamp</td></tr>
+<tr><td>Origin</td><td>10.8–18.4</td><td>White cards “Started in / in 2016.” → screen recs: upload UI, GitHub, “2 million models”</td></tr>
+<tr><td>2023 valuation</td><td>18.6–24.7</td><td>Giant “2023” → Verge headline “$4.5 billion valuation” → Google/Microsoft/NVIDIA invested (node diagram)</td></tr>
+<tr><td>First offer</td><td>24.7–32.4</td><td>“Then last year,” → cartoon-sky table, clipboard “$500 million / $7 billion” → HF: “No.”</td></tr>
+<tr><td>Return offer</td><td>32.9–39.6</td><td>“Now, months later” → clipboard “$12.9 billion.” (yellow highlight) → “Almost double. Why would they do that?”</td></tr>
+<tr><td>Thesis</td><td>39.7–48.8</td><td>“Isn't about a website. It's about survival.” → Spaces UI → OpenAI/Anthropic/Google building own chips “to kill Nvidia”</td></tr>
+<tr><td>Insurance</td><td>48.8–56.1</td><td>“If Nvidia owns Hugging Face, even if OpenAI wins, Nvidia still wins.” → “Not an acquisition. It's insurance.” (rapid Jensen cuts)</td></tr>
+<tr><td>Rejection cost</td><td>56.6–64.3</td><td>“Tried to buy it cheap, got rejected.” → Spaces UI “forced to buy the entire open source AI ecosystem for $12.9 billion.” → giant “billion.”</td></tr>
+<tr><td>Question</td><td>64.8–67.6</td><td>Suited HF figure, skyline: “Question is, will Hugging Face say no again?”</td></tr>
+<tr><td>Twist</td><td>68.0–70.3</td><td>“The deal was accepted while we were making this video.” — Jim Carrey typing (Bruce Almighty)</td></tr>
+<tr><td>Punchline</td><td>70.5–74.1</td><td>“Proving Nvidia's AI chips aren't the only things operating at light speed.” — vintage anime clip</td></tr>
+</table>
+
+<h2>Shot-by-shot (53 shots, merged scdet)</h2>
+<table><tr><th>#</th><th>Time</th><th>Dur</th><th>Label</th><th>Content</th></tr>
+<tr><td>01</td><td>0.00–1.17</td><td>1.17</td><td>live</td><td>Jensen keynote, black stage, caption “Nvidia”</td></tr>
+<tr><td>02</td><td>1.17–1.58</td><td>0.42</td><td>live</td><td>Jensen walking stage, caption “86X”</td></tr>
+<tr><td>03</td><td>1.58–2.08</td><td>0.50</td><td>live</td><td>Jensen close (caption word inferred)</td></tr>
+<tr><td>04</td><td>2.08–2.92</td><td>0.83</td><td>live</td><td>Jensen, caption “revenue”</td></tr>
+<tr><td>05</td><td>2.92–4.92</td><td>2.00</td><td>live</td><td>Jensen holding chip, caption “chips”</td></tr>
+<tr><td>06</td><td>4.92–5.72</td><td>0.80</td><td>composite</td><td>Top-down desk: marble, clipboard, notebook “AI MODELS PEOPLE POSSIBILITIES”, plant, laptop, magazine “The Next Chapter in AI”</td></tr>
+<tr><td>07</td><td>5.72–9.10</td><td>3.38</td><td>composite</td><td>Document close-up: count-up $12,80,65,22,050 → $12,90,00,00,000, green VERIFIED stamp, Jensen Huang signature, OCT 2025</td></tr>
+<tr><td>08</td><td>9.10–10.83</td><td>1.73</td><td>code</td><td>White card “Started in” → giant “in 2016.” panning</td></tr>
+<tr><td>09</td><td>10.83–11.83</td><td>1.00</td><td>code</td><td>Giant “in 2016.” continues panning</td></tr>
+<tr><td>10</td><td>11.83–13.47</td><td>1.63</td><td>screen</td><td>Dark UI screen rec: file upload “Drop your files here”</td></tr>
+<tr><td>11</td><td>13.47–14.17</td><td>0.70</td><td>screen</td><td>Dark UI: “Files uploaded”</td></tr>
+<tr><td>12</td><td>14.17–15.05</td><td>0.88</td><td>code</td><td>GitHub mark fades in on dark</td></tr>
+<tr><td>13</td><td>15.05–16.85</td><td>1.80</td><td>screen</td><td>Hugging Face model list screen rec, “2 million models”</td></tr>
+<tr><td>14</td><td>16.85–19.73</td><td>2.88</td><td>code</td><td>White cards: “And here's why this” → “And here's why this deal is insane.”</td></tr>
+<tr><td>15</td><td>19.73–21.97</td><td>2.23</td><td>code</td><td>Giant “in 2023” panning</td></tr>
+<tr><td>16</td><td>21.97–23.48</td><td>1.52</td><td>screen</td><td>The Verge headline, “$4” blue highlight, rest blurred, Aug 24 2023</td></tr>
+<tr><td>17</td><td>23.48–24.15</td><td>0.67</td><td>code</td><td>Google “G” logo node on cream grid</td></tr>
+<tr><td>18</td><td>24.15–25.13</td><td>0.98</td><td>code</td><td>NVIDIA eye logo node on cream grid</td></tr>
+<tr><td>19</td><td>25.13–25.97</td><td>0.83</td><td>code</td><td>Node diagram: HF centre, Google/Microsoft/NVIDIA nodes</td></tr>
+<tr><td>20</td><td>25.97–27.22</td><td>1.25</td><td>code</td><td>White card “Then last year,”</td></tr>
+<tr><td>21</td><td>27.22–27.88</td><td>0.67</td><td>composite</td><td>Cartoon-sky table scene: hooded figure, face = black circle + HF logo</td></tr>
+<tr><td>22</td><td>27.88–31.17</td><td>3.28</td><td>composite</td><td>POV clipboard “INVESTMENT PROPOSAL $500 million / $7 billion”, slow push-in</td></tr>
+<tr><td>23</td><td>31.17–32.80</td><td>1.63</td><td>composite</td><td>HF figure, palm out, captions “said.” / “No.”</td></tr>
+<tr><td>24</td><td>32.80–34.13</td><td>1.33</td><td>code</td><td>White card “Now, months”</td></tr>
+<tr><td>25</td><td>34.13–35.38</td><td>1.25</td><td>composite</td><td>Two logo-face figures (NVIDIA eye vs HF) in office with skyline</td></tr>
+<tr><td>26</td><td>35.38–37.63</td><td>2.25</td><td>composite</td><td>Clipboard: “NVIDIA is back offering $12.9 billion.” yellow highlighter, slow push-in</td></tr>
+<tr><td>27</td><td>37.63–39.72</td><td>2.08</td><td>code</td><td>White card “Why would they do that?”</td></tr>
+<tr><td>28</td><td>39.72–42.80</td><td>3.08</td><td>screen</td><td>HF Spaces UI screen rec (“about / It's / survival”)</td></tr>
+<tr><td>29</td><td>42.80–43.55</td><td>0.75</td><td>code</td><td>White card “Right now,”</td></tr>
+<tr><td>30</td><td>43.55–44.63</td><td>1.08</td><td>code</td><td>OpenAI logo on black card</td></tr>
+<tr><td>31</td><td>44.63–46.55</td><td>1.92</td><td>live</td><td>Google Gemini phone commercial (hand + Pixel, “Press to imagine”)</td></tr>
+<tr><td>32</td><td>46.55–47.05</td><td>0.50</td><td>live</td><td>Chip macro close-up, caption “chips”</td></tr>
+<tr><td>33</td><td>47.05–47.80</td><td>0.75</td><td>live</td><td>Jensen with laptop on stage, caption “Nvidia.”</td></tr>
+<tr><td>34</td><td>47.80–48.80</td><td>1.00</td><td>composite</td><td>NVIDIA-eye figure in library, caption “Nvidia”</td></tr>
+<tr><td>35</td><td>48.80–49.88</td><td>1.08</td><td>composite</td><td>NVIDIA-eye figure holds white HF circle, caption “Face,”</td></tr>
+<tr><td>36</td><td>49.88–50.92</td><td>1.03</td><td>live</td><td>CNBC news clip: OpenAI CEO speaks to CNBC</td></tr>
+<tr><td>37</td><td>50.92–52.47</td><td>1.55</td><td>live</td><td>Jensen on blue stage, captions “Nvidia” / “wins.”</td></tr>
+<tr><td>38</td><td>52.47–54.05</td><td>1.58</td><td>live</td><td>Jensen dark stage, caption “not an”</td></tr>
+<tr><td>39</td><td>54.05–54.38</td><td>0.33</td><td>live</td><td>Flash cut: Jensen garden, caption “it's”</td></tr>
+<tr><td>40</td><td>54.38–54.80</td><td>0.42</td><td>live</td><td>Flash cut: Jensen stage, caption “insurance.”</td></tr>
+<tr><td>41</td><td>54.80–55.63</td><td>0.83</td><td>live</td><td>Jensen stage continues, “insurance.”</td></tr>
+<tr><td>42</td><td>55.63–56.55</td><td>0.92</td><td>live</td><td>Jensen stage, Microsoft logo in background</td></tr>
+<tr><td>43</td><td>56.55–57.95</td><td>1.40</td><td>composite</td><td>Clipboard “cheap.” $500m / $7b, caption “cheap,” overlaid</td></tr>
+<tr><td>44</td><td>57.95–59.13</td><td>1.18</td><td>composite</td><td>HF figure, palm out, caption “rejected.”</td></tr>
+<tr><td>45</td><td>59.13–59.55</td><td>0.42</td><td>screen</td><td>HF Spaces UI, caption “forced”</td></tr>
+<tr><td>46</td><td>59.55–61.05</td><td>1.50</td><td>screen</td><td>HF Spaces UI, “entire H3-World” / “ecosystem”</td></tr>
+<tr><td>47</td><td>61.05–62.63</td><td>1.58</td><td>screen</td><td>HF Spaces UI continues, “ecosystem”</td></tr>
+<tr><td>48</td><td>62.63–64.88</td><td>2.25</td><td>code</td><td>Giant “billion.” on white, panning</td></tr>
+<tr><td>49</td><td>64.88–67.67</td><td>2.78</td><td>composite</td><td>Suited HF figure, NYC skyline window, “Question is” / “say no again?”</td></tr>
+<tr><td>50</td><td>67.67–68.55</td><td>0.88</td><td>film</td><td>Jim Carrey typing (Bruce Almighty), letterboxed, caption “accepted”</td></tr>
+<tr><td>51</td><td>68.55–70.00</td><td>1.45</td><td>film</td><td>Jim Carrey typing continues, caption “this”</td></tr>
+<tr><td>52</td><td>70.00–70.40</td><td>0.40</td><td>film</td><td>Vintage anime clip begins, letterboxed, caption “proving”</td></tr>
+<tr><td>53</td><td>70.40–74.35</td><td>3.95</td><td>film</td><td>Vintage anime clip, captions “chips / things / light” to end</td></tr>
+</table>
+
+<h2>Landscape framing / composition (16:9)</h2>
+<p>Composed for landscape throughout — not a cropped vertical video. <b>Top-down desk (4.9–9.1 s):</b> true 90° overhead, clipboard dead centre, props in all four corners (plant top-left, laptop top-right, notebook left, magazine bottom-right), dark marble field. <b>Clipboard POV (27.9–31.2 s, 35.4–37.6 s, 56.6–58.0 s):</b> first-person hands from the bottom corners, counterpart's logo-face across the table at centre, head in the upper third — the wide frame lets hands + document + counterpart read at once; this shot would not work in 9:16. <b>Logo-face figures:</b> single figure, torso centre-frame, head replaced by a black circle carrying the company logo, against a wide office/skyline (NYC, One World Trade Center at 64.9 s). Caption word sits over the chest, never over the logo. <b>Keynote footage:</b> Jensen centre-right with negative space left; the big caption word occupies the centre over his torso. <b>White cards:</b> text wider than the frame, panning horizontally, cropped left/right by the frame edge — the pan is the motion. <b>Screen recordings:</b> desktop UIs full-width, sometimes with fake depth-of-field blur on everything except the headline (Verge, 22 s). <b>Letterboxed meme clips (67.7–74.4 s):</b> film/anime clips pillarboxed/letterboxed inside the 16:9 frame, caption word centred over the clip. <b>Text placement rule:</b> captions centre-frame, roughly vertical middle; display type centred but cropped; document text wherever the document is. Nothing sits in the lower third — no lower-third captions at all.</p>
+
+<h2>Typography (measured, % of frame height)</h2>
+<p>One typeface family throughout: a high-contrast Didone serif (Playfair-Display-like), two modes.</p>
+<table><tr><th>Element</th><th>Size (%H)</th><th>Treatment</th><th>Evidence</th></tr>
+<tr><td>Caption words (over footage)</td><td>cap height <b>16–19%H</b>, x-height ~8%H</td><td>white, italic, no outline/pill/shadow, centred mid-frame</td><td>“Nvidia” 105 px @540 = 19.4%H (f001); “revenue” x-height ~44 px = 8.2%H (f003 crop)</td></tr>
+<tr><td>Display type (years, “billion.”)</td><td><b>~50–55%H</b>, wider than frame</td><td>black on white, upright, cropped by frame edges, slow horizontal pan, motion blur at edges, fine horizontal scanline texture inside glyphs</td><td>“2016.” 297 px = 55.0%H (f011); “2023” span 270 px = 50%H (f020)</td></tr>
+<tr><td>Card phrases (“Started in”, “Right now,”)</td><td><b>12–16%H</b></td><td>black italic on white, centred</td><td>“Started in” 63 px = 11.7%H (f010); “Right now,” span 85 px = 15.7%H (f044)</td></tr>
+<tr><td>Highlighted money line</td><td><b>14–17%H</b></td><td>black on yellow marker box (clipboard); blue highlight behind “$4” (Verge)</td><td>“$12.9 billion.” 78 px = 14.4%H (f037)</td></tr>
+<tr><td>Document offer number</td><td><b>~11–20%H</b></td><td>black serif on cream highlight strip on paper</td><td>“$12,90,00,00,000” (f008); count-up 5.7–9.1 s</td></tr>
+<tr><td>Small caption words on figure shots</td><td>~6–10%H</td><td>white italic, same system, smaller</td><td>“Question is” ~32–50 px (f066)</td></tr>
+</table>
+<p>Measurement caveat: thin italic strokes + JPEG blur make thresholded masks underestimate some words; ranges combine mask measurements with direct visual reads. Display-type numbers are the solid ones.</p>
+
+<h2>Captions</h2>
+<p><b>One content word at a time</b>, white serif italic, centred. Each word appears <b>exactly on its spoken instant</b> (verified against Whisper word timings for ~25 words, e.g. “Nvidia” 0.00 s, “86” 1.14 s, “revenue” 2.30 s, “chips” 4.36 s, “said,” 31.46 s, “No.” 32.42 s, “wins.” 53.38 s, “insurance.” 55.78 s, “cheap,” 57.60 s, “rejected.” 58.26 s, “accepted” 68.54 s, “light” 73.56 s) and is replaced by the next word. <b>Function words are skipped</b> — only content words get captioned. Two-word exceptions: “not an” (54.3 s), “Question is” (64.8 s), “Right now,” (43.0 s). This is a keyword-caption system, not a transcript: roughly 1 in 3 spoken words is shown. No lower-third, no pill, no outline, no shadow.</p>
+
+<h2>B-roll / production verdict</h2>
+<table><tr><th>Source</th><th>Share</th><th>Shots</th><th>What</th></tr>
+<tr><td>Live action (real footage)</td><td>19.9% (14.8 s)</td><td>15</td><td>Jensen keynotes, CNBC clip, Gemini phone ad, chip macro</td></tr>
+<tr><td>Composite (photo + graphic + AI still)</td><td>27.8% (20.7 s)</td><td>12</td><td>Desk top-down, clipboard POVs, logo-face figures</td></tr>
+<tr><td>Code-rendered graphics</td><td>26.8% (19.9 s)</td><td>14</td><td>White cards, giant years, node diagram, logo cards</td></tr>
+<tr><td>Screen capture</td><td>16.4% (12.2 s)</td><td>8</td><td>HF site, GitHub, Verge, Spaces UI</td></tr>
+<tr><td>Film / anime clips</td><td>9.0% (6.7 s)</td><td>4</td><td>Bruce Almighty typing, vintage anime, letterboxed</td></tr>
+</table>
+<p><b>Verdict: NOT primarily an AI video.</b> A mixed-media documentary explainer. Real footage, screen captures and code-rendered cards are verifiable from the frames. The uncertain part is the <b>composite</b> layer: the desk/clipboard plates and the flat cartoon sky read as AI-generated stills (too-perfect arrangement, smooth gradient sky with no photographic grain), while the hands, office and skyline backgrounds look photographic — so the plates are composites of photo + graphic + (probably) AI imagery. <b>Judgement, moderate confidence:</b> AI stills are used as plates, not AI video — nothing deforms, flickers or warps the way AI video does; the movement is push-ins, pans and cuts over stills. After Instagram recompression, AI-still vs staged-photo is undecidable from pixels alone — to confirm would need the source assets.</p>
+<p><b>Signature devices:</b> (1) <b>Documents as evidence</b> — every money claim appears as a physical document first (count-up offer + VERIFIED stamp; clipboard proposal; Verge headline). (2) <b>Logo-face figures</b> — a black circle with the company logo over a person's head turns any stock/office photo into a “character”. (3) <b>Count-up number</b> — the offer counts up in Indian digit grouping ($12,80,65,22,050 → $12,90,00,00,000) over ~3 s; the final value lands with the stamp. (4) <b>Meme-clip punchline</b> — twist and punchline over unrelated famous clips (Jim Carrey typing = speed; vintage anime = “light speed” energy), letterboxed.</p>
+
+<h2>Cut pacing</h2>
+<p><b>52 cuts in 74.35 s = 42 cuts/min.</b> Mean shot 1.40 s, median 1.18 s, min 0.33 s, max 3.95 s. <b>Longest holds are the evidence shots:</b> document close-up 3.38 s, clipboard $500m/$7b 3.28 s, anime ending 3.95 s, Spaces UI 3.08 s — the edit slows down exactly where the viewer must read a number. <b>Fastest section:</b> 54.0–54.8 s, three Jensen cuts in 0.75 s (“not an / it's / insurance”) — a stutter-cut emphasis on the reframe. <b>Cuts land on audio onsets:</b> 42 of 52 cuts have a spectral-flux onset within 0.15 s; 57 of 213 onsets sit within 0.15 s of a cut. The edit is cut to the narration, not to a music beat (there is no beat). <b>Transitions:</b> hard cuts throughout. No dissolves, wipes or morphs except the GitHub mark fade-in (~14.2 s), the slow push-ins on clipboard/document shots, and the horizontal pans across giant type. Motion is inside the shot (push/pan), not between shots.</p>
+
+<h2>Audio / voice / music / SFX</h2>
+<p><b>Voice:</b> single male narrator, continuous English, ~2.4 words/s (176 words in 74 s). Full transcript in <code>whisper-transcript.txt</code> (Whisper-tiny, language prob 1.0; two mishears: “Anthropic” → “andthropic”, “to kill Nvidia” → “to kill in video”). <b>Music:</b> dark cinematic underscore bed, no clear beat — onset-autocorrelation best candidate ~99 BPM but ACF 0.05 (noise-level), treat as unmetered. <b>Key indeterminate</b> from the mixed track (chroma nearly flat; weak best fit D minor, r = 0.41) — to confirm with stems. Mix: RMS median −18.2 dBFS, peak 0.741; no silence anywhere (quietest 2 s window −25 dB at ~68 s); low-end heavy (low &lt;200 Hz share 0.35–0.62 per 10 s block); almost no &gt;4 kHz energy — a dark, muffled bed that stays under the voice. <b>SFX:</b> cannot be counted exactly from the mixed track — 213 spectral-flux onsets are voice + music + SFX combined, stems were never separated (OOM). Audible design: soft whoosh/impact on hard cuts and display-card entrances. <b>Dedicated SFX count: to confirm</b> (needs stems). Voice band (200–4000 Hz) dominates most 10 s blocks (0.46–0.76 energy share); narration is always intelligible.</p>
+
+<h2>Colour grade</h2>
+<p><b>Near-monochrome black/white alternation is the grade:</b> dark keynote (mean luminance 0.17) → bright desk/white cards (0.64–0.71) → dark punchline (0.14). The video strobes between black and white acts; that contrast IS the look. <b>Saturation very low</b> (0.02–0.10 channel spread) except the purple HF Spaces UI (0.18 in the 56–64 s act) and the flat blue cartoon sky (0.10). <b>Cool cast</b> in the offer/thesis acts (blue channel ≥ red). Warm accents only from the yellow highlighter and the NVIDIA green / VERIFIED stamp green.</p>
+<p><span class="sw" style="background:#000"></span>#000000 black · <span class="sw" style="background:#FFF"></span>#FFFFFF white · <span class="sw" style="background:#F5F1E8"></span>#F5F1E8 cream paper/grid · <span class="sw" style="background:#FFD400"></span>#FFD400 yellow highlighter · <span class="sw" style="background:#76B900"></span>#76B900 NVIDIA green · <span class="sw" style="background:#00C853"></span>#00C853 stamp green · <span class="sw" style="background:#2E5BFF"></span>#2E5BFF Verge blue highlight</p>
+
+<h2>Fact-check (web search, Nov 8 2026)</h2>
+<p>The video's story checks out — it is a news explainer, not fiction. <b>$12.9B acquisition: VERIFIED.</b> The Information (Aug 24, 2026) reported NVIDIA agreed to buy Hugging Face for $12.9B; Reuters corroborated; NVIDIA confirmed Sep 3, 2026 ($12.93B = ~$11.9B to stockholders + ~$1B employee retention), close expected H1 2027. DOJ inquiry reported Oct 28, 2026. <b>86× revenue: VERIFIED.</b> ~$150M annualised revenue → $12.9B / $150M ≈ 86×. <b>$4.5B in 2023: VERIFIED.</b> Series D, Aug 2023 — the Verge headline shown is genuine. <b>$500M at $7B, rejected, late 2025: VERIFIED</b> (Futurum/Bloomberg). <b>“2 million models”:</b> older/rounded — late-2026 reporting puts it near 3M. Minor.</p>
+
+<h2>Build rules (to remake this style)</h2>
+<ol>
+<li><b>Framing (16:9):</b> top-down desk at 90°, subject centred, props in all four corners, dark marble; clipboard POV with hands from bottom corners, counterpart centre; logo-face figures centre-frame against a wide skyline/office. Captions centre-frame, never lower-third.</li>
+<li><b>Captions:</b> one content word at a time, white high-contrast serif italic, centred, cap height 16–19%H, appearing exactly on its spoken instant; skip function words; two-word phrases only for short pivots (“not an”, “Question is”).</li>
+<li><b>Display type:</b> same serif, black on white, 50–55%H, wider than frame, slow horizontal pan, scanline texture inside glyphs.</li>
+<li><b>Evidence device:</b> every money claim as a physical document — count-up number (Indian grouping), VERIFIED stamp, clipboard proposal with yellow-highlighter key line, real headline screenshot with the number blue-highlighted and the rest blurred.</li>
+<li><b>Logo-face characters:</b> black circle + company logo over the head; no faces needed.</li>
+<li><b>Cut pacing:</b> 42 cuts/min, mean 1.40 s; hold 3–3.5 s on evidence shots; stutter-cut (3 cuts in &lt;1 s) on the reframe line.</li>
+<li><b>Audio:</b> continuous narration over a dark unmetered bed (no beat — cut on narration onsets); whoosh/impact on cuts and card entrances.</li>
+<li><b>Colour:</b> alternate near-black and near-white acts; keep saturation near zero; one yellow highlighter + one green stamp as the only warm accents.</li>
+<li><b>Ending:</b> twist line over a famous meme clip (typing = speed), punchline over a second unrelated clip; letterbox both.</li>
+</ol>
+
+<h2>Uncertainty / to confirm</h2>
+<ul>
+<li>AI vs staged photo for the desk/clipboard plates and cartoon sky — needs source assets.</li>
+<li>Dedicated SFX count and music key/BPM — needs separated stems (never produced; OOM).</li>
+<li>The vintage anime clip's title (1970s–80s style, letterboxed) — not identified.</li>
+<li>Exact serif (looks like Playfair Display; not font-matched).</li>
+<li>Whether the “86X” caption and a few inferred caption words appear exactly as logged — 1 fps sampling can miss a 0.4 s word.</li>
+</ul>
+
+<footer>Manual fallback breakdown (rea-video OOM-killed, exit 137). Files: report.md / report.html · breakdown.json · storyboard.jpg · shots/ (53 stills) · stems/original.wav · packaging/timeline.json · manual-frames/ (74 1-fps frames + audio.wav) · whisper-transcript.txt · audio-analysis.txt · audio-key-sfx.txt · stage-analysis.txt · measure-type*.txt · scdet.log · cuts.txt · shots-index.json · decompose.log</footer>
+</body></html>

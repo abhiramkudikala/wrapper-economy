@@ -1,0 +1,21 @@
+{
+  "id": "c7-pricing",
+  "claim_id": "c7",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog",
+  "date": "Published 2026-11-09",
+  "highlight_text": "at $0.10 per million input tokens and $0.50 per million output tokens",
+  "bbox": [
+    100,
+    697.9666748046875,
+    880,
+    64
+  ],
+  "clip": [
+    0,
+    397.9666748046875,
+    1080,
+    700
+  ],
+  "label": "Blog: pricing $0.10 in / $0.50 out per million tokens"
+}

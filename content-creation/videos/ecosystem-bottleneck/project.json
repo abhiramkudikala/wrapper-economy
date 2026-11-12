@@ -1,0 +1,15 @@
+{
+ "assumptions": [],
+ "decisions": [
+  "Gate A approved: Abhiram said 'continue with the remaining' (2026-11-09 02:47 IST); Ecosystem is next in the queue after midterms.",
+  "Hook stays as scripted (52.4 OK): 'SpaceX owns the road to orbit. Google just paid the toll.' \u2014 hookscore under-rates infrastructure topics, noted in script.md.",
+  "VO is Kokoro af_heart placeholder (66.95s, 181 words); his own voice is the plan for finals.",
+  "Hero-object rule applied throughout (his permanent rule from the midterms feedback, 2026-11-09): every hero object is a real photo/PNG \u2014 Falcon 9 (a01/a07), turbine (a03), Megapack (a04), TPU v4 (a08), satellite (a06). Code graphics only for diagrams.",
+  "a02 server room is a GPU-cluster stand-in, never captioned as Colossus (no public Colossus photo). a06 THEMIS is a satellite stand-in, never captioned as Suncatcher. Haiku TEXT never shown (not verified).",
+  "Pattern interrupt at S08, 33.48s (50%): stage flip + zoom punch + hit on 'The bottleneck is not GPUs.'"
+ ],
+ "name": "Ecosystem Bottleneck",
+ "slug": "ecosystem-bottleneck",
+ "stage": "done",
+ "title": "The Ecosystem Bottleneck: Compute and Orbital Launch"
+}

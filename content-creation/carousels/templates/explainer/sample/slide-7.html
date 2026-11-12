@@ -1,0 +1,107 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+/* PALETTE (ORIGINAL house palette, reverted 2026-11-11):
+   black background #0B0D10, #FFD400 yellow accent, light text #F5F5F2,
+   muted grey #9AA0A6, dark card #16181D, muted border #3A3F46. The
+   cream + blue + lime palette was tried 2026-11-11 and rejected by
+   Abhiram; the old black + yellow is better. Diagram panel bg dark
+   #16181D, borders yellow/muted, light text, yellow for structure/arrows,
+   yellow for the positive/outcome elements. */
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1350px; }
+body { background:#0B0D10; color:#F5F5F2; font-family:'Inter',sans-serif; overflow:hidden; }
+.slide { width:1080px; height:1350px; position:relative; padding:120px 130px 130px 130px; display:flex; flex-direction:column; background:#0B0D10; color:#F5F5F2; }
+.kicker { font-weight:800; font-size:32px; letter-spacing:6px; color:#9AA0A6; text-transform:uppercase; }
+.label { font-weight:800; font-size:32px; letter-spacing:6px; color:#FFD400; text-transform:uppercase; }
+.hero { font-family:'Anton','Archivo Black',sans-serif; text-transform:uppercase; line-height:1.0; font-weight:400; color:#F5F5F2; }
+.accent { color:#FFD400; }
+.body { font-weight:800; font-size:38px; line-height:1.34; color:#F5F5F2; }
+.body .hl { color:#FFD400; }
+.foot { position:absolute; bottom:52px; left:130px; right:130px; display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:32px; color:#9AA0A6; }
+.swipe { position:absolute; bottom:140px; left:130px; font-weight:800; font-size:32px; letter-spacing:5px; color:#FFD400; text-transform:uppercase; }
+.pill { display:inline-block; background:#FFD400; color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:2px; padding:10px 24px; border-radius:999px; text-transform:uppercase; }
+.rule { width:90px; height:8px; background:#FFD400; border-radius:4px; }
+.chip { display:inline-block; border:3px solid #FFD400; color:#FFD400; font-weight:800; font-size:32px; letter-spacing:3px; padding:12px 26px; border-radius:999px; text-transform:uppercase; margin-right:18px; }
+.footnote { font-weight:700; font-size:32px; line-height:1.38; color:#9AA0A6; }
+.footnote b { color:#FFD400; }
+/* category pill: yellow pill, ink text, top left of every slide */
+.catpill { position:absolute; top:44px; left:130px; background:#FFD400; color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:3px; padding:10px 24px; border-radius:999px; text-transform:uppercase; z-index:5; }
+/* SAVE THIS marker: yellow pill in the footer, bottom left, cover + summary */
+.savepill { display:inline-block; background:#FFD400; color:#0B0D10; font-weight:800; font-size:32px; letter-spacing:2px; padding:8px 20px; border-radius:999px; text-transform:uppercase; margin-right:20px; vertical-align:middle; }
+/* progress bar: thin bar at the very bottom, faint yellow track, yellow fill */
+.progress { position:absolute; bottom:0; left:0; width:1080px; height:12px; background:rgba(255,212,0,0.25); }
+.progress .fill { height:100%; background:#FFD400; }
+/* proof-first: dark source strip, yellow left edge, EVIDENCE annotation */
+.proof { background:#16181D; border:3px solid #3A3F46; border-left:14px solid #FFD400; border-radius:18px; padding:18px 28px; }
+.proof .ptag { font-weight:800; font-size:32px; letter-spacing:3px; color:#FFD400; text-transform:uppercase; }
+.proof .ptext { font-weight:700; font-size:32px; line-height:1.35; color:#F5F5F2; margin-top:10px; }
+/* diagrams */
+.diagram { background:#16181D; border:3px solid #FFD400; border-radius:24px; padding:28px; }
+.steplabel { font-weight:800; font-size:32px; letter-spacing:2px; color:#F5F5F2; text-transform:uppercase; white-space:nowrap; }
+.stepstatus { font-weight:800; font-size:32px; letter-spacing:2px; color:#FFD400; text-transform:uppercase; white-space:nowrap; }
+.stephead { display:flex; align-items:center; gap:20px; }
+.flowrow { display:flex; align-items:stretch; justify-content:space-between; }
+.flowbox { flex:1; background:#0B0D10; border:3px solid #3A3F46; border-radius:18px; padding:24px 14px; text-align:center; }
+.flowbox.hot { background:#FFD400; border-color:#FFD400; }
+.flowbox .t { font-weight:800; font-size:34px; letter-spacing:1px; color:#FFD400; text-transform:uppercase; line-height:1.25; }
+.flowbox.hot .t { color:#0B0D10; }
+.flowbox .s { font-weight:700; font-size:32px; line-height:1.3; color:#F5F5F2; margin-top:12px; white-space:pre-line; }
+.flowbox.hot .s { color:#0B0D10; }
+.flowarrow { align-self:center; font-weight:800; font-size:44px; color:#FFD400; padding:0 10px; }
+.sheetgrid { width:100%; border-collapse:collapse; font-weight:700; font-size:34px; }
+.sheetgrid td, .sheetgrid th { border:2px solid #3A3F46; padding:14px 18px; text-align:left; color:#F5F5F2; }
+.sheetgrid th { background:#FFD400; color:#0B0D10; font-weight:800; text-transform:uppercase; letter-spacing:1px; }
+.sheetgrid td.formula { color:#FFD400; font-weight:800; }
+.sheettabs { margin-bottom:20px; }
+.sheettab { display:inline-block; background:#FFD400; color:#0B0D10; font-weight:800; font-size:32px; padding:10px 24px; border-radius:12px 12px 0 0; margin-right:12px; text-transform:uppercase; }
+.sheettab.off { background:#3A3F46; color:#FFD400; }
+.sheetnote { margin-top:16px; font-weight:800; font-size:34px; color:#FFD400; }
+/* before/after pattern: muted dark BEFORE vs yellow AFTER, circular arrow between,
+   X for before, check for after, each side with a caption */
+.bacol { display:flex; gap:16px; align-items:stretch; }
+.babox { flex:1; border-radius:18px; padding:22px 20px; }
+.babox.before { background:#1A1D22; border:3px solid #3A3F46; }
+.babox.after { background:#FFD400; border:3px solid #FFD400; }
+.babox .bt { font-weight:800; font-size:32px; letter-spacing:3px; margin-bottom:12px; }
+.babox.before .bt { color:#9AA0A6; }
+.babox.after .bt { color:#0B0D10; }
+.babox .bl { font-weight:700; font-size:32px; line-height:1.45; color:#F5F5F2; }
+.babox.after .bl { color:#0B0D10; }
+.babox .bcaption { font-weight:800; font-size:32px; line-height:1.35; color:#9AA0A6; margin-top:12px; }
+.babox.after .bcaption { color:#0B0D10; }
+.bacirc { align-self:center; flex-shrink:0; width:76px; height:76px; border-radius:50%; background:#FFD400; color:#0B0D10; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:44px; }
+.sumflow { display:flex; flex-direction:column; align-items:center; }
+.sumnode { width:100%; text-align:center; background:#16181D; border:3px solid #3A3F46; border-radius:18px; padding:18px 20px; font-weight:800; font-size:38px; letter-spacing:1px; color:#F5F5F2; text-transform:uppercase; }
+.sumnode.hot { background:#FFD400; border-color:#FFD400; color:#0B0D10; }
+.sumarrow { font-weight:800; font-size:44px; color:#FFD400; line-height:1.0; padding:0; }
+/* optional official-media slot on step slides */
+.mediaframe img { width:100%; max-height:200px; object-fit:cover; border-radius:12px; display:block; }
+.medialabel { font-weight:800; font-size:32px; letter-spacing:5px; color:#FFD400; text-transform:uppercase; margin-bottom:16px; }
+.mediacaption { margin-top:16px; font-weight:700; font-size:32px; line-height:1.38; color:#9AA0A6; }
+.mediacaption b { color:#FFD400; }
+.mediaph { border:3px dashed #FFD400; display:flex; align-items:center; justify-content:center; min-height:280px; }
+.phtext { font-weight:800; font-size:32px; letter-spacing:3px; color:#FFD400; text-transform:uppercase; text-align:center; }
+/* dark contrast slide (CTA only): same black as every slide now; overrides kept for clarity */
+.slide.dark { background:#0B0D10; color:#F5F5F2; }
+.dark .hero { color:#F5F5F2; }
+.dark .accent { color:#FFD400; }
+.dark .label { color:#FFD400; }
+.dark .rule { background:#FFD400; }
+.dark .body { color:#F5F5F2; }
+.dark .footnote { color:#9AA0A6; }
+.dark .foot { color:#9AA0A6; }
+.dark .swipe { color:#FFD400; }
+</style></head>
+<body><div class="slide dark"><div class="catpill">Explainer</div>
+<div class="label">Your move</div>
+<div style="height:160px"></div>
+<div class="hero" style="font-size:150px;">Comment <span class="accent">WORKSPACE</span></div>
+<div style="height:64px"></div>
+<div class="rule"></div>
+<div style="height:48px"></div>
+<div class="body">Would you move your work into Claude, or keep it where it is?</div>
+<div style="height:48px"></div>
+<div class="footnote">Follow @thewrapper.economy, one AI idea a day.</div>
+
+<div class="foot"><span>07 / 07</span><span>@thewrapper.economy</span></div>
+<div class="progress"><div class="fill" style="width:100%"></div></div>
+</div></body></html>

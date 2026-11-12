@@ -1,0 +1,45 @@
+[0.0-3.9] How did North Korea steal $6.3 billion from Binance in about 20 minutes?
+[4.4-8.4] For more than 10 years, North Korea has been hacking banks and crypto companies to pay for
+[8.4-12.4] its missiles, and it often starts with a fake job offer sent to one engineer.
+[12.9-16.8] Investigators say this hack was them again, on 10 different blockchains, and it's four
+[16.8-17.8] times their old record.
+[18.2-20.8] And the crazy part is, they didn't steal a single secret key.
+[21.2-22.9] So how do you move that much money without one?
+[23.4-26.9] You don't steal it, you get Binance's own system to use it for you.
+[26.9-29.8] Imagine you take $100 of Bitcoin out of Binance.
+[30.1-33.5] Your coins sit in Binance's wallets, and each wallet has a private key.
+[33.8-38.7] A secret number about 78 digits long, and a public key made from it, which gives the wallet
+[38.7-39.3] its address.
+[39.7-43.8] To move the coins, the private key signs the transfer, mixing the secret number with
+[43.8-45.6] the transfer's details into a signature.
+[46.0-49.9] Anyone can check that signature with the public key, but nobody can make it without
+[49.9-50.6] the private key.
+[50.9-53.4] If it checks out, the money moves, with no undo.
+[53.4-57.6] Binance keeps its private keys locked inside a signing system, so when you hit
+[57.6-60.4] withdraw, a program sends your transfer there to be signed.
+[60.7-64.3] Binance says this one may also have started with one engineer's hacked laptop.
+[64.6-68.2] From it, the hackers reached one of those programs and sent withdrawals like yours,
+[68.5-70.5] but for everything, to their own addresses.
+[70.9-74.6] The signing system signed them, no questions asked, like any other withdrawal.
+[74.9-77.7] The signatures were real, the person asking wasn't.
+[78.0-79.3] On Ethereum, they went further.
+[79.8-83.0] There, a wallet can sign a permission that hands control to a program,
+[83.0-86.8] but the permission only works if it carries the exact number of the wallet's next
+[86.8-87.4] transaction.
+[87.8-90.9] Binance's busiest wallet was sending withdrawals every few seconds,
+[91.2-94.1] so by the time their permission arrived, that number would have moved,
+[94.3-95.6] and nobody could predict where.
+[95.9-98.6] So they had Binance's signing system sign 50 permissions,
+[99.0-102.0] one for each of the next 50 numbers, as a safety margin.
+[102.3-105.3] Whatever number the wallet was on when theirs landed, one would fit.
+[105.5-107.9] One did, their program took control of the wallet,
+[108.1-112.5] and three minutes later, it sent them $2.5 billion in one transaction.
+[112.5-115.5] But part of it was in digital dollars, like USDT,
+[115.8-120.0] which the company behind them can freeze, so close to $3 billion got frozen that night.
+[120.3-122.3] Bitcoin and Ether have no company behind them,
+[122.5-124.5] so the hackers still hold more than $2 billion.
+[125.0-127.8] Binance paused withdrawals and says it will cover every loss.
+[128.3-131.6] So nobody stole a private key, they got Binance to sign it all away,
+[131.9-133.4] one valid signature at a time.
+[133.7-136.1] Comment heist, and I'll send you the full investigation.
+LANG: en prob: 1

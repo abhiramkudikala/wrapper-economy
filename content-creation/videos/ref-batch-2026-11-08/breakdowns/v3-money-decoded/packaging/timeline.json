@@ -1,0 +1,7582 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 3.1,
+      "text": "S/S",
+      "bbox": [
+        0.3944,
+        0.082,
+        0.1084,
+        0.1055
+      ],
+      "style": {
+        "fill": "#0f0a09",
+        "fill_name": "black",
+        "weight": 0.048
+      },
+      "style_zh": "black text, line height 4.8% (about 61px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 3.6,
+      "text": "S",
+      "bbox": [
+        0.6167,
+        0.0984,
+        0.0514,
+        0.0438
+      ],
+      "style": {
+        "fill": "#c9c2be",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#302926",
+        "highlight_name": "black",
+        "weight": 0.034
+      },
+      "style_zh": "white text, keywords highlighted in black, line height 4.2% (about 54px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 0.6,
+      "text": "S",
+      "bbox": [
+        0.3944,
+        0.1406,
+        0.0486,
+        0.0461
+      ],
+      "style": {
+        "fill": "#3c3230",
+        "fill_name": "grey",
+        "stroke": "#120909",
+        "stroke_name": "black",
+        "stroke_ratio": 0.051,
+        "weight": 0.032
+      },
+      "style_zh": "grey text, black outline, line height 4.6% (about 59px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 0.1,
+      "text": "Victor",
+      "bbox": [
+        0.5444,
+        0.4008,
+        0.225,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 0.8,
+      "text": "MD/MONEY",
+      "bbox": [
+        0.7458,
+        0.5961,
+        0.0792,
+        0.0367
+      ],
+      "style": {
+        "fill": "#170d08",
+        "fill_name": "black",
+        "weight": 0.092
+      },
+      "style_zh": "black text, line height 1.8% (about 23px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 5.1,
+      "text": "MONEY",
+      "bbox": [
+        0.7458,
+        0.6156,
+        0.0792,
+        0.0234
+      ],
+      "style": {
+        "fill": "#9c9082",
+        "fill_name": "orange",
+        "multicolor": true,
+        "highlight": "#3e362d",
+        "highlight_name": "grey",
+        "weight": 0.064
+      },
+      "style_zh": "orange text, keywords highlighted in grey, line height 1.5% (about 19px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 0.8,
+      "text": "MD",
+      "bbox": [
+        0.8139,
+        0.7312,
+        0.0472,
+        0.0211
+      ],
+      "style": {
+        "fill": "#cfa15a",
+        "fill_name": "orange",
+        "stroke": "#462c13",
+        "stroke_name": "brown",
+        "stroke_ratio": 0.036,
+        "weight": 0.141
+      },
+      "style_zh": "orange text, brown outline, line height 2.1% (about 27px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.5,
+      "t1": 0.6,
+      "text": "S",
+      "bbox": [
+        0.5736,
+        0.15,
+        0.0292,
+        0.0281
+      ],
+      "style": {
+        "fill": "#12090b",
+        "fill_name": "black",
+        "weight": 0.211
+      },
+      "style_zh": "black text, bold, line height 2.8% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.1,
+      "t1": 0.7,
+      "text": "how",
+      "bbox": [
+        0.5792,
+        0.4,
+        0.1542,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.8,
+      "t1": 1.1,
+      "text": "people",
+      "bbox": [
+        0.5347,
+        0.3984,
+        0.2444,
+        0.0555
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.054
+      },
+      "style_zh": "black text, line height 5.5% (about 71px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 1.4,
+      "t1": 1.9,
+      "text": "building",
+      "bbox": [
+        0.5181,
+        0.3961,
+        0.2764,
+        0.0555
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.054
+      },
+      "style_zh": "black text, line height 5.5% (about 71px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.0,
+      "t1": 2.1,
+      "text": "S",
+      "bbox": [
+        0.5736,
+        0.15,
+        0.0292,
+        0.0281
+      ],
+      "style": {
+        "fill": "#10080a",
+        "fill_name": "black",
+        "weight": 0.211
+      },
+      "style_zh": "black text, bold, line height 2.8% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 1.9,
+      "t1": 2.3,
+      "text": "real",
+      "bbox": [
+        0.5819,
+        0.4016,
+        0.15,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "black text, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.3,
+      "t1": 2.8,
+      "text": "online",
+      "bbox": [
+        0.5542,
+        0.4016,
+        0.2069,
+        0.0406
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "stroke": "#c5bbb4",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.01,
+        "weight": 0.073
+      },
+      "style_zh": "black text, grey outline, line height 4.1% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.8,
+      "t1": 3.5,
+      "text": "income",
+      "bbox": [
+        0.5292,
+        0.4039,
+        0.2556,
+        0.0414
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.072
+      },
+      "style_zh": "black text, line height 4.1% (about 53px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.5,
+      "t1": 3.8,
+      "text": "without",
+      "bbox": [
+        0.5222,
+        0.4,
+        0.2722,
+        0.043
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.069
+      },
+      "style_zh": "black text, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 3.5,
+      "t1": 5.1,
+      "text": "DECODED",
+      "bbox": [
+        0.7556,
+        0.6359,
+        0.0625,
+        0.0102
+      ],
+      "style": {
+        "fill": "#f2e6d8",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#ad9c8a",
+        "highlight_name": "orange"
+      },
+      "style_zh": "white text, keywords highlighted in orange, line height 0.7% (about 9px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 3.8,
+      "t1": 4.2,
+      "text": "showing",
+      "bbox": [
+        0.5083,
+        0.3984,
+        0.2944,
+        0.0516
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.2% (about 66px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_019",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 4.5,
+      "t1": 5.4,
+      "text": "face",
+      "bbox": [
+        0.5653,
+        0.3977,
+        0.1806,
+        0.0492
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.061
+      },
+      "style_zh": "black text, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.5,
+      "t1": 6.8,
+      "text": "MD",
+      "bbox": [
+        0.7583,
+        0.5938,
+        0.0639,
+        0.0242
+      ],
+      "style": {
+        "fill": "#150c07",
+        "fill_name": "black",
+        "weight": 0.15
+      },
+      "style_zh": "black text, line height 2.3% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 5.5,
+      "t1": 6.8,
+      "text": "MONEY",
+      "bbox": [
+        0.7458,
+        0.6156,
+        0.0806,
+        0.0172
+      ],
+      "style": {
+        "fill": "#675f56",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#190f09",
+        "highlight_name": "black",
+        "weight": 0.087
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 1.7% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 5.5,
+      "t1": 6.8,
+      "text": "MD",
+      "bbox": [
+        0.8139,
+        0.7305,
+        0.0472,
+        0.0219
+      ],
+      "style": {
+        "fill": "#cc9f5a",
+        "fill_name": "orange",
+        "stroke": "#452d0f",
+        "stroke_name": "brown",
+        "stroke_ratio": 0.028,
+        "weight": 0.136
+      },
+      "style_zh": "orange text, brown outline, line height 2.2% (about 28px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_020",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 5.5,
+      "t1": 6.8,
+      "text": "possible",
+      "bbox": [
+        0.5056,
+        0.3984,
+        0.2972,
+        0.0523
+      ],
+      "style": {
+        "fill": "#100502",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.2% (about 67px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.0,
+      "t1": 7.3,
+      "text": "more",
+      "bbox": [
+        0.3764,
+        0.3594,
+        0.2097,
+        0.0328
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.111
+      },
+      "style_zh": "black text, line height 3.3% (about 42px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 6.8,
+      "t1": 8.3,
+      "text": "MD",
+      "bbox": [
+        0.4111,
+        0.4375,
+        0.0431,
+        0.0195
+      ],
+      "style": {
+        "fill": "#3e260f",
+        "fill_name": "brown",
+        "stroke": "#c19a5a",
+        "stroke_name": "orange",
+        "stroke_ratio": 0.032,
+        "box": true,
+        "box_color": "#201f20",
+        "box_name": "black",
+        "weight": 0.08
+      },
+      "style_zh": "brown text, orange outline, black box, line height 1.6% (about 20px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 7.5,
+      "t1": 8.1,
+      "text": "possible",
+      "bbox": [
+        0.3097,
+        0.3445,
+        0.3403,
+        0.0594
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.05
+      },
+      "style_zh": "black text, line height 5.9% (about 76px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 8.5,
+      "t1": 8.7,
+      "text": "biggest",
+      "bbox": [
+        0.3278,
+        0.3469,
+        0.3097,
+        0.0586
+      ],
+      "style": {
+        "fill": "#0e0706",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 5.9% (about 75px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 8.3,
+      "t1": 11.1,
+      "text": "MD",
+      "bbox": [
+        0.5333,
+        0.5648,
+        0.0319,
+        0.0125
+      ],
+      "style": {
+        "fill": "#d0a150",
+        "fill_name": "orange",
+        "stroke": "#3d2510",
+        "stroke_name": "brown",
+        "stroke_ratio": 0.063,
+        "weight": 0.119
+      },
+      "style_zh": "orange text, brown outline, line height 1.2% (about 16px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 8.7,
+      "t1": 9.1,
+      "text": "digital",
+      "bbox": [
+        0.3542,
+        0.3438,
+        0.2569,
+        0.0609
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.049
+      },
+      "style_zh": "black text, line height 6.1% (about 78px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 9.5,
+      "t1": 9.9,
+      "text": "brands",
+      "bbox": [
+        0.3375,
+        0.3477,
+        0.2875,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.077
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 10.0,
+      "t1": 11.5,
+      "text": "completely",
+      "bbox": [
+        0.2694,
+        0.3492,
+        0.4264,
+        0.0539
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 5.4% (about 69px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_032",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 11.5,
+      "t1": 12.2,
+      "text": "faceless",
+      "bbox": [
+        0.3042,
+        0.3461,
+        0.35,
+        0.0492
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_033",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 12.0,
+      "t1": 13.7,
+      "text": "MONEY",
+      "bbox": [
+        0.4694,
+        0.5617,
+        0.0973,
+        0.0391
+      ],
+      "style": {
+        "fill": "#120705",
+        "fill_name": "black",
+        "weight": 0.037
+      },
+      "style_zh": "black text, line height 1.6% (about 20px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 12.4,
+      "t1": 13.6,
+      "text": "what",
+      "bbox": [
+        0.3917,
+        0.3625,
+        0.2208,
+        0.0516
+      ],
+      "style": {
+        "fill": "#080302",
+        "fill_name": "black",
+        "weight": 0.07
+      },
+      "style_zh": "black text, line height 5.0% (about 64px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 13.5,
+      "t1": 13.6,
+      "text": "MD",
+      "bbox": [
+        0.1514,
+        0.4773,
+        0.0278,
+        0.0117
+      ],
+      "style": {
+        "fill": "#f6eade",
+        "fill_name": "white"
+      },
+      "style_zh": "white text, line height 1.2% (about 15px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 13.8,
+      "t1": 15.0,
+      "text": "DIGITALPRODUCT",
+      "bbox": [
+        0.3222,
+        0.2938,
+        0.3583,
+        0.0203
+      ],
+      "style": {
+        "fill": "#202b33",
+        "fill_name": "black",
+        "weight": 0.105
+      },
+      "style_zh": "black text, line height 2.0% (about 26px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_037",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 13.9,
+      "t1": 14.1,
+      "text": "digital",
+      "bbox": [
+        0.2125,
+        0.3922,
+        0.2264,
+        0.0539
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 5.4% (about 69px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 14.5,
+      "t1": 14.6,
+      "text": "products",
+      "bbox": [
+        0.1597,
+        0.3938,
+        0.3306,
+        0.0492
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.061
+      },
+      "style_zh": "black text, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.0,
+      "t1": 16.7,
+      "text": "AFFILIATEPROGRAM",
+      "bbox": [
+        0.2583,
+        0.3078,
+        0.4861,
+        0.0227
+      ],
+      "style": {
+        "fill": "#1f2d34",
+        "fill_name": "black",
+        "weight": 0.127
+      },
+      "style_zh": "black text, line height 2.3% (about 29px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_040",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 14.6,
+      "t1": 15.2,
+      "text": "run",
+      "bbox": [
+        0.2597,
+        0.4047,
+        0.1319,
+        0.032
+      ],
+      "style": {
+        "fill": "#f2eadf",
+        "fill_name": "white",
+        "weight": 0.242
+      },
+      "style_zh": "white text, bold, line height 3.2% (about 41px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.3,
+      "t1": 15.8,
+      "text": "affiliate",
+      "bbox": [
+        0.1819,
+        0.3938,
+        0.2875,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0d0605",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 15.8,
+      "t1": 16.5,
+      "text": "systems",
+      "bbox": [
+        0.175,
+        0.3992,
+        0.3,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 16.5,
+      "t1": 16.7,
+      "text": "build",
+      "bbox": [
+        0.2403,
+        0.3938,
+        0.1708,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 16.9,
+      "t1": 17.4,
+      "text": "content",
+      "bbox": [
+        0.1903,
+        0.4016,
+        0.2736,
+        0.0336
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "stroke": "#c5bbb4",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.012,
+        "weight": 0.089
+      },
+      "style_zh": "black text, grey outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 17.4,
+      "t1": 17.9,
+      "text": "channels",
+      "bbox": [
+        0.1722,
+        0.3969,
+        0.3069,
+        0.0391
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#ccc3bb",
+        "stroke_name": "white",
+        "stroke_ratio": 0.01,
+        "weight": 0.076
+      },
+      "style_zh": "black text, white outline, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 18.0,
+      "t1": 18.1,
+      "text": "value",
+      "bbox": [
+        0.2278,
+        0.393,
+        0.1958,
+        0.0461
+      ],
+      "style": {
+        "fill": "#100805",
+        "fill_name": "black",
+        "weight": 0.065
+      },
+      "style_zh": "black text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 18.5,
+      "t1": 19.9,
+      "text": "information",
+      "bbox": [
+        0.1208,
+        0.3961,
+        0.4097,
+        0.0414
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.072
+      },
+      "style_zh": "black text, line height 4.1% (about 52px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 19.9,
+      "t1": 20.3,
+      "text": "not",
+      "bbox": [
+        0.2611,
+        0.3992,
+        0.1306,
+        0.0391
+      ],
+      "style": {
+        "fill": "#0d0605",
+        "fill_name": "black",
+        "stroke": "#cec5bd",
+        "stroke_name": "white",
+        "stroke_ratio": 0.01,
+        "weight": 0.075
+      },
+      "style_zh": "black text, white outline, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 20.4,
+      "t1": 21.2,
+      "text": "personality",
+      "bbox": [
+        0.1208,
+        0.3961,
+        0.4056,
+        0.0492
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_050",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 21.4,
+      "t1": 21.7,
+      "text": "camera",
+      "bbox": [
+        0.5986,
+        0.4109,
+        0.2667,
+        0.0281
+      ],
+      "style": {
+        "fill": "#0f0303",
+        "fill_name": "black",
+        "stroke": "#ccc4be",
+        "stroke_name": "white",
+        "stroke_ratio": 0.015,
+        "weight": 0.106
+      },
+      "style_zh": "black text, white outline, line height 2.8% (about 36px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 21.3,
+      "t1": 23.4,
+      "text": "MD",
+      "bbox": [
+        0.7583,
+        0.5945,
+        0.0639,
+        0.0234
+      ],
+      "style": {
+        "fill": "#130b06",
+        "fill_name": "black",
+        "weight": 0.127
+      },
+      "style_zh": "black text, line height 2.3% (about 30px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_052",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 21.3,
+      "t1": 23.4,
+      "text": "MONEY",
+      "bbox": [
+        0.7458,
+        0.6148,
+        0.0806,
+        0.0188
+      ],
+      "style": {
+        "fill": "#d8cbbc",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#534943",
+        "highlight_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.9% (about 24px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 21.3,
+      "t1": 23.4,
+      "text": "MD",
+      "bbox": [
+        0.8111,
+        0.7289,
+        0.0514,
+        0.025
+      ],
+      "style": {
+        "fill": "#c89a56",
+        "fill_name": "orange",
+        "stroke": "#4a3314",
+        "stroke_name": "brown",
+        "stroke_ratio": 0.031,
+        "weight": 0.119
+      },
+      "style_zh": "orange text, brown outline, line height 2.0% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 21.7,
+      "t1": 22.2,
+      "text": "no",
+      "bbox": [
+        0.6833,
+        0.4102,
+        0.0958,
+        0.032
+      ],
+      "style": {
+        "fill": "#0d0605",
+        "fill_name": "black",
+        "stroke": "#cbc3bd",
+        "stroke_name": "white",
+        "stroke_ratio": 0.014,
+        "weight": 0.093
+      },
+      "style_zh": "black text, white outline, line height 3.2% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_055",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.4,
+      "t1": 22.8,
+      "text": "talking",
+      "bbox": [
+        0.6056,
+        0.3969,
+        0.2486,
+        0.0547
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 5.5% (about 70px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_056",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 22.8,
+      "t1": 23.4,
+      "text": "head",
+      "bbox": [
+        0.6403,
+        0.3992,
+        0.1819,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_057",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 23.5,
+      "t1": 24.3,
+      "text": "exactly",
+      "bbox": [
+        0.1625,
+        0.3938,
+        0.2597,
+        0.0484
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 4.8% (about 62px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_058",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 24.5,
+      "t1": 25.1,
+      "text": "面",
+      "bbox": [
+        0.2944,
+        0.0617,
+        0.3833,
+        0.3047
+      ],
+      "style": {
+        "fill": "#000002",
+        "fill_name": "black",
+        "weight": 0.029
+      },
+      "style_zh": "black text, line height 29.5% (about 377px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_059",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 24.5,
+      "t1": 24.7,
+      "text": "voice",
+      "bbox": [
+        0.1972,
+        0.3953,
+        0.1958,
+        0.0398
+      ],
+      "style": {
+        "fill": "#100502",
+        "fill_name": "black",
+        "weight": 0.075
+      },
+      "style_zh": "black text, line height 4.0% (about 51px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_060",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 25.0,
+      "t1": 25.5,
+      "text": "overs",
+      "bbox": [
+        0.1875,
+        0.4016,
+        0.2111,
+        0.0312
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.098
+      },
+      "style_zh": "black text, line height 3.1% (about 40px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_061",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 25.5,
+      "t1": 26.9,
+      "text": "TT",
+      "bbox": [
+        0.3542,
+        0.1359,
+        0.3028,
+        0.157
+      ],
+      "style": {
+        "fill": "#000204",
+        "fill_name": "black",
+        "weight": 0.048
+      },
+      "style_zh": "black text, line height 15.7% (about 201px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_062",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 25.1,
+      "t1": 25.6,
+      "text": "text",
+      "bbox": [
+        0.2153,
+        0.3953,
+        0.1569,
+        0.0406
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.073
+      },
+      "style_zh": "black text, line height 4.1% (about 52px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_063",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 26.0,
+      "t1": 26.9,
+      "text": "screen",
+      "bbox": [
+        0.1694,
+        0.4039,
+        0.2486,
+        0.0281
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.106
+      },
+      "style_zh": "black text, line height 2.8% (about 36px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_064",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 26.9,
+      "t1": 27.2,
+      "text": "footage",
+      "bbox": [
+        0.1472,
+        0.3914,
+        0.2875,
+        0.0523
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.2% (about 67px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_065",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 27.2,
+      "t1": 27.7,
+      "text": "or",
+      "bbox": [
+        0.25,
+        0.4023,
+        0.0903,
+        0.0328
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.091
+      },
+      "style_zh": "black text, line height 3.3% (about 42px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_066",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 28.0,
+      "t1": 28.6,
+      "text": "AI",
+      "bbox": [
+        0.4236,
+        0.1539,
+        0.1653,
+        0.0852
+      ],
+      "style": {
+        "fill": "#00030a",
+        "fill_name": "black",
+        "weight": 0.087
+      },
+      "style_zh": "black text, line height 8.5% (about 109px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_067",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 27.9,
+      "t1": 28.3,
+      "text": "AI",
+      "bbox": [
+        0.2472,
+        0.3914,
+        0.0958,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_068",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 28.5,
+      "t1": 28.6,
+      "text": "Q",
+      "bbox": [
+        0.2917,
+        0.1547,
+        0.075,
+        0.0367
+      ],
+      "style": {
+        "fill": "#8ce9ec",
+        "fill_name": "cyan",
+        "stroke": "#090a0c",
+        "stroke_name": "black",
+        "stroke_ratio": 0.048,
+        "weight": 0.22
+      },
+      "style_zh": "cyan text, black outline, bold, line height 3.7% (about 47px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_069",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 28.3,
+      "t1": 29.0,
+      "text": "tools",
+      "bbox": [
+        0.2,
+        0.3914,
+        0.1833,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_070",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.0,
+      "t1": 29.1,
+      "text": "audience",
+      "bbox": [
+        0.1361,
+        0.3938,
+        0.3153,
+        0.0406
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.073
+      },
+      "style_zh": "black text, line height 4.1% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_071",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.1,
+      "t1": 29.6,
+      "text": "never",
+      "bbox": [
+        0.1889,
+        0.4023,
+        0.2083,
+        0.0289
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#d2c9c3",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.103
+      },
+      "style_zh": "black text, white outline, line height 2.9% (about 37px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_072",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 29.6,
+      "t1": 30.3,
+      "text": "sees",
+      "bbox": [
+        0.2083,
+        0.4023,
+        0.1722,
+        0.0312
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.095
+      },
+      "style_zh": "black text, line height 3.1% (about 40px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_073",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 30.5,
+      "t1": 30.6,
+      "text": "behind",
+      "bbox": [
+        0.1764,
+        0.3922,
+        0.2347,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "stroke": "#c7bdb6",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.01,
+        "weight": 0.071
+      },
+      "style_zh": "black text, grey outline, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_074",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 31.0,
+      "t1": 31.4,
+      "text": "it",
+      "bbox": [
+        0.2569,
+        0.3922,
+        0.0708,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "stroke": "#d2cbc2",
+        "stroke_name": "white",
+        "stroke_ratio": 0.011,
+        "weight": 0.068
+      },
+      "style_zh": "black text, white outline, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_075",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 30.5,
+      "t1": 31.7,
+      "text": "how",
+      "bbox": [
+        0.6264,
+        0.3984,
+        0.1597,
+        0.0484
+      ],
+      "style": {
+        "fill": "#f4ebde",
+        "fill_name": "white",
+        "weight": 0.092
+      },
+      "style_zh": "white text, line height 4.8% (about 62px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_076",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 31.4,
+      "t1": 33.4,
+      "text": "MONEY",
+      "bbox": [
+        0.7514,
+        0.6242,
+        0.0708,
+        0.0148
+      ],
+      "style": {
+        "fill": "#21160d",
+        "fill_name": "black",
+        "weight": 0.101
+      },
+      "style_zh": "black text, line height 1.5% (about 19px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_078",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 31.4,
+      "t1": 33.4,
+      "text": "MD",
+      "bbox": [
+        0.15,
+        0.4773,
+        0.0278,
+        0.0109
+      ],
+      "style": {
+        "fill": "#231c18",
+        "fill_name": "black"
+      },
+      "style_zh": "black text, line height 1.1% (about 14px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_077",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 31.7,
+      "t1": 33.4,
+      "text": "money",
+      "bbox": [
+        0.5903,
+        0.4008,
+        0.2361,
+        0.0484
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.063
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_079",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 33.5,
+      "t1": 34.4,
+      "text": "systems",
+      "bbox": [
+        0.1639,
+        0.3977,
+        0.3014,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_080",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 34.4,
+      "t1": 34.8,
+      "text": "create",
+      "bbox": [
+        0.1986,
+        0.4008,
+        0.2361,
+        0.0336
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.089
+      },
+      "style_zh": "black text, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_081",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 34.8,
+      "t1": 36.3,
+      "text": "guide",
+      "bbox": [
+        0.2111,
+        0.3891,
+        0.2069,
+        0.0578
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.052
+      },
+      "style_zh": "black text, line height 5.8% (about 74px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_082",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.4,
+      "t1": 36.8,
+      "text": "template",
+      "bbox": [
+        0.1556,
+        0.3953,
+        0.3125,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_083",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 36.3,
+      "t1": 37.4,
+      "text": "D",
+      "bbox": [
+        0.4125,
+        0.143,
+        0.0222,
+        0.0172
+      ],
+      "style": {
+        "fill": "#f6e4b3",
+        "fill_name": "yellow",
+        "stroke": "#e6bb27",
+        "stroke_name": "yellow",
+        "stroke_ratio": 0.102,
+        "weight": 0.109
+      },
+      "style_zh": "yellow text, yellow outline, line height 1.7% (about 22px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_084",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 36.3,
+      "t1": 37.4,
+      "text": "衍贝",
+      "bbox": [
+        0.525,
+        0.1672,
+        0.0556,
+        0.0789
+      ],
+      "style": {
+        "fill": "#f4e8da",
+        "fill_name": "white",
+        "stroke": "#e7cb6d",
+        "stroke_name": "yellow",
+        "stroke_ratio": 0.014,
+        "multicolor": true,
+        "highlight": "#e4ba30",
+        "highlight_name": "yellow",
+        "weight": 0.076
+      },
+      "style_zh": "white text, yellow outline, keywords highlighted in yellow, line height 7.9% (about 101px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_085",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.3,
+      "t1": 37.4,
+      "text": "夏",
+      "bbox": [
+        0.4028,
+        0.1719,
+        0.0431,
+        0.0344
+      ],
+      "style": {
+        "fill": "#e7bb31",
+        "fill_name": "yellow",
+        "multicolor": true,
+        "highlight": "#f6dd8e",
+        "highlight_name": "yellow",
+        "weight": 0.043
+      },
+      "style_zh": "yellow text, keywords highlighted in yellow, line height 3.4% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_086",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 36.8,
+      "t1": 37.2,
+      "text": "a",
+      "bbox": [
+        0.2958,
+        0.4078,
+        0.0361,
+        0.0227
+      ],
+      "style": {
+        "fill": "#312923",
+        "fill_name": "black",
+        "stroke": "#0c0403",
+        "stroke_name": "black",
+        "stroke_ratio": 0.081
+      },
+      "style_zh": "black text, black outline, line height 2.3% (about 29px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_087",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 37.4,
+      "t1": 38.1,
+      "text": "Membership",
+      "bbox": [
+        0.375,
+        0.2969,
+        0.2458,
+        0.032
+      ],
+      "style": {
+        "fill": "#150d08",
+        "fill_name": "black",
+        "weight": 0.048
+      },
+      "style_zh": "black text, line height 3.2% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_088",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 37.3,
+      "t1": 37.9,
+      "text": "membership",
+      "bbox": [
+        0.0972,
+        0.3938,
+        0.4333,
+        0.0484
+      ],
+      "style": {
+        "fill": "#0d0605",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 4.8% (about 62px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_089",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 37.9,
+      "t1": 38.1,
+      "text": "product",
+      "bbox": [
+        0.1722,
+        0.3922,
+        0.2889,
+        0.0508
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.059
+      },
+      "style_zh": "black text, line height 5.1% (about 65px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_090",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 38.1,
+      "t1": 38.6,
+      "text": "review",
+      "bbox": [
+        0.1917,
+        0.3977,
+        0.2458,
+        0.0383
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#bdb5af",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.011,
+        "weight": 0.078
+      },
+      "style_zh": "black text, grey outline, line height 3.8% (about 49px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_091",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 38.9,
+      "t1": 39.4,
+      "text": "site",
+      "bbox": [
+        0.2444,
+        0.3961,
+        0.1431,
+        0.0414
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.072
+      },
+      "style_zh": "black text, line height 4.1% (about 53px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_092",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 39.5,
+      "t1": 39.7,
+      "text": "traffic",
+      "bbox": [
+        0.1917,
+        0.3938,
+        0.2444,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "black text, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_093",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 39.7,
+      "t1": 40.2,
+      "text": "and",
+      "bbox": [
+        0.2431,
+        0.3938,
+        0.1431,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_094",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.3,
+      "t1": 40.9,
+      "text": "algorithms",
+      "bbox": [
+        0.1306,
+        0.3945,
+        0.3708,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_095",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 40.9,
+      "t1": 41.1,
+      "text": "rest",
+      "bbox": [
+        0.2347,
+        0.3984,
+        0.1653,
+        0.0375
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.08
+      },
+      "style_zh": "black text, line height 3.8% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_096",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.2,
+      "t1": 41.7,
+      "text": "no",
+      "bbox": [
+        0.2653,
+        0.4023,
+        0.0986,
+        0.0344
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.087
+      },
+      "style_zh": "black text, line height 3.4% (about 44px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_097",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 41.9,
+      "t1": 42.3,
+      "text": "face",
+      "bbox": [
+        0.2222,
+        0.3906,
+        0.1819,
+        0.0508
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.059
+      },
+      "style_zh": "black text, line height 5.1% (about 65px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_098",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 42.3,
+      "t1": 42.7,
+      "text": "lower",
+      "bbox": [
+        0.2111,
+        0.3945,
+        0.2083,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_099",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.0,
+      "t1": 43.5,
+      "text": "risk",
+      "bbox": [
+        0.2403,
+        0.3922,
+        0.15,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_100",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 43.5,
+      "t1": 44.7,
+      "text": "SCALABILITY",
+      "bbox": [
+        0.3556,
+        0.3094,
+        0.2903,
+        0.0266
+      ],
+      "style": {
+        "fill": "#252f35",
+        "fill_name": "black",
+        "weight": 0.112
+      },
+      "style_zh": "black text, line height 2.7% (about 34px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_101",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.5,
+      "t1": 43.9,
+      "text": "higher",
+      "bbox": [
+        0.1944,
+        0.3914,
+        0.2389,
+        0.0539
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 5.4% (about 69px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_102",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 43.9,
+      "t1": 44.8,
+      "text": "scalability",
+      "bbox": [
+        0.1347,
+        0.3898,
+        0.3611,
+        0.0531
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.056
+      },
+      "style_zh": "black text, line height 5.3% (about 68px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_103",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 45.0,
+      "t1": 45.9,
+      "text": "risk",
+      "bbox": [
+        0.6611,
+        0.3984,
+        0.1472,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_104",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 44.8,
+      "t1": 45.9,
+      "text": "MONEY",
+      "bbox": [
+        0.7514,
+        0.6242,
+        0.0708,
+        0.0164
+      ],
+      "style": {
+        "fill": "#1f1712",
+        "fill_name": "black",
+        "weight": 0.091
+      },
+      "style_zh": "black text, line height 1.6% (about 21px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_105",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 46.0,
+      "t1": 47.5,
+      "text": "PERSONALBRAND",
+      "bbox": [
+        0.2986,
+        0.2938,
+        0.4014,
+        0.0203
+      ],
+      "style": {
+        "fill": "#39332e",
+        "fill_name": "grey",
+        "weight": 0.147
+      },
+      "style_zh": "grey text, line height 2.0% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_106",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.0,
+      "t1": 46.1,
+      "text": "personal",
+      "bbox": [
+        0.1514,
+        0.3938,
+        0.3125,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0d0605",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_107",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.5,
+      "t1": 46.8,
+      "text": "brand",
+      "bbox": [
+        0.2,
+        0.3906,
+        0.2167,
+        0.043
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_108",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 46.8,
+      "t1": 47.4,
+      "text": "attacks",
+      "bbox": [
+        0.1708,
+        0.3914,
+        0.275,
+        0.0414
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.072
+      },
+      "style_zh": "black text, line height 4.1% (about 53px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_109",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 47.4,
+      "t1": 47.6,
+      "text": "location",
+      "bbox": [
+        0.1625,
+        0.3906,
+        0.2875,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_110",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 47.6,
+      "t1": 48.1,
+      "text": "leaks",
+      "bbox": [
+        0.2083,
+        0.3883,
+        0.1958,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_111",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 48.1,
+      "t1": 48.6,
+      "text": "no",
+      "bbox": [
+        0.2597,
+        0.4008,
+        0.0944,
+        0.032
+      ],
+      "style": {
+        "fill": "#322a24",
+        "fill_name": "black",
+        "weight": 0.048
+      },
+      "style_zh": "black text, line height 3.2% (about 41px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_112",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 48.9,
+      "t1": 49.3,
+      "text": "privacy",
+      "bbox": [
+        0.1708,
+        0.3953,
+        0.2722,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.063
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_113",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 49.3,
+      "t1": 49.9,
+      "text": "issues",
+      "bbox": [
+        0.1903,
+        0.3961,
+        0.2347,
+        0.0383
+      ],
+      "style": {
+        "fill": "#0f0301",
+        "fill_name": "black",
+        "stroke": "#c8bfba",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.011,
+        "weight": 0.078
+      },
+      "style_zh": "black text, grey outline, line height 3.8% (about 49px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_114",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 50.0,
+      "t1": 52.7,
+      "text": "24/7",
+      "bbox": [
+        0.4347,
+        0.0781,
+        0.2556,
+        0.1031
+      ],
+      "style": {
+        "fill": "#343130",
+        "fill_name": "black",
+        "weight": 0.07
+      },
+      "style_zh": "black text, line height 9.4% (about 120px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_115",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 49.9,
+      "t1": 50.1,
+      "text": "pure",
+      "bbox": [
+        0.2181,
+        0.3961,
+        0.1792,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#c8beb7",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.01,
+        "weight": 0.068
+      },
+      "style_zh": "black text, grey outline, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_116",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 50.5,
+      "t1": 51.0,
+      "text": "systems",
+      "bbox": [
+        0.1569,
+        0.3945,
+        0.3,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_117",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 51.0,
+      "t1": 51.2,
+      "text": "work",
+      "bbox": [
+        0.2153,
+        0.3898,
+        0.1875,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_118",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 51.5,
+      "t1": 52.0,
+      "text": "24",
+      "bbox": [
+        0.2528,
+        0.3906,
+        0.1097,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "black text, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_119",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 51.6,
+      "t1": 52.1,
+      "text": "7",
+      "bbox": [
+        0.2819,
+        0.3914,
+        0.0556,
+        0.0414
+      ],
+      "style": {
+        "fill": "#847c77",
+        "fill_name": "grey",
+        "stroke": "#0a0202",
+        "stroke_name": "black",
+        "stroke_ratio": 0.024,
+        "weight": 0.036
+      },
+      "style_zh": "grey text, black outline, line height 4.1% (about 53px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_120",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 52.5,
+      "t1": 56.6,
+      "text": "MD",
+      "bbox": [
+        0.7486,
+        0.5766,
+        0.075,
+        0.0289
+      ],
+      "style": {
+        "fill": "#e9ddcf",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#140b03",
+        "highlight_name": "black",
+        "weight": 0.126
+      },
+      "style_zh": "white text, keywords highlighted in black, line height 2.4% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_121",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 52.5,
+      "t1": 56.6,
+      "text": "MONEY",
+      "bbox": [
+        0.7542,
+        0.6,
+        0.0556,
+        0.0148
+      ],
+      "style": {
+        "fill": "#b6aba0",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#6b5f54",
+        "highlight_name": "grey",
+        "weight": 0.106
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 1.2% (about 16px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_122",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 53.0,
+      "t1": 53.1,
+      "text": "building",
+      "bbox": [
+        0.5681,
+        0.3953,
+        0.2792,
+        0.057
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.052
+      },
+      "style_zh": "black text, line height 5.7% (about 73px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_123",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 53.0,
+      "t1": 55.6,
+      "text": "DECODED",
+      "bbox": [
+        0.75,
+        0.6094,
+        0.0708,
+        0.0109
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#a89d93",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#61554a",
+        "highlight_name": "grey",
+        "weight": 0.147
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 1.1% (about 14px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_124",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 53.5,
+      "t1": 53.8,
+      "text": "wealth",
+      "bbox": [
+        0.5861,
+        0.3992,
+        0.2431,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_125",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 53.8,
+      "t1": 54.5,
+      "text": "quietly",
+      "bbox": [
+        0.5875,
+        0.4,
+        0.2389,
+        0.0531
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.3% (about 68px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_126",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 54.5,
+      "t1": 56.9,
+      "text": "ATTENTION!",
+      "bbox": [
+        0.4472,
+        0.132,
+        0.3972,
+        0.0836
+      ],
+      "style": {
+        "fill": "#eb3517",
+        "fill_name": "red",
+        "multicolor": true,
+        "highlight": "#f7c317",
+        "highlight_name": "yellow",
+        "weight": 0.071
+      },
+      "style_zh": "red text, keywords highlighted in yellow, line height 8.4% (about 107px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_127",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 54.5,
+      "t1": 54.7,
+      "text": "everyone",
+      "bbox": [
+        0.5431,
+        0.4117,
+        0.3306,
+        0.0336
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#c8bfba",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.012,
+        "weight": 0.089
+      },
+      "style_zh": "black text, grey outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_128",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 55.0,
+      "t1": 55.4,
+      "text": "else",
+      "bbox": [
+        0.6319,
+        0.3992,
+        0.1528,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_129",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 55.4,
+      "t1": 55.8,
+      "text": "fighting",
+      "bbox": [
+        0.5639,
+        0.3969,
+        0.2833,
+        0.0602
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.05
+      },
+      "style_zh": "black text, line height 6.0% (about 77px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_130",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 56.0,
+      "t1": 56.9,
+      "text": "attention",
+      "bbox": [
+        0.5486,
+        0.4062,
+        0.3194,
+        0.0336
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "stroke": "#cec6be",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.089
+      },
+      "style_zh": "black text, white outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_131",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 57.0,
+      "t1": 57.2,
+      "text": "the",
+      "bbox": [
+        0.2653,
+        0.3859,
+        0.1292,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.066
+      },
+      "style_zh": "black text, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_132",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 57.3,
+      "t1": 58.0,
+      "text": "edge",
+      "bbox": [
+        0.2347,
+        0.382,
+        0.1875,
+        0.0602
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.049
+      },
+      "style_zh": "black text, line height 6.0% (about 77px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_133",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 58.0,
+      "t1": 58.3,
+      "text": "most",
+      "bbox": [
+        0.2389,
+        0.3906,
+        0.1847,
+        0.0391
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.075
+      },
+      "style_zh": "black text, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_134",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 58.5,
+      "t1": 58.7,
+      "text": "you",
+      "bbox": [
+        0.2556,
+        0.3914,
+        0.1472,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.063
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_135",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 59.0,
+      "t1": 59.2,
+      "text": "famous",
+      "bbox": [
+        0.1917,
+        0.3875,
+        0.2736,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.068
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_136",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 59.2,
+      "t1": 59.6,
+      "text": "make",
+      "bbox": [
+        0.2347,
+        0.3875,
+        0.1917,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "black text, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_137",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 59.8,
+      "t1": 61.3,
+      "text": "S/S",
+      "bbox": [
+        0.3153,
+        0.0859,
+        0.1139,
+        0.1117
+      ],
+      "style": {
+        "fill": "#0f0a09",
+        "fill_name": "black",
+        "weight": 0.052
+      },
+      "style_zh": "black text, line height 5.1% (about 65px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_138",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 59.9,
+      "t1": 61.0,
+      "text": "online",
+      "bbox": [
+        0.2236,
+        0.3867,
+        0.2139,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_139",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 60.0,
+      "t1": 61.3,
+      "text": "S",
+      "bbox": [
+        0.55,
+        0.1047,
+        0.0528,
+        0.0461
+      ],
+      "style": {
+        "fill": "#837c78",
+        "fill_name": "grey",
+        "stroke": "#0f0a09",
+        "stroke_name": "black",
+        "stroke_ratio": 0.062
+      },
+      "style_zh": "grey text, black outline, line height 4.6% (about 59px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_140",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 61.0,
+      "t1": 61.1,
+      "text": "smart",
+      "bbox": [
+        0.2208,
+        0.3922,
+        0.2181,
+        0.0375
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.08
+      },
+      "style_zh": "black text, line height 3.8% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_141",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 61.3,
+      "t1": 64.2,
+      "text": "88",
+      "bbox": [
+        0.1528,
+        0.1945,
+        0.0403,
+        0.0195
+      ],
+      "style": {
+        "fill": "#cad8eb",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#5c6c83",
+        "highlight_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 1.9% (about 25px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_142",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 61.5,
+      "t1": 61.9,
+      "text": "build",
+      "bbox": [
+        0.2444,
+        0.3859,
+        0.1722,
+        0.043
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.069
+      },
+      "style_zh": "black text, line height 4.3% (about 55px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_143",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 61.9,
+      "t1": 62.5,
+      "text": "machines",
+      "bbox": [
+        0.1625,
+        0.3883,
+        0.3333,
+        0.0406
+      ],
+      "style": {
+        "fill": "#0f0704",
+        "fill_name": "black",
+        "weight": 0.075
+      },
+      "style_zh": "black text, line height 4.1% (about 52px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_144",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 62.5,
+      "t1": 62.6,
+      "text": "don't",
+      "bbox": [
+        0.2375,
+        0.3859,
+        0.1875,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_145",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 63.0,
+      "t1": 63.3,
+      "text": "face",
+      "bbox": [
+        0.2375,
+        0.3844,
+        0.1806,
+        0.0492
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.061
+      },
+      "style_zh": "black text, line height 4.9% (about 63px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_146",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 63.3,
+      "t1": 64.0,
+      "text": "αll",
+      "bbox": [
+        0.2847,
+        0.3852,
+        0.0931,
+        0.0445
+      ],
+      "style": {
+        "fill": "#302822",
+        "fill_name": "black",
+        "weight": 0.034
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_147",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.0,
+      "t1": 65.3,
+      "text": "OPTIONAL",
+      "bbox": [
+        0.4847,
+        0.1602,
+        0.3875,
+        0.0711
+      ],
+      "style": {
+        "fill": "#f61f0b",
+        "fill_name": "red",
+        "weight": 0.063
+      },
+      "style_zh": "red text, line height 7.0% (about 90px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_148",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.0,
+      "t1": 64.5,
+      "text": "visibility",
+      "bbox": [
+        0.1833,
+        0.382,
+        0.2931,
+        0.0562
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.053
+      },
+      "style_zh": "black text, line height 5.6% (about 72px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_149",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 64.5,
+      "t1": 65.3,
+      "text": "optional",
+      "bbox": [
+        0.1861,
+        0.3859,
+        0.2875,
+        0.0508
+      ],
+      "style": {
+        "fill": "#2c231c",
+        "fill_name": "black",
+        "weight": 0.029
+      },
+      "style_zh": "black text, line height 5.0% (about 65px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_150",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 65.3,
+      "t1": 65.7,
+      "text": "flow",
+      "bbox": [
+        0.2444,
+        0.3836,
+        0.1667,
+        0.0484
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.063
+      },
+      "style_zh": "black text, line height 4.8% (about 62px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_151",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 65.9,
+      "t1": 66.1,
+      "text": "not",
+      "bbox": [
+        0.2667,
+        0.3906,
+        0.1306,
+        0.0391
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#cac2bc",
+        "stroke_name": "white",
+        "stroke_ratio": 0.012,
+        "weight": 0.075
+      },
+      "style_zh": "black text, white outline, line height 3.9% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_152",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 66.5,
+      "t1": 68.0,
+      "text": "MD",
+      "bbox": [
+        0.7556,
+        0.5914,
+        0.0694,
+        0.0273
+      ],
+      "style": {
+        "fill": "#140d07",
+        "fill_name": "black",
+        "weight": 0.109
+      },
+      "style_zh": "black text, line height 2.0% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_153",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 66.5,
+      "t1": 68.0,
+      "text": "MONEY",
+      "bbox": [
+        0.7458,
+        0.6148,
+        0.0792,
+        0.0195
+      ],
+      "style": {
+        "fill": "#6a6157",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#190f09",
+        "highlight_name": "black",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, keywords highlighted in black, line height 1.9% (about 25px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_154",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 66.5,
+      "t1": 68.0,
+      "text": "MD",
+      "bbox": [
+        0.8139,
+        0.7305,
+        0.0472,
+        0.0211
+      ],
+      "style": {
+        "fill": "#ca9d5a",
+        "fill_name": "orange",
+        "stroke": "#3f2912",
+        "stroke_name": "brown",
+        "stroke_ratio": 0.04,
+        "weight": 0.141
+      },
+      "style_zh": "orange text, brown outline, line height 1.9% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_155",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 66.8,
+      "t1": 68.0,
+      "text": "setup",
+      "bbox": [
+        0.6014,
+        0.4,
+        0.2125,
+        0.0531
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.057
+      },
+      "style_zh": "black text, line height 5.3% (about 68px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_156",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 68.0,
+      "t1": 69.4,
+      "text": "system",
+      "bbox": [
+        0.1958,
+        0.4,
+        0.2625,
+        0.0461
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.065
+      },
+      "style_zh": "black text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_157",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 69.5,
+      "t1": 70.1,
+      "text": "personality",
+      "bbox": [
+        0.1264,
+        0.3977,
+        0.3986,
+        0.0469
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.064
+      },
+      "style_zh": "black text, line height 4.7% (about 60px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_158",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "Your",
+      "bbox": [
+        0.2069,
+        0.0758,
+        0.0486,
+        0.0141
+      ],
+      "style": {
+        "fill": "#a6a6a6",
+        "fill_name": "grey",
+        "weight": 0.106
+      },
+      "style_zh": "grey text, line height 1.4% (about 18px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_159",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "thoughts",
+      "bbox": [
+        0.1778,
+        0.0883,
+        0.1028,
+        0.0328
+      ],
+      "style": {
+        "fill": "#a5a5a5",
+        "fill_name": "grey",
+        "weight": 0.045
+      },
+      "style_zh": "grey text, line height 1.9% (about 25px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_160",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "MoneyDecoded/12.7K",
+      "bbox": [
+        0.3472,
+        0.0891,
+        0.2667,
+        0.0531
+      ],
+      "style": {
+        "fill": "#fefefe",
+        "fill_name": "white",
+        "weight": 0.056
+      },
+      "style_zh": "white text, line height 2.0% (about 26px)",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "type-on"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_161",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 74.6,
+      "text": "12.7K",
+      "bbox": [
+        0.4931,
+        0.118,
+        0.0903,
+        0.0242
+      ],
+      "style": {
+        "fill": "#282828",
+        "fill_name": "black",
+        "stroke": "#e3e3e3",
+        "stroke_name": "white",
+        "stroke_ratio": 0.024,
+        "weight": 0.062
+      },
+      "style_zh": "black text, white outline, line height 2.4% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_162",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 70.5,
+      "t1": 72.1,
+      "text": "14",
+      "bbox": [
+        0.3486,
+        0.1203,
+        0.0403,
+        0.0203
+      ],
+      "style": {
+        "fill": "#2a2b2a",
+        "fill_name": "black",
+        "stroke": "#e1e1e1",
+        "stroke_name": "white",
+        "stroke_ratio": 0.024,
+        "weight": 0.083
+      },
+      "style_zh": "black text, white outline, line height 2.0% (about 26px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_163",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 78.1,
+      "text": "5",
+      "bbox": [
+        0.6889,
+        0.1211,
+        0.0292,
+        0.0188
+      ],
+      "style": {
+        "fill": "#353434",
+        "fill_name": "black",
+        "stroke": "#e5e5e5",
+        "stroke_name": "white",
+        "stroke_ratio": 0.026,
+        "weight": 0.08
+      },
+      "style_zh": "black text, white outline, line height 1.9% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_164",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 70.5,
+      "t1": 78.1,
+      "text": "following",
+      "bbox": [
+        0.6875,
+        0.1406,
+        0.1292,
+        0.025
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#b5b5b5",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#737373",
+        "highlight_name": "grey",
+        "weight": 0.06
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 2.5% (about 32px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_165",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "posts",
+      "bbox": [
+        0.3486,
+        0.143,
+        0.0847,
+        0.0219
+      ],
+      "style": {
+        "fill": "#fefefe",
+        "fill_name": "white",
+        "weight": 0.136
+      },
+      "style_zh": "white text, line height 2.2% (about 28px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_166",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "followers",
+      "bbox": [
+        0.4958,
+        0.1438,
+        0.1292,
+        0.0188
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#6d6d6d",
+        "fill_name": "grey",
+        "weight": 0.08
+      },
+      "style_zh": "grey text, line height 1.9% (about 24px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_167",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 70.5,
+      "t1": 77.1,
+      "text": "AJNOW",
+      "bbox": [
+        0.2042,
+        0.1688,
+        0.0542,
+        0.0078
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#ede5db",
+        "fill_name": "white",
+        "multicolor": true,
+        "highlight": "#8f877e",
+        "highlight_name": "grey"
+      },
+      "style_zh": "white text, keywords highlighted in grey, line height 0.8% (about 10px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_168",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "Education",
+      "bbox": [
+        0.1361,
+        0.1938,
+        0.1417,
+        0.018
+      ],
+      "style": {
+        "fill": "#8d8d8d",
+        "fill_name": "grey",
+        "stroke": "#f1f1f1",
+        "stroke_name": "white",
+        "stroke_ratio": 0.034,
+        "weight": 0.083
+      },
+      "style_zh": "grey text, white outline, line height 1.8% (about 23px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_169",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 69.5,
+      "t1": 70.7,
+      "text": "FOLLOWTOBEABILLIONAIRE/Wealth·Buisness·OnlineIncome/ExploreThesystem",
+      "bbox": [
+        0.1375,
+        0.2141,
+        0.4917,
+        0.0616
+      ],
+      "style": {
+        "fill": "#f2e8da",
+        "fill_name": "white",
+        "stroke": "#060306",
+        "stroke_name": "black",
+        "stroke_ratio": 0.044,
+        "gradient": true,
+        "weight": 0.098
+      },
+      "style_zh": "white text, black outline, gradient, line height 1.9% (about 25px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_170",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 70.5,
+      "t1": 77.6,
+      "text": "thefacelesspagemethod.com/go/ref-eb164ae1fd.",
+      "bbox": [
+        0.1375,
+        0.2781,
+        0.7222,
+        0.0242
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#6167a4",
+        "fill_name": "blue",
+        "stroke": "#e5ebfa",
+        "stroke_name": "white",
+        "stroke_ratio": 0.026,
+        "weight": 0.062
+      },
+      "style_zh": "blue text, white outline, line height 2.4% (about 31px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_171",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 78.1,
+      "text": "+Addbanners",
+      "bbox": [
+        0.1528,
+        0.3117,
+        0.2,
+        0.0219
+      ],
+      "style": {
+        "fill": "#8b8b8b",
+        "fill_name": "grey",
+        "weight": 0.066
+      },
+      "style_zh": "grey text, line height 1.9% (about 25px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_172",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.5,
+      "t1": 70.6,
+      "text": "if",
+      "bbox": [
+        0.2931,
+        0.3945,
+        0.0681,
+        0.0445
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.5% (about 57px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_173",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 70.5,
+      "t1": 75.1,
+      "text": "MD",
+      "bbox": [
+        0.2542,
+        0.5953,
+        0.0333,
+        0.0117
+      ],
+      "style": {
+        "fill": "#241d19",
+        "fill_name": "black",
+        "weight": 0.24
+      },
+      "style_zh": "black text, bold, line height 1.2% (about 15px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_174",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 70.5,
+      "t1": 78.2,
+      "text": "MD",
+      "bbox": [
+        0.1694,
+        0.7297,
+        0.0319,
+        0.0148
+      ],
+      "style": {
+        "highlight_timing": "spoken",
+        "fill": "#b88d40",
+        "fill_name": "orange",
+        "stroke": "#2f1e0d",
+        "stroke_name": "black",
+        "stroke_ratio": 0.044,
+        "weight": 0.152
+      },
+      "style_zh": "orange text, black outline, line height 1.2% (about 15px)",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "scale pop"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_177",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 70.9,
+      "t1": 71.4,
+      "text": "serious",
+      "bbox": [
+        0.1958,
+        0.4023,
+        0.2639,
+        0.0336
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#cdc4bc",
+        "stroke_name": "white",
+        "stroke_ratio": 0.013,
+        "weight": 0.089
+      },
+      "style_zh": "black text, white outline, line height 3.4% (about 43px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_175",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 71.0,
+      "t1": 76.1,
+      "text": "FOLLOWTOBEABILLIONAIRE",
+      "bbox": [
+        0.1375,
+        0.2141,
+        0.4333,
+        0.018
+      ],
+      "style": {
+        "fill": "#8a928c",
+        "fill_name": "grey",
+        "weight": 0.083
+      },
+      "style_zh": "grey text, line height 1.8% (about 23px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_178",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 71.5,
+      "t1": 76.1,
+      "text": "MD",
+      "bbox": [
+        0.2,
+        0.1547,
+        0.0583,
+        0.0141
+      ],
+      "style": {
+        "fill": "#ede2d0",
+        "fill_name": "white",
+        "stroke": "#cdb065",
+        "stroke_name": "yellow",
+        "stroke_ratio": 0.235,
+        "weight": 0.304
+      },
+      "style_zh": "white text, yellow outline, bold, line height 1.4% (about 18px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_179",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 71.5,
+      "t1": 73.1,
+      "text": "ExploreThesystem",
+      "bbox": [
+        0.1778,
+        0.2562,
+        0.2694,
+        0.0195
+      ],
+      "style": {
+        "fill": "#909090",
+        "fill_name": "grey",
+        "multicolor": true,
+        "highlight": "#4b4b4b",
+        "highlight_name": "grey",
+        "weight": 0.076
+      },
+      "style_zh": "grey text, keywords highlighted in grey, line height 1.9% (about 25px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_180",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 71.4,
+      "t1": 71.6,
+      "text": "building",
+      "bbox": [
+        0.1889,
+        0.3922,
+        0.2778,
+        0.0547
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.055
+      },
+      "style_zh": "black text, line height 5.5% (about 70px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_181",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 72.0,
+      "t1": 72.4,
+      "text": "faceless",
+      "bbox": [
+        0.1708,
+        0.3961,
+        0.3083,
+        0.0414
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.072
+      },
+      "style_zh": "black text, line height 4.1% (about 53px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_182",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 72.5,
+      "t1": 77.6,
+      "text": "gohere.",
+      "bbox": [
+        0.1806,
+        0.1039,
+        0.0889,
+        0.0172
+      ],
+      "style": {
+        "fill": "#a1a2a4",
+        "fill_name": "grey",
+        "weight": 0.083
+      },
+      "style_zh": "grey text, line height 1.7% (about 22px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_183",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 72.5,
+      "t1": 77.6,
+      "text": "14",
+      "bbox": [
+        0.3472,
+        0.1195,
+        0.0444,
+        0.0219
+      ],
+      "style": {
+        "fill": "#1e1d1d",
+        "fill_name": "black",
+        "stroke": "#dbdbdb",
+        "stroke_name": "white",
+        "stroke_ratio": 0.035,
+        "weight": 0.068
+      },
+      "style_zh": "black text, white outline, line height 2.0% (about 26px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_184",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 72.4,
+      "t1": 72.9,
+      "text": "online",
+      "bbox": [
+        0.2194,
+        0.3945,
+        0.2153,
+        0.0461
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.065
+      },
+      "style_zh": "black text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_185",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 72.9,
+      "t1": 73.5,
+      "text": "business",
+      "bbox": [
+        0.1708,
+        0.3984,
+        0.3153,
+        0.0422
+      ],
+      "style": {
+        "fill": "#0d0401",
+        "fill_name": "black",
+        "weight": 0.071
+      },
+      "style_zh": "black text, line height 4.2% (about 54px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_186",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 73.5,
+      "t1": 73.7,
+      "text": "linked",
+      "bbox": [
+        0.2208,
+        0.3945,
+        0.2111,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0e0602",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_187",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 73.9,
+      "t1": 74.1,
+      "text": "complete",
+      "bbox": [
+        0.1639,
+        0.3977,
+        0.3236,
+        0.0461
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.065
+      },
+      "style_zh": "black text, line height 4.6% (about 59px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_188",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 74.5,
+      "t1": 74.9,
+      "text": "system",
+      "bbox": [
+        0.1944,
+        0.4,
+        0.2639,
+        0.0453
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "stroke": "#c3bab2",
+        "stroke_name": "grey",
+        "stroke_ratio": 0.01,
+        "weight": 0.067
+      },
+      "style_zh": "black text, grey outline, line height 4.5% (about 58px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_189",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 75.0,
+      "t1": 76.1,
+      "text": "bio",
+      "bbox": [
+        0.1167,
+        0.3938,
+        0.4139,
+        0.0484
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.062
+      },
+      "style_zh": "black text, line height 4.8% (about 62px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "pop_out",
+        "kind_zh": "shrink out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_190",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 74.5,
+      "t1": 78.2,
+      "text": "MD",
+      "bbox": [
+        0.2528,
+        0.5953,
+        0.0347,
+        0.0117
+      ],
+      "style": {
+        "fill": "#241d17",
+        "fill_name": "black",
+        "weight": 0.255
+      },
+      "style_zh": "black text, bold, line height 1.2% (about 15px)",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_191",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 76.5,
+      "t1": 76.7,
+      "text": "if",
+      "bbox": [
+        0.2931,
+        0.3945,
+        0.0681,
+        0.0438
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.067
+      },
+      "style_zh": "black text, line height 4.4% (about 56px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_192",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 76.9,
+      "t1": 77.1,
+      "text": "to",
+      "bbox": [
+        0.2819,
+        0.4008,
+        0.0875,
+        0.0375
+      ],
+      "style": {
+        "fill": "#0c0403",
+        "fill_name": "black",
+        "weight": 0.08
+      },
+      "style_zh": "black text, line height 3.8% (about 48px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_193",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 77.5,
+      "t1": 77.6,
+      "text": "MD",
+      "bbox": [
+        0.2,
+        0.1547,
+        0.0583,
+        0.0133
+      ],
+      "style": {
+        "fill": "#ede0cd",
+        "fill_name": "white",
+        "stroke": "#d0af61",
+        "stroke_name": "yellow",
+        "stroke_ratio": 0.247,
+        "weight": 0.322
+      },
+      "style_zh": "white text, yellow outline, bold, line height 1.3% (about 17px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_194",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 77.3,
+      "t1": 77.6,
+      "text": "learning",
+      "bbox": [
+        0.1806,
+        0.3953,
+        0.2931,
+        0.0508
+      ],
+      "style": {
+        "fill": "#0a0202",
+        "fill_name": "black",
+        "weight": 0.058
+      },
+      "style_zh": "black text, line height 5.1% (about 65px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": true,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 31.7,
+      "t1": 33.3,
+      "bbox": [
+        0.2,
+        0.086,
+        0.65,
+        0.286
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.0,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_01",
+      "image": "packaging/sticker_01.jpg",
+      "confirmed": true,
+      "what": "Money stacks + coins + big red question-mark icon - the 'how does it make money'"
+    },
+    {
+      "id": "sticker_agent_01",
+      "kind": "static_sticker",
+      "kind_zh": "Instagram profile screenshot card (Money Decoded, 12.7K followers) shown as the end CTA - the tool read its text as subtitle lines but it is one embedded screenshot, not captions.",
+      "t0": 70.5,
+      "t1": 78.2,
+      "bbox": null,
+      "where": "Upper half of frame, white card",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_02",
+      "kind": "static_sticker",
+      "kind_zh": "The word-by-word caption track (124 words, one word at a time, black rounded sans, centred mid-frame) - the tool's 'subtitle' list mostly caught clothing-logo OCR instead; the real captions are the y~0.34-0.44 labels.",
+      "t0": 0.0,
+      "t1": 78.2,
+      "bbox": null,
+      "where": "Mid-frame, ~40% height",
+      "confidence": "confirmed",
+      "source": "agent",
+      "persistent": {
+        "cuts": 3
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "t": 1.509,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"building\" appears",
+        "dt": -0.109,
+        "ref": "text_011"
+      }
+    },
+    {
+      "t": 2.334,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"online\" appears",
+        "dt": -0.034,
+        "ref": "text_014"
+      }
+    },
+    {
+      "t": 3.587,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"without\" appears",
+        "dt": -0.087,
+        "ref": "text_016"
+      }
+    },
+    {
+      "t": 3.889,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"showing\" appears",
+        "dt": -0.089,
+        "ref": "text_018"
+      }
+    },
+    {
+      "t": 4.551,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"face\" appears",
+        "dt": -0.051,
+        "ref": "text_019"
+      }
+    },
+    {
+      "t": 5.492,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"MD\" appears",
+        "dt": 0.008,
+        "ref": "text_021"
+      }
+    },
+    {
+      "t": 7.059,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"more\" appears",
+        "dt": -0.059,
+        "ref": "text_024"
+      }
+    },
+    {
+      "t": 7.488,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"possible\" appears",
+        "dt": 0.012,
+        "ref": "text_026"
+      }
+    },
+    {
+      "t": 8.29,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"MD\" appears",
+        "dt": 0.01,
+        "ref": "text_028"
+      }
+    },
+    {
+      "t": 8.568,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"biggest\" appears",
+        "dt": -0.068,
+        "ref": "text_027"
+      }
+    },
+    {
+      "t": 8.8,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"digital\" appears",
+        "dt": -0.1,
+        "ref": "text_029"
+      }
+    },
+    {
+      "t": 9.567,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"brands\" appears",
+        "dt": -0.067,
+        "ref": "text_030"
+      }
+    },
+    {
+      "t": 12.365,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"what\" appears",
+        "dt": 0.035,
+        "ref": "text_034"
+      }
+    },
+    {
+      "t": 14.547,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"products\" appears",
+        "dt": -0.047,
+        "ref": "text_038"
+      }
+    },
+    {
+      "t": 15.256,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"affiliate\" appears",
+        "dt": 0.044,
+        "ref": "text_041"
+      }
+    },
+    {
+      "t": 16.625,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"build\" appears",
+        "dt": -0.125,
+        "ref": "text_043"
+      }
+    },
+    {
+      "t": 16.997,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"content\" appears",
+        "dt": -0.097,
+        "ref": "text_044"
+      }
+    },
+    {
+      "t": 17.496,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"channels\" appears",
+        "dt": -0.096,
+        "ref": "text_045"
+      }
+    },
+    {
+      "t": 17.972,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"value\" appears",
+        "dt": 0.028,
+        "ref": "text_046"
+      }
+    },
+    {
+      "t": 20.387,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"personality\" appears",
+        "dt": 0.013,
+        "ref": "text_049"
+      }
+    },
+    {
+      "t": 21.397,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"camera\" appears",
+        "dt": 0.003,
+        "ref": "text_050"
+      }
+    },
+    {
+      "t": 21.769,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"no\" appears",
+        "dt": -0.069,
+        "ref": "text_054"
+      }
+    },
+    {
+      "t": 22.454,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"talking\" appears",
+        "dt": -0.054,
+        "ref": "text_055"
+      }
+    },
+    {
+      "t": 22.721,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"head\" appears",
+        "dt": 0.079,
+        "ref": "text_056"
+      }
+    },
+    {
+      "t": 23.533,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"exactly\" appears",
+        "dt": -0.033,
+        "ref": "text_057"
+      }
+    },
+    {
+      "t": 24.474,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"面\" appears",
+        "dt": 0.026,
+        "ref": "text_058"
+      }
+    },
+    {
+      "t": 25.937,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"screen\" appears",
+        "dt": 0.063,
+        "ref": "text_063"
+      }
+    },
+    {
+      "t": 26.958,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"footage\" appears",
+        "dt": -0.058,
+        "ref": "text_064"
+      }
+    },
+    {
+      "t": 27.167,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"or\" appears",
+        "dt": 0.033,
+        "ref": "text_065"
+      }
+    },
+    {
+      "t": 27.98,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"AI\" appears",
+        "dt": 0.02,
+        "ref": "text_066"
+      }
+    },
+    {
+      "t": 28.398,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"tools\" appears",
+        "dt": -0.098,
+        "ref": "text_069"
+      }
+    },
+    {
+      "t": 29.071,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"never\" appears",
+        "dt": 0.029,
+        "ref": "text_071"
+      }
+    },
+    {
+      "t": 29.594,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"sees\" appears",
+        "dt": 0.006,
+        "ref": "text_072"
+      }
+    },
+    {
+      "t": 31.66,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"money\" appears",
+        "dt": 0.04,
+        "ref": "text_077"
+      }
+    },
+    {
+      "t": 36.444,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"template\" appears",
+        "dt": -0.044,
+        "ref": "text_082"
+      }
+    },
+    {
+      "t": 36.838,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"a\" appears",
+        "dt": -0.038,
+        "ref": "text_086"
+      }
+    },
+    {
+      "t": 37.268,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"membership\" appears",
+        "dt": 0.032,
+        "ref": "text_088"
+      }
+    },
+    {
+      "t": 37.407,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"Membership\" appears",
+        "dt": -0.007,
+        "ref": "text_087"
+      }
+    },
+    {
+      "t": 37.918,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"product\" appears",
+        "dt": -0.018,
+        "ref": "text_089"
+      }
+    },
+    {
+      "t": 38.058,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"review\" appears",
+        "dt": 0.042,
+        "ref": "text_090"
+      }
+    },
+    {
+      "t": 39.416,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"traffic\" appears",
+        "dt": 0.084,
+        "ref": "text_092"
+      }
+    },
+    {
+      "t": 39.776,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"and\" appears",
+        "dt": -0.076,
+        "ref": "text_093"
+      }
+    },
+    {
+      "t": 40.252,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"algorithms\" appears",
+        "dt": 0.048,
+        "ref": "text_094"
+      }
+    },
+    {
+      "t": 41.018,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"rest\" appears",
+        "dt": -0.118,
+        "ref": "text_095"
+      }
+    },
+    {
+      "t": 42.4,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"lower\" appears",
+        "dt": -0.1,
+        "ref": "text_098"
+      }
+    },
+    {
+      "t": 43.63,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"SCALABILITY\" appears",
+        "dt": -0.13,
+        "ref": "text_100"
+      }
+    },
+    {
+      "t": 44.025,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"scalability\" appears",
+        "dt": -0.125,
+        "ref": "text_102"
+      }
+    },
+    {
+      "t": 44.907,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"risk\" appears",
+        "dt": 0.093,
+        "ref": "text_103"
+      }
+    },
+    {
+      "t": 45.952,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"PERSONALBRAND\" appears",
+        "dt": 0.048,
+        "ref": "text_105"
+      }
+    },
+    {
+      "t": 46.591,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"brand\" appears",
+        "dt": -0.091,
+        "ref": "text_107"
+      }
+    },
+    {
+      "t": 46.881,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"attacks\" appears",
+        "dt": -0.081,
+        "ref": "text_108"
+      }
+    },
+    {
+      "t": 47.496,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"location\" appears",
+        "dt": -0.096,
+        "ref": "text_109"
+      }
+    },
+    {
+      "t": 47.671,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"leaks\" appears",
+        "dt": -0.071,
+        "ref": "text_110"
+      }
+    },
+    {
+      "t": 48.994,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"privacy\" appears",
+        "dt": -0.094,
+        "ref": "text_112"
+      }
+    },
+    {
+      "t": 49.981,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"24 7\" appears",
+        "dt": 0.019,
+        "ref": "text_114"
+      }
+    },
+    {
+      "t": 51.107,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"work\" appears",
+        "dt": -0.107,
+        "ref": "text_117"
+      }
+    },
+    {
+      "t": 51.63,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"7\" appears",
+        "dt": -0.03,
+        "ref": "text_119"
+      }
+    },
+    {
+      "t": 53.058,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"building\" appears",
+        "dt": -0.058,
+        "ref": "text_122"
+      }
+    },
+    {
+      "t": 53.905,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"quietly\" appears",
+        "dt": -0.105,
+        "ref": "text_125"
+      }
+    },
+    {
+      "t": 54.555,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"ATTENTION!\" appears",
+        "dt": -0.055,
+        "ref": "text_126"
+      }
+    },
+    {
+      "t": 55.078,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"else\" appears",
+        "dt": -0.078,
+        "ref": "text_128"
+      }
+    },
+    {
+      "t": 55.995,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"attention\" appears",
+        "dt": 0.005,
+        "ref": "text_130"
+      }
+    },
+    {
+      "t": 57.051,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"the\" appears",
+        "dt": -0.051,
+        "ref": "text_131"
+      }
+    },
+    {
+      "t": 57.295,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"edge\" appears",
+        "dt": 0.005,
+        "ref": "text_132"
+      }
+    },
+    {
+      "t": 58.073,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"most\" appears",
+        "dt": -0.073,
+        "ref": "text_133"
+      }
+    },
+    {
+      "t": 58.445,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"you\" appears",
+        "dt": 0.055,
+        "ref": "text_134"
+      }
+    },
+    {
+      "t": 59.095,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"famous\" appears",
+        "dt": -0.095,
+        "ref": "text_135"
+      }
+    },
+    {
+      "t": 59.327,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"make\" appears",
+        "dt": -0.127,
+        "ref": "text_136"
+      }
+    },
+    {
+      "t": 59.71,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"S S\" appears",
+        "dt": 0.09,
+        "ref": "text_137"
+      }
+    },
+    {
+      "t": 60.035,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "styled text \"S\" appears",
+        "dt": -0.035,
+        "ref": "text_139"
+      }
+    },
+    {
+      "t": 61.068,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"smart\" appears",
+        "dt": -0.068,
+        "ref": "text_140"
+      }
+    },
+    {
+      "t": 61.266,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"88\" appears",
+        "dt": 0.034,
+        "ref": "text_141"
+      }
+    },
+    {
+      "t": 61.823,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"machines\" appears",
+        "dt": 0.077,
+        "ref": "text_143"
+      }
+    },
+    {
+      "t": 62.543,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"don't\" appears",
+        "dt": -0.043,
+        "ref": "text_144"
+      }
+    },
+    {
+      "t": 62.984,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"face\" appears",
+        "dt": 0.016,
+        "ref": "text_145"
+      }
+    },
+    {
+      "t": 63.437,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"αll\" appears",
+        "dt": -0.137,
+        "ref": "text_146"
+      }
+    },
+    {
+      "t": 64.075,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"OPTIONAL\" appears",
+        "dt": -0.075,
+        "ref": "text_147"
+      }
+    },
+    {
+      "t": 64.563,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"optional\" appears",
+        "dt": -0.063,
+        "ref": "text_149"
+      }
+    },
+    {
+      "t": 65.422,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"flow\" appears",
+        "dt": -0.122,
+        "ref": "text_150"
+      }
+    },
+    {
+      "t": 66.734,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"setup\" appears",
+        "dt": 0.066,
+        "ref": "text_155"
+      }
+    },
+    {
+      "t": 69.486,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"personality\" appears",
+        "dt": 0.014,
+        "ref": "text_157"
+      }
+    },
+    {
+      "t": 71.494,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"MD\" appears",
+        "dt": 0.006,
+        "ref": "text_178"
+      }
+    },
+    {
+      "t": 72.075,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"faceless\" appears",
+        "dt": -0.075,
+        "ref": "text_181"
+      }
+    },
+    {
+      "t": 72.319,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"online\" appears",
+        "dt": 0.081,
+        "ref": "text_184"
+      }
+    },
+    {
+      "t": 72.516,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"gohere.\" appears",
+        "dt": -0.016,
+        "ref": "text_182"
+      }
+    },
+    {
+      "t": 72.934,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"business\" appears",
+        "dt": -0.034,
+        "ref": "text_185"
+      }
+    },
+    {
+      "t": 73.561,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"linked\" appears",
+        "dt": -0.061,
+        "ref": "text_186"
+      }
+    },
+    {
+      "t": 73.944,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"complete\" appears",
+        "dt": -0.044,
+        "ref": "text_187"
+      }
+    },
+    {
+      "t": 76.475,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"if\" appears",
+        "dt": 0.025,
+        "ref": "text_191"
+      }
+    },
+    {
+      "t": 77.462,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "text label \"MD\" appears",
+        "dt": 0.038,
+        "ref": "text_193"
+      }
+    }
+  ]
+}

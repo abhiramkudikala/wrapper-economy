@@ -1,0 +1,35 @@
+/* NVIDIA / Huang — design tokens (v21 exposé grammar) */
+:root {
+  --paper: #E9E7E2;        /* paper-texture stage */
+  --paper-dark: #D8D4CC;
+  --ink: #141414;
+  --bg-black: #0B0D10;     /* black stage (hook / investigation / payoff) */
+  --text: #F5F5F2;
+  --hero-red: #E8442A;     /* hero words, MSS card, -3% chart — rationed */
+  --accent: #FFD400;       /* highlighter yellow — marker sweeps */
+  --serif-grey: #6B6257;   /* italic-serif connective words */
+  --nvidia-green: #76B900; /* logo only, evidence */
+  --good: #3DDC97;
+  --bad: #FF4D4D;
+  --muted: #9AA0A6;
+}
+
+/* Hero word — Anton, uppercase, red, lands hard on the voice beat */
+.hero { font-family: 'Anton', 'Archivo Black', sans-serif; text-transform: uppercase; color: var(--hero-red); font-size: 150px; line-height: 0.95; }
+
+/* Connective words — tiny italic serif, whispers under the hero */
+.conn { font-family: 'Playfair Display', serif; font-style: italic; color: var(--serif-grey); font-size: 48px; }
+
+/* Captions — Inter 800, word-synced, y 1250-1450 */
+.caption { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 80px; line-height: 1.05; color: var(--text); }
+.caption .active { color: var(--accent); }
+
+/* Marker sweep — highlighter behind key phrases on evidence cards */
+.hl { position: relative; display: inline-block; color: #000; }
+.hl-bar { position: absolute; inset: -0.05em -0.12em; background: var(--accent); transform-origin: left center; transform: scaleX(0); z-index: -1; }
+
+/* Evidence card — paper texture, soft shadow, enters scale 0.92→1 + fade 0.35s */
+.evidence-card { background: var(--paper); box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+
+/* Data — JetBrains Mono */
+.data { font-family: 'JetBrains Mono', monospace; font-weight: 700; }

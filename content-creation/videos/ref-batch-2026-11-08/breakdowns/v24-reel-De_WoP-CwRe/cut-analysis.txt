@@ -1,0 +1,195 @@
+frames=715 median diff=4.67 p90=22.62 p99=83.02
+  CUT? t=0.75s diff=16.4
+  CUT? t=0.83s diff=45.0
+  CUT? t=0.92s diff=61.1
+  CUT? t=1.00s diff=37.7
+  CUT? t=1.08s diff=14.8
+  CUT? t=1.25s diff=14.8
+  CUT? t=1.33s diff=15.5
+  CUT? t=1.42s diff=16.3
+  CUT? t=1.50s diff=16.3
+  CUT? t=1.58s diff=16.9
+  CUT? t=1.67s diff=16.7
+  CUT? t=1.75s diff=16.5
+  CUT? t=1.83s diff=16.3
+  CUT? t=1.92s diff=15.5
+  CUT? t=2.00s diff=15.2
+  CUT? t=2.08s diff=14.7
+  CUT? t=2.17s diff=14.1
+  CUT? t=5.17s diff=102.2
+  CUT? t=7.50s diff=88.2
+  CUT? t=7.58s diff=91.3
+  CUT? t=7.67s diff=97.1
+  CUT? t=7.75s diff=96.6
+  CUT? t=9.50s diff=28.6
+  CUT? t=12.08s diff=72.9
+  CUT? t=12.83s diff=15.3
+  CUT? t=12.92s diff=17.2
+  CUT? t=13.00s diff=19.5
+  CUT? t=13.08s diff=22.3
+  CUT? t=13.17s diff=26.0
+  CUT? t=13.25s diff=30.9
+  CUT? t=13.33s diff=67.8
+  CUT? t=13.42s diff=45.9
+  CUT? t=13.50s diff=36.8
+  CUT? t=13.58s diff=32.7
+  CUT? t=13.67s diff=30.2
+  CUT? t=13.75s diff=28.0
+  CUT? t=13.83s diff=26.1
+  CUT? t=13.92s diff=24.7
+  CUT? t=14.00s diff=23.1
+  CUT? t=14.08s diff=22.6
+  CUT? t=14.17s diff=21.0
+  CUT? t=14.25s diff=19.9
+  CUT? t=14.33s diff=19.0
+  CUT? t=14.42s diff=18.2
+  CUT? t=14.50s diff=17.4
+  CUT? t=14.58s diff=16.5
+  CUT? t=14.67s diff=15.7
+  CUT? t=14.75s diff=15.0
+  CUT? t=14.83s diff=14.2
+  CUT? t=15.00s diff=79.6
+  CUT? t=17.83s diff=35.6
+  CUT? t=17.92s diff=24.8
+  CUT? t=18.00s diff=20.8
+  CUT? t=18.08s diff=21.7
+  CUT? t=18.17s diff=20.3
+  CUT? t=18.25s diff=18.8
+  CUT? t=18.33s diff=20.7
+  CUT? t=18.42s diff=28.5
+  CUT? t=18.50s diff=24.6
+  CUT? t=18.58s diff=54.2
+  CUT? t=19.42s diff=46.4
+  CUT? t=19.50s diff=42.5
+  CUT? t=19.58s diff=46.7
+  CUT? t=19.67s diff=47.6
+  CUT? t=20.25s diff=15.3
+  CUT? t=20.33s diff=17.0
+  CUT? t=20.42s diff=17.6
+  CUT? t=20.50s diff=18.8
+  CUT? t=20.58s diff=20.0
+  CUT? t=20.67s diff=21.1
+  CUT? t=20.75s diff=22.1
+  CUT? t=20.83s diff=23.4
+  CUT? t=20.92s diff=24.3
+  CUT? t=21.00s diff=25.6
+  CUT? t=21.08s diff=26.5
+  CUT? t=21.17s diff=27.4
+  CUT? t=21.25s diff=28.5
+  CUT? t=21.33s diff=29.6
+  CUT? t=21.42s diff=29.5
+  CUT? t=21.50s diff=29.5
+  CUT? t=21.58s diff=29.5
+  CUT? t=21.67s diff=29.3
+  CUT? t=21.75s diff=28.9
+  CUT? t=21.83s diff=28.3
+  CUT? t=21.92s diff=27.0
+  CUT? t=22.00s diff=26.6
+  CUT? t=22.08s diff=25.5
+  CUT? t=22.17s diff=24.5
+  CUT? t=22.25s diff=23.4
+  CUT? t=22.33s diff=22.6
+  CUT? t=22.42s diff=21.1
+  CUT? t=22.50s diff=19.9
+  CUT? t=22.58s diff=18.7
+  CUT? t=22.67s diff=17.5
+  CUT? t=22.75s diff=16.3
+  CUT? t=22.83s diff=15.0
+  CUT? t=23.17s diff=63.6
+  CUT? t=24.42s diff=46.5
+  CUT? t=24.58s diff=18.5
+  CUT? t=24.67s diff=160.0
+  CUT? t=24.75s diff=27.8
+  CUT? t=24.83s diff=22.1
+  CUT? t=24.92s diff=18.1
+  CUT? t=25.33s diff=17.8
+  CUT? t=25.42s diff=49.4
+  CUT? t=25.50s diff=38.9
+  CUT? t=25.58s diff=27.6
+  CUT? t=25.67s diff=23.3
+  CUT? t=25.75s diff=20.5
+  CUT? t=25.83s diff=17.6
+  CUT? t=25.92s diff=15.5
+  CUT? t=27.42s diff=14.2
+  CUT? t=27.50s diff=15.6
+  CUT? t=27.58s diff=17.7
+  CUT? t=27.67s diff=20.6
+  CUT? t=27.75s diff=75.8
+  CUT? t=29.50s diff=14.0
+  CUT? t=29.58s diff=16.3
+  CUT? t=29.67s diff=20.2
+  CUT? t=29.75s diff=22.7
+  CUT? t=29.83s diff=19.9
+  CUT? t=29.92s diff=17.3
+  CUT? t=30.00s diff=16.1
+  CUT? t=30.08s diff=14.3
+  CUT? t=31.17s diff=52.9
+  CUT? t=32.92s diff=15.3
+  CUT? t=33.00s diff=17.9
+  CUT? t=33.08s diff=21.6
+  CUT? t=33.17s diff=62.9
+  CUT? t=33.25s diff=34.6
+  CUT? t=33.33s diff=21.4
+  CUT? t=33.42s diff=17.4
+  CUT? t=33.50s diff=15.2
+  CUT? t=36.17s diff=15.1
+  CUT? t=36.25s diff=106.2
+  CUT? t=38.25s diff=80.7
+  CUT? t=44.50s diff=83.4
+  CUT? t=47.17s diff=45.9
+  CUT? t=47.25s diff=14.2
+  CUT? t=50.17s diff=78.8
+  CUT? t=50.25s diff=14.2
+  CUT? t=51.33s diff=33.5
+  CUT? t=51.42s diff=21.7
+  CUT? t=51.50s diff=20.7
+  CUT? t=51.58s diff=20.8
+  CUT? t=51.67s diff=20.2
+  CUT? t=51.75s diff=19.8
+  CUT? t=51.83s diff=18.5
+  CUT? t=51.92s diff=17.2
+  CUT? t=52.00s diff=15.4
+  CUT? t=53.92s diff=53.9
+  CUT? t=57.67s diff=60.7
+  CUT? t=57.75s diff=14.7
+  CUT? t=58.00s diff=14.9
+  CUT? t=58.17s diff=23.4
+  CUT? t=58.25s diff=15.2
+  CUT? t=58.33s diff=14.2
+  CUT? t=58.67s diff=20.1
+  CUT? t=58.75s diff=14.2
+  CUT? t=59.08s diff=15.6
+  CUT? t=59.17s diff=22.6
+top-25 diff frames:
+  t=24.67s diff=160.0
+  t=36.25s diff=106.2
+  t=5.17s diff=102.2
+  t=7.67s diff=97.1
+  t=7.75s diff=96.6
+  t=7.58s diff=91.3
+  t=7.50s diff=88.2
+  t=44.50s diff=83.4
+  t=38.25s diff=80.7
+  t=15.00s diff=79.6
+  t=50.17s diff=78.8
+  t=27.75s diff=75.8
+  t=12.08s diff=72.9
+  t=13.33s diff=67.8
+  t=23.17s diff=63.6
+  t=33.17s diff=62.9
+  t=0.92s diff=61.1
+  t=57.67s diff=60.7
+  t=18.58s diff=54.2
+  t=53.92s diff=53.9
+  t=31.17s diff=52.9
+  t=25.42s diff=49.4
+  t=19.67s diff=47.6
+  t=19.58s diff=46.7
+  t=24.42s diff=46.5
+t=13.0s yellow: box x=392 y=912 w=296 h=82 -> h=4.27% of frame height, w=27.4% of width, y_center=49.6%
+t=30.0s yellow: box x=310 y=908 w=475 h=79 -> h=4.11% of frame height, w=44.0% of width, y_center=49.3%
+t=34.0s yellow: box x=371 y=902 w=344 h=88 -> h=4.58% of frame height, w=31.9% of width, y_center=49.3%
+t=43.0s yellow: box x=265 y=1127 w=543 h=79 -> h=4.11% of frame height, w=50.3% of width, y_center=60.8%
+t=52.5s yellow: box x=225 y=462 w=683 h=186 -> h=9.69% of frame height, w=63.2% of width, y_center=28.9%
+t=52.5s yellow: box x=235 y=1120 w=597 h=72 -> h=3.75% of frame height, w=55.3% of width, y_center=60.2%
+t=56.5s yellow: box x=370 y=920 w=327 h=72 -> h=3.75% of frame height, w=30.3% of width, y_center=49.8%

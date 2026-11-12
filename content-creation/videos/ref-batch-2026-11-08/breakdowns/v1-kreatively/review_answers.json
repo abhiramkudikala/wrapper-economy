@@ -1,0 +1,472 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.05,
+    "ai_video": 0.01,
+    "live_action": 0.01,
+    "still_motion": 0.03
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Pure black background, no perspective, lighting or environment — nothing filmed",
+    "White kinetic type slides in with horizontal motion-blur smear (0.07-0.57s), glyphs perfectly stable, no deformation, flicker or texture boiling",
+    "Blue highlight bar wipes across 'for an editor' at ~0.83s — a 2D graphic wipe, not a 3D object"
+   ],
+   "description": "0.00-0.93s: hook. White bold kinetic type on black: 'Still looking' (small) then 'for an editor' (larger, bold) slides in blurred and snaps sharp; a laptop icon pops beside it and a light-blue bar wipes across the line. No footage, no faces.",
+   "embedded_assets": [
+    "kinetic type (After Effects style)",
+    "laptop icon sticker",
+    "light-blue wipe bar"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "0.00-0.93"
+  },
+  {
+   "id": "shot_002",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.08,
+    "ai_video": 0.02,
+    "live_action": 0.01,
+    "still_motion": 0.04
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Flat black background; Instagram logo is the real brand asset, crisp vector with a 2D glow — not a filmed screen",
+    "Glassmorphism search pill with uniform highlight; query 'Where can I get an editor' types on character by character with a cursor",
+    "Result pill 'Kreatively | Motion Design' slides in; zero geometry wobble, no flicker, no deformation anywhere",
+    "Disagree with tool runner-up cg_3d 0.36: nothing here has 3D geometry, depth or shading beyond flat 2D glow/shadow"
+   ],
+   "description": "0.93-4.13s: Instagram search demo. Instagram logo + wordmark fade in with pink glow, search bar appears, query types itself, then the result pill 'Kreatively | Motion Design' takes over the frame. All 2D motion graphics.",
+   "embedded_assets": [
+    "Instagram logo + wordmark (real brand asset)",
+    "glass search pill UI",
+    "type-on text"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "0.93-4.13"
+  },
+  {
+   "id": "shot_003",
+   "label_probs": {
+    "code_render": 0.55,
+    "cg_3d": 0.35,
+    "ai_video": 0.03,
+    "live_action": 0.02,
+    "still_motion": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Pale blue/white flat gradient background; all type is flat vector kinetic type ('Look no further', 'Get quality edits', 'Book a project', '+ Apply')",
+    "Phone/app mockup cards fly in with soft drop shadows and slight perspective tilt — the only element that could be 3D-rendered mockups; geometry is perfectly stable, no deformation or flicker, so 2D cards with depth styling is equally plausible",
+    "Emoji stickers (pleading face, fire), hand-cursor click on 'Apply', app UI panels ('Request a Project', 'Client Feedback') slide in as flat vector cards",
+    "Lean code/template over the tool's cg_3d 0.65: the shot is overwhelmingly 2D motion graphics; 3D is at most the mockup cards"
+   ],
+   "description": "4.13-10.40s: the light section. 'Look no further' with emoji, 'Get quality edits' with phone mockups flying in, 'Book a project' assembling, '+' tile, '+ Apply' pill clicked by a hand cursor, then the 'Request a Project' app UI (booked / in progress / completed lists) sliding in, overlaid by the 'Client Feedback' panel (Audience Retention, Quick Turnover, Attention to detail, Main Points Covered, Creative & Trending Visuals).",
+   "embedded_assets": [
+    "phone/app mockup cards",
+    "emoji stickers",
+    "hand cursor",
+    "app UI panels (Request a Project, Client Feedback)"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "4.13-10.40"
+  },
+  {
+   "id": "shot_004",
+   "label_probs": {
+    "code_render": 0.88,
+    "cg_3d": 0.05,
+    "ai_video": 0.01,
+    "live_action": 0.01,
+    "still_motion": 0.05
+   },
+   "image_source": "rendered by the creator",
+   "evidence": [
+    "Flat white background, flat vector UI list and blue check-badge icon; 'Project Completed. Thank you for working with us.' in plain bold sans",
+    "Frame fades to near-black at the very end; no filmed material, no AI artefacts, no 3D geometry"
+   ],
+   "description": "10.40-11.93s: outro. 'Client Feedback' list holds, then cuts to a white card: blue circled check badge, 'Project Completed.' and 'Thank you for working with us.', fading to dark.",
+   "embedded_assets": [
+    "blue check-badge icon",
+    "Client Feedback list card"
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "time": "10.40-11.93"
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No real camera: all movement is graphic — text slides/blur-ins, UI panels sliding, mockups flying in, simulated push-in on the hook type. No handheld, no lens.",
+   "gear_guess": "Motion-graphics template (After Effects style); no camera gear"
+  },
+  "lighting": {
+   "lighting_overall": "Graphic only, no photographed light. Section 1: pure black background, white type. Section 2: pale cool blue-white gradient, soft drop shadows under cards. No key/fill/rim lighting."
+  },
+  "grade": {
+   "grade_overall": "Two-tone: high-contrast black + white type (0-4.1s), then airy pale blue/white, low saturation, cool, lifted — matches tool 'airy, low saturation, cool' for the light section only."
+  },
+  "editing": {
+   "editing": "Tool counts 4 shots / 15.1 cuts per min / 2.98s avg, but the real pace is 8 graphic beats in 12s (~40 beats/min): every ~1.5s a new line, card or panel lands. Only 1 hard background change (black to light at 4.13s); everything else is in-shot motion graphics. Cuts/transitions are NOT beat-synced (tool: beat-synced False)."
+  },
+  "format": {
+   "format": "720x720 1:1 square, 30fps, 11.93s, H.264. Instagram-feed promo format."
+  }
+ },
+ "cast": {
+  "style": "Completely faceless motion-graphics promo ad for a motion-design/editing service. No people, no faces, no presenter. Voice-over only.",
+  "characters": [],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Black void, kinetic type + Instagram search demo",
+    "when": "0.00-4.13s",
+    "look": "Black background, white bold type, Instagram gradient logo, glass search pill",
+    "shots": [
+     "shot_001",
+     "shot_002"
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Pale blue gradient, app UI demo + closing card",
+    "when": "4.13-11.93s",
+    "look": "Airy light blue/white, flat vector UI cards, emoji, hand cursor",
+    "shots": [
+     "shot_003",
+     "shot_004"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Instagram logo + wordmark",
+    "note": "Real brand asset, centre frame 1.6-4.1s",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Glass search pill",
+    "note": "'Where can I get an editor' types itself; result 'Kreatively | Motion Design'",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Phone/app mockup cards",
+    "note": "Fly in under 'Get quality edits', ~5.0-6.5s; slight perspective tilt, soft shadows",
+    "shots": [
+     "shot_003"
+    ]
+   },
+   {
+    "name": "Hand cursor",
+    "note": "Clicks the phone mockups ~5.8s and the '+ Apply' pill ~8.3s",
+    "shots": [
+     "shot_003"
+    ]
+   },
+   {
+    "name": "App UI panels",
+    "note": "'Request a Project' lists (booked/in progress/completed) then 'Client Feedback' list of 5 items",
+    "shots": [
+     "shot_003",
+     "shot_004"
+    ]
+   },
+   {
+    "name": "Blue check badge",
+    "note": "Circled check above 'Project Completed.', 11.0-11.9s",
+    "shots": [
+     "shot_004"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "title"
+   },
+   {
+    "id": "text_002",
+    "kind": "title"
+   },
+   {
+    "id": "text_003",
+    "kind": "scene"
+   },
+   {
+    "id": "text_004",
+    "kind": "label"
+   },
+   {
+    "id": "text_005",
+    "kind": "label"
+   },
+   {
+    "id": "text_006",
+    "kind": "label"
+   },
+   {
+    "id": "text_007",
+    "kind": "label"
+   },
+   {
+    "id": "text_008",
+    "kind": "title"
+   },
+   {
+    "id": "text_009",
+    "kind": "title"
+   },
+   {
+    "id": "text_010",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_011",
+    "kind": "title"
+   },
+   {
+    "id": "text_012",
+    "kind": "title"
+   },
+   {
+    "id": "text_013",
+    "kind": "label"
+   },
+   {
+    "id": "text_014",
+    "kind": "label"
+   },
+   {
+    "id": "text_015",
+    "kind": "label"
+   },
+   {
+    "id": "text_016",
+    "kind": "title"
+   },
+   {
+    "id": "text_017",
+    "kind": "label"
+   },
+   {
+    "id": "text_018",
+    "kind": "label"
+   },
+   {
+    "id": "text_019",
+    "kind": "label"
+   },
+   {
+    "id": "text_020",
+    "kind": "label"
+   },
+   {
+    "id": "text_021",
+    "kind": "label"
+   },
+   {
+    "id": "text_022",
+    "kind": "label"
+   },
+   {
+    "id": "text_023",
+    "kind": "label"
+   },
+   {
+    "id": "text_024",
+    "kind": "label"
+   },
+   {
+    "id": "text_025",
+    "kind": "label"
+   },
+   {
+    "id": "text_026",
+    "kind": "label"
+   },
+   {
+    "id": "text_027",
+    "kind": "label"
+   },
+   {
+    "id": "text_028",
+    "kind": "label"
+   },
+   {
+    "id": "text_029",
+    "kind": "title"
+   },
+   {
+    "id": "text_030",
+    "kind": "title"
+   },
+   {
+    "id": "text_031",
+    "kind": "label"
+   },
+   {
+    "id": "text_032",
+    "kind": "label"
+   },
+   {
+    "id": "text_033",
+    "kind": "label"
+   },
+   {
+    "id": "text_034",
+    "kind": "label"
+   },
+   {
+    "id": "text_035",
+    "kind": "label"
+   },
+   {
+    "id": "text_036",
+    "kind": "label"
+   },
+   {
+    "id": "text_037",
+    "kind": "label"
+   },
+   {
+    "id": "text_038",
+    "kind": "label"
+   },
+   {
+    "id": "text_039",
+    "kind": "label"
+   },
+   {
+    "id": "text_040",
+    "kind": "label"
+   },
+   {
+    "id": "text_041",
+    "kind": "label"
+   },
+   {
+    "id": "text_042",
+    "kind": "label"
+   },
+   {
+    "id": "text_043",
+    "kind": "label"
+   },
+   {
+    "id": "text_044",
+    "kind": "label"
+   },
+   {
+    "id": "text_045",
+    "kind": "label"
+   },
+   {
+    "id": "text_046",
+    "kind": "label"
+   },
+   {
+    "id": "text_047",
+    "kind": "label"
+   },
+   {
+    "id": "text_048",
+    "kind": "label"
+   },
+   {
+    "id": "text_049",
+    "kind": "label"
+   },
+   {
+    "id": "text_050",
+    "kind": "label"
+   },
+   {
+    "id": "text_051",
+    "kind": "label"
+   },
+   {
+    "id": "text_052",
+    "kind": "title"
+   },
+   {
+    "id": "text_053",
+    "kind": "subtitle"
+   }
+  ],
+  "missed": [
+   {
+    "t0": 0.9,
+    "t1": 1.6,
+    "what": "Laptop icon sticker popping in beside 'an editor'",
+    "where": "centre-left, beside the hook text"
+   },
+   {
+    "t0": 1.6,
+    "t1": 4.1,
+    "what": "Instagram logo (gradient camera icon) with pink glow",
+    "where": "centre, above the wordmark"
+   },
+   {
+    "t0": 4.1,
+    "t1": 5.5,
+    "what": "Emoji stickers: pleading face + fire, under 'Look no further'",
+    "where": "bottom centre"
+   },
+   {
+    "t0": 5.0,
+    "t1": 6.5,
+    "what": "Phone/app mockup cards flying in (3 overlapping cards)",
+    "where": "centre-right, under 'Get quality edits'"
+   },
+   {
+    "t0": 5.8,
+    "t1": 6.0,
+    "what": "Hand cursor clicking a phone mockup",
+    "where": "centre-right"
+   },
+   {
+    "t0": 8.0,
+    "t1": 8.6,
+    "what": "Hand cursor clicking the '+ Apply' pill",
+    "where": "centre, below the pill"
+   },
+   {
+    "t0": 11.0,
+    "t1": 11.9,
+    "what": "Blue circled check badge",
+    "where": "centre, above 'Project Completed.'"
+   }
+  ]
+ }
+}

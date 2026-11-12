@@ -1,0 +1,1441 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.03",
+   "label_probs": {
+    "live_action": 0.8,
+    "still_motion": 0.2
+   },
+   "image_source": "real",
+   "evidence": [
+    "Split screen: real filmed host (Varun, white hoodie, bright room) below; still photo of Huang+Alice above with red SHOCKING NEWS label",
+    "Host face, hands, hoodie and room are consistent with shot_028 closer; photo is a static image, no motion in top half"
+   ],
+   "description": "Split screen opener: photo of Jensen Huang with Alice Huang on top half with red 'SHOCKING NEWS' label; Varun Mayya medium close-up below, gesturing, white hoodie with red cloud logo.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "1.03-2.50",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid event video: Huang walking with colleagues, natural motion blur and crowd movement, woman in pink dress",
+    "Continuous with shots 3 and 5 - same event footage"
+   ],
+   "description": "Full-screen candid video: Huang walking through a crowd with colleagues; woman in pink dress (Alice Huang) prominent in foreground.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "2.50-4.00",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Same candid event video continued, seen through glass; natural handheld motion",
+    "Caption 'just openly / accepted / that he was' tracks the VO"
+   ],
+   "description": "Full-screen candid video continued: Huang in profile through glass panels at the same event.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "4.00-5.00",
+   "label_probs": {
+    "still_motion": 0.85,
+    "live_action": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Red-carpet still photo of Huang with his wife at Breakthrough Prize; only a slow zoom moves, no subject motion",
+    "Identical photo reappears in shot_007 with the same slow zoom"
+   ],
+   "description": "Still photo with slow Ken Burns zoom: Huang and his wife Lori Huang posing at the Breakthrough Prize backdrop.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "5.00-6.30",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid event video, same footage as shots 2-3; woman in pink dress smiling, crowd moving naturally"
+   ],
+   "description": "Full-screen candid video: Alice Huang in pink dress among colleagues at the event.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "6.30-12.50",
+   "label_probs": {
+    "screen_capture": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "real",
+   "evidence": [
+    "Full-screen screenshot of the alleged company email (black background, white text); slow pan down the text",
+    "Big white editor headline 'JENSEN OPENS AN APOLOGY / DIRECTLY:' is a composited title, not part of the email"
+   ],
+   "description": "Full-screen email screenshot with slow pan; large white headline 'JENSEN OPENS AN APOLOGY' / 'DIRECTLY:' composited over it.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "12.50-14.83",
+   "label_probs": {
+    "still_motion": 0.85,
+    "live_action": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Same Breakthrough Prize photo as shot_004, slow zoom only, no subject motion"
+   ],
+   "description": "Still photo with slow zoom: Huang and his wife at the Breakthrough Prize backdrop (same photo as shot_004).",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "14.83-15.57",
+   "label_probs": {
+    "live_action": 0.85,
+    "ai_video": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Close-up video of a real laughing man with a Dell lanyard; natural facial motion and background monitor",
+    "Reaction-style clip, not the host"
+   ],
+   "description": "Full-screen close-up video of a laughing man (Dell lanyard, office background) - a reaction cutaway.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "15.57-16.73",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid event video of Alice Huang laughing, natural motion, crowd behind her"
+   ],
+   "description": "Full-screen candid video: Alice Huang laughing at the event, close-up.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "16.73-21.13",
+   "label_probs": {
+    "screen_capture": 0.7,
+    "code_render": 0.3
+   },
+   "image_source": "real",
+   "evidence": [
+    "Email screenshot, slow scroll down the text; words highlight one by one ('He also', 'Nvidia', 'responsibility', 'deserve better') as the VO reads them",
+    "Highlight boxes are editor overlays on a static screenshot"
+   ],
+   "description": "Full-screen email screenshot scrolling slowly with word-by-word highlight boxes synced to the VO.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "21.13-21.70",
+   "label_probs": {
+    "screen_capture": 0.7,
+    "code_render": 0.3
+   },
+   "image_source": "real",
+   "evidence": [
+    "Same email screenshot as shot_010, 0.57s slice - tool over-segmentation of one continuous scroll, not a new shot"
+   ],
+   "description": "Continuation of the email scroll (same shot as #010, split by the tool).",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "21.70-23.50",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "created",
+   "evidence": [
+    "Black screen; two grey cards 'The New York Times' and 'Financial Times' fade in - a clean editor title card, no photographic content"
+   ],
+   "description": "Code-rendered title card on black: NYT and Financial Times cards fade in.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "23.50-27.27",
+   "label_probs": {
+    "code_render": 0.6,
+    "still_motion": 0.4
+   },
+   "image_source": "real",
+   "evidence": [
+    "B&W still photo of Huang+Alice with editor graphics: 'US INTELLIGENCE / SURVEILLANCE - SUBJECT TRACKED' banner and a tracking circle over Alice's face",
+    "Photo itself is static; the banner and circle are composited"
+   ],
+   "description": "B&W photo of Huang and Alice with a surveillance-style overlay: 'US INTELLIGENCE / SURVEILLANCE - SUBJECT TRACKED' banner and tracking reticle.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "27.27-29.60",
+   "label_probs": {
+    "code_render": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "created",
+   "evidence": [
+    "Dotted world-map schematic; a dashed route animates from Singapore to China; header 'SENSITIVE INTELLIGENCE ALLEGEDLY PASSED TO CHINA - SCHEMATIC'",
+    "Fully drawn diagram, no photographic content"
+   ],
+   "description": "Animated dotted-map schematic: dashed route draws from Singapore to China, labelled 'SENSITIVE INTELLIGENCE ALLEGEDLY PASSED TO CHINA'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "29.60-31.33",
+   "label_probs": {
+    "code_render": 0.7,
+    "still_motion": 0.3
+   },
+   "image_source": "created",
+   "evidence": [
+    "Black schematic diagram: Huang photo at top linked by a line to a circular Alice portrait labelled 'SUSPECTED CHINESE SPY / ALICE HUANG'",
+    "Portraits are photos inside a drawn diagram; the layout, lines and labels are code-rendered"
+   ],
+   "description": "Black schematic: Huang portrait linked to a circular Alice Huang portrait labelled 'SUSPECTED CHINESE SPY'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "31.33-34.43",
+   "label_probs": {
+    "code_render": 0.8,
+    "still_motion": 0.2
+   },
+   "image_source": "created",
+   "evidence": [
+    "B&W wafer/HQ photos inside a drawn diagram: 'ALLEGED - CHIP SMUGGLING', chip icon arrow to a circle labelled 'NVIDIA AI CHIPS -> CHINA'",
+    "Diagram lines, labels and arrow are code-rendered over still photos"
+   ],
+   "description": "B&W chip-wafer photos with a drawn diagram: 'ALLEGED - CHIP SMUGGLING', NVIDIA AI CHIPS arrow to CHINA.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "34.43-39.13",
+   "label_probs": {
+    "screen_capture": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "International Business Times article screenshot, slow scroll; headline 'Trump Was Briefed on Alleged Chinese Intelligence Operation Involving Nvidia CEO Jensen Huang, Report Says'",
+    "Readable published article, byline Dani Oh, 30 October 2026"
+   ],
+   "description": "Full-screen IBT article screenshot scrolling slowly.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "39.13-41.37",
+   "label_probs": {
+    "live_action": 0.85,
+    "ai_video": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Real news clip of Trump speaking in a USA cap at night; natural lip-sync and head motion, consistent with broadcast footage"
+   ],
+   "description": "Full-screen news clip: Trump in a USA cap speaking.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "41.37-42.20",
+   "label_probs": {
+    "live_action": 0.85,
+    "ai_video": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Real clip of Huang speaking, close-up, natural lip-sync and expression; purple backdrop"
+   ],
+   "description": "Full-screen close-up clip: Jensen Huang speaking.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "42.20-45.53",
+   "label_probs": {
+    "screen_capture": 0.7,
+    "code_render": 0.3
+   },
+   "image_source": "real",
+   "evidence": [
+    "Email screenshot again, slow pan; highlights land on 'he doesn't even / name the woman / or address / allegations' as the VO says them"
+   ],
+   "description": "Full-screen email screenshot with word highlights synced to the VO.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "45.53-48.80",
+   "label_probs": {
+    "code_render": 0.7,
+    "still_motion": 0.3
+   },
+   "image_source": "created",
+   "evidence": [
+    "B&W photos of Nvidia HQ exterior/interior with a diagram label 'NVIDIA BOARD' building in below",
+    "Photos are static with slow zoom; labels are drawn"
+   ],
+   "description": "B&W Nvidia HQ photos with a building diagram label 'NVIDIA BOARD'.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "48.80-50.27",
+   "label_probs": {
+    "code_render": 0.7,
+    "still_motion": 0.3
+   },
+   "image_source": "created",
+   "evidence": [
+    "B&W HQ interior photo; 'INDEPENDENT INVESTIGATION' label wipes in below the NVIDIA BOARD node",
+    "Same graphic sequence as #021/#023"
+   ],
+   "description": "B&W HQ interior with the diagram label 'INDEPENDENT INVESTIGATION' appearing.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "50.27-53.37",
+   "label_probs": {
+    "code_render": 0.7,
+    "still_motion": 0.3
+   },
+   "image_source": "created",
+   "evidence": [
+    "B&W HQ ceiling photo; 'NATIONAL SECURITY' node added to the diagram, 'HUANG WILL FULLY COOPERATE' label",
+    "Same graphic sequence as #021/#022"
+   ],
+   "description": "B&W HQ photo with the diagram adding a 'NATIONAL SECURITY' node.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "53.37-60.17",
+   "label_probs": {
+    "screen_capture": 0.85,
+    "code_render": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "The Hill article screenshot, slow scroll; headline 'Nvidia dismisses report alleging Chinese executive tied to CEO passed intel to Beijing', by Miranda Nazzaro 10/29/26",
+    "Word highlights ('Now, Nvidia', 'with her were', 'sensitive was') are editor overlays"
+   ],
+   "description": "Full-screen The Hill article screenshot scrolling with word highlights.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "60.17-62.70",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid event video of Alice in the pink dress, same footage family as shots 2/3/5; natural walking motion"
+   ],
+   "description": "Full-screen candid video: Alice Huang in the pink dress walking.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "62.70-65.50",
+   "label_probs": {
+    "live_action": 0.85,
+    "still_motion": 0.15
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid event video; a hand holds up a printed CTI news photo of the same event - footage of a print, not a generated image"
+   ],
+   "description": "Candid video: a hand holds up a printed CTI photo of the event; Alice in pink dress below.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "65.50-67.27",
+   "label_probs": {
+    "live_action": 0.9,
+    "still_motion": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Candid close-up video of Alice, seen through glass with gold lettering reflections; natural expression change"
+   ],
+   "description": "Full-screen candid close-up: Alice Huang through glass.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "67.27-69.03",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "real",
+   "evidence": [
+    "Varun full-screen talking head, same white hoodie, same bright room, same face as shot_001; hands folded, natural lip-sync and gesture",
+    "No AI artefacts: consistent identity, hands and room across the 67s gap"
+   ],
+   "description": "Full-screen host closer: Varun, medium close-up, hands folded, delivering the final line.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "One host setup (tripod, medium close-up, slow push-in, bright room) used only in shots 1 and 28; everything else is sourced event footage, still photos, article screenshots and drawn graphics",
+   "gear_guess": "Phone/camera on tripod for host; sourced news and event footage for the rest"
+  },
+  "lighting": {
+   "lighting_overall": "Host: soft frontal daylight, bright room, warm-neutral. B-roll: available event light. Schematic section (shots 12-16, 21-23): black background, B&W treatment - no lighting, graphic design"
+  },
+  "grade": {
+   "grade_overall": "Natural colours on footage and photos; the allegation section is deliberately desaturated to B&W (shots 13-16, 21-23) to read as 'investigation file'"
+  },
+  "editing": {
+   "editing": "Hard cuts throughout (~24/min, 2.47s average); stills get slow Ken Burns zooms/pans; documents and articles get slow scrolls with word highlights synced to the VO; the host appears only as bookends - the middle is a continuous evidence montage"
+  },
+  "format": {
+   "format": "Talking-head bookends + evidence montage voice-over. NOT a persistent split screen like v39: split screen exists only in shot 1 (0-1.03s); shots 2-27 are full-screen evidence with VO; shot 28 is full-screen host closer."
+  }
+ },
+ "cast": {
+  "style": "Talking-head bookends: the host opens in split screen and closes full-screen; the middle ~66s is pure evidence montage with voice-over. The host is NOT present through the video (unlike v39 Nickson).",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Varun Mayya",
+    "kind": "real person, host",
+    "look": "Dark curly hair, white hoodie with red cloud (Akatsuki) logo, bright room",
+    "role": "Presenter and voice-over; on screen only in shots 1 and 28",
+    "voice": "Real human voice, fast-paced, ~2.5 words/sec",
+    "shots": [
+     1,
+     28
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Jensen Huang",
+    "kind": "real person, subject",
+    "look": "Grey hair, glasses, black leather jacket / black tee",
+    "role": "Subject of the story; photos and clips throughout",
+    "voice": "Heard briefly in clip shot 19",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     13,
+     15,
+     19
+    ]
+   },
+   {
+    "id": "C",
+    "name": "Alice Huang",
+    "kind": "real person, subject",
+    "look": "Long dark hair, pink dress at the event",
+    "role": "Subject of the allegation; candid footage and photos throughout",
+    "voice": "None",
+    "shots": [
+     1,
+     2,
+     5,
+     9,
+     13,
+     15,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "id": "D",
+    "name": "Lori Huang (Jensen's wife)",
+    "kind": "real person",
+    "look": "Short blonde hair, lace dress, Breakthrough Prize red carpet",
+    "role": "Appears in the red-carpet photo used for the affair beat",
+    "voice": "None",
+    "shots": [
+     4,
+     7
+    ]
+   },
+   {
+    "id": "E",
+    "name": "Donald Trump",
+    "kind": "real person",
+    "look": "USA cap, dark suit, night press clip",
+    "role": "One news clip: briefed last year, 'hopes everything's fine'",
+    "voice": "Heard in clip shot 18",
+    "shots": [
+     18
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Bright room, host setup",
+    "when": "Open and close",
+    "look": "White hoodie, bright daylight room, medium close-up",
+    "shots": [
+     1,
+     28
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Event / dinner candid footage",
+    "when": "Throughout",
+    "look": "Warm indoor event, crowds, pink dress",
+    "shots": [
+     2,
+     3,
+     5,
+     9,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Breakthrough Prize red carpet (photo)",
+    "when": "Affair beat",
+    "look": "Purple step-and-repeat backdrop",
+    "shots": [
+     4,
+     7
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Alleged company email (full-screen document)",
+    "when": "Apology beat",
+    "look": "Black background, white serif text, highlight boxes",
+    "shots": [
+     6,
+     10,
+     11,
+     20
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "Black schematic graphics",
+    "when": "Allegation beat",
+    "look": "Black background, white thin lines, B&W photos, mono labels",
+    "shots": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "id": "S6",
+    "where": "Article screenshots",
+    "when": "Sourcing beats",
+    "look": "White web pages, slow scroll",
+    "shots": [
+     17,
+     24
+    ]
+   },
+   {
+    "id": "S7",
+    "where": "News clips",
+    "when": "Trump / Huang beats",
+    "look": "Broadcast footage",
+    "shots": [
+     8,
+     18,
+     19
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Alleged company email memo",
+    "note": "Full-screen document, read aloud via highlights; the video's central piece of evidence",
+    "shots": [
+     6,
+     10,
+     11,
+     20
+    ]
+   },
+   {
+    "name": "SHOCKING NEWS red label",
+    "note": "Only big graphic label in the video, over the opening photo",
+    "shots": [
+     1
+    ]
+   },
+   {
+    "name": "Dotted world-map schematic",
+    "note": "Drawn diagram, dashed Singapore->China route",
+    "shots": [
+     14
+    ]
+   },
+   {
+    "name": "Suspected-spy schematic",
+    "note": "Huang linked to circular Alice portrait labelled SUSPECTED CHINESE SPY",
+    "shots": [
+     15
+    ]
+   },
+   {
+    "name": "Chip-smuggling diagram",
+    "note": "NVIDIA AI CHIPS arrow to CHINA over B&W wafer photos",
+    "shots": [
+     16
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_101",
+    "kind": ""
+   },
+   {
+    "id": "text_103",
+    "kind": ""
+   },
+   {
+    "id": "text_104",
+    "kind": ""
+   },
+   {
+    "id": "text_109",
+    "kind": ""
+   },
+   {
+    "id": "text_110",
+    "kind": ""
+   },
+   {
+    "id": "text_111",
+    "kind": ""
+   },
+   {
+    "id": "text_112",
+    "kind": ""
+   },
+   {
+    "id": "text_113",
+    "kind": ""
+   },
+   {
+    "id": "text_116",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   },
+   {
+    "id": "text_118",
+    "kind": ""
+   },
+   {
+    "id": "text_119",
+    "kind": ""
+   },
+   {
+    "id": "text_120",
+    "kind": ""
+   },
+   {
+    "id": "text_121",
+    "kind": ""
+   },
+   {
+    "id": "text_123",
+    "kind": ""
+   },
+   {
+    "id": "text_127",
+    "kind": ""
+   },
+   {
+    "id": "text_132",
+    "kind": ""
+   },
+   {
+    "id": "text_133",
+    "kind": ""
+   },
+   {
+    "id": "text_136",
+    "kind": ""
+   },
+   {
+    "id": "text_138",
+    "kind": ""
+   },
+   {
+    "id": "text_137",
+    "kind": ""
+   },
+   {
+    "id": "text_139",
+    "kind": ""
+   },
+   {
+    "id": "text_140",
+    "kind": ""
+   },
+   {
+    "id": "text_145",
+    "kind": ""
+   },
+   {
+    "id": "text_146",
+    "kind": ""
+   },
+   {
+    "id": "text_148",
+    "kind": ""
+   },
+   {
+    "id": "text_150",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

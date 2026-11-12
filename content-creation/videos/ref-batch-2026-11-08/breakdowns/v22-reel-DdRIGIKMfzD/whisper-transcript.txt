@@ -1,0 +1,223 @@
+[0.0-4.7] Nvidia is paying 86 times revenue for a company that doesn't even make chips.
+   0.00 0.46  Nvidia
+   0.46 0.78  is
+   0.78 1.14  paying
+   1.14 1.80  86
+   1.80 2.30  times
+   2.30 2.64  revenue
+   2.64 2.94  for
+   2.94 3.06  a
+   3.06 3.36  company
+   3.36 3.54  that
+   3.54 3.82  doesn't
+   3.82 4.14  even
+   4.14 4.36  make
+   4.36 4.72  chips.
+[5.1-10.5] 12.9 billion dollars for a website called Hugging Face started in 2016.
+   5.10 5.34  12
+   5.34 6.02 .9
+   6.02 6.46  billion
+   6.46 6.96  dollars
+   6.96 7.20  for
+   7.20 7.36  a
+   7.36 7.66  website
+   7.66 8.08  called
+   8.08 8.56  Hugging
+   8.56 9.00  Face
+   9.00 9.48  started
+   9.48 9.72  in
+   9.72 10.48  2016.
+[10.9-15.0] It's just where developers upload AI models, like GitHub, but for AI,
+   10.92 11.14  It's
+   11.14 11.36  just
+   11.36 11.52  where
+   11.52 11.98  developers
+   11.98 12.40  upload
+   12.40 12.78  AI
+   12.78 13.30  models,
+   13.54 13.70  like
+   13.70 14.04  GitHub,
+   14.34 14.44  but
+   14.44 14.70  for
+   14.70 15.04  AI,
+[15.4-18.4] 2 million models live there, and here's why this deal is insane.
+   15.38 15.48  2
+   15.48 15.82  million
+   15.82 16.20  models
+   16.20 16.42  live
+   16.42 16.82  there,
+   17.00 17.10  and
+   17.10 17.42  here's
+   17.42 17.46  why
+   17.46 17.70  this
+   17.70 17.86  deal
+   17.86 18.10  is
+   18.10 18.42  insane.
+[18.6-21.6] In 2023, it was worth $4.5 billion.
+   18.64 18.78  In
+   18.78 19.32  2023,
+   19.74 19.84  it
+   19.84 20.04  was
+   20.04 20.24  worth
+   20.24 20.50  $4
+   20.50 21.08 .5
+   21.08 21.62  billion.
+[22.1-24.7] Google, Microsoft, and Nvidia all invested.
+   22.14 22.42  Google,
+   22.68 23.10  Microsoft,
+   23.60 23.70  and
+   23.70 24.02  Nvidia
+   24.02 24.42  all
+   24.42 24.72  invested.
+[24.7-30.6] Then last year, Nvidia came back $500 million at a $7 billion valuation.
+   24.72 25.26  Then
+   25.26 25.58  last
+   25.58 25.96  year,
+   26.18 26.34  Nvidia
+   26.34 26.68  came
+   26.68 27.18  back
+   27.18 27.74  $500
+   27.74 28.40  million
+   28.40 28.82  at
+   28.82 28.98  a
+   28.98 29.26  $7
+   29.26 29.78  billion
+   29.78 30.56  valuation.
+[30.9-32.4] Hugging Face said, no.
+   30.86 31.18  Hugging
+   31.18 31.46  Face
+   31.46 31.86  said,
+   32.42 32.42  no.
+[32.9-37.1] Now, months later, Nvidia is back offering $12.9 billion.
+   32.90 33.22  Now,
+   33.48 33.68  months
+   33.68 34.02  later,
+   34.34 34.60  Nvidia
+   34.60 34.92  is
+   34.92 35.24  back
+   35.24 35.58  offering
+   35.58 35.92  $12
+   35.92 36.58 .9
+   36.58 37.14  billion.
+[37.7-38.3] Almost double.
+   37.68 37.94  Almost
+   37.94 38.32  double.
+[38.6-39.6] Why would they do that?
+   38.60 38.74  Why
+   38.74 38.88  would
+   38.88 39.04  they
+   39.04 39.26  do
+   39.26 39.58  that?
+[39.7-41.2] Because this isn't about a website.
+   39.72 39.98  Because
+   39.98 40.24  this
+   40.24 40.46  isn't
+   40.46 40.72  about
+   40.72 40.84  a
+   40.84 41.22  website.
+[41.5-42.5] It's about survival.
+   41.54 41.70  It's
+   41.70 41.98  about
+   41.98 42.46  survival.
+[42.8-45.1] Right now, open AI, andthropic.
+   42.78 42.98  Right
+   42.98 43.46  now,
+   43.64 43.78  open
+   43.78 44.20  AI,
+   44.54 45.06  andthropic.
+[45.4-48.8] Google, they are all building their own chips to kill in video.
+   45.36 45.66  Google,
+   46.10 46.16  they
+   46.16 46.40  are
+   46.40 46.58  all
+   46.58 46.84  building
+   46.84 47.22  their
+   47.22 47.44  own
+   47.44 47.74  chips
+   47.74 47.98  to
+   47.98 48.22  kill
+   48.22 48.42  in
+   48.42 48.76  video.
+[49.0-52.4] So if Nvidia owns Hugging Face, even if open AI wins,
+   48.98 49.22  So
+   49.22 49.34  if
+   49.34 49.72  Nvidia
+   49.72 50.04  owns
+   50.04 50.42  Hugging
+   50.42 50.80  Face,
+   51.08 51.24  even
+   51.24 51.44  if
+   51.44 51.70  open
+   51.70 51.98  AI
+   51.98 52.44  wins,
+[52.4-53.8] Nvidia still wins.
+   52.44 52.96  Nvidia
+   52.96 53.38  still
+   53.38 53.80  wins.
+[54.1-55.1] It's not an acquisition.
+   54.08 54.30  It's
+   54.30 54.48  not
+   54.48 54.70  an
+   54.70 55.06  acquisition.
+[55.6-56.1] It's insurance.
+   55.60 55.78  It's
+   55.78 56.10  insurance.
+[56.6-58.8] They tried to buy a cheap, got rejected.
+   56.60 56.80  They
+   56.80 57.04  tried
+   57.04 57.20  to
+   57.20 57.52  buy
+   57.52 57.60  a
+   57.60 57.88  cheap,
+   58.10 58.26  got
+   58.26 58.78  rejected.
+[59.2-64.3] Now, they're forced to buy the entire open source AI ecosystem for $12.9 billion.
+   59.18 59.38  Now,
+   59.48 59.60  they're
+   59.60 59.86  forced
+   59.86 60.04  to
+   60.04 60.18  buy
+   60.18 60.40  the
+   60.40 60.86  entire
+   60.86 61.16  open
+   61.16 61.52  source
+   61.52 61.96  AI
+   61.96 62.46  ecosystem
+   62.46 62.88  for
+   62.88 63.18  $12
+   63.18 63.76 .9
+   63.76 64.34  billion.
+[64.8-67.6] Question is, will Hugging Face say no again?
+   64.82 65.24  Question
+   65.24 65.70  is,
+   65.86 66.00  will
+   66.00 66.40  Hugging
+   66.40 66.66  Face
+   66.66 66.94  say
+   66.94 67.14  no
+   67.14 67.58  again?
+[68.0-70.3] The deal was accepted while we were making this video.
+   67.96 68.10  The
+   68.10 68.24  deal
+   68.24 68.54  was
+   68.54 68.84  accepted
+   68.84 69.10  while
+   69.10 69.24  we
+   69.24 69.40  were
+   69.40 69.62  making
+   69.62 69.92  this
+   69.92 70.30  video.
+[70.5-74.1] Proving Nvidia's AI chips aren't the only things operating at light speed.
+   70.52 70.72  Proving
+   70.72 71.38  Nvidia's
+   71.38 71.60  AI
+   71.60 71.84  chips
+   71.84 72.12  aren't
+   72.12 72.32  the
+   72.32 72.60  only
+   72.60 72.92  things
+   72.92 73.30  operating
+   73.30 73.56  at
+   73.56 73.76  light
+   73.76 74.14  speed.
+LANG: en prob: 1

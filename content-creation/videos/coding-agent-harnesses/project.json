@@ -1,0 +1,34 @@
+{
+  "assumptions": [],
+  "bank_id": 13,
+  "decisions": [
+    "T3 Code framed as the control surface / remote control, NOT a harness",
+    "Proof = Anthropic game experiment + LangChain 52.8% -> 66.5%; CORE-Bench honest number 42% -> 78% NOT used (95% includes grading fixes)",
+    "Payoff repo: walkinglabs/learn-harness-engineering (free, MIT, 14 lectures, 8 projects) \u2014 verified against repo README",
+    "Gemini CLI NOT listed as live (shut down June 18, 2026)"
+  ],
+  "gate_a": "approved 2026-11-09 ~19:50 IST by his 'Make the video' (script presented 19:57 IST, no marks requested changes; 'Yes name the video' named it)",
+  "gate_b": "waived by the same explicit build order \u2014 build to final, storyboard internal",
+  "hook": "The best AI model in the world just failed a simple job. Same model, same task \u2014 with a different harness, it built a game you can actually play.",
+  "script_words": 165,
+  "slug": "coding-agent-harnesses",
+  "stage": "done",
+  "target_duration_s": 65,
+  "title": "The Model Isn't the Agent. The Harness Is.",
+  "verify_before_build": [
+    "C2 Anthropic game experiment vs Anthropic's own post",
+    "C4 LangChain vs LangChain's own post",
+    "C6 DeepSeek Harness star counts/dates vs GitHub",
+    "C7 T3 Code vs repo"
+  ],
+  "duration_s": 65.5,
+  "fix_loops_used": 0,
+  "loudness_lufs": -14.19,
+  "md5_final": "923729281920855c328f50776ee86f5a",
+  "md5_final_light": "bb2aa7e41f3bc7c80e983791c1657c4e",
+  "qa_sync": "35/35",
+  "qa_transcript_ratio": 0.933,
+  "true_peak_db": -1.75,
+  "vo_words": 184,
+  "status": "DONE \u2014 2026-11-09. NOT published, NOT queued."
+}

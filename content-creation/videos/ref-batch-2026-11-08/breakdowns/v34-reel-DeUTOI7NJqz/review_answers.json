@@ -1,0 +1,599 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-17.10",
+   "label_probs": {
+    "code_render": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Hook: AI INTERVIEW PREP title, API Engineer resume card, CTRL+F 0 results, REJECTED stamp, 1-sec shortlist. Flat cream paper stage, serif display type."
+   ],
+   "description": "Hook — the rejected resume vs the 1-second AI shortlist.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "17.10-21.07",
+   "label_probs": {
+    "code_render": 0.75,
+    "live_action": 0.25
+   },
+   "image_source": "mixed",
+   "evidence": [
+    "Phone frame containing a REAL PHOTO of a man (moustache, maroon shirt, arms crossed) — the creator, inside a code-rendered card. Photo is embedded, not the base picture."
+   ],
+   "description": "Creator photo inside a phone frame (transition beat).",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "21.07-46.60",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Chapter 01 CTRL+F + Chapter 02 MEANING: normal database SELECT * FROM, 0 rows; words become number lists [0.12, -0.48, 0.91, 0.07]; VECTOR = ARROW; meaning-space diagram, same meaning same direction, small angle."
+   ],
+   "description": "CTRL+F fails; meaning becomes vectors (arrows in meaning space).",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "46.60-60.57",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Chapter 03 SPEED opens: BRUTE FORCE COST, Meaning vs Speed, 31 / 1,00,00,000 chunks."
+   ],
+   "description": "The brute-force problem: meaning yes, speed no.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "60.57-81.67",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "HNSW = MAP ZOOM-IN: Hyderabad to Bangalore map, 3 layers — Highways (few nodes), Main roads (more nodes), Street level (all chunks)."
+   ],
+   "description": "HNSW as a road map: highways, main roads, street level.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "81.67-92.93",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Approximate search: MOST PEOPLE YES FOUND, a little less accuracy — the tradeoff, stated plainly."
+   ],
+   "description": "Approximate vs exact: a little less accuracy, much more speed.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "92.93-124.17",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "Chapter 04 INTERVIEW: TRICK QUESTION (Is the Vector DB match...?), FULL SCAN — BEST BARELY MISSED."
+   ],
+   "description": "Trick question + full-scan failure.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "124.17-149.30",
+   "label_probs": {
+    "code_render": 0.85,
+    "cg_3d": 0.15
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "ONE CATCH: A vector DB for every project? No! FEW THOUSAND CHUNKS: POSTGRES PGVECTOR ENOUGH. DON'T OVER-ENGINEER IT."
+   ],
+   "description": "The catch: don't over-engineer — Postgres pgvector is enough for small data.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "149.30-158.53",
+   "label_probs": {
+    "code_render": 0.9,
+    "cg_3d": 0.1
+   },
+   "image_source": "rendered",
+   "evidence": [
+    "BOTTOM LINE: Speed leads to roads. Closer: Preparing for AI interviews? SHARE / Send / Stay tuned. Phone + earphones image."
+   ],
+   "description": "Bottom line + follow CTA.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "no camera — static code-rendered diagram holds",
+   "gear_guess": "n/a"
+  },
+  "lighting": {
+   "lighting_overall": "flat digital, no natural light"
+  },
+  "grade": {
+   "grade_overall": "warm cream paper, black serif display type, grey mono labels, orange/red accent stamps"
+  },
+  "editing": {
+   "editing": "only 3 cuts/min, 17.6s average shot; 9 long static holds; motion is INSIDE the diagrams (arrows draw, counters tick, stamps slam); chapter nav persists top of frame"
+  },
+  "format": {
+   "format": "9:16, 1080x1920, 30fps, 158.53s — a long explainer, not a 60s reel"
+  }
+ },
+ "cast": {
+  "style": "diagram-first ELI5 explainer: cream paper stage, serif display type, mono labels, chapter nav — the diagram IS the explanation",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Narrator (male voice-over)",
+    "kind": "person",
+    "look": "voice only, never seen",
+    "role": "walks the interview question: CTRL+F fails, meaning becomes vectors, HNSW is a map, don't over-engineer",
+    "voice": "male, calm, teacher pace",
+    "shots": []
+   },
+   {
+    "id": "B",
+    "name": "Creator (photo only)",
+    "kind": "person",
+    "look": "real photo, moustache, maroon shirt, arms crossed, inside a phone frame (shot 2 only)",
+    "role": "the face of the channel, shown once",
+    "voice": "",
+    "shots": [
+     "shot_002"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Cream paper stage (no real location)",
+    "when": "present",
+    "look": "warm cream #F5EBDD, black serif display, mono grey labels, orange/red accents, chapter nav top: 01 CTRL+F / 02 MEANING / 03 SPEED / 04 INTERVIEW",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "API Engineer resume + REJECTED stamp",
+    "note": "hook object: CTRL+F finds 0 results; AI shortlists in 1 sec",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Meaning-space arrow diagram",
+    "note": "VECTOR = ARROW; same meaning same direction; small angle",
+    "shots": [
+     "shot_003"
+    ]
+   },
+   {
+    "name": "HNSW road map (Hyderabad to Bangalore)",
+    "note": "highways / main roads / street level = the 3 layers",
+    "shots": [
+     "shot_005"
+    ]
+   },
+   {
+    "name": "Brute-force cost counter 31 / 1,00,00,000",
+    "note": "the speed problem as one number",
+    "shots": [
+     "shot_004"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_092",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_098",
+    "kind": ""
+   },
+   {
+    "id": "text_099",
+    "kind": ""
+   },
+   {
+    "id": "text_100",
+    "kind": ""
+   },
+   {
+    "id": "text_101",
+    "kind": ""
+   },
+   {
+    "id": "text_102",
+    "kind": ""
+   },
+   {
+    "id": "text_103",
+    "kind": ""
+   },
+   {
+    "id": "text_104",
+    "kind": ""
+   },
+   {
+    "id": "text_105",
+    "kind": ""
+   },
+   {
+    "id": "text_107",
+    "kind": ""
+   },
+   {
+    "id": "text_108",
+    "kind": ""
+   },
+   {
+    "id": "text_109",
+    "kind": ""
+   },
+   {
+    "id": "text_110",
+    "kind": ""
+   },
+   {
+    "id": "text_115",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   },
+   {
+    "id": "text_118",
+    "kind": ""
+   },
+   {
+    "id": "text_123",
+    "kind": ""
+   },
+   {
+    "id": "text_124",
+    "kind": ""
+   },
+   {
+    "id": "text_127",
+    "kind": ""
+   },
+   {
+    "id": "text_128",
+    "kind": ""
+   },
+   {
+    "id": "text_139",
+    "kind": ""
+   },
+   {
+    "id": "text_143",
+    "kind": ""
+   },
+   {
+    "id": "text_144",
+    "kind": ""
+   },
+   {
+    "id": "text_146",
+    "kind": ""
+   },
+   {
+    "id": "text_148",
+    "kind": ""
+   },
+   {
+    "id": "text_150",
+    "kind": ""
+   },
+   {
+    "id": "text_154",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

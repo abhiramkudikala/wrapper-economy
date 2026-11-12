@@ -1,0 +1,13 @@
+[0.0-5.8] This company is said to be the most evil company in all of the world. It manages over $10 trillion in assets,
+[5.8-11.4] and controls more shares in Nvidia than its CEO, Jensen Huang, and more of Microsoft than Bill Gates.
+[11.4-17.4] They are the top shareholders in every major US company even though they have never made a physical product,
+[17.4-23.4] and it all started with a devastating humiliation. Back in the 1980s, Larry Fink was a Wall Street
+[23.4-29.3] prodigy packing home mortgages into bonds. His money machine seemed untouchable until interest rates dropped
+[29.3-34.3] and millions of homeowners paid off their loans early. He lost about $100 million and that
+[34.3-39.8] lost convinced him that Wall Street was bad at predicting risks. So in 1988, he co-founded BlackRock
+[39.8-44.3] and Bill to Ladden, a system that shows how a war or a rate hike would hit your portfolio,
+[44.3-49.8] and it was so good at prediction that when the 2008 crisis hit, the US government called BlackRock
+[49.8-55.4] into figure out which mortgage assets were toxic, and once Washington trusted them, every door opened.
+[55.4-60.9] So now every time you buy an S&P 500 fund like theirs, your money flows straight into America's
+[60.9-63.8] biggest companies, and BlackRock ends up holding the shares.
+LANG: en prob: 1

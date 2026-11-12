@@ -1,0 +1,12 @@
+sr=16000 dur=74.33s peak=0.741 rms=0.1485
+RMS100ms: median=-18.2dB p5=-28.8 p1=-32.5 min(mid 5-132s)=-78.9dB
+quietest 2s windows (mean dB, start s): [(-25.2, 68.4), (-25.1, 68.5), (-24.4, 68.3), (-24.3, 68.6), (-24.1, 68.7)]
+tempo candidates (BPM, acf): [(178.6, 0.036), (170.5, 0.036), (101.4, 0.041), (98.7, 0.05), (96.2, 0.042), (78.1, 0.037), (67.0, 0.038), (63.6, 0.038)]
+  0s low<200Hz=0.62 voice200-4k=0.38 high>4k=0.00
+ 10s low<200Hz=0.24 voice200-4k=0.76 high>4k=0.00
+ 20s low<200Hz=0.54 voice200-4k=0.46 high>4k=0.00
+ 30s low<200Hz=0.51 voice200-4k=0.49 high>4k=0.00
+ 40s low<200Hz=0.40 voice200-4k=0.59 high>4k=0.00
+ 50s low<200Hz=0.46 voice200-4k=0.53 high>4k=0.01
+ 60s low<200Hz=0.37 voice200-4k=0.63 high>4k=0.01
+ 70s low<200Hz=0.35 voice200-4k=0.64 high>4k=0.02

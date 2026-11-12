@@ -1,0 +1,10 @@
+name: local_wcag_2.2_aa
+title: Local wcag 2.2 aa
+description: Use when auditing, remediating, or building any user-facing UI to meet WCAG 2.2 Level A/AA — accessibility review, a11y audit, "is this accessible", contrast/keyboard/focus/ARIA/alt-text/target-size/screen-reader issues, VPAT or ACR prep, or before shipping HTML/CSS, React/Tailwind front-end. Covers the six A/AA criteria new in WCAG 2.2.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,616 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: d7d532523ee813017b575c02bb921afe2e9140331302b709beef7450577a72e3.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: d7d532523ee813017b575c02bb921afe2e9140331302b709beef7450577a72e3.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 2D animation 71% + AI-generated video 12% + code / template render 10% + screen recording / screenshot 6% (83% of the duration lacks evidence for live action vs AI, to confirm); overlays: styled text, subtitles, title (composited in code / an editor); real material used: UI screenshot (12.5s), screen recording (10.1s); audio: voice + 75 sound effects; packaging: 255 subtitle lines, styled text ×2, text labels ×121, 65 sound effects land on text / sticker pops</p>
+<ul>
+<li>61.7s · 720×1280 · 30.0fps · 9:16; 13 shots, 4.75s average; transitions: cut×12</li>
+<li>Confidence (duration-weighted) 65%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 13/13 shots by eye; merged into the verdict</li>
+<li>Remake: 9 2D animation shots + 1 AI video shot → 7 generation units, 7 Seedance 2.5 calls; code render / screen capture 3 shots → 1 code project (2 parts) (see “Remake plan”)</li>
+<li>⚠️ 11 open questions, see “Open questions” first: Shot #1 (0.0–2.8s): 2D animation rests on a single image reader (the tools canno…</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.714;background:rgb(234,88,12)' title='2D animation'>2D animation 71%</div><div class='bar' style='flex:0.12;background:rgb(217,70,239)' title='AI-generated video'>AI-generated video 12%</div><div class='bar' style='flex:0.103;background:rgb(245,158,11)' title='code / template render'>code / template render 10%</div><div class='bar' style='flex:0.063;background:rgb(100,116,139)' title='screen recording / screenshot'>screen recording / screenshot 6%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>Dan (avatar host)</td><td>cartoon character</td><td>Flat vector cartoon man: curly black hair, full black beard and moustache, thick black outline, grey-brown hooded sweatshirt; identical line art in every shot, poses swap discretely (pointing, hands on cheeks, thumbs up, arms raised).</td><td>Host / narrator stand-in for the faceless creator; present bottom-centre in ever</td><td>Male voice, Indian English with Telugu code-mix, f0 median ~163 Hz; the video it</td><td>#1, #2, #3, #4, #5, #6, #7, #8, #9, #11, #12, #13</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Cream vector stage (no real location)</td><td>whole video</td><td>Flat warm-cream background, faint radial rays, no perspective, no shadows except a soft drop shadow under the avatar; top caption line + giant keyword + graphic card + avatar + checklist card layout r</td><td>#1, #2, #3, #4, #5, #6, #7, #8, #9, #10, #11, #12</td></tr><tr><td>S2</td><td>Purple CTA stage</td><td>55.5-61.7s</td><td>Solid flat purple background, S-K-I-L-L letter tiles, comments mock, white follow card.</td><td>#13</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>THE SYSTEM - CARD No. 0002 checklist (shots #2, #3, #4, #5, #6, #7, #8, #9, #11, #12, #13): Persistent small card bottom-right listing hook patterns / zoom-whip-bounce / word captions / voice+sfx / safe zone / self check; present in shots 2-13.</li>
+<li>Instagram insights/reel screenshots (@dan.ai.telugu) (shots #1, #12): Real screenshots: reel insights 145K-193K views, reel cards. The only real material in the video.</li>
+<li>Claude Code terminal mock (shots #11): Drawn dark editor window, &#x27;make a reel about my system&#x27; prompt, script/voice/animation/render checklist.</li>
+<li>dan.ai.telugu follow card (shots #13): Drawn profile card, &#x27;Explore AI with rare skills&#x27;, Follow -&gt; Following toggle.</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -16.9 dBFS, peak 0.0 dBFS; sound runs across cuts, laid in post as one bed (background changes 14.6dB at cuts vs 9.5dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>60% of the duration; pitch about 162.7Hz (gender unclear)</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>No sustained music bed detected</li>
+</ul>
+<p><b>Sound effects</b> (75)</p>
+<details><summary>all 60 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.57s</td><td>ding</td><td>text label &quot;114K&quot; appears</td><td>text label &quot;114K&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.07s</td><td>ding</td><td>text label &quot;Odan.al.telogu&quot; appears</td><td>subtitle &quot;Reels&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>1.44s</td><td>whoosh</td><td>text label &quot;Claude thoreels &quot; appears</td><td>subtitle &quot;almost 2 lakh vi&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.68s</td><td>ding</td><td>—</td><td>subtitle &quot;FOR YOU&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>3.53s</td><td>ding</td><td>—</td><td>subtitle &quot;hookpatterns wor&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>3.94s</td><td>whoosh</td><td>text label &quot;No.8002 hookpatt&quot; appears</td><td>subtitle &quot;voice+sfx&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.06s</td><td>ding</td><td>text label &quot;system&quot; appears</td><td>subtitle &quot;endukantemoodu n&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.62s</td><td>ding</td><td>text label &quot;NOV&quot; appears</td><td>text label &quot;NOV&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.99s</td><td>whoosh</td><td>text label &quot;youa&quot; appears</td><td>subtitle &quot;andaru idhe ches&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>6.25s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>7.38s</td><td>ding</td><td>text label &quot;THE SYSTEH·CARD&quot; appears</td><td>subtitle &quot;  ai-animated re&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.27s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>9.44s</td><td>pop</td><td>—</td><td>subtitle &quot;l ai-animated&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>10.46s</td><td>ding</td><td>text label &quot;selfcheck&quot; appears</td><td>—</td><td>deterministic_anchored</td></tr><tr><td>10.97s</td><td>ding</td><td>text label &quot;safezone&quot; appears</td><td>subtitle &quot;voiceover, capti&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>12.06s</td><td>hit</td><td>text label &quot;safezone&quot; appears</td><td>—</td><td>deterministic_anchored</td></tr><tr><td>13.02s</td><td>ding</td><td>text label &quot;No.0002&quot; appears</td><td>subtitle &quot;口 口&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.53s</td><td>pop</td><td>text label &quot;NOMPT&quot; appears</td><td>subtitle &quot;  04-whoknows&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.52s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>15.91s</td><td>pop</td><td>text label &quot;zoom·whip·bounce&quot; appears</td><td>—</td><td>deterministic_anchored</td></tr><tr><td>16.05s</td><td>ding</td><td>text label &quot;THE SYSTEN·CARD &quot; appears</td><td>—</td><td>deterministic_anchored</td></tr><tr><td>16.49s</td><td>whoosh</td><td>—</td><td>subtitle &quot;  05-firstcome&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>17.04s</td><td>whoosh</td><td>text label &quot;001&quot; appears</td><td>subtitle &quot;NOW SERVING&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>18.82s</td><td>pop</td><td>—</td><td>text label &quot;FU&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>20.11s</td><td>pop</td><td>—</td><td>subtitle &quot;zoom·whip·bounce&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>20.41s</td><td>ding</td><td>text label &quot;FIRSTCOME,FIRSTS&quot; appears</td><td>subtitle &quot;First come, firs&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.86s</td><td>pop</td><td>text label &quot;ai_reel_2.mp4&quot; appears</td><td>text label &quot;ai_reel_2.mp4&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.11s</td><td>pop</td><td>text label &quot;AI SLO&quot; appears</td><td>subtitle &quot;ga&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>24.29s</td><td>ding</td><td>text label &quot;mp4&quot; appears</td><td>text label &quot;mp4&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>27.52s</td><td>pop</td><td>—</td><td>subtitle &quot;Reels&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>27.73s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>27.79s</td><td>pop</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>28.05s</td><td>whoosh</td><td>text label &quot;stop the scroll &quot; appears</td><td>subtitle &quot;I 09-inside·capt&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>28.57s</td><td>whoosh</td><td>text label &quot;  myreels,&quot; appears</td><td>subtitle &quot;rules 1 3&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>28.94s</td><td>ding</td><td>counter &quot;193K&quot; appears</td><td>subtitle &quot;teesina hook pat&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>29.87s</td><td>pop</td><td>counter &quot;2,01&quot; appears</td><td>counter &quot;2,01&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>31.02s</td><td>ding</td><td>text label &quot;Whip pan&quot; appears</td><td>subtitle &quot;Prathi cut ki zo&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>31.52s</td><td>ding</td><td>text label &quot;03&quot; appears</td><td>subtitle &quot;motion.py&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>33.48s</td><td>pop</td><td>text label &quot;0 Zoomkick&quot; appears</td><td>text label &quot;0 Zoomkick&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>34.52s</td><td>pop</td><td>text label &quot;word&quot; appears</td><td>subtitle &quot;  preview&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.09s</td><td>hit</td><td>text label &quot;THE SYSTEM·CARD&quot; appears</td><td>text label &quot;THE SYSTEM·CARD&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.62s</td><td>hit</td><td>text label &quot;THE SYSTEMCARD h&quot; appears</td><td>subtitle &quot;00:02.66&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.19s</td><td>ding</td><td>text label &quot;selfcheck&quot; appears</td><td>text label &quot;selfcheck&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.49s</td><td>pop</td><td>—</td><td>text label &quot;-0.12s·early&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>36.66s</td><td>pop</td><td>—</td><td>text label &quot;-0.12s·early&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>36.94s</td><td>ding</td><td>text label &quot;zoom·whip·bounce&quot; appears</td><td>subtitle &quot;screen meeda pad&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>37.17s</td><td>ding</td><td>—</td><td>subtitle &quot;screen meeda pad&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>37.56s</td><td>pop</td><td>—</td><td>text label &quot;screen&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>38.01s</td><td>ding</td><td>—</td><td>subtitle &quot;ElevenLabs&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>38.24s</td><td>ding</td><td>—</td><td>text label &quot;selfcheck&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>38.44s</td><td>whoosh</td><td>text label &quot;CUT&quot; appears</td><td>text label &quot;selfcheck&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>41.12s</td><td>pop</td><td>text label &quot;CE&quot; appears</td><td>text label &quot;CE&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>42.04s</td><td>pop</td><td>text label &quot;topbarx&quot; appears</td><td>text label &quot;topbarx&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.26s</td><td>ding</td><td>counter &quot;98&quot; appears</td><td>counter &quot;98&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.48s</td><td>whoosh</td><td>text label &quot;nothingcovered&quot; appears</td><td>text label &quot;nothingcovered&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.64s</td><td>pop</td><td>text label &quot;3.6&quot; appears</td><td>subtitle &quot;weakmoments&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.00s</td><td>click</td><td>text label &quot;4.2&quot; appears</td><td>text label &quot;4.2&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>48.91s</td><td>pop</td><td>text label &quot;Claude Code lo o&quot; appears</td><td>subtitle &quot;  13-oneline&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.91s</td><td>ding</td><td>text label &quot;script·done&quot; appears</td><td>text label &quot;script·done&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>53.03s</td><td>ding</td><td>text label &quot;118K&quot; appears</td><td>subtitle &quot;chupinchatledu.&quot; appears</td><td>deterministic_anchored</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Flat 2D vector motion graphics on a warm cream background with purple/blue accents: one consistent cartoon avatar host, bold black keyword typography with blue/purple highlights, a persistent &#x27;THE SYS</li>
+<li>Framing: shot size medium close-up 100%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 100%</li>
+<li>Lighting: backlit / background brighter than subject. Key light frontal (from the camera side; both sides of the subject about equally bright), from above (ceiling light / street lamp / high source); lighting ratio about 1.2:1 (0.3 stops); medium-soft; colour temperature neutral (about 5000K); background slightly soft</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: natural (close to the original colours); low saturation, normal contrast, normal blacks, overall neutral</li>
+<li>Editing: 11.7 cuts per minute, 4.75s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>fixed camera (tripod / mount / on the desk)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>No real camera. All movement is digital: slide-ins, whip-pans, zooms and Ken Burns on flat artwork inside a motion-graphics editor.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>No camera; built in a motion-graphics editor (After Effects / CapCut-style) from illustrated assets plus real Instagram screenshots.</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>medium-soft</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>neutral (about 5000K)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>No real lighting: flat vector illustration with even fill, no key/fill/rim, no shadows except a soft drawn drop shadow under the avatar.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Warm cream base (#E8E2D4-ish), low saturation, neutral contrast; purple (#7B61FF-ish) and blue accents; final 6s switch to a solid flat purple stage.</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>255 subtitle lines (bottom/middle/top, up to 6 rows): white text, keywords highlighted in black, line height 1.9%; entrance: hard in×135, fade in×20, scale pop×13, slide in×10, type-on×9; keywords change colour as they are spoken</li>
+<li>styled text ×3 (purple fill, thick outline, large size, tilted, blue fill, multi-colour / gradient, pop-in entrance): &quot;6&quot;, &quot;193K→2L&quot;, &quot;user_r...&quot;</li>
+<li>text label ×150 (4 of them follow an object): &quot;2K&quot;, &quot;@dan.ai.telugu&quot;, &quot;114K&quot;, &quot;@dan.ai.telugu&quot;, &quot;Odan.al.telogu&quot;, &quot;169K&quot; …</li>
+<li>counter ×6: &quot;86&quot;, &quot;98&quot;, &quot;8&quot;, &quot;193K&quot;, &quot;2,01&quot;, &quot;98&quot;</li>
+<li>SFX hits on: subtitle in ×38, text label in ×25, counter_in ×2, cut ×1</li>
+<li>Placed by spoken line ×24 (with new wording they follow the line, not the old second): text label &quot;system&quot; → 0.4s after &quot;exact system meeku&quot;, on &quot;system&quot;, text label &quot;CALENDAR&quot; → 0.5s before &quot;andaru idhe chesta&quot;, on &quot;ndar&quot;, text label &quot;NOMPT&quot; → 0.3s after &quot;anni oka prompt nu&quot;, on &quot;ompt&quot; …</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–2.70s</td><td>subtitle</td><td>VIEWS193K</td><td>white text, keywords highlighted in black, line height 1.8% (about 23px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–2.70s</td><td>subtitle</td><td>⏎  ⏎ 01-thereel</td><td>grey text, line height 1.8% (about 23px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–1.30s</td><td>subtitle</td><td>Na recent reel ki</td><td>grey text, keywords highlighted in black, line height 3.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.60s</td><td>subtitle</td><td>Reels</td><td>black text, keywords highlighted in white, line height 2.1% (about 26px)</td><td>—</td><td>—</td></tr><tr><td>0.00–0.10s</td><td>subtitle</td><td>ippudu andaru</td><td>black text, line height 2.3% (about 29px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.10s</td><td>text label</td><td>2K</td><td>white text, black box, line height 6.2% (about 79px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–2.10s</td><td>subtitle</td><td>3,274</td><td>black text, keywords highlighted in white, line height 1.4% (about 18px)</td><td>fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.00–2.10s</td><td>subtitle</td><td>98</td><td>grey text, keywords highlighted in white, line height 1.2% (about 16px)</td><td>fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.00–2.10s</td><td>text label</td><td>@dan.ai.telugu ⏎ Claude thoreelselacheyy</td><td>grey text, keywords highlighted in white, line height 2.3% (about 29px)</td><td>—</td><td>—</td></tr><tr><td>0.50–0.60s</td><td>text label</td><td>114K</td><td>white text, black box, line height 5.9% (about 76px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>0.50–2.20s</td><td>text label</td><td>@dan.ai.telugu·howTmakere</td><td>white text, line height 3.9% (about 50px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>1.00–2.10s</td><td>subtitle</td><td>Reels</td><td>grey text, keywords highlighted in white, line height 2.2% (about 28px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>1.00–2.10s</td><td>text label</td><td>Odan.al.telogu</td><td>grey text, bold, line height 1.3% (about 17px)</td><td>pop</td><td>—</td></tr><tr><td>1.00–1.30s</td><td>text label</td><td>169K</td><td>white text, black box, line height 5.9% (about 76px)</td><td>hard in</td><td>—</td></tr><tr><td>1.30–2.70s</td><td>subtitle</td><td>vachayi.</td><td>grey text, line height 3.2% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–2.10s</td><td>subtitle</td><td>almost 2 lakh views</td><td>grey text, keywords highlighted in black, line height 3.9% (about 50px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>1.50–2.10s</td><td>subtitle</td><td>ippudu andaru ⏎ reels</td><td>black text, line height 2.2% (about 29px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>subtitle</td><td>reels</td><td>green text, line height 2.3% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.50–2.10s</td><td>subtitle</td><td>2,874 ⏎ 98</td><td>white text, blue box, line height 3.2% (about 41px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>1.50–1.70s</td><td>text label</td><td>Claude thoreels ela cheyya...</td><td>grey text, keywords highlighted in white, line height 2.3% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.00–2.10s</td><td>subtitle</td><td>Views</td><td>black text, line height 2.1% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.00–2.10s</td><td>subtitle</td><td>□98</td><td>black text, line height 2.4% (about 31px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.80–7.00s</td><td>subtitle</td><td>FOR YOU</td><td>white text, keywords highlighted in white, line height 1.6% (about 21px)</td><td>slide in</td><td>ding</td></tr><tr><td>2.90–4.60s</td><td>subtitle</td><td>exact system meeku istha</td><td>grey text, keywords highlighted in grey, line height 3.7% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.00–6.60s</td><td>subtitle</td><td>⏎  ⏎ 02-the.system</td><td>grey text, keywords highlighted in white, line height 1.8% (about 23px)</td><td>—</td><td>—</td></tr><tr><td>3.00–7.00s</td><td>subtitle</td><td>THE SYSTEM</td><td>blue text, keywords highlighted in black, line height 3.0% (about 39px)</td><td>hard in</td><td>—</td></tr><tr><td>3.00–6.60s</td><td>subtitle · follows an object</td><td>SYS</td><td>purple text, blue box, keywords highlighted in white, line height 1.4% (about 18px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>3.00–5.60s</td><td>subtitle</td><td>6parts</td><td>black text, grey outline, line height 2.0% (about 26px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>3.50–5.60s</td><td>subtitle · follows an object</td><td>hookpatterns ⏎ word captions</td><td>white text, line height 2.0% (about 26px)</td><td>hard in / slide out</td><td>ding</td></tr><tr><td>4.00–4.70s</td><td>subtitle</td><td>voice+sfx</td><td>white text, line height 1.9% (about 25px)</td><td>pop</td><td>whoosh</td></tr><tr><td>5.00–5.60s</td><td>subtitle</td><td>endukantemoodu nelallo</td><td>white text, keywords highlighted in black, line height 3.5% (about 45px)</td><td>hard out</td><td>ding</td></tr><tr><td>5.00–5.60s</td><td>text label</td><td>system</td><td>white text, line height 4.5% (about 57px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>5.00–7.10s</td><td>subtitle</td><td>wordcaptions</td><td>white text, keywords highlighted in yellow, line height 2.1% (about 28px)</td><td>slide in / shrink out</td><td>—</td></tr><tr><td>5.50–5.60s</td><td>text label</td><td>NOV</td><td>black text, white outline, line height 3.8% (about 49px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>5.50–6.10s</td><td>text label</td><td>⏎  ⏎ today</td><td>white text, grey outline, line height 2.2% (about 28px)</td><td>slide in / fade out</td><td>—</td></tr><tr><td>5.50–7.10s</td><td>subtitle</td><td>hookpatterns ⏎ zoom·whip·bounce ⏎ voice+</td><td>white text, keywords highlighted in yellow, line height 2.0% (about 25px)</td><td>pop / slide out</td><td>—</td></tr><tr><td>5.50–6.60s</td><td>text label</td><td>CALENDAR</td><td>blue text, blue box, line height 2.6% (about 33px)</td><td>fade in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>6.00–6.90s</td><td>subtitle</td><td>andaru idhe chestaru.</td><td>grey text, keywords highlighted in black, line height 2.9% (about 37px)</td><td>type-on / hard out</td><td>whoosh</td></tr><tr><td>6.00–6.60s</td><td>text label</td><td>youa</td><td>white text, line height 5.5% (about 71px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>6.00–6.20s</td><td>text label</td><td>2</td><td>black text, white box, line height 5.8% (about 74px)</td><td>hard in</td><td>—</td></tr><tr><td>6.00–6.60s</td><td>subtitle</td><td>6parts</td><td>grey text, grey outline, keywords highlighted in grey, line height 1.3% (about 17px)</td><td>fade in</td><td>—</td></tr><tr><td>6.50–6.60s</td><td>text label</td><td>3</td><td>blue text, white box, line height 5.5% (about 71px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>6.50–6.60s</td><td>text label</td><td>months</td><td>white text, keywords highlighted in grey, line height 2.1% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.00–13.10s</td><td>subtitle</td><td>1 ⏎ 03-early</td><td>white text, keywords highlighted in grey, line height 1.9% (about 24px)</td><td>—</td><td>—</td></tr><tr><td>7.00–13.10s</td><td>subtitle</td><td>YOU ARE HERE</td><td>white text, line height 1.6% (about 20px)</td><td>—</td><td>—</td></tr><tr><td>7.00–8.90s</td><td>subtitle</td><td>Ippudu ee Al animated</td><td>white text, black outline, keywords highlighted in black, line height 4.1% (about 52px)</td><td>hard out</td><td>—</td></tr><tr><td>7.00–8.90s</td><td>subtitle</td><td>reels</td><td>grey text, line height 2.9% (about 37px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>7.00–13.70s</td><td>subtitle</td><td>EARLYDAYS</td><td>blue text, keywords highlighted in black, bold, line height 2.8% (about 36px)</td><td>hard out</td><td>—</td></tr><tr><td>7.30–9.60s</td><td>subtitle</td><td>you are here</td><td>blue text, line height 1.6% (about 20px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>7.40–9.30s</td><td>subtitle</td><td>⏎  ⏎ ai-animated reels·adoption</td><td>white text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>7.40–12.60s</td><td>text label</td><td>THE SYSTEH·CARD</td><td>grey text, line height 2.1% (about 27px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>7.50–9.10s</td><td>subtitle</td><td>time</td><td>white text, line height 1.3% (about 17px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>7.50–8.10s</td><td>subtitle</td><td>hookpatterns ⏎ wordcaptions</td><td>white text, keywords highlighted in black, line height 2.0% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>7.50–8.60s</td><td>subtitle · follows an object</td><td>safezone</td><td>white text, bold, line height 1.5% (about 19px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.00–8.10s</td><td>subtitle</td><td>voice+sfx</td><td>white text, line height 1.9% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.50–9.60s</td><td>subtitle</td><td>hookpatterns ⏎ wordcaptions ⏎ voice+sfx</td><td>white text, line height 1.9% (about 25px)</td><td>type-on / hard out</td><td>—</td></tr><tr><td>8.90–10.00s</td><td>subtitle</td><td>early</td><td>white text, line height 3.2% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>subtitle</td><td>l ⏎ ai-animated</td><td>grey text, line height 1.6% (about 20px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>Al-animated reels</td><td>white text, blue box, keywords highlighted in purple, line height 2.1% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–10.60s</td><td>subtitle</td><td>Real motion graphics,</td><td>blue text, keywords highlighted in black, line height 4.0% (about 51px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–13.10s</td><td>subtitle</td><td>⏎  ⏎ your prompt</td><td>grey text, line height 1.3% (about 17px)</td><td>fade in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>10.00–10.10s</td><td>subtitle</td><td>makel</td><td>white text, line height 2.2% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–11.60s</td><td>subtitle</td><td>口 ⏎ 口</td><td>white text, black outline, bold, line height 1.0% (about 13px)</td><td>hard in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>10.00–10.40s</td><td>text label</td><td>口</td><td>white text, black outline, bold, line height 0.9% (about 12px)</td><td>hard in</td><td>—</td></tr><tr><td>11.00–12.10s</td><td>subtitle</td><td>voiceover, captions,</td><td>grey text, keywords highlighted in black, line height 3.6% (about 46px)</td><td>shrink out</td><td>ding</td></tr><tr><td>11.50–13.70s</td><td>subtitle · follows an object</td><td>voiceover</td><td>white text, black outline, line height 2.3% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.50–12.60s</td><td>subtitle</td><td>口 ⏎ 口</td><td>white text, black outline, bold, line height 1.0% (about 13px)</td><td>hard in</td><td>—</td></tr><tr><td>12.50–13.10s</td><td>subtitle</td><td>anni oka prompt nunchi.</td><td>grey text, keywords highlighted in blue, line height 3.6% (about 46px)</td><td>fade out</td><td>—</td></tr><tr><td>13.10–13.60s</td><td>subtitle</td><td>口 ⏎ 口</td><td>white text, black outline, bold, line height 1.1% (about 14px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>13.40–13.70s</td><td>text label</td><td>NOMPT</td><td>blue text, white outline, line height 4.6% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.50–16.50s</td><td>subtitle</td><td>⏎  ⏎ 04-whoknows</td><td>white text, line height 1.8% (about 23px)</td><td>—</td><td>pop</td></tr><tr><td>13.50–16.50s</td><td>subtitle</td><td>KNOWIT1%</td><td>white text, keywords highlighted in white, line height 1.8% (about 23px)</td><td>—</td><td>—</td></tr><tr><td>13.50–14.60s</td><td>subtitle</td><td>Kaani inka chala mandiki</td><td>white text, keywords highlighted in black, line height 3.7% (about 47px)</td><td>hard out</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>subtitle</td><td>hookpatterns</td><td>white text, line height 2.1% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.50–13.60s</td><td>subtitle</td><td>word captions ⏎ voice+sfx ⏎ safezone</td><td>white text, keywords highlighted in yellow, line height 1.9% (about 25px)</td><td>hard out</td><td>—</td></tr><tr><td>13.90–16.50s</td><td>subtitle</td><td>NOBODYKNOWS</td><td>blue text, keywords highlighted in black, bold, line height 3.0% (about 38px)</td><td>hard out</td><td>—</td></tr><tr><td>14.00–16.10s</td><td>subtitle</td><td>⏎  ⏎  know it&#x27;s possible</td><td>white text, keywords highlighted in grey, line height 2.1% (about 27px)</td><td>fade in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>14.00–15.20s</td><td>subtitle</td><td>0%</td><td>blue text, keywords highlighted in white, line height 3.3% (about 42px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>14.00–15.80s</td><td>subtitle</td><td>THE SYSTEN·CARD</td><td>white text, keywords highlighted in black, line height 2.1% (about 27px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>14.00–16.50s</td><td>subtitle</td><td>teliyadu.</td><td>grey text, line height 3.0% (about 39px)</td><td>hard out</td><td>—</td></tr><tr><td>14.10–16.10s</td><td>subtitle</td><td>selfcheck</td><td>white text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>15.00–16.10s</td><td>subtitle</td><td>idi possible ani kuda</td><td>white text, black outline, keywords highlighted in black, line height 3.8% (about 48px)</td><td>hard out</td><td>—</td></tr><tr><td>15.50–16.10s</td><td>text label</td><td>1%</td><td>blue text, line height 2.8% (about 35px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>16.50–21.50s</td><td>subtitle</td><td>⏎  ⏎ 05-firstcome</td><td>grey text, keywords highlighted in grey, line height 1.8% (about 23px)</td><td>—</td><td>whoosh</td></tr><tr><td>16.50–21.50s</td><td>subtitle</td><td>SEATSLEFT63</td><td>grey text, keywords highlighted in black, line height 1.6% (about 20px)</td><td>—</td><td>—</td></tr><tr><td>16.50–17.60s</td><td>subtitle</td><td>Ee space chala fast ga</td><td>black text, keywords highlighted in black, line height 4.1% (about 52px)</td><td>fade out</td><td>—</td></tr><tr><td>16.50–21.10s</td><td>subtitle</td><td>FIRSTCOME</td><td>blue text, keywords highlighted in black, bold, line height 2.8% (about 36px)</td><td>—</td><td>—</td></tr><tr><td>16.50–21.10s</td><td>subtitle · follows an object</td><td>the AI reels market</td><td>grey text, line height 1.7% (about 22px)</td><td>shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>17.00–21.10s</td><td>subtitle</td><td>NOW SERVING</td><td>grey text, keywords highlighted in grey, line height 1.6% (about 21px)</td><td>hard in / fade out</td><td>whoosh</td></tr><tr><td>17.00–21.60s</td><td>text label</td><td>001</td><td>black text, blue outline, keywords highlighted in black, line height 3.7% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–21.60s</td><td>text label</td><td>TAKE A NUMBER</td><td>grey text, line height 1.7% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.00–17.20s</td><td>subtitle</td><td>国</td><td>white text, black outline, bold, line height 1.0% (about 13px)</td><td>hard in</td><td>—</td></tr><tr><td>17.00–18.10s</td><td>subtitle</td><td>voice+sfx</td><td>white text, line height 1.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.50–18.60s</td><td>subtitle</td><td>No.0002 ⏎ hookpatterns ⏎ wordcaptions ⏎</td><td>white text, keywords highlighted in grey, line height 1.9% (about 24px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>18.00–18.10s</td><td>subtitle</td><td>fill avutundi.</td><td>grey text, line height 3.3% (about 42px)</td><td>—</td><td>—</td></tr><tr><td>18.00–19.10s</td><td>subtitle</td><td>口</td><td>white text, black outline, keywords highlighted in grey, bold, line height 1.1% (about 14px)</td><td>pop</td><td>—</td></tr><tr><td>18.00–18.10s</td><td>text label</td><td>口</td><td>white text, keywords highlighted in grey, line height 1.0% (about 13px)</td><td>hard in</td><td>—</td></tr><tr><td>18.40–19.30s</td><td>subtitle</td><td>Mundu start chesinavalle</td><td>grey text, keywords highlighted in black, line height 3.2% (about 41px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>18.50–21.10s</td><td>subtitle</td><td>TICKET</td><td>blue text, line height 1.8% (about 23px)</td><td>slide in / slide out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>18.50–21.10s</td><td>text label</td><td>No.</td><td>white text, blue outline, line height 2.3% (about 29px)</td><td>slide in / shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>18.50–21.10s</td><td>text label</td><td>0001</td><td>white text, keywords highlighted in blue, line height 4.2% (about 54px)</td><td>slide in / slide out</td><td>—</td></tr><tr><td>19.00–21.10s</td><td>text label</td><td>FU</td><td>blue text, keywords highlighted in grey, line height 3.8% (about 49px)</td><td>pop / hard out</td><td>pop</td></tr><tr><td>19.00–21.40s</td><td>subtitle</td><td>YOU</td><td>blue text, line height 2.2% (about 28px)</td><td>pop / shrink out</td><td>—</td></tr><tr><td>19.00–19.60s</td><td>subtitle</td><td>hookpatterns ⏎ word captions ⏎ safezone</td><td>white text, keywords highlighted in grey, line height 2.0% (about 25px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>19.00–19.10s</td><td>subtitle</td><td>voice+sfx</td><td>white text, line height 1.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>19.30–20.30s</td><td>subtitle</td><td>audience teeskuntaru.</td><td>white text, keywords highlighted in blue, line height 3.5% (about 45px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>20.00–21.60s</td><td>subtitle</td><td>zoom·whip·bounce</td><td>white text, keywords highlighted in grey, line height 2.2% (about 28px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>20.00–21.60s</td><td>subtitle · follows an object</td><td>hookpatterns ⏎ word captions ⏎ voice+sfx</td><td>white text, keywords highlighted in grey, line height 1.9% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>20.50–21.10s</td><td>subtitle</td><td>First come, first served.</td><td>white text, keywords highlighted in blue, line height 4.1% (about 53px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>20.50–21.60s</td><td>text label</td><td>FIRSTCOME,FIRSTSERVED</td><td>blue text, white outline, keywords highlighted in white, line height 5.3% (about 67px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.00–21.10s</td><td>subtitle</td><td>voice+sfx</td><td>white text, line height 1.9% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.50–28.00s</td><td>subtitle</td><td>1 ⏎ 06-slop vs mine</td><td>grey text, line height 1.8% (about 23px)</td><td>hard out</td><td>—</td></tr><tr><td>21.50–28.00s</td><td>subtitle</td><td>LOOKS CHEAP</td><td>white text, keywords highlighted in white, line height 1.6% (about 20px)</td><td>hard out</td><td>—</td></tr><tr><td>21.50–23.50s</td><td>subtitle</td><td>Kaani chala Al reels</td><td>grey text, keywords highlighted in black, line height 3.4% (about 44px)</td><td>hard out</td><td>—</td></tr><tr><td>21.50–21.60s</td><td>subtitle</td><td>口</td><td>white text, black outline, keywords highlighted in black, line height 1.1% (about 14px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>21.90–23.60s</td><td>text label</td><td>ai_reel_2.mp4</td><td>grey text, line height 1.9% (about 25px)</td><td>hard in</td><td>pop</td></tr><tr><td>22.00–23.80s</td><td>subtitle</td><td>ai_reel_3.mp4</td><td>white text, line height 1.8% (about 23px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>22.00–28.00s</td><td>text label</td><td>ai_reel_1.mp4</td><td>white text, line height 1.7% (about 22px)</td><td>fade in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>22.00–25.10s</td><td>subtitle</td><td>ai_reel_4.mp4</td><td>white text, line height 1.6% (about 21px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>22.00–24.60s</td><td>subtitle</td><td>ai_reel_6.mp4</td><td>grey text, line height 1.8% (about 23px)</td><td>hard in / fade out (bounces / changes colour midway)</td><td>—</td></tr></tbody></table>
+</details>
+<details><summary>placed by spoken line (24; with new wording place each on its line, not the old second)</summary>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>5.00s</td><td>text label &quot;system&quot;</td><td>0.4s after &quot;exact system meeku&quot;, on &quot;system&quot;</td></tr><tr><td>5.50s</td><td>text label &quot;CALENDAR&quot;</td><td>0.5s before &quot;andaru idhe chesta&quot;, on &quot;ndar&quot;</td></tr><tr><td>13.40s</td><td>text label &quot;NOMPT&quot;</td><td>0.3s after &quot;anni oka prompt nu&quot;, on &quot;ompt&quot;</td></tr><tr><td>20.50s</td><td>text label &quot;FIRSTCOME,FIRS&quot;</td><td>0.0s into &quot;First come, first &quot;, on &quot;firstcomefirstserved&quot;</td></tr><tr><td>25.00s</td><td>counter &quot;86&quot;</td><td>0.0s into &quot;Naavi alaa undavu,&quot;</td></tr><tr><td>26.00s</td><td>counter &quot;98&quot;</td><td>0.5s into &quot;endukante idi oka &quot;</td></tr><tr><td>27.50s</td><td>counter &quot;8&quot;</td><td>0.5s before &quot;Viral reels study &quot;</td></tr><tr><td>28.50s</td><td>text label &quot;  myreels,&quot;</td><td>0.5s into &quot;Viral reels study &quot;, on &quot;reels&quot;</td></tr><tr><td>29.00s</td><td>counter &quot;193K&quot;</td><td>0.0s into &quot;teesina hook patte&quot;</td></tr><tr><td>29.90s</td><td>counter &quot;2,01&quot;</td><td>0.0s into &quot;pacing rules.&quot;</td></tr><tr><td>33.50s</td><td>text label &quot;0 Zoomkick&quot;</td><td>1.0s after &quot;Prathi cut ki zoom&quot;, on &quot;zoomkick&quot;</td></tr><tr><td>34.50s</td><td>text label &quot;word&quot;</td><td>0.5s into &quot;Prathi word ki tim&quot;, on &quot;word&quot;</td></tr><tr><td>36.50s</td><td>text label &quot;keyword&quot;</td><td>0.5s into &quot;keyword cheppakamu&quot;, on &quot;keyword&quot;</td></tr><tr><td>37.50s</td><td>text label &quot;screen&quot;</td><td>0.5s into &quot;screen meeda padut&quot;, on &quot;screen&quot;</td></tr><tr><td>38.50s</td><td>text label &quot;ElevenLabs&quot;</td><td>0.4s after &quot;ElevenLabs&quot;, on &quot;elevenlabs&quot;</td></tr><tr><td>40.50s</td><td>text label &quot;Instagram&quot;</td><td>0.0s into &quot;Instagram ki set c&quot;, on &quot;instagram&quot;</td></tr><tr><td>42.00s</td><td>text label &quot;buttonsx&quot;</td><td>0.5s into &quot;Instagram buttons,&quot;, on &quot;buttons&quot;</td></tr><tr><td>42.50s</td><td>text label &quot;caption x&quot;</td><td>1.0s into &quot;Instagram buttons,&quot;, on &quot;caption&quot;</td></tr><tr><td>43.20s</td><td>counter &quot;98&quot;</td><td>0.3s into &quot;emi cover cheyyaku&quot;</td></tr><tr><td>43.50s</td><td>text label &quot;wordcaptions&quot;</td><td>0.6s after &quot;Instagram buttons,&quot;, on &quot;caption&quot;</td></tr><tr><td>54.50s</td><td>text label &quot;THE SYSTEM·CAR&quot;</td><td>2.0s into &quot;lde system tho na &quot;, on &quot;esystem&quot;</td></tr><tr><td>55.00s</td><td>text label &quot;same system&quot;</td><td>0.5s before &quot;Ee system kavala?&quot;, on &quot;esystem&quot;</td></tr><tr><td>55.00s</td><td>text label &quot;·thisreel&quot;</td><td>0.1s after &quot;lde system tho na &quot;, on &quot;reel&quot;</td></tr><tr><td>55.00s</td><td>styled text &quot;193K→2L&quot;</td><td>0.0s into &quot;2 lakh views ki ve&quot;</td></tr></tbody></table>
+</details>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>9 2D animation shots + 1 AI video shot → 7 generation units, 7 Seedance 2.5 calls; code render / screen capture 3 shots → 1 code project (2 parts)</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 10 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 7 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, counter, styled text on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1</td><td>0.0–2.8s</td><td>2.8s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#2</td><td>2.8–13.7s</td><td>10.9s</td><td>single shot</td><td>first frame = last frame of G1, continue the action</td></tr><tr><td>G3</td><td>#3</td><td>13.7–16.6s</td><td>2.9s</td><td>single shot</td><td>first frame = last frame of G2, continue the action</td></tr><tr><td>G4</td><td>#4</td><td>16.6–28.0s</td><td>11.4s</td><td>single shot</td><td>first frame = last frame of G3, continue the action</td></tr><tr><td>G5</td><td>#5–#6</td><td>28.0–34.1s</td><td>6.1s</td><td>multi-shot</td><td>first frame = last frame of G4, continue the action</td></tr><tr><td>G6</td><td>#7</td><td>34.1–41.5s</td><td>7.4s</td><td>single shot</td><td>first frame = last frame of G5, continue the action</td></tr><tr><td>G7</td><td>#8, #9, #12</td><td>41.5–48.5s, 52.5–55.5s</td><td>9.9s</td><td>multi-shot</td><td>first frame = last frame of G6, continue the action</td></tr></tbody></table>
+<p><b>G1 · 2D animation · shots #1 · 2.8s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 0.0–2.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16 vertical: warm cream background, a cartoon bearded man with curly black hair and grey-brown hoodie pointing upward bottom-centre, two dark Instagram insights phone screenshots floating top-left, bold black text &#x27;2 LAKH VIEWS&#x27;, purple accent, clean thick outlines, no shading</li>
+<li>Generate 4s and trim to 2.8s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+The views counter on the screenshot ticks up from 145K to 191K, the avatar raises both hands, then a large purple circle wipes in from the right edge
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+The views counter on the screenshot ticks up from 145K to 191K, the avatar raises both hands, then a large purple circle wipes in from the right edge
+</pre>
+</details>
+<p><b>G2 · 2D animation · shots #2 · 10.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 2.8–13.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, cartoon bearded man in grey-brown hoodie with hands on cheeks in surprise, black rounded card reading &#x27;the system&#x27;, small checklist card bottom-right, bold black and blue typography, purple accents</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Calendar card and growth-chart card slide in from the right, the avatar lowers his hands and points, keyword text highlights turn blue one by one
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Calendar card and growth-chart card slide in from the right, the avatar lowers his hands and points, keyword text highlights turn blue one by one
+</pre>
+</details>
+<p><b>G3 · 2D animation · shots #3 · 2.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 13.7–16.6s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, grid of identical faceless grey person icons, a flat smartphone mockup top-right, bold text &#x27;NOBODY KNOWS&#x27;, small &#x27;0%&#x27; progress pill, cartoon bearded avatar bottom</li>
+<li>Generate 4s and trim to 2.9s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+The progress pill ticks from 0% to 1%, the avatar raises one finger
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+The progress pill ticks from 0% to 1%, the avatar raises one finger
+</pre>
+</details>
+<p><b>G4 · 2D animation · shots #4 · 11.4s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 16.6–28.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, dark seat-map graphic of purple dots, purple ticket reading &#x27;No. 0001 YOU&#x27;, bold text &#x27;FIRST COME, FIRST SERVED&#x27;, cartoon bearded avatar pointing up</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+The &#x27;FIRST COME, FIRST SERVED&#x27; stamp slams in with a pop, then the scene wipes to a grid of grey video thumbnails stamped &#x27;AI SLOP&#x27;
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+The &#x27;FIRST COME, FIRST SERVED&#x27; stamp slams in with a pop, then the scene wipes to a grid of grey video thumbnails stamped &#x27;AI SLOP&#x27;
+</pre>
+</details>
+<p><b>G5 · 2D animation · shots #5, #6 · 6.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 28.0–34.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, white checklist card titled &#x27;HOOK PATTERNS&#x27; with three numbered rules, four small phone thumbnails below it, bold text &#x27;HOOK&#x27;, cartoon bearded avatar bottom-right</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–2.8s): Checklist rows tick in one by one, the avatar points up
+Shot 2 (2.8–6.1s): The three curve panels slide in from the right with a whip blur, the avatar points up
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-2.8s): Checklist rows tick in one by one, the avatar points up
+Shot 2 (2.8-6.1s): The three curve panels slide in from the right with a whip blur, the avatar points up
+</pre>
+</details>
+<p><b>G6 · AI-generated video · shots #7 · 7.4s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 34.1–41.5s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, dark caption-editor window with purple waveform, bold text &#x27;WORD CAPTIONS&#x27;, cartoon bearded avatar bottom, small checklist card</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+The caption editor slides in, then whip-pans to a knob panel (CUT, SPEED, LOUD, PEAK) with a waveform on top
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+The caption editor slides in, then whip-pans to a knob panel (CUT, SPEED, LOUD, PEAK) with a waveform on top
+</pre>
+</details>
+<p><b>G7 · 2D animation · shots #8, #9, #12 · 9.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 41.5–48.5s, 52.5–55.5s (inserted shots removed, pieces joined): reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, smartphone mockup inside a dashed green safe-zone rectangle, small callout tags &#x27;top bar&#x27;, &#x27;buttons&#x27;, &#x27;caption&#x27;, bold text &#x27;SAFE ZONE&#x27;, cartoon bearded avatar bottom</li>
+<li>In the final cut these shots are separated by inserts: generate them back to back and put the inserts back in the edit</li>
+<li>Alternative: a 2D animation project. Split the character into layers and rig it in Live2D / Spine, or animate in After Effects; simple flat-style animation can also be Lottie / Canvas code written by an LLM. More controllable than a video model when lip sync and motion must be frame-accurate (R19)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; backlit / background brighter than subject, medium-soft, neutral (about 5000K), background slightly soft. Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–3.2s): Callout tags pop in one by one around the phone, then a &#x27;SAFE&#x27; stamp slams onto the frame
+Shot 2 (3.2–7.0s): The score pill ticks up from 3.8 to 7.5, fix tags pop onto the filmstrip, the avatar puts hands on cheeks
+Shot 3 (7.0–9.9s): The views counter ticks 148K to 189K to 193K, a &#x27;193K to 2L&#x27; stamp slams in
+</pre>
+<details><summary>English prompt</summary>
+<pre class='prompt'>
+Shot 1 (0.0-3.2s): Callout tags pop in one by one around the phone, then a &#x27;SAFE&#x27; stamp slams onto the frame
+Shot 2 (3.2-7.0s): The score pill ticks up from 3.8 to 7.5, fix tags pop onto the filmstrip, the avatar puts hands on cheeks
+Shot 3 (7.0-9.9s): The views counter ticks 148K to 189K to 193K, a &#x27;193K to 2L&#x27; stamp slams in
+</pre>
+</details>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #10, #11 (48.5–52.5s); #11 use real screen recordings</li>
+<li>Part 2: shots #13 (55.5–61.7s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>vector shapes: SVG shapes + interpolate() / spring() keyframes, positions and timing measured from the frame</li>
+<li>data chart: SVG / D3 scales for axes and marks, numbers counted up with interpolate(), bars / lines grown with spring()</li>
+</ul>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#10</td><td>48.5–48.6s</td><td>vector shapes</td><td>Black flash transition (48.5-48.63s): a 4-frame black cut separating the self-check step from the &#x27;one line&#x27; Claude Code beat - a hard beat, not a scene.</td><td>static</td><td>ground #ede6e0 · #141417 #d1cbc4 #b7aea9 #958d8b</td><td>ONE</td></tr><tr><td>#11</td><td>48.6–52.5s</td><td>data chart</td><td>One line (48.63-52.53s): halftone dot wipe into &#x27;// 13 - one line&#x27; - a Claude Code terminal mock (&#x27;script, voice, animation, render, motham&#x27; - everything from one line) with the checklist ticking done above a drawn keyboard; avatar celebrates with both arms up.</td><td>static frame, elements move inside it</td><td>ground #ede8df · #121315 #c9c2be #74665d #282527</td><td>//13-oneLine / LINES1 / Claude Code lo oka line, / script,voice,animation / //13-one.Line / script, voice, animation,</td></tr><tr><td>#13</td><td>55.5–61.7s</td><td>data chart</td><td>CTA end card (55.47-61.7s): purple stage - &#x27;Ee system kavala? COMMENT SKILL&#x27; with S-K-I-L-L letter tiles popping in and a comments mock filling with &#x27;SKILL&#x27; comments; then &#x27;Inka ilaanti AI tips kosam Dan AI Telugu ni follow cheyyandi&#x27; - a follow card for dan.ai.telugu (&#x27;Explore AI with rare skills&#x27;) with the Follow button flipping to Following.</td><td>static</td><td>ground #a488f5 · #f3f0ee #c6b4c5 #8976c1 #8e7a71</td><td>//15-get thesystem / COMMENT SKILL / Ee system kavala? / //15-getthesystem / SKILL ani comment</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #10 48.5–48.6s · 0 events</summary>
+<img class='sb' src="shots/shot_010_strip.jpg" alt="#10 48.5–48.6s" loading="lazy">
+<ul>
+<li>Ground #ede6e0; other main colours #141417 #d1cbc4 #b7aea9 #958d8b</li>
+<li>No element motion measured (still picture or only slight changes)</li>
+</ul>
+</details>
+<details><summary>Motion #11 48.6–52.5s · 0 events</summary>
+<img class='sb' src="shots/shot_011_strip.jpg" alt="#11 48.6–52.5s" loading="lazy">
+<ul>
+<li>Ground #ede8df; other main colours #121315 #c9c2be #74665d #282527</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_011_elements.jpg" alt="#11 48.6–52.5s" loading="lazy">
+<ul>
+<li><a href="shots/shot_011_ly_01.jpg">crop L1</a> <a href="shots/shot_011_ly_02.jpg">crop L2</a> · Continuous layer: 26% of the frame moves through the whole shot (x 2%–89%, y 18%–95%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<details><summary>Motion #13 55.5–61.7s · 0 events</summary>
+<img class='sb' src="shots/shot_013_strip.jpg" alt="#13 55.5–61.7s" loading="lazy">
+<ul>
+<li>Ground #a488f5; other main colours #f3f0ee #c6b4c5 #8976c1 #8e7a71</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_013_elements.jpg" alt="#13 55.5–61.7s" loading="lazy">
+<ul>
+<li><a href="shots/shot_013_ly_01.jpg">crop L1</a> <a href="shots/shot_013_ly_02.jpg">crop L2</a> · Continuous layer: 23% of the frame moves through the whole shot (x 7%–87%, y 18%–94%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>5 shots, 18.73s (30%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #1 (00:00.000): UI screenshot, part of the frame</li>
+<li>Shot #5 (00:27.967): UI screenshot, part of the frame</li>
+<li>Shot #11 (00:48.633): screen recording, whole frame</li>
+<li>Shot #11 (00:48.633): UI screenshot, part of the frame x5% y64% w32% h16%</li>
+<li>Shot #12 (00:52.533): UI screenshot, part of the frame</li>
+<li>Shot #13 (00:55.467): screen recording, part of the frame x8% y32% w78% h26%</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>2.83s</td><td>2D animation 70%</td><td>to confirm: UI screenshot</td><td>subtitle, title</td><td>static</td><td>Hook / proof (0-2.8s): top caption &#x27;Na r…</td><td>AI generation (2D animation) · G1</td></tr><tr><td>2</td><td>00:02.833</td><td>10.90s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, title</td><td>smooth move</td><td>The promise (2.8-13.7s): &#x27;the system&#x27; bl…</td><td>AI generation (2D animation) · G2</td></tr><tr><td>3</td><td>00:13.733</td><td>2.87s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, title</td><td>static</td><td>Scarcity beat (13.7-16.6s): &#x27;NOBODY KNOW…</td><td>AI generation (2D animation) · G3</td></tr><tr><td>4</td><td>00:16.600</td><td>11.37s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, title</td><td>smooth move</td><td>Urgency + contrast (16.6-28.0s): &#x27;// 05 …</td><td>AI generation (2D animation) · G4</td></tr><tr><td>5</td><td>00:27.967</td><td>2.83s</td><td>2D animation 69%</td><td>to confirm: UI screenshot</td><td>subtitle, title</td><td>smooth move</td><td>Step 1/6 hooks (28.0-30.8s): &#x27;Viral reel…</td><td>AI generation (2D animation) · G5</td></tr><tr><td>6</td><td>00:30.800</td><td>3.30s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, title</td><td>static (subject moves)</td><td>Step 2/6 motion (30.8-34.1s): &#x27;Prathi cu…</td><td>AI generation (2D animation) · G5</td></tr><tr><td>7</td><td>00:34.100</td><td>7.40s</td><td>AI-generated video 33%</td><td>AI-generated</td><td>subtitle, title</td><td>static</td><td>Steps 3-4/6 captions + audio (34.1-41.5s…</td><td>AI generation (first / last frame) · G6</td></tr><tr><td>8</td><td>00:41.500</td><td>3.20s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, title</td><td>smooth move</td><td>Step 5/6 safe zone (41.5-44.7s): &#x27;Instag…</td><td>AI generation (2D animation) · G7</td></tr><tr><td>9</td><td>00:44.700</td><td>3.80s</td><td>2D animation 70%</td><td>to confirm</td><td>subtitle, styled text</td><td>handheld shake</td><td>Step 6/6 self check (44.7-48.5s): &#x27;Inka …</td><td>AI generation (2D animation) · G7</td></tr><tr><td>10</td><td>00:48.500</td><td>0.13s</td><td>code / template render 72%</td><td>rendered by the creator</td><td>—</td><td>—</td><td>Black flash transition (48.5-48.63s): a …</td><td>code render · Part 1</td></tr><tr><td>11</td><td>00:48.633</td><td>3.90s</td><td>screen recording / screenshot 31%</td><td>the user&#x27;s real material: screen recording, UI screenshot</td><td>—</td><td>smooth move</td><td>One line (48.63-52.53s): halftone dot wi…</td><td>screen recording · Part 1</td></tr><tr><td>12</td><td>00:52.533</td><td>2.93s</td><td>2D animation 70%</td><td>to confirm: UI screenshot</td><td>subtitle, title, styled text</td><td>static</td><td>Proof, repeated (52.53-55.47s): &#x27;Ide sys…</td><td>AI generation (2D animation) · G7</td></tr><tr><td>13</td><td>00:55.467</td><td>6.23s</td><td>code / template render 88%</td><td>mixed (includes real material): screen recording</td><td>—</td><td>static</td><td>CTA end card (55.47-61.7s): purple stage…</td><td>code render · Part 2</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #1 (0.0–2.8s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #2 (2.8–13.7s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #3 (13.7–16.6s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #4 (16.6–28.0s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #5 (28.0–30.8s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #6 (30.8–34.1s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #7 (34.1–41.5s): AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Shot #8 (41.5–44.7s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #9 (44.7–48.5s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Shot #11 (48.6–52.5s): screen recording / screenshot at only 31% confidence, runner-up ai_video</li>
+<li>Shot #12 (52.5–55.5s): 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:02.833 · 2D animation + code / editor overlays (subtitles, title); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 55%, code / template render 12%, screen recording / screenshot 11%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm: UI screenshot</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.37) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Real Instagram insights screenshots of @dan.ai.telugu reels embedded (views counter animates 145K -&gt; 191K, likes 3,087) - genuine phone screenshots, not generated.</li>
+<li>[spideyyy-agent review] Avatar is a flat vector cartoon (thick black outline, flat fills, no shading gradients); pose changes are discrete swaps (pointing -&gt; hands up), no morphing, no texture boiling, no finger/face deformation.</li>
+<li>[spideyyy-agent review] Background is flat warm cream with faint radial rays; purple circle wipe transition at ~2.7s into shot_002.</li>
+<li>[spideyyy-agent review] No camera noise, no 3D perspective, no photographic texture anywhere in the frame.</li>
+<li>Picture: Hook / proof (0-2.8s): top caption &#x27;Na recent reel ki almost 2 lakh views vachayi&#x27; with giant &#x27;2 LAKH VIEWS&#x27;; two overlapping Instagram insights screenshots slide in; cartoon avatar host bottom-centre points up, then raises both hands as the counter climbs 145K to 191K.</li>
+<li>Text track (subtitle/middle): 2LAKH / 2LAKHVIEWS / vachayi.</li>
+<li>Text track (subtitle/middle): Reels / ippudu andaru / sights / live</li>
+<li>Text track (subtitle/middle): 2K / 114K / 169K</li>
+<li>Text track (subtitle/middle): 3,274 / 98 / 3,27 / 2,874</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project; real material the user must supply: UI screenshot (part of the frame)</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16 vertical: warm cream background, a cartoon bearded man with curly black hair and grey-brown hoodie pointing upward bottom-centre, two dark Instagram insights phone screenshots floating top-left, bold black text &#x27;2 LAKH VIEWS&#x27;, purple accent, clean thick outlines, no shading</li>
+<li>Video prompt: The views counter on the screenshot ticks up from 145K to 191K, the avatar raises both hands, then a large purple circle wipes in from the right edge</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:02.833–00:13.733 · 2D animation + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 60%, code / template render 18%, 3D render 7%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.01) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same flat vector avatar and cream background as shot_001; character identical in every frame (same line art, same hoodie), pose swaps only.</li>
+<li>[spideyyy-agent review] Cards are crisp vector UI: black &#x27;the system&#x27; card, calendar card showing &#x27;3 months&#x27;, growth-chart card - all drawn graphics with perfect geometry, no photographic texture.</li>
+<li>[spideyyy-agent review] Text is vector type with highlight-colour keyword swaps (THE SYSTEM in blue), no OCR garbling.</li>
+<li>Picture: The promise (2.8-13.7s): &#x27;the system&#x27; black card centre-left, avatar reacts with hands on cheeks; calendar card (&#x27;3 months&#x27;) and growth chart slide in; step labels &#x27;// 02 - the system&#x27; and &#x27;// 03 - early&#x27; top; ends on &#x27;EARLY DAYS&#x27; growth chart with &#x27;anni oka prompt nunchi&#x27; and a &#x27;1 PROMPT&#x27; stamp; the persistent &#x27;THE SYSTEM - CARD No. 0002&#x27; checklist card sits bottom-right throughout.</li>
+<li>Text track (subtitle/bottom): word captions / voice+sfx / safe zone / self check</li>
+<li>Text track (subtitle/middle): THE SYSTEM / reels / EARLYDAYS / //ai-animated reels·adoption</li>
+<li>Text track (subtitle/middle): SYS / l/the system / the / //the system</li>
+<li>Text track (subtitle/middle): system / 6parts / I/today / //today</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, cartoon bearded man in grey-brown hoodie with hands on cheeks in surprise, black rounded card reading &#x27;the system&#x27;, small checklist card bottom-right, bold black and blue typography, purple accents</li>
+<li>Video prompt: Calendar card and growth-chart card slide in from the right, the avatar lowers his hands and points, keyword text highlights turn blue one by one</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:13.733–00:16.600 · 2D animation + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 57%, code / template render 21%, 3D render 8%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>Photographic texture: noise σ=0.93, 42 colours, 2% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.54) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Crowd is a grid of identical faceless vector person icons - a drawn pictogram, not people, not AI faces.</li>
+<li>[spideyyy-agent review] Counter &#x27;0%&#x27; -&gt; &#x27;1%&#x27; ticks up beside a phone mockup; the phone is a flat vector drawing.</li>
+<li>[spideyyy-agent review] Avatar pose swap (hand on chin -&gt; pointing); no deformation or flicker across the 2.9s.</li>
+<li>Picture: Scarcity beat (13.7-16.6s): &#x27;NOBODY KNOWS&#x27; keyword; a grid of identical faceless crowd icons fills the middle with a phone mockup; a small progress pill counts 0% to 1% (&#x27;idi possible ani kuda teliyadu&#x27; - hardly anyone even knows this is possible).</li>
+<li>Text track (subtitle/bottom): wordcaptions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (subtitle/middle): NOBODYKNOWS / teliyadu. / FIRSCOME / 5/56</li>
+<li>Text track (subtitle/middle): // know it&#x27;s possible / 0% / l/know it&#x27;s possible / //know it&#x27;s possible</li>
+<li>Text track (subtitle/middle): THESYSTEM·CARD / No.0002 / hookpatterns / zoom·whip·bounce</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, grid of identical faceless grey person icons, a flat smartphone mockup top-right, bold text &#x27;NOBODY KNOWS&#x27;, small &#x27;0%&#x27; progress pill, cartoon bearded avatar bottom</li>
+<li>Video prompt: The progress pill ticks from 0% to 1%, the avatar raises one finger</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:16.600–00:27.967 · 2D animation + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 57%, code / template render 19%, 3D render 6%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>OCR reads 5 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Photographic texture: noise σ=0.87, 47 colours, 3% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Seat-map graphic (rows of purple dots) and &#x27;No. 0001 YOU&#x27; ticket are flat vector drawings, not a real venue.</li>
+<li>[spideyyy-agent review] &#x27;AI SLOP&#x27; rubber-stamp and the 2x3 grid of blank ai_reel thumbnails are drawn UI; thumbnails are empty grey placeholders, not real video frames.</li>
+<li>[spideyyy-agent review] Avatar identical line art throughout; &#x27;FIRST COME, FIRST SERVED&#x27; is a vector stamp that slams in.</li>
+<li>Picture: Urgency + contrast (16.6-28.0s): &#x27;// 05 - first come&#x27; with a seat-map graphic and &#x27;No. 0001 YOU&#x27; ticket, &#x27;FIRST COME, FIRST SERVED&#x27; stamp; then &#x27;// 06 - slop vs mine&#x27;: a 2x3 grid of grey ai_reel thumbnails stamped diagonally &#x27;AI SLOP&#x27; (&#x27;chusthe cheap ga kanipistayi&#x27;), contrasted with the creator&#x27;s own phone mockup labelled &#x27;MINE&#x27; and a black &#x27;system&#x27; card.</li>
+<li>Text track (subtitle/bottom): 国 / word captions / pice+sfx / safezone</li>
+<li>Text track (subtitle/middle): FIRST COME / FIRSTCOME / AI / AI SLOP</li>
+<li>Text track (subtitle/middle): 26/56 / NOW SERVING / the AI reels market·live / 001</li>
+<li>Text track (subtitle/middle): TAKE A NUMBER / TAKEA NUHBER / TICKET / No.</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, dark seat-map graphic of purple dots, purple ticket reading &#x27;No. 0001 YOU&#x27;, bold text &#x27;FIRST COME, FIRST SERVED&#x27;, cartoon bearded avatar pointing up</li>
+<li>Video prompt: The &#x27;FIRST COME, FIRST SERVED&#x27; stamp slams in with a pop, then the scene wipes to a grid of grey video thumbnails stamped &#x27;AI SLOP&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:27.967–00:30.800 · 2D animation + code / editor overlays (subtitles, title); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 45%, code / template render 19%, screen recording / screenshot 16%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm: UI screenshot</li>
+<li>OCR reads 5 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Photographic texture: noise σ=0.92, 47 colours, 6% flat blocks</li>
+<li>[spideyyy-agent review] &#x27;HOOK PATTERNS&#x27; rules card is a drawn checklist UI (&#x27;1 hook lands in &lt; 1.5s, 2 a visual on every stressed word, 3 nothing still &gt; 1.2s&#x27;) with radio circles - vector graphics.</li>
+<li>[spideyyy-agent review] Four small phone thumbnails under the card look like real reel thumbnails (embedded screenshots, low detail at this size).</li>
+<li>[spideyyy-agent review] Avatar pose swaps (pointing -&gt; hand on chin -&gt; thumbs up); background unchanged flat cream.</li>
+<li>Picture: Step 1/6 hooks (28.0-30.8s): &#x27;Viral reels study chesi teesina hook patterns&#x27; - a &#x27;HOOK PATTERNS&#x27; card lists the three rules (hook lands in &lt;1.5s; a visual on every stressed word; nothing still &gt;1.2s) with four reel thumbnails beneath; avatar cycles poses.</li>
+<li>Text track (subtitle/bottom): wordcaptions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (subtitle/middle): HOOKPATTERNS / patterns.md</li>
+<li>Text track (subtitle/middle): patterns.md / rules0/3 / hooklandsin≤1.5s / stop the scroll in the first beat</li>
+<li>Text track (subtitle/middle): avisualoneverystressedword / something moves when / nothing still&gt; / REPOS</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project; real material the user must supply: UI screenshot (part of the frame)</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, white checklist card titled &#x27;HOOK PATTERNS&#x27; with three numbered rules, four small phone thumbnails below it, bold text &#x27;HOOK&#x27;, cartoon bearded avatar bottom-right</li>
+<li>Video prompt: Checklist rows tick in one by one, the avatar points up</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:30.800–00:34.100 · 2D animation + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 47%, code / template render 32%, 3D render 8%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] The three panels are easing-curve graphs (Zoom kick / Whip pan / Bounce) with drawn bezier curves and dials - pure vector motion-graphics, no 3D geometry or material.</li>
+<li>[spideyyy-agent review] Avatar is the same flat vector character; the &#x27;ZOOM KICKS&#x27; title and step tag &#x27;STEP 2/6&#x27; are vector type.</li>
+<li>[spideyyy-agent review] Panel slides in with a horizontal blur whip (motion blur is a post effect, not camera motion).</li>
+<li>Picture: Step 2/6 motion (30.8-34.1s): &#x27;Prathi cut ki zoom kicks, smooth bounce motion&#x27; - a dark card holds three easing-curve panels (Zoom kick, Whip pan, Bounce) with curve graphs and dials; avatar reacts hands-on-cheeks then points.</li>
+<li>Text track (subtitle/bottom): wordcaptions / voice+sfx / safe zone / selfcheck</li>
+<li>Text track (subtitle/middle): ZOOM KICKS / THE SYSTEM / motion / THE SYSTEM ·motion</li>
+<li>Text track (subtitle/middle): motion.py / THE SYSTEM·motion / Zoomkick / 02Whippan</li>
+<li>Text track (subtitle/middle): THE SYSTEN·CARD / No.0082 / hookpatterns / zoom·whip·bounce</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, dark rounded card with three white panels showing easing curves labelled &#x27;Zoom kick&#x27;, &#x27;Whip pan&#x27;, &#x27;Bounce&#x27;, bold text &#x27;ZOOM KICKS&#x27;, cartoon bearded avatar below</li>
+<li>Video prompt: The three curve panels slide in from the right with a whip blur, the avatar points up</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:34.100–00:41.500 · AI-generated video + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 33%, 3D render 22%, screen recording / screenshot 20%（fused_agent）</li>
+<li>⚠️ To confirm: AI or live action, to confirm: only a sharpness rhythm, no duplicate frames (re-encodes leave it too) and no AIGC label, needs an image reader</li>
+<li>Text on objects in the scene (not subtitles): wordcaptions, voice+sfx, safezone, THESYSTEN·CARD, No.0882, hookpatterns</li>
+<li>Material: AI-generated</li>
+<li>OCR reads 5 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.07) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Caption-editor UI and the waveform + CUT/SPEED/LOUD/PEAK knob panel are drawn interface mocks (flat vector, &#x27;ElevenLabs&#x27; pill, Instagram loudness dial at -20) - not a real app screen recording: no OS chrome, no cursor, keyboard/dials are illustrations.</li>
+<li>[spideyyy-agent review] Two distinct steps share this shot: step 3 word captions (~34-38.5s) then step 4 voice+SFX (~38.5-41.5s), joined by a whip-pan - the tool merged them.</li>
+<li>[spideyyy-agent review] Avatar pose swaps only; no deformation.</li>
+<li>[spideyyy-agent review] Tie broken on second look: the drawn UI-mock cards dominate the frame; small chance the caption-timeline panel is a real editor screenshot (0.10).</li>
+<li>[spideyyy-agent review] This shot looks like several cuts merged; suggest splitting at 00:38.500 (2D animation→2D animation): One continuous avatar scene but two different graphic cards: step 3 word-captions editor (~34-38.5s) whip-pans into step 4 voice+SFX knob panel (~38.5-41.5s).</li>
+<li>Picture: Steps 3-4/6 captions + audio (34.1-41.5s): first &#x27;WORD CAPTIONS&#x27; - a caption-editor mock with a purple audio waveform (&#x27;Prathi word ki time chesina keyword cheppakamunde&#x27;); whip-pan to &#x27;VOICE + SFX&#x27; - a waveform card with CUT / SPEED / LOUD / PEAK knobs, an ElevenLabs pill and an Instagram loudness dial at -20 (&#x27;ElevenLabs voice, sound effects, Instagram ki set chesina loudness&#x27;).</li>
+<li>Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); medium-soft</li>
+<li>Text track (subtitle/bottom): wordcaptions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (subtitle/middle): captions, / WORD CAPTIONS / effects / VOICE</li>
+<li>Text track (subtitle/middle): //preview / 1.0x / word / I/ preview</li>
+<li>Text track (subtitle/middle): I/caption timeline / 00:00.66 / prathi / word</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, dark caption-editor window with purple waveform, bold text &#x27;WORD CAPTIONS&#x27;, cartoon bearded avatar bottom, small checklist card</li>
+<li>Video prompt: The caption editor slides in, then whip-pans to a knob panel (CUT, SPEED, LOUD, PEAK) with a waveform on top</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 00:41.500–00:44.700 · 2D animation + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 53%, code / template render 23%, 3D render 7%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>Photographic texture: noise σ=1.03, 56 colours, 2% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.14) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Phone mockup with a dashed green safe-zone frame and callout tags (&#x27;top bar x&#x27;, &#x27;buttons x&#x27;, &#x27;caption x&#x27;, &#x27;nothing covered&#x27;) is a drawn diagram, not a real phone screen.</li>
+<li>[spideyyy-agent review] &#x27;SAFE&#x27; rubber stamp slams in at the end; avatar pose swaps; flat cream background throughout.</li>
+<li>Picture: Step 5/6 safe zone (41.5-44.7s): &#x27;Instagram buttons, caption emi cover cheyyakunda safe-zone check&#x27; - a phone mockup inside a dashed safe-zone frame with callouts for top bar, buttons and caption, ending on a &#x27;nothing covered&#x27; tag and a &#x27;SAFE&#x27; stamp.</li>
+<li>Text track (subtitle/bottom): wordcap / voice+ / safe zone / selfcheck</li>
+<li>Text track (subtitle/middle): SAFEZONE /  Reels  / SAFE ZONE / Reels</li>
+<li>Text track (subtitle/middle): Clauc / THESYSTEM·CARD / @dan.ai.telugu / Claude tho reels elachey...</li>
+<li>Text track (subtitle/middle): hookpattern / zoom.whip / hook patterns / zoom·whip·bounce</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, smartphone mockup inside a dashed green safe-zone rectangle, small callout tags &#x27;top bar&#x27;, &#x27;buttons&#x27;, &#x27;caption&#x27;, bold text &#x27;SAFE ZONE&#x27;, cartoon bearded avatar bottom</li>
+<li>Video prompt: Callout tags pop in one by one around the phone, then a &#x27;SAFE&#x27; stamp slams onto the frame</li>
+</ul>
+</ul>
+</details>
+<details><summary>#9 00:44.700–00:48.500 · 2D animation + code / editor overlays (subtitles, styled text)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 50%, code / template render 26%, 3D render 8%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.10) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Filmstrip graphic with tiny frame thumbnails, an eye icon, a phone icon and a score pill counting 3.8 -&gt; 7.5 are all flat vector drawings.</li>
+<li>[spideyyy-agent review] &#x27;weak moments fix&#x27; and &#x27;zoom kick&#x27; / &#x27;whip pan&#x27; annotation tags are vector labels.</li>
+<li>[spideyyy-agent review] Avatar pose swaps (thinking -&gt; hands on cheeks -&gt; pointing); no flicker or deformation.</li>
+<li>Picture: Step 6/6 self check (44.7-48.5s): &#x27;Inka reel nenu choose mundu, Claude frames check chesi weak moments fix chestundi&#x27; - a filmstrip of frame thumbnails with a score pill climbing 3.8/10 to 7.5/10, an eye icon, and &#x27;whip pan&#x27; / &#x27;zoom kick&#x27; fix tags; avatar reacts with hands on cheeks.</li>
+<li>Text track (subtitle/middle): mundu / SELF CHECK / 6 / SELFCHECK</li>
+<li>Text track (subtitle/middle): //motion score / 3.8 / /10 / LOW</li>
+<li>Text track (subtitle/middle): INREVIEW / 1/you / l/you / llyou</li>
+<li>Text track (title/top): //12-inside·self check / STEP.6/6 / Inka / a reelnenu choose</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, black filmstrip with small frame thumbnails, score pill reading &#x27;3.8/10&#x27;, eye icon, bold text &#x27;SELF CHECK&#x27;, cartoon bearded avatar bottom</li>
+<li>Video prompt: The score pill ticks up from 3.8 to 7.5, fix tags pop onto the filmstrip, the avatar puts hands on cheeks</li>
+</ul>
+</ul>
+</details>
+<details><summary>#10 00:48.500–00:48.633 · code / template render</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 72%, static hold 23%, screen recording / screenshot 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Picture is almost entirely still: 100% of adjacent frames are pixel-identical, first-to-last frame difference 0.00</li>
+<li>Rendered texture: 100% flat colour blocks, 95% of pixels use only 1 colours, 0% axis-aligned edges</li>
+<li>[spideyyy-agent review] Four frames, 0.133s, 100% pixel-identical black frames - a hard black flash used as a transition beat, not a shot with content.</li>
+<li>[spideyyy-agent review] Tool measured 100% flat colour blocks, 1 colour in palette.</li>
+<li>Picture: Black flash transition (48.5-48.63s): a 4-frame black cut separating the self-check step from the &#x27;one line&#x27; Claude Code beat - a hard beat, not a scene.</li>
+<li>Text track (text in the picture/bottom): Word captions / voice+Sfx / 口 / sefeeore</li>
+<li>Text track (text in the picture/middle): ONE</li>
+<li>Text track (text in the picture/middle): 米 / Whatchoud wo buid</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#11 00:48.633–00:52.533 · screen recording / screenshot; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: screen recording / screenshot 31%, AI-generated video 29%, 3D render 16%（fused_agent）</li>
+<li>Material: the user&#x27;s real material: screen recording, UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 8 text items (8 of them small type)</li>
+</ul>
+<li>OCR reads 6 lines of small text: the frame holds a UI / document screenshot</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.36) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] The Claude Code terminal is a designed mock: dark window with &#x27;make a reel about my system&#x27; prompt and a script/voice/animation/render checklist ticking &#x27;done&#x27;, sitting above a drawn keyboard - a keyboard drawn in flat vector is not a screen recording.</li>
+<li>[spideyyy-agent review] Opens with a halftone dot-grid wipe (visible in the first frame) - a graphic transition, not a screen capture artefact.</li>
+<li>[spideyyy-agent review] Avatar pose swaps (arms raised in celebration); flat cream background.</li>
+<li>[spideyyy-agent review] Strengthened: the drawn keyboard and halftone wipe prove a designed graphic; a real screen recording would show OS chrome and a cursor.</li>
+<li>Picture: One line (48.63-52.53s): halftone dot wipe into &#x27;// 13 - one line&#x27; - a Claude Code terminal mock (&#x27;script, voice, animation, render, motham&#x27; - everything from one line) with the checklist ticking done above a drawn keyboard; avatar celebrates with both arms up.</li>
+<li>Text track (text in the picture/bottom): word captions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (text in the picture/middle): ONE LINE / Claude Code / ~/reels / /reels</li>
+<li>Text track (text in the picture/middle): What should we build? / script·done / voice·done / animation·done</li>
+<li>Text track (text in the picture/middle): make a reel about / make a reel about my system / 1linet / make a reelabout my system</li>
+<li>Remake: Screen recording / screenshot: rebuild from a real screen recording or web screenshot; real material the user must supply: screen recording (whole frame), UI screenshot (part of the frame x5% y64% w32% h16%)</li>
+</ul>
+</details>
+<details><summary>#12 00:52.533–00:55.467 · 2D animation + code / editor overlays (subtitles, title, styled text); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<ul>
+<li>Probabilities: 2D animation 52%, code / template render 14%, screen recording / screenshot 12%（fused_agent）</li>
+<li>⚠️ To confirm: 2D animation rests on a single image reader (the tools cannot measure this class): 2D animation is easily confused with code-driven motion graphics and AI video, take another look</li>
+<li>Material: to confirm: UI screenshot</li>
+<li>Photographic texture: noise σ=0.80, 45 colours, 6% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.27) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same real Instagram reel screenshots as shot_001 (the &#x27;@dan.ai.telugu - how I make reels&#x27; reel card), now with a second views card counting 148K -&gt; 189K -&gt; 193K and a &#x27;193K -&gt; 2L&#x27; stamp.</li>
+<li>[spideyyy-agent review] Avatar and cream background are the same flat vector art; &#x27;SAME SYSTEM&#x27; keyword is vector type.</li>
+<li>Picture: Proof, repeated (52.53-55.47s): &#x27;Ide system tho na reel 2 lakh views ki veltondi&#x27; - the same reel screenshots return with the views counter climbing 148K to 189K to 193K, ending on a &#x27;193K -&gt; 2L&#x27; stamp; avatar celebrates.</li>
+<li>Text track (subtitle/bottom): wordcaptions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (subtitle/middle): SAME SYSTEM / SAMESYSTEM / Reels</li>
+<li>Text track (subtitle/middle): Reels / same system·this reel / chestaro evvaru / chupinchatledu.</li>
+<li>Text track (subtitle/middle): 118K / NOBODY SHOWSYOU / 162K / 184K</li>
+<li>Remake: 2D animation: make a character sheet to lock the style, then first/last-frame generation; for precise lip sync and motion, build an AE / Live2D / Spine project; real material the user must supply: UI screenshot (part of the frame)</li>
+<ul>
+<li>First-frame image prompt: Flat 2D vector illustration, 9:16: warm cream background, two dark Instagram reel screenshots, a views card counting up, bold text &#x27;SAME SYSTEM&#x27;, cartoon bearded avatar celebrating below</li>
+<li>Video prompt: The views counter ticks 148K to 189K to 193K, a &#x27;193K to 2L&#x27; stamp slams in</li>
+</ul>
+</ul>
+</details>
+<details><summary>#13 00:55.467–01:01.700 · code / template render; brings in real material (screen recording)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 59%, 2D animation 24%, 3D render 5%（fused_agent）</li>
+<li>Material: mixed (includes real material): screen recording</li>
+<ul>
+<li>screen recording: a light UI panel holding 7 text items (7 of them small type)</li>
+</ul>
+<li>The picture is large saturated colour fields with almost no material texture (10% fine-texture pixels; footage, AI and 3D renders keep fabric / skin / noise texture): vector / gradient graphics drawn by code</li>
+<li>Rendered texture: 11% flat colour blocks, 95% of pixels use only 66 colours, 30% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.20) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Full-frame flat purple background (#8B7CFF-ish) - a solid vector colour field, 30% axis-aligned edges, 66 colours in palette; no photographic texture.</li>
+<li>[spideyyy-agent review] S-K-I-L-L letter tiles, the comments mock (three &#x27;SKILL&#x27; comments) and the dan.ai.telugu follow card (Follow -&gt; Following toggle with cursor) are all drawn UI mocks.</li>
+<li>[spideyyy-agent review] Avatar is the same flat vector character, small, bottom-left.</li>
+<li>Picture: CTA end card (55.47-61.7s): purple stage - &#x27;Ee system kavala? COMMENT SKILL&#x27; with S-K-I-L-L letter tiles popping in and a comments mock filling with &#x27;SKILL&#x27; comments; then &#x27;Inka ilaanti AI tips kosam Dan AI Telugu ni follow cheyyandi&#x27; - a follow card for dan.ai.telugu (&#x27;Explore AI with rare skills&#x27;) with the Follow button flipping to Following.</li>
+<li>Text track (text in the picture/bottom): word captions / voice+sfx / safezone / selfcheck</li>
+<li>Text track (text in the picture/middle): COMMENT SKILL / cheyyandi / COMMENTSKILL / FOLLOW CHEYYANDI</li>
+<li>Text track (text in the picture/middle): K / Comments / S / DMl</li>
+<li>Text track (text in the picture/middle): Ad / comment / Add a comment... sKILL / user_k...</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed; real material the user must supply: screen recording (part of the frame x8% y32% w78% h26%)</li>
+</ul>
+</details>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+<section><h2>Reviewer addendum (spideyyy-agent, visual review of 13/13 shots)</h2>
+<p><strong>Single biggest strength: PACING.</strong> The video states its own rule on screen (shot #5, "HOOK PATTERNS"): hook lands in &lt; 1.5 s; a visual on every stressed word; nothing still &gt; 1.2 s — and obeys it for all 61.7 s. Measured: 75 SFX hits (34 ding, 26 pop, 11 whoosh, 3 hit, 1 click ≈ 1.2/second), 255 subtitle lines + 181 text labels, counters ticking 145K→191K→193K, stamps slamming ("AI SLOP", "FIRST COME, FIRST SERVED", "193K → 2L"), whip-pans / circle wipe / halftone-dot transitions, 16 numbered beats in 61.7 s. The tool counts 13 shots / 11.7 cuts per minute, but the felt pace is a visual change every ~1 second. Copy rule: a visual change at least every 1.2 s, an SFX hit on every text/card entrance, a new beat every ~4 s.</p>
+<p><strong>Structure:</strong> proof (0–2.8 s, real screenshots + 2-lakh-views counter) → promise → scarcity → urgency → contrast (AI SLOP vs mine) → 6-step system (hooks, motion, captions, audio, safe zone, self check) → one-line Claude Code payoff → proof repeated → COMMENT SKILL CTA → follow card. Proof sandwiches the pitch.</p>
+<p><strong>Build rules (condensed):</strong> 9:16, 720×1280, 30 fps. Same grid every beat: top caption line (~1.8–2.3% of frame height, grey, spoken word highlighted black) + giant keyword (~3.5–4%) + graphic card + avatar bottom-centre + persistent "THE SYSTEM · CARD No. 0002" checklist bottom-right. Step titles ~3.2% blue; counters 5.9–6.2% white on black; stamps up to 8.4% ("AI SLOP"). Captions are word-timed (keyword colour changes on the spoken word); entrances mostly hard cut. Voice: male Telugu-English code-mix, ElevenLabs TTS per the video itself, f0 ~163 Hz, mix −16.9 dBFS. Music: quiet bed at −25.4 dBFS (found by stem separation; the tool detector said none) — BPM ~135–140 and key D minor / F major are weak estimates, not facts. SFX: 75 hits, one on (almost) every text/card entrance. Only real material: @dan.ai.telugu Instagram screenshots (shots 1, 12) — source as files, never generate.</p>
+<p><strong>Reviewer dissent (my judgement, not the tool's):</strong> the fused verdict keeps shot #7 as AI video (33%) and shot #11 as screen capture (31%). I judge both code_render / motion graphics: #7's caption editor and CUT/SPEED/LOUD/PEAK knob panel are drawn UI mocks (no OS chrome, no cursor); #11's Claude Code terminal sits above a drawn keyboard and opens with a halftone-dot wipe. No shot shows AI-video artefacts (no morphing, no texture boiling, no deformation). The avatar's base art may be AI-generated imagery — undecidable from pixels, "to confirm" — but the motion is editor keyframes on flat art, not AI video.</p>
+<p><strong>Provenance:</strong> tools-only, no VLM, no keys, no spend. First two decompose runs died silently at stem separation (likely OOM with 5 concurrent jobs on 8 GB); the --no-stems run completed in 1671 s; stems extracted separately afterwards. Confidence 0.391 → 0.649 after review of 13/13 shots. Full transcript, build rules, dissent and uncertainties are in report.md; Whisper transcript in manual-transcript.txt.</p>
+</section>
+</main></body></html>

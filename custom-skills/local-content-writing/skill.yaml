@@ -1,0 +1,24 @@
+name: local_content_writing
+title: Content writing
+description: Write Wrapper Economy drafts in Abhiram's voice — curiosity-gap hooks, dopamine pacing, platform-native formats — using the full writing doctrine, per-platform craft, and feedback log. Use for every draft in the content-creation operation.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_content_writing:aeaa81f971211707d046ea1790eb36b7fddb7c2cf68dfa6415434672b7c35e5e
+  - load_evidence:skill_inventory:local_hook_writer:438564f172b6409a538ac9800f80bc6e6f094824389b08adbe80fe44779113a3
+  - load_evidence:skill_inventory:local_platform_writing_engines:b26dde36c8c71206f98832a5bca5f895a658448755ce03395a509b4d7934af10
+  - load_evidence:skill_inventory:local_short_form_video_script:9aeb0017d466560bf572d7122fef2f7ec8f960897ac660b887514ed3e2eef985
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window follows a retired skill name from the content-writing library; drafting runs keep their 7-day pre-change success baseline.
+    window_days: 21
+  rationale: Reference repair under the same consolidation finding. local_content_writing's Skill library still points workers at four skills retired by this merge (brand-profile, voice-builder, audience-research, content-pillars) and at three skills retired in the previous run (hook-writer, platform-writing-engines, short-form-video-script). The library is rewritten to name the merged local_content_strategy, the merged local_viral_hooks, and the merged local_short_video, and the stale skill.yaml description is replaced now that its review completes.
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

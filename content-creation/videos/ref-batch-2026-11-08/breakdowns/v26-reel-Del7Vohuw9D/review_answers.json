@@ -1,0 +1,1197 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-3.47",
+   "label_probs": {
+    "live_action": 0.45,
+    "cg_3d": 0.3,
+    "ai_video": 0.25
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "Facade windows repeat identically: same room interior in every lit window, perfectly symmetrical building, no people visible",
+    "Tool pixel evidence argues live action (noise sigma 1.75, temporal noise 1.32, sensor noise present) so the call is split — to confirm whether this is a 3D render, AI video or a real building shot",
+    "Halftone dot texture overlays the whole frame (post effect, present across the entire reel)"
+   ],
+   "description": "Night push-in on a red-lit hospital exterior: glowing red-cross sign, red windows, an ambulance passes at the bottom. Narration hook: 'Doctors were unknowingly killing their own patients.'",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Hospital exterior at night, red-lit windows, red cross sign",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Night exterior of a hospital, all windows glowing red, large red cross sign on the roof, ambulance in the foreground, dark stormy sky, halftone print texture, cinematic push-in",
+    "video_prompt": "Slow push-in on a red-lit hospital building at night, windows glowing red, ambulance driving past in the foreground",
+    "video_prompt_en": "Slow push-in on a red-lit hospital building at night, windows glowing red, ambulance driving past in the foreground"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "wide",
+     "camera_angle": "low angle",
+     "composition": "building centred, cross sign top-centre"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "wide",
+     "speed": "slow push-in"
+    },
+    "lighting": {
+     "location": "exterior night",
+     "key_light": "red practical glow from windows",
+     "light_quality": "hard",
+     "fill_light": "none",
+     "rim_light": "red rim on roofline",
+     "catchlight": "",
+     "practicals": "red cross sign, lit windows",
+     "color_temp": "cool with red practicals",
+     "lighting_setup": "coloured ambient light"
+    },
+    "grade": {
+     "color_grade": "dark, desaturated blues with saturated red practicals; halftone dot overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "3.47-7.83",
+   "label_probs": {
+    "live_action": 0.5,
+    "still_motion": 0.35,
+    "ai_video": 0.15
+   },
+   "image_source": "photo",
+   "evidence": [
+    "OR shot looks like real stock: plausible monitor UI, natural gloved hands, surgical lamp glare",
+    "Semmelweis portrait is a painted historical portrait (flat painterly skin, red backdrop card) — a still, not footage",
+    "Sky and green field are a still photo revealed by a circular iris wipe; only the wipe moves"
+   ],
+   "description": "Camera pushes into one lit hospital window to a surgeon operating, then a blue circular iris wipe opens onto a bright sky over a green field, with Semmelweis's painted portrait on a red card. Kinetic line begins: '...discovered a simple habit that could save lives.'",
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "description": "Surgeon operating in an OR, monitors, green scrubs",
+     "is_real_material": true
+    },
+    {
+     "kind": "photo",
+     "description": "Painted portrait of Ignaz Semmelweis on a red card",
+     "is_real_material": true
+    },
+    {
+     "kind": "photo",
+     "description": "Blue sky over green field (still)",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Surgeon in green scrubs operating under bright surgical lamps, monitors behind; then a painted portrait of a bearded 19th-century man on a red card floating over a bright blue sky and green field",
+    "video_prompt": "Push into a hospital window to reveal a surgeon operating, then a circular iris wipe opens to a bright sky with a portrait card",
+    "video_prompt_en": "Push into a hospital window to reveal a surgeon operating, then a circular iris wipe opens to a bright sky with a portrait card"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "medium close-up",
+     "camera_angle": "eye level",
+     "composition": "surgeon left-centre; portrait card centred over sky"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "push-in then iris wipe"
+    },
+    "lighting": {
+     "location": "OR then bright daylight stage",
+     "key_light": "surgical lamps then sun",
+     "light_quality": "hard in OR, soft on sky stage",
+     "fill_light": "monitor glow",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "OR monitors",
+     "color_temp": "cool in OR, bright daylight on sky",
+     "lighting_setup": "high key on the sky stage"
+    },
+    "grade": {
+     "color_grade": "cool OR grade cutting to oversaturated blue sky / green field; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "7.83-10.00",
+   "label_probs": {
+    "ai_video": 0.4,
+    "still_motion": 0.25,
+    "live_action": 0.25,
+    "cg_3d": 0.1
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Waxy over-smooth skin, stiff raised-hand pose, background anatomical posters slightly garbled",
+    "Figure barely moves — only a slow push-in — reads as a still portrait animated with Ken Burns",
+    "Cannot confirm real costumed actor vs AI-generated figure from pixels alone — to confirm"
+   ],
+   "description": "Full-body Semmelweis in a 19th-century study raises his open hand; a torn-paper black label reads 'Ignaz Semmelweis' in red serif. Narration names him.",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Full-body Semmelweis figure in a study, hand raised",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Bearded 19th-century man in a long black coat standing in a wood-panelled study with anatomical posters, right hand raised open-palm, torn black paper label with red serif text",
+    "video_prompt": "Slow push-in on a standing 19th-century doctor raising his open hand in a study",
+    "video_prompt_en": "Slow push-in on a standing 19th-century doctor raising his open hand in a study"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "full shot",
+     "camera_angle": "eye level",
+     "composition": "figure centred, label lower-centre"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "slow push-in"
+    },
+    "lighting": {
+     "location": "interior study",
+     "key_light": "soft window light from the left",
+     "light_quality": "soft",
+     "fill_light": "warm bounce",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "window, desk lamp",
+     "color_temp": "warm interior",
+     "lighting_setup": "three-quarter key + fill"
+    },
+    "grade": {
+     "color_grade": "warm browns, soft contrast; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "10.00-12.50",
+   "label_probs": {
+    "still_motion": 0.45,
+    "code_render": 0.25,
+    "ai_video": 0.15,
+    "live_action": 0.15
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Grid paper, tape and photo card are flat graphic layers sliding as rigid cards",
+    "'1840s' is large black serif italic type laid on the paper",
+    "The B&W group photo of women is soft/blurred — real historical photo vs AI vintage-style image undecidable at this resolution (to confirm)"
+   ],
+   "description": "'1840s' in big serif italic on graph paper; a taped vintage photo card of mothers in a maternity ward slides in. Narration sets the time and the victims: women dying of childbirth fever.",
+   "embedded_assets": [
+    {
+     "kind": "photo",
+     "description": "Vintage B&W group photo of women in 1840s dress (maternity ward)",
+     "is_real_material": true
+    },
+    {
+     "kind": "ai_image",
+     "description": "Graph-paper desk background with tape strips (graphic layer)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Graph paper background with a large black serif '1840s' and a taped vintage black-and-white photo card of a group of women in 1840s dresses",
+    "video_prompt": "A vintage photo card slides onto a graph-paper desk under a large '1840s' title",
+    "video_prompt_en": "A vintage photo card slides onto a graph-paper desk under a large '1840s' title"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "close-up of paper desk",
+     "camera_angle": "top-down",
+     "composition": "photo card diagonal, title left"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "slow pan across the desk"
+    },
+    "lighting": {
+     "location": "paper desk stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "neutral",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "paper white with grey grid, B&W photo; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "12.50-15.47",
+   "label_probs": {
+    "code_render": 0.5,
+    "still_motion": 0.3,
+    "live_action": 0.2
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "The chart is a designed blackboard-style graphic (axes 'Women Deaths' / 'Years' 1846-1854) taped over the photo card",
+    "Camera pans across it as a rigid layer; the red curve starts drawing itself"
+   ],
+   "description": "An old chart card slides over the photo card; axes read 'Women Deaths' vs 'Years' 1846-1854. The red curve begins to draw itself from 1846.",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Black chart card: 'Women Deaths' vs 'Years' 1846-1860, red curve",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Old black chart card taped onto graph paper, white axes labelled Women Deaths and Years 1846 to 1860, a thin red line starting to rise from the left",
+    "video_prompt": "Camera pans across a vintage chart card as a red line begins drawing itself upward",
+    "video_prompt_en": "Camera pans across a vintage chart card as a red line begins drawing itself upward"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "close-up of chart card",
+     "camera_angle": "top-down",
+     "composition": "chart fills frame, tape at corners"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "slow pan right"
+    },
+    "lighting": {
+     "location": "paper desk stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "neutral",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "black chart, white axes, red line; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "15.47-20.50",
+   "label_probs": {
+    "code_render": 0.55,
+    "still_motion": 0.25,
+    "live_action": 0.2
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "The red line draws itself upward and steepens while the camera tracks along it — a classic animated line-chart",
+    "Axes continue to 1860; the curve accelerates, which is the visual argument (deaths rising)"
+   ],
+   "description": "The red deaths curve climbs and accelerates across 1850-1860 as the camera tracks along it, while the narration explains doctors went from autopsies to patients without washing their hands.",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Same black chart card, red curve rising steeply to 1860",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Close tracking view of a black chart where a red line curves steeply upward across the years 1850 to 1860",
+    "video_prompt": "Camera tracks along a red line chart as the line draws itself upward and steepens",
+    "video_prompt_en": "Camera tracks along a red line chart as the line draws itself upward and steepens"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "close-up of chart",
+     "camera_angle": "top-down",
+     "composition": "red curve diagonal across frame"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "tracking along the curve"
+    },
+    "lighting": {
+     "location": "paper desk stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "neutral",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "black chart, red line; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "20.50-25.13",
+   "label_probs": {
+    "ai_video": 0.5,
+    "live_action": 0.3,
+    "cg_3d": 0.2
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "Empty gradient grey-blue void — no real location, no skirting, no ceiling",
+    "Doors are flat graphic signs ('Autopsy Room', 'Patient Room') sliding past like a side-scroller",
+    "Walk cycle is floaty with motion-blurred legs and a stiff torso; no contact shadow matching a real floor"
+   ],
+   "description": "A doctor in a white coat walks left-to-right in profile past the 'Autopsy Room' door, crosses empty space, and enters the 'Patient Room' door. The cause is shown, not told: autopsy to patient, no handwashing in between.",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Doctor in white coat walking in profile past two labelled doors in an empty void",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "A doctor in a white coat walking in profile across an empty pale blue-grey void, passing a wooden door labelled Autopsy Room, then another labelled Patient Room, flat side-scroller staging",
+    "video_prompt": "A doctor walks left to right in profile past an Autopsy Room door, then enters a Patient Room door, in an empty studio void",
+    "video_prompt_en": "A doctor walks left to right in profile past an Autopsy Room door, then enters a Patient Room door, in an empty studio void"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "full shot",
+     "camera_angle": "profile / side view",
+     "composition": "walker centred, doors slide past behind"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "lateral tracking at walking pace"
+    },
+    "lighting": {
+     "location": "empty studio void",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "cool",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "pale blue-grey void, white coat, brown doors; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "25.13-32.50",
+   "label_probs": {
+    "live_action": 0.4,
+    "code_render": 0.3,
+    "cg_3d": 0.2,
+    "still_motion": 0.1
+   },
+   "image_source": "photo",
+   "evidence": [
+    "UNDER-SEGMENTED: this tool shot holds 4 real scenes — handwash POV, green plunge chart, clipboard rejection, newspaper vindication. Recommend splitting at ~25.5 / ~26.5 / ~27.5s",
+    "Hands at a modern sink have real skin texture and water, with a 'HAND DISINFECTANT' bottle — real stock footage",
+    "Green plunge chart and 'THE DEATH RATE DROPPED DRAMATICALLY' are typewriter-style graphic type; clipboard 'DOCTORS REJECTED HIS IDEA.' is a designed card",
+    "Newspaper is a fictional designed front page ('The Daily Chronicle', Apr 12 1885, yellow-highlighted headline, stock microbe SEM photo) with a real stethoscope and a thermometer reading 37.0C as props",
+    "Red microbes at 32.4s are glossy 3D models inside a circular iris"
+   ],
+   "description": "Four beats in one tool shot: (1) POV hands washing at a modern sink; (2) green curve plunges with 'THE DEATH RATE DROPPED DRAMATICALLY'; (3) clipboard on wood: 'DOCTORS REJECTED HIS IDEA.'; (4) newspaper on red fabric with stethoscope and thermometer: 'Scientific evidence confirms microbes cause disease'.",
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "description": "POV hands washing at a sink, hand disinfectant bottle",
+     "is_real_material": true
+    },
+    {
+     "kind": "ai_image",
+     "description": "Fictional newspaper front page 'The Daily Chronicle', Apr 12 1885, yellow-highlighted headline",
+     "is_real_material": false
+    },
+    {
+     "kind": "ai_image",
+     "description": "Clipboard card 'DOCTORS REJECTED HIS IDEA.' on wood desk",
+     "is_real_material": false
+    },
+    {
+     "kind": "ai_image",
+     "description": "Glossy red 3D microbe models in a circular microscope view",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "POV hands washing under a tap with a hand disinfectant bottle; then a green line plunging down a black chart; then a clipboard reading DOCTORS REJECTED HIS IDEA; then a vintage newspaper front page with a yellow-highlighted headline, stethoscope and thermometer on red fabric",
+    "video_prompt": "Hands wash at a sink, a green chart line plunges, a clipboard card reads DOCTORS REJECTED HIS IDEA, then a newspaper front page slides in with a stethoscope and thermometer",
+    "video_prompt_en": "Hands wash at a sink, a green chart line plunges, a clipboard card reads DOCTORS REJECTED HIS IDEA, then a newspaper front page slides in with a stethoscope and thermometer"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "close-up",
+     "camera_angle": "top-down on sink and newspaper, eye level on clipboard",
+     "composition": "each beat fills the frame in turn"
+    },
+    "camera": {
+     "camera_support": "moving camera",
+     "lens": "normal",
+     "speed": "iris wipes between beats"
+    },
+    "lighting": {
+     "location": "sink / desk / red fabric stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "tap, stethoscope",
+     "color_temp": "neutral to warm on red fabric",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "white sink, green plunge, red fabric, black newspaper type; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "32.50-35.50",
+   "label_probs": {
+    "cg_3d": 0.45,
+    "live_action": 0.3,
+    "ai_video": 0.25
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Red microbes are glossy 3D virus/bacterium models with depth-of-field blur inside a circular microscope iris",
+    "Then a hard cut to a white spotlight cone on grid paper with a real open hand rising from the bottom and small italic serif words appearing one by one ('that / could / ...')"
+   ],
+   "description": "Microscope view of red 3D microbes, then a single open hand rises into a spotlight cone on grid paper as the moral lands: 'He didn't know about bacteria, but he discovered that clean hands could save lives.'",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Glossy red 3D microbe models (virus, rod bacteria) in a microscope circle",
+     "is_real_material": false
+    },
+    {
+     "kind": "real_footage",
+     "description": "Open hand rising into a spotlight cone on grid paper",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Red 3D microbes floating in a circular microscope view; then a single open hand rising from below into a cone of white spotlight on graph paper",
+    "video_prompt": "Microbes drift in a red microscope circle, then a hand rises into a spotlight as small italic words appear one by one",
+    "video_prompt_en": "Microbes drift in a red microscope circle, then a hand rises into a spotlight as small italic words appear one by one"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "close-up",
+     "camera_angle": "top-down on paper",
+     "composition": "hand bottom-centre under a spotlight cone"
+    },
+    "camera": {
+     "camera_support": "fixed camera",
+     "lens": "normal",
+     "speed": "hand rises slowly"
+    },
+    "lighting": {
+     "location": "paper stage",
+     "key_light": "hard spotlight cone from above",
+     "light_quality": "hard",
+     "fill_light": "none",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "cool white",
+     "lighting_setup": "single hard spotlight"
+    },
+    "grade": {
+     "color_grade": "black surround, red microbes, then white paper with a hard light cone; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "35.50-35.90",
+   "label_probs": {
+    "code_render": 0.6,
+    "static_hold": 0.2,
+    "live_action": 0.2
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "0.4s flash frame — near-white paper with a single small red word 'THE' mid-animation; a transition frame into the outro title, not a scene"
+   ],
+   "description": "Flash/transition frame into the outro: white paper, one small red word 'THE' appearing.",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "White paper texture with single red word 'THE' (outro title mid-animation)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Plain white paper texture with a single small red word THE in the centre",
+    "video_prompt": "A 0.4 second white flash frame with one red word appearing",
+    "video_prompt_en": "A 0.4 second white flash frame with one red word appearing"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "full frame text",
+     "camera_angle": "top-down",
+     "composition": "single word centred"
+    },
+    "camera": {
+     "camera_support": "fixed camera",
+     "lens": "normal",
+     "speed": "static"
+    },
+    "lighting": {
+     "location": "paper stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "neutral",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "white paper; halftone overlay"
+    }
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "35.90-40.87",
+   "label_probs": {
+    "code_render": 0.4,
+    "cg_3d": 0.3,
+    "live_action": 0.2,
+    "screen_capture": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "'THE EDITORS MAKING WORK LIKE THIS' is kinetic red/black type on white paper texture, words appearing one by one",
+    "The laptop on a desk is a clean product render: flat brown texture, weak contact shadow, screen shows designed EarnEdits.com UI ('7 Categories - 7 different Styles', Before/After, timeline, search bar typing 'EarnEdits.com') — a graphic, not a real screen recording"
+   ],
+   "description": "Outro title in red/black kinetic type, then a laptop product pitch for EarnEdits.com: category grid, Before/After edit, timeline UI, search bar typing 'EarnEdits.com'. Narration: 'The editors making work like this started with a project file from earnedits.com.'",
+   "embedded_assets": [
+    {
+     "kind": "ai_image",
+     "description": "Laptop on a desk showing EarnEdits.com UI (category grid, Before/After, timeline)",
+     "is_real_material": false
+    },
+    {
+     "kind": "screenshot",
+     "description": "EarnEdits.com website UI inside the laptop screen (designed graphic)",
+     "is_real_material": false
+    }
+   ],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "A laptop on a brown desk showing a dark website with a category grid and a Before/After photo edit, with a blue search bar above it reading EarnEdits.com",
+    "video_prompt": "Kinetic title text, then a laptop on a desk showing the EarnEdits.com website while a search bar types the URL",
+    "video_prompt_en": "Kinetic title text, then a laptop on a desk showing the EarnEdits.com website while a search bar types the URL"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "medium",
+     "camera_angle": "eye level",
+     "composition": "laptop centred on desk, search bar above"
+    },
+    "camera": {
+     "camera_support": "fixed camera",
+     "lens": "normal",
+     "speed": "static with screen content changing"
+    },
+    "lighting": {
+     "location": "desk stage",
+     "key_light": "soft frontal",
+     "light_quality": "soft",
+     "fill_light": "even",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "laptop screen glow",
+     "color_temp": "neutral",
+     "lighting_setup": "soft frontal light (flat light)"
+    },
+    "grade": {
+     "color_grade": "white paper, brown desk, dark laptop screen with green accents; halftone overlay"
+    }
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "6 set-ups: (1) hospital exterior night, (2) OR, (3) sky-field portrait stage, (4) graph-paper desk (photo + chart cards), (5) corridor void with doors, (6) sink / newspaper / microscope / spotlight hand, (7) laptop desk. Everything is composited on two recurring stages: the graph-paper desk and a flat void.",
+   "gear_guess": "To confirm — mixed stock footage, AI-generated figures, 3D microbes and template graphics; no camera metadata survives. 24fps source upconverted to 30fps (period-2 sharpness oscillation, no duplicate frames)."
+  },
+  "lighting": {
+   "lighting_overall": "Cool daylight key throughout. Red practical glow in the hospital opening; hard spotlight cone in the closing moral; flat soft light on the paper-desk scenes."
+  },
+  "grade": {
+   "grade_overall": "Halftone dot texture overlay on everything (print/comic grain). Colour story: red (danger) -> bright blue/green sky-field (hope) -> black/red chart (evidence) -> green plunge (result) -> red newspaper/microbes (vindication) -> white (moral + CTA)."
+  },
+  "editing": {
+   "editing": "11 tool shots but ~15 real scenes: shot_008 holds 4 scenes (handwash, green plunge, clipboard, newspaper) and wipes/irises hide cuts elsewhere. Real pace ~22 cuts/min, ~2.7s average scene. Transitions are circular iris wipes between acts, not hard cuts. Every beat lands on one narration sentence; kinetic type slides in word by word and SFX pops land on text entrances."
+  },
+  "format": {
+   "format": "9:16 vertical, 1080x1920, 30fps, 40.9s. Faceless. Single female narrator throughout (Whisper transcript, 16 lines). No on-screen presenter. Ends with a product CTA for EarnEdits.com — the story IS the portfolio demo."
+  }
+ },
+ "cast": {
+  "style": "Faceless historical explainer, narrator-led. The hero is a historical figure shown as a painted portrait plus a full-body AI/costumed figure; every other human is hands, a walking silhouette or a vintage photo.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Ignaz Semmelweis",
+    "kind": "person",
+    "look": "Bald, bearded, long black 19th-century coat; painted portrait on a red card, then a full-body figure in a study",
+    "role": "Hero — the doctor who discovered hand disinfection",
+    "voice": "Female narrator speaks for him; he never speaks on camera",
+    "shots": [
+     "shot_002",
+     "shot_003"
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Surgeon",
+    "kind": "person",
+    "look": "Green scrubs, cap, mask, gloved hands over a patient",
+    "role": "Opening image — modern surgery, the world Semmelweis changed",
+    "voice": "",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "id": "C",
+    "name": "Walking doctor",
+    "kind": "person",
+    "look": "White coat, dark trousers, profile walk, motion-blurred legs",
+    "role": "The cause, staged: walks from the Autopsy Room to the Patient Room without washing his hands",
+    "voice": "",
+    "shots": [
+     "shot_007"
+    ]
+   },
+   {
+    "id": "D",
+    "name": "Narrator",
+    "kind": "person",
+    "look": "Voice only, never seen",
+    "role": "Female narrator, entire story in 16 short sentences, one per beat",
+    "voice": "Female, F0 median 234.6 Hz (tool audio forensics); calm, documentary tone",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006",
+     "shot_007",
+     "shot_008",
+     "shot_009",
+     "shot_010",
+     "shot_011"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Hospital exterior, night",
+    "when": "Present day (opening)",
+    "look": "Red-lit windows, red cross sign, ambulance",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Operating room",
+    "when": "Present day",
+    "look": "Green scrubs, monitors, surgical lamps",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Sky over a green field (graphic stage)",
+    "when": "Timeless",
+    "look": "Bright blue sky, green grass, portrait card",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Graph-paper desk",
+    "when": "1840s (the story's past)",
+    "look": "White grid paper, tape, vintage photo card, black chart card",
+    "shots": [
+     "shot_004",
+     "shot_005",
+     "shot_006"
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "Empty corridor void with two doors",
+    "when": "1840s",
+    "look": "Pale blue-grey void, wooden doors labelled Autopsy Room / Patient Room",
+    "shots": [
+     "shot_007"
+    ]
+   },
+   {
+    "id": "S6",
+    "where": "Modern sink; wood desk; red fabric",
+    "when": "1840s result / present-day proof",
+    "look": "White sink, clipboard, newspaper with stethoscope and thermometer",
+    "shots": [
+     "shot_008"
+    ]
+   },
+   {
+    "id": "S7",
+    "where": "Microscope view, then spotlight on paper",
+    "when": "Timeless (moral)",
+    "look": "Red 3D microbes, then a white light cone and one open hand",
+    "shots": [
+     "shot_009"
+    ]
+   },
+   {
+    "id": "S8",
+    "where": "Laptop on a desk",
+    "when": "Present day (CTA)",
+    "look": "Brown desk, laptop showing EarnEdits.com",
+    "shots": [
+     "shot_011"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Red-cross hospital sign",
+    "note": "Opening image; red = danger code for the whole reel",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Semmelweis painted portrait on red card",
+    "note": "Hero introduction; portrait is a historical painting, not a photo",
+    "shots": [
+     "shot_002"
+    ]
+   },
+   {
+    "name": "Vintage photo card of mothers",
+    "note": "The victims, shown as a group — never a single face in close-up",
+    "shots": [
+     "shot_004"
+    ]
+   },
+   {
+    "name": "Deaths chart (Women Deaths vs Years 1846-1860)",
+    "note": "The evidence: red curve rises, then green curve plunges — the same chart tells both halves",
+    "shots": [
+     "shot_005",
+     "shot_006",
+     "shot_008"
+    ]
+   },
+   {
+    "name": "Autopsy Room / Patient Room doors",
+    "note": "Two flat door signs; the walk between them IS the explanation of the cause",
+    "shots": [
+     "shot_007"
+    ]
+   },
+   {
+    "name": "Hand disinfectant bottle + sink",
+    "note": "The solution in one shot: POV hands washing",
+    "shots": [
+     "shot_008"
+    ]
+   },
+   {
+    "name": "Clipboard 'DOCTORS REJECTED HIS IDEA.'",
+    "note": "The reversal, on a wood desk — three words, red REJECTED",
+    "shots": [
+     "shot_008"
+    ]
+   },
+   {
+    "name": "The Daily Chronicle newspaper, Apr 12 1885",
+    "note": "Fictionalised front page (dramatised date — germ theory had no single 1885 newspaper confirmation); yellow-highlighted headline, microbe SEM photo, stethoscope, thermometer 37.0C",
+    "shots": [
+     "shot_008"
+    ]
+   },
+   {
+    "name": "Laptop showing EarnEdits.com",
+    "note": "The CTA: the story itself is the portfolio demo for the editing product",
+    "shots": [
+     "shot_011"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": "label"
+   },
+   {
+    "id": "text_002",
+    "kind": "label"
+   },
+   {
+    "id": "text_003",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": "label"
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": "huazi"
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": "scene"
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": "scene"
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

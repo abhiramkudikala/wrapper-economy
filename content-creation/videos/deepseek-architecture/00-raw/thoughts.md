@@ -1,0 +1,7 @@
+# Raw input (verbatim) — 2026-11-08
+
+Abhiram's voice note (upload-18.ogg), transcribed with local whisper (small, English, prob 1.0):
+
+"See the main thing is to understand the editing style of that kind of explainer videos, not to adapt the exact components which was used in that application. If I give you a topic like how the neural networks work, you have to be able to create your own components and visually explain the concept properly. So that is what kind of outcome that I was expecting from the skill. And you have to add the sound effects for the videos as well in the transitions and when you're creating and motion graphics or such kind of things, you have to add this as well. So that might make better sense. And yeah, that was the thing that I was to tell you, update this and also make sure it's get me the output of the skill as well. Like you first define the skill as per the requirement that I had said first week and then create a video using that skill, explain anything, for example, any explain deep seek architecture using that skill so that users can be able to understand. And like we should be creating videos like we are explaining to a five years old kid so even the fires can be able to understand the explanation that we are currently giving in the videos and the videos should be top notch. So use the skill and just make the video. I just wanted to see how will be the outcome."
+
+Demo topic: DeepSeek architecture. ELI5. Top-notch quality.

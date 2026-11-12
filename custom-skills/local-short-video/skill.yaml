@@ -1,0 +1,24 @@
+name: local_short_video
+title: Short-form video script and production
+description: Write un-skippable short-form video scripts for The Wrapper Economy (win the first 3 seconds, arc with open loops, sound-off-first) and run the open-source production pipeline to build them. Use when drafting a reel script or producing the video.
+category: Media
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_short_video:41a49462fe025833654d3cb64e9bc069ce9baefce11d5c1a11dea44d19948c36
+  - load_evidence:skill_inventory:local_short_form_video_script:530a92b8953146745ff6653b392ff7b47fc1a2a9fe55271f9c55fea2cc2fc128
+  - run_brief:wake_reason:learned_skills_consolidation
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Video-related work keeps succeeding at the pre-merge baseline across the window, and no run invokes the retired local_short_form_video_script name.
+    window_days: 21
+  rationale: 'Two recovered skills split one job: local_short_form_video_script (rev 530a92b8, scripts-only WATCH framework) and local_short_video (rev 41a49462, full open-source production pipeline that itself references the content-writing skill for scripting). A worker drafting a reel faces two overlapping entries. The merge keeps local_short_video as the single skill covering script craft plus pipeline, and retires local_short_form_video_script. Evidence: skill inventory revisions in the load_evidence corpus; run brief wake reason learned_skills_consolidation.'
+  review_after: 2026-11-05T00:51:00.119727+00:00
+  reviewed_at: 2026-10-15T00:51:00.119727+00:00
+  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce
+  status: active

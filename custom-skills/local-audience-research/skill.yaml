@@ -1,0 +1,22 @@
+name: local_audience_research
+title: Local audience research
+description: Build operational audience understanding for The Wrapper Economy — jobs-to-be-done, pains, language bank — so content speaks to what the audience actually wants, in words they actually use. Use after brand-profile, before content-pillars or a big batch, or when content keeps missing.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: retired
+  needs_review: false
+  evidence_handles:
+  - load_evidence:skill_inventory:local_audience_research:c7f5599e53db4557a4c461d38946c222f1e211978a2c5b0e781184ea1f5a8caa
+  - run_brief:learned_skills_consolidation:15_active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No run in the window references local_audience_research; audience work proceeds through local_content_strategy with no regression.
+    window_days: 21
+  rationale: Retirement of local_audience_research, superseded by the merged local_content_strategy under the same finding. Its jobs-to-be-done and language-bank method is preserved as the second section of the merged skill.
+  reviewed_at: 2026-10-16T00:51:32.349717+00:00
+  review_after: 2026-11-06T00:51:32.349717+00:00
+  run_id: sirun_110f01f3ca2d49edb3130988db66c93e

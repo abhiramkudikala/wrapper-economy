@@ -1,0 +1,907 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "AI",
+  "start": 0.12,
+  "end": 0.42
+ },
+ {
+  "word": "boom",
+  "start": 0.42,
+  "end": 0.82
+ },
+ {
+  "word": "could",
+  "start": 0.82,
+  "end": 1.06
+ },
+ {
+  "word": "create",
+  "start": 1.06,
+  "end": 1.38
+ },
+ {
+  "word": "one",
+  "start": 1.38,
+  "end": 1.6
+ },
+ {
+  "word": "of",
+  "start": 1.6,
+  "end": 1.7
+ },
+ {
+  "word": "the",
+  "start": 1.7,
+  "end": 1.82
+ },
+ {
+  "word": "biggest",
+  "start": 1.82,
+  "end": 2.02
+ },
+ {
+  "word": "winners",
+  "start": 2.02,
+  "end": 2.4
+ },
+ {
+  "word": "and",
+  "start": 2.86,
+  "end": 3.16
+ },
+ {
+  "word": "one",
+  "start": 3.16,
+  "end": 3.3
+ },
+ {
+  "word": "of",
+  "start": 3.3,
+  "end": 3.4
+ },
+ {
+  "word": "the",
+  "start": 3.4,
+  "end": 3.52
+ },
+ {
+  "word": "biggest",
+  "start": 3.52,
+  "end": 3.76
+ },
+ {
+  "word": "financial",
+  "start": 3.76,
+  "end": 4.26
+ },
+ {
+  "word": "risks.",
+  "start": 4.26,
+  "end": 4.8
+ },
+ {
+  "word": "The",
+  "start": 5.42,
+  "end": 5.52
+ },
+ {
+  "word": "company",
+  "start": 5.52,
+  "end": 5.84
+ },
+ {
+  "word": "at",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "word": "the",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "word": "center",
+  "start": 6.16,
+  "end": 6.42
+ },
+ {
+  "word": "of",
+  "start": 6.42,
+  "end": 6.64
+ },
+ {
+  "word": "it",
+  "start": 6.64,
+  "end": 6.76
+ },
+ {
+  "word": "is",
+  "start": 6.76,
+  "end": 6.96
+ },
+ {
+  "word": "Oracle.",
+  "start": 6.96,
+  "end": 7.24
+ },
+ {
+  "word": "AI",
+  "start": 7.82,
+  "end": 8.14
+ },
+ {
+  "word": "needs",
+  "start": 8.14,
+  "end": 8.6
+ },
+ {
+  "word": "enormous",
+  "start": 8.6,
+  "end": 9.02
+ },
+ {
+  "word": "compute.",
+  "start": 9.02,
+  "end": 9.52
+ },
+ {
+  "word": "Most",
+  "start": 10.04,
+  "end": 10.3
+ },
+ {
+  "word": "companies",
+  "start": 10.3,
+  "end": 10.72
+ },
+ {
+  "word": "would",
+  "start": 10.72,
+  "end": 11.02
+ },
+ {
+  "word": "rather",
+  "start": 11.02,
+  "end": 11.28
+ },
+ {
+  "word": "rent",
+  "start": 11.28,
+  "end": 11.52
+ },
+ {
+  "word": "it",
+  "start": 11.52,
+  "end": 11.66
+ },
+ {
+  "word": "than",
+  "start": 11.66,
+  "end": 11.8
+ },
+ {
+  "word": "build",
+  "start": 11.8,
+  "end": 12.04
+ },
+ {
+  "word": "it.",
+  "start": 12.04,
+  "end": 12.24
+ },
+ {
+  "word": "So",
+  "start": 12.68,
+  "end": 12.78
+ },
+ {
+  "word": "Oracle",
+  "start": 12.78,
+  "end": 13.16
+ },
+ {
+  "word": "is",
+  "start": 13.16,
+  "end": 13.44
+ },
+ {
+  "word": "building",
+  "start": 13.44,
+  "end": 13.74
+ },
+ {
+  "word": "the",
+  "start": 13.74,
+  "end": 13.94
+ },
+ {
+  "word": "data",
+  "start": 13.94,
+  "end": 14.12
+ },
+ {
+  "word": "centers",
+  "start": 14.12,
+  "end": 14.48
+ },
+ {
+  "word": "and",
+  "start": 14.86,
+  "end": 15.16
+ },
+ {
+  "word": "the",
+  "start": 15.16,
+  "end": 15.26
+ },
+ {
+  "word": "orders",
+  "start": 15.26,
+  "end": 15.54
+ },
+ {
+  "word": "are",
+  "start": 15.54,
+  "end": 15.78
+ },
+ {
+  "word": "already",
+  "start": 15.78,
+  "end": 16.14
+ },
+ {
+  "word": "signed.",
+  "start": 16.14,
+  "end": 16.56
+ },
+ {
+  "word": "$638",
+  "start": 17.5,
+  "end": 18.1
+ },
+ {
+  "word": "billion",
+  "start": 18.1,
+  "end": 18.56
+ },
+ {
+  "word": "of",
+  "start": 18.56,
+  "end": 19.24
+ },
+ {
+  "word": "contracted",
+  "start": 19.24,
+  "end": 19.76
+ },
+ {
+  "word": "future",
+  "start": 19.76,
+  "end": 20.14
+ },
+ {
+  "word": "revenue,",
+  "start": 20.14,
+  "end": 20.66
+ },
+ {
+  "word": "up",
+  "start": 21.2,
+  "end": 21.34
+ },
+ {
+  "word": "363",
+  "start": 21.34,
+  "end": 22.48
+ },
+ {
+  "word": "%",
+  "start": 22.48,
+  "end": 22.84
+ },
+ {
+  "word": "in",
+  "start": 22.84,
+  "end": 23.18
+ },
+ {
+  "word": "one",
+  "start": 23.18,
+  "end": 23.4
+ },
+ {
+  "word": "year.",
+  "start": 23.4,
+  "end": 23.64
+ },
+ {
+  "word": "But",
+  "start": 23.98,
+  "end": 24.12
+ },
+ {
+  "word": "that",
+  "start": 24.12,
+  "end": 24.3
+ },
+ {
+  "word": "money",
+  "start": 24.3,
+  "end": 24.54
+ },
+ {
+  "word": "is",
+  "start": 24.54,
+  "end": 24.76
+ },
+ {
+  "word": "promised",
+  "start": 24.76,
+  "end": 25.1
+ },
+ {
+  "word": "not",
+  "start": 25.1,
+  "end": 25.52
+ },
+ {
+  "word": "paid.",
+  "start": 25.52,
+  "end": 25.86
+ },
+ {
+  "word": "Oracle",
+  "start": 26.52,
+  "end": 26.74
+ },
+ {
+  "word": "builds",
+  "start": 26.74,
+  "end": 27.1
+ },
+ {
+  "word": "first",
+  "start": 27.1,
+  "end": 27.38
+ },
+ {
+  "word": "and",
+  "start": 27.38,
+  "end": 27.68
+ },
+ {
+  "word": "pays",
+  "start": 27.68,
+  "end": 27.96
+ },
+ {
+  "word": "now.",
+  "start": 27.96,
+  "end": 28.3
+ },
+ {
+  "word": "$75",
+  "start": 28.82,
+  "end": 29.22
+ },
+ {
+  "word": "billion",
+  "start": 29.22,
+  "end": 29.82
+ },
+ {
+  "word": "of",
+  "start": 29.82,
+  "end": 29.98
+ },
+ {
+  "word": "the",
+  "start": 29.98,
+  "end": 30.06
+ },
+ {
+  "word": "hardware",
+  "start": 30.06,
+  "end": 30.46
+ },
+ {
+  "word": "is",
+  "start": 30.46,
+  "end": 30.7
+ },
+ {
+  "word": "prepared",
+  "start": 30.7,
+  "end": 30.96
+ },
+ {
+  "word": "by",
+  "start": 30.96,
+  "end": 31.26
+ },
+ {
+  "word": "customers",
+  "start": 31.26,
+  "end": 31.68
+ },
+ {
+  "word": "or",
+  "start": 31.68,
+  "end": 32.16
+ },
+ {
+  "word": "supplied",
+  "start": 32.16,
+  "end": 32.58
+ },
+ {
+  "word": "by",
+  "start": 32.58,
+  "end": 32.84
+ },
+ {
+  "word": "them.",
+  "start": 32.84,
+  "end": 33.06
+ },
+ {
+  "word": "Even",
+  "start": 33.52,
+  "end": 33.82
+ },
+ {
+  "word": "so,",
+  "start": 33.82,
+  "end": 34.12
+ },
+ {
+  "word": "Oracle",
+  "start": 34.44,
+  "end": 34.58
+ },
+ {
+  "word": "raised",
+  "start": 34.58,
+  "end": 35.02
+ },
+ {
+  "word": "$43",
+  "start": 35.02,
+  "end": 35.54
+ },
+ {
+  "word": "billion",
+  "start": 35.54,
+  "end": 36.04
+ },
+ {
+  "word": "in",
+  "start": 36.04,
+  "end": 36.22
+ },
+ {
+  "word": "debt",
+  "start": 36.22,
+  "end": 36.42
+ },
+ {
+  "word": "last",
+  "start": 36.42,
+  "end": 36.64
+ },
+ {
+  "word": "year",
+  "start": 36.64,
+  "end": 36.96
+ },
+ {
+  "word": "plus",
+  "start": 36.96,
+  "end": 37.22
+ },
+ {
+  "word": "$5",
+  "start": 37.22,
+  "end": 37.62
+ },
+ {
+  "word": "billion",
+  "start": 37.62,
+  "end": 38.02
+ },
+ {
+  "word": "in",
+  "start": 38.02,
+  "end": 38.2
+ },
+ {
+  "word": "equity.",
+  "start": 38.2,
+  "end": 38.48
+ },
+ {
+  "word": "Next",
+  "start": 39.1,
+  "end": 39.44
+ },
+ {
+  "word": "year,",
+  "start": 39.44,
+  "end": 39.7
+ },
+ {
+  "word": "about",
+  "start": 39.84,
+  "end": 39.96
+ },
+ {
+  "word": "$40",
+  "start": 39.96,
+  "end": 40.36
+ },
+ {
+  "word": "billion",
+  "start": 40.36,
+  "end": 40.76
+ },
+ {
+  "word": "more.",
+  "start": 40.76,
+  "end": 41.02
+ },
+ {
+  "word": "Free",
+  "start": 41.5,
+  "end": 41.7
+ },
+ {
+  "word": "cash",
+  "start": 41.7,
+  "end": 42.02
+ },
+ {
+  "word": "flow,",
+  "start": 42.02,
+  "end": 42.3
+ },
+ {
+  "word": "negative",
+  "start": 42.78,
+  "end": 43.02
+ },
+ {
+  "word": "$23",
+  "start": 43.02,
+  "end": 43.64
+ },
+ {
+  "word": ".7",
+  "start": 43.64,
+  "end": 44.46
+ },
+ {
+  "word": "billion.",
+  "start": 44.46,
+  "end": 44.8
+ },
+ {
+  "word": "Operating",
+  "start": 45.44,
+  "end": 45.92
+ },
+ {
+  "word": "cash",
+  "start": 45.92,
+  "end": 46.24
+ },
+ {
+  "word": "flow,",
+  "start": 46.24,
+  "end": 46.56
+ },
+ {
+  "word": "$32",
+  "start": 46.98,
+  "end": 47.18
+ },
+ {
+  "word": "billion.",
+  "start": 47.18,
+  "end": 47.76
+ },
+ {
+  "word": "Kpex",
+  "start": 48.26,
+  "end": 48.64
+ },
+ {
+  "word": "hit",
+  "start": 48.64,
+  "end": 48.94
+ },
+ {
+  "word": "$55",
+  "start": 48.94,
+  "end": 49.36
+ },
+ {
+  "word": ".7",
+  "start": 49.36,
+  "end": 50.32
+ },
+ {
+  "word": "billion,",
+  "start": 50.32,
+  "end": 50.7
+ },
+ {
+  "word": "174",
+  "start": 51.82,
+  "end": 52.46
+ },
+ {
+  "word": "%",
+  "start": 52.46,
+  "end": 52.82
+ },
+ {
+  "word": "of",
+  "start": 52.82,
+  "end": 52.98
+ },
+ {
+  "word": "operating",
+  "start": 52.98,
+  "end": 53.3
+ },
+ {
+  "word": "cash",
+  "start": 53.3,
+  "end": 53.72
+ },
+ {
+  "word": "flow.",
+  "start": 53.72,
+  "end": 54.04
+ },
+ {
+  "word": "The",
+  "start": 54.58,
+  "end": 54.8
+ },
+ {
+  "word": "bull",
+  "start": 54.8,
+  "end": 54.98
+ },
+ {
+  "word": "case,",
+  "start": 54.98,
+  "end": 55.22
+ },
+ {
+  "word": "$90",
+  "start": 55.7,
+  "end": 55.98
+ },
+ {
+  "word": "billion",
+  "start": 55.98,
+  "end": 56.38
+ },
+ {
+  "word": "in",
+  "start": 56.38,
+  "end": 56.56
+ },
+ {
+  "word": "revenue",
+  "start": 56.56,
+  "end": 56.86
+ },
+ {
+  "word": "next",
+  "start": 56.86,
+  "end": 57.12
+ },
+ {
+  "word": "year",
+  "start": 57.12,
+  "end": 57.38
+ },
+ {
+  "word": "turns",
+  "start": 57.38,
+  "end": 57.7
+ },
+ {
+  "word": "the",
+  "start": 57.7,
+  "end": 57.9
+ },
+ {
+  "word": "bet",
+  "start": 57.9,
+  "end": 58.08
+ },
+ {
+  "word": "into",
+  "start": 58.08,
+  "end": 58.3
+ },
+ {
+  "word": "a",
+  "start": 58.3,
+  "end": 58.4
+ },
+ {
+  "word": "machine.",
+  "start": 58.4,
+  "end": 58.7
+ },
+ {
+  "word": "The",
+  "start": 59.46,
+  "end": 59.54
+ },
+ {
+  "word": "bear",
+  "start": 59.54,
+  "end": 59.72
+ },
+ {
+  "word": "case,",
+  "start": 59.72,
+  "end": 60.08
+ },
+ {
+  "word": "if",
+  "start": 60.5,
+  "end": 60.62
+ },
+ {
+  "word": "demand",
+  "start": 60.62,
+  "end": 60.94
+ },
+ {
+  "word": "slows,",
+  "start": 60.94,
+  "end": 61.32
+ },
+ {
+  "word": "the",
+  "start": 61.78,
+  "end": 61.84
+ },
+ {
+  "word": "debt",
+  "start": 61.84,
+  "end": 62.02
+ },
+ {
+  "word": "stays,",
+  "start": 62.02,
+  "end": 62.36
+ },
+ {
+  "word": "and",
+  "start": 62.82,
+  "end": 62.92
+ },
+ {
+  "word": "the",
+  "start": 62.92,
+  "end": 63.04
+ },
+ {
+  "word": "data",
+  "start": 63.04,
+  "end": 63.22
+ },
+ {
+  "word": "centers",
+  "start": 63.22,
+  "end": 63.58
+ },
+ {
+  "word": "still",
+  "start": 63.58,
+  "end": 63.9
+ },
+ {
+  "word": "need",
+  "start": 63.9,
+  "end": 64.16
+ },
+ {
+  "word": "paying",
+  "start": 64.16,
+  "end": 64.48
+ },
+ {
+  "word": "for.",
+  "start": 64.48,
+  "end": 64.78
+ },
+ {
+  "word": "$638",
+  "start": 65.66,
+  "end": 66.22
+ },
+ {
+  "word": "billion",
+  "start": 66.22,
+  "end": 66.72
+ },
+ {
+  "word": "promised.",
+  "start": 66.72,
+  "end": 67.16
+ },
+ {
+  "word": "What",
+  "start": 67.9,
+  "end": 68.02
+ },
+ {
+  "word": "is",
+  "start": 68.02,
+  "end": 68.14
+ },
+ {
+  "word": "it",
+  "start": 68.14,
+  "end": 68.26
+ },
+ {
+  "word": "worth",
+  "start": 68.26,
+  "end": 68.48
+ },
+ {
+  "word": "after",
+  "start": 68.48,
+  "end": 68.82
+ },
+ {
+  "word": "the",
+  "start": 68.82,
+  "end": 68.98
+ },
+ {
+  "word": "building,",
+  "start": 68.98,
+  "end": 69.26
+ },
+ {
+  "word": "the",
+  "start": 69.66,
+  "end": 69.7
+ },
+ {
+  "word": "borrowing,",
+  "start": 69.7,
+  "end": 70.06
+ },
+ {
+  "word": "and",
+  "start": 70.42,
+  "end": 70.52
+ },
+ {
+  "word": "the",
+  "start": 70.52,
+  "end": 70.62
+ },
+ {
+  "word": "wait?",
+  "start": 70.62,
+  "end": 70.8
+ }
+]

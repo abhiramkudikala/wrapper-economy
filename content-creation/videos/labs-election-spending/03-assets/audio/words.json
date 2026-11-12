@@ -1,0 +1,832 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "AI",
+  "start": 0.1,
+  "end": 0.42
+ },
+ {
+  "word": "lab",
+  "start": 0.42,
+  "end": 0.84
+ },
+ {
+  "word": "spent",
+  "start": 0.84,
+  "end": 1.14
+ },
+ {
+  "word": "$1",
+  "start": 1.14,
+  "end": 1.46
+ },
+ {
+  "word": ".81",
+  "start": 1.46,
+  "end": 1.94
+ },
+ {
+  "word": "million",
+  "start": 1.94,
+  "end": 2.4
+ },
+ {
+  "word": "on",
+  "start": 2.4,
+  "end": 2.68
+ },
+ {
+  "word": "the",
+  "start": 2.68,
+  "end": 2.8
+ },
+ {
+  "word": "election.",
+  "start": 2.8,
+  "end": 3.16
+ },
+ {
+  "word": "The",
+  "start": 3.8,
+  "end": 3.92
+ },
+ {
+  "word": "ads",
+  "start": 3.92,
+  "end": 4.2
+ },
+ {
+  "word": "never",
+  "start": 4.2,
+  "end": 4.48
+ },
+ {
+  "word": "said",
+  "start": 4.48,
+  "end": 4.72
+ },
+ {
+  "word": "the",
+  "start": 4.72,
+  "end": 4.86
+ },
+ {
+  "word": "word",
+  "start": 4.86,
+  "end": 5.06
+ },
+ {
+  "word": "AI.",
+  "start": 5.06,
+  "end": 5.44
+ },
+ {
+  "word": "Two",
+  "start": 6.14,
+  "end": 6.36
+ },
+ {
+  "word": "rival",
+  "start": 6.36,
+  "end": 6.8
+ },
+ {
+  "word": "super",
+  "start": 6.8,
+  "end": 7.16
+ },
+ {
+  "word": "PACs.",
+  "start": 7.16,
+  "end": 8.06
+ },
+ {
+  "word": "One",
+  "start": 8.5,
+  "end": 8.64
+ },
+ {
+  "word": "backed",
+  "start": 8.64,
+  "end": 8.96
+ },
+ {
+  "word": "by",
+  "start": 8.96,
+  "end": 9.18
+ },
+ {
+  "word": "open",
+  "start": 9.18,
+  "end": 9.52
+ },
+ {
+  "word": "AI's",
+  "start": 9.52,
+  "end": 10.26
+ },
+ {
+  "word": "president",
+  "start": 10.26,
+  "end": 10.62
+ },
+ {
+  "word": "wants",
+  "start": 10.62,
+  "end": 10.88
+ },
+ {
+  "word": "light",
+  "start": 10.88,
+  "end": 11.26
+ },
+ {
+  "word": "rules.",
+  "start": 11.26,
+  "end": 11.56
+ },
+ {
+  "word": "One",
+  "start": 12.22,
+  "end": 12.48
+ },
+ {
+  "word": "funded",
+  "start": 12.48,
+  "end": 12.78
+ },
+ {
+  "word": "by",
+  "start": 12.78,
+  "end": 13.02
+ },
+ {
+  "word": "Anthropics",
+  "start": 13.02,
+  "end": 13.64
+ },
+ {
+  "word": "co",
+  "start": 13.64,
+  "end": 13.86
+ },
+ {
+  "word": "-founder",
+  "start": 13.86,
+  "end": 14.2
+ },
+ {
+  "word": "wants",
+  "start": 14.2,
+  "end": 14.54
+ },
+ {
+  "word": "strict",
+  "start": 14.54,
+  "end": 14.86
+ },
+ {
+  "word": "rules.",
+  "start": 14.86,
+  "end": 15.28
+ },
+ {
+  "word": "They",
+  "start": 15.82,
+  "end": 15.94
+ },
+ {
+  "word": "didn't",
+  "start": 15.94,
+  "end": 16.2
+ },
+ {
+  "word": "fight",
+  "start": 16.2,
+  "end": 16.34
+ },
+ {
+  "word": "Congress.",
+  "start": 16.34,
+  "end": 16.78
+ },
+ {
+  "word": "They",
+  "start": 17.34,
+  "end": 17.48
+ },
+ {
+  "word": "fought",
+  "start": 17.48,
+  "end": 17.72
+ },
+ {
+  "word": "each",
+  "start": 17.72,
+  "end": 17.92
+ },
+ {
+  "word": "other.",
+  "start": 17.92,
+  "end": 18.08
+ },
+ {
+  "word": "$1",
+  "start": 18.74,
+  "end": 18.86
+ },
+ {
+  "word": ".27",
+  "start": 18.86,
+  "end": 19.34
+ },
+ {
+  "word": "million",
+  "start": 19.34,
+  "end": 19.88
+ },
+ {
+  "word": "in",
+  "start": 19.88,
+  "end": 20.14
+ },
+ {
+  "word": "one",
+  "start": 20.14,
+  "end": 20.34
+ },
+ {
+  "word": "house",
+  "start": 20.34,
+  "end": 20.66
+ },
+ {
+  "word": "race.",
+  "start": 20.66,
+  "end": 20.88
+ },
+ {
+  "word": "New",
+  "start": 21.38,
+  "end": 21.5
+ },
+ {
+  "word": "York's",
+  "start": 21.5,
+  "end": 21.86
+ },
+ {
+  "word": "12th",
+  "start": 21.86,
+  "end": 22.22
+ },
+ {
+  "word": "District.",
+  "start": 22.22,
+  "end": 22.46
+ },
+ {
+  "word": "The",
+  "start": 23.06,
+  "end": 23.18
+ },
+ {
+  "word": "target,",
+  "start": 23.18,
+  "end": 23.48
+ },
+ {
+  "word": "Alex",
+  "start": 24.02,
+  "end": 24.3
+ },
+ {
+  "word": "Bores,",
+  "start": 24.3,
+  "end": 24.66
+ },
+ {
+  "word": "who",
+  "start": 24.86,
+  "end": 24.94
+ },
+ {
+  "word": "wrote",
+  "start": 24.94,
+  "end": 25.14
+ },
+ {
+  "word": "New",
+  "start": 25.14,
+  "end": 25.36
+ },
+ {
+  "word": "York's",
+  "start": 25.36,
+  "end": 25.72
+ },
+ {
+  "word": "AI",
+  "start": 25.72,
+  "end": 26.02
+ },
+ {
+  "word": "safety",
+  "start": 26.02,
+  "end": 26.48
+ },
+ {
+  "word": "law.",
+  "start": 26.48,
+  "end": 26.8
+ },
+ {
+  "word": "$1",
+  "start": 27.16,
+  "end": 27.48
+ },
+ {
+  "word": ".08",
+  "start": 27.48,
+  "end": 27.76
+ },
+ {
+  "word": "million",
+  "start": 27.76,
+  "end": 28.1
+ },
+ {
+  "word": "against",
+  "start": 28.1,
+  "end": 28.48
+ },
+ {
+  "word": "him.",
+  "start": 28.48,
+  "end": 28.7
+ },
+ {
+  "word": "$1",
+  "start": 28.7,
+  "end": 29.42
+ },
+ {
+  "word": ".15",
+  "start": 29.42,
+  "end": 29.74
+ },
+ {
+  "word": "million",
+  "start": 29.74,
+  "end": 30.18
+ },
+ {
+  "word": "for",
+  "start": 30.18,
+  "end": 30.48
+ },
+ {
+  "word": "him.",
+  "start": 30.48,
+  "end": 30.68
+ },
+ {
+  "word": "He",
+  "start": 30.98,
+  "end": 31.14
+ },
+ {
+  "word": "lost.",
+  "start": 31.14,
+  "end": 31.38
+ },
+ {
+  "word": "And",
+  "start": 31.94,
+  "end": 32.12
+ },
+ {
+  "word": "here's",
+  "start": 32.12,
+  "end": 32.42
+ },
+ {
+  "word": "the",
+  "start": 32.42,
+  "end": 32.5
+ },
+ {
+  "word": "part",
+  "start": 32.5,
+  "end": 32.74
+ },
+ {
+  "word": "nobody",
+  "start": 32.74,
+  "end": 33.18
+ },
+ {
+  "word": "noticed.",
+  "start": 33.18,
+  "end": 33.64
+ },
+ {
+  "word": "Of",
+  "start": 34.36,
+  "end": 34.48
+ },
+ {
+  "word": "95",
+  "start": 34.48,
+  "end": 34.98
+ },
+ {
+  "word": "ads",
+  "start": 34.98,
+  "end": 35.4
+ },
+ {
+  "word": "these",
+  "start": 35.4,
+  "end": 35.66
+ },
+ {
+  "word": "super",
+  "start": 35.66,
+  "end": 36.04
+ },
+ {
+  "word": "PACs",
+  "start": 36.04,
+  "end": 36.78
+ },
+ {
+  "word": "ran,",
+  "start": 36.78,
+  "end": 37.0
+ },
+ {
+  "word": "only",
+  "start": 37.36,
+  "end": 37.6
+ },
+ {
+  "word": "seven",
+  "start": 37.6,
+  "end": 37.92
+ },
+ {
+  "word": "mentioned",
+  "start": 37.92,
+  "end": 38.4
+ },
+ {
+  "word": "AI.",
+  "start": 38.4,
+  "end": 38.7
+ },
+ {
+  "word": "They",
+  "start": 39.44,
+  "end": 39.56
+ },
+ {
+  "word": "bought",
+  "start": 39.56,
+  "end": 39.76
+ },
+ {
+  "word": "an",
+  "start": 39.76,
+  "end": 39.86
+ },
+ {
+  "word": "election",
+  "start": 39.86,
+  "end": 40.18
+ },
+ {
+  "word": "about",
+  "start": 40.18,
+  "end": 40.42
+ },
+ {
+  "word": "AI",
+  "start": 40.42,
+  "end": 40.8
+ },
+ {
+  "word": "without",
+  "start": 40.8,
+  "end": 41.4
+ },
+ {
+  "word": "saying",
+  "start": 41.4,
+  "end": 41.76
+ },
+ {
+  "word": "AI.",
+  "start": 41.76,
+  "end": 42.1
+ },
+ {
+  "word": "Both",
+  "start": 42.74,
+  "end": 42.92
+ },
+ {
+  "word": "sides",
+  "start": 42.92,
+  "end": 43.28
+ },
+ {
+  "word": "claim",
+  "start": 43.28,
+  "end": 43.66
+ },
+ {
+  "word": "they",
+  "start": 43.66,
+  "end": 43.86
+ },
+ {
+  "word": "won.",
+  "start": 43.86,
+  "end": 44.08
+ },
+ {
+  "word": "41",
+  "start": 44.6,
+  "end": 44.94
+ },
+ {
+  "word": "of",
+  "start": 44.94,
+  "end": 45.14
+ },
+ {
+  "word": "48",
+  "start": 45.14,
+  "end": 45.54
+ },
+ {
+  "word": "candidates",
+  "start": 45.54,
+  "end": 46.06
+ },
+ {
+  "word": "backed",
+  "start": 46.06,
+  "end": 46.56
+ },
+ {
+  "word": "by",
+  "start": 46.56,
+  "end": 46.82
+ },
+ {
+  "word": "the",
+  "start": 46.82,
+  "end": 46.94
+ },
+ {
+  "word": "light",
+  "start": 46.94,
+  "end": 47.08
+ },
+ {
+  "word": "regulation",
+  "start": 47.08,
+  "end": 47.4
+ },
+ {
+  "word": "side.",
+  "start": 47.4,
+  "end": 47.96
+ },
+ {
+  "word": "10",
+  "start": 48.42,
+  "end": 48.68
+ },
+ {
+  "word": "of",
+  "start": 48.68,
+  "end": 48.78
+ },
+ {
+  "word": "17",
+  "start": 48.78,
+  "end": 49.2
+ },
+ {
+  "word": "on",
+  "start": 49.2,
+  "end": 49.6
+ },
+ {
+  "word": "the",
+  "start": 49.6,
+  "end": 49.72
+ },
+ {
+  "word": "strict",
+  "start": 49.72,
+  "end": 49.94
+ },
+ {
+  "word": "side.",
+  "start": 49.94,
+  "end": 50.36
+ },
+ {
+  "word": "But",
+  "start": 50.84,
+  "end": 51.0
+ },
+ {
+  "word": "the",
+  "start": 51.0,
+  "end": 51.1
+ },
+ {
+  "word": "voters,",
+  "start": 51.1,
+  "end": 51.38
+ },
+ {
+  "word": "two",
+  "start": 51.96,
+  "end": 52.16
+ },
+ {
+  "word": "-thirds",
+  "start": 52.16,
+  "end": 52.42
+ },
+ {
+  "word": "say",
+  "start": 52.42,
+  "end": 52.74
+ },
+ {
+  "word": "AI",
+  "start": 52.74,
+  "end": 53.16
+ },
+ {
+  "word": "will",
+  "start": 53.16,
+  "end": 53.46
+ },
+ {
+  "word": "harm",
+  "start": 53.46,
+  "end": 53.8
+ },
+ {
+  "word": "more",
+  "start": 53.8,
+  "end": 53.98
+ },
+ {
+  "word": "than",
+  "start": 53.98,
+  "end": 54.12
+ },
+ {
+  "word": "help.",
+  "start": 54.12,
+  "end": 54.38
+ },
+ {
+  "word": "The",
+  "start": 54.88,
+  "end": 55.08
+ },
+ {
+  "word": "whole",
+  "start": 55.08,
+  "end": 55.3
+ },
+ {
+  "word": "fight",
+  "start": 55.3,
+  "end": 55.58
+ },
+ {
+  "word": "cost",
+  "start": 55.58,
+  "end": 55.94
+ },
+ {
+  "word": "over",
+  "start": 55.94,
+  "end": 56.18
+ },
+ {
+  "word": "$1",
+  "start": 56.18,
+  "end": 56.7
+ },
+ {
+  "word": ".110",
+  "start": 56.7,
+  "end": 57.12
+ },
+ {
+  "word": "million.",
+  "start": 57.12,
+  "end": 57.64
+ },
+ {
+  "word": "And",
+  "start": 57.64,
+  "end": 58.22
+ },
+ {
+  "word": "the",
+  "start": 58.22,
+  "end": 58.34
+ },
+ {
+  "word": "companies",
+  "start": 58.34,
+  "end": 58.7
+ },
+ {
+  "word": "didn't",
+  "start": 58.7,
+  "end": 59.16
+ },
+ {
+  "word": "even",
+  "start": 59.16,
+  "end": 59.28
+ },
+ {
+  "word": "write",
+  "start": 59.28,
+  "end": 59.56
+ },
+ {
+  "word": "the",
+  "start": 59.56,
+  "end": 59.7
+ },
+ {
+  "word": "checks.",
+  "start": 59.7,
+  "end": 60.0
+ },
+ {
+  "word": "Their",
+  "start": 60.5,
+  "end": 60.6
+ },
+ {
+  "word": "bosses",
+  "start": 60.6,
+  "end": 60.96
+ },
+ {
+  "word": "did.",
+  "start": 60.96,
+  "end": 61.32
+ },
+ {
+  "word": "Personally,",
+  "start": 61.74,
+  "end": 62.24
+ },
+ {
+  "word": "the",
+  "start": 62.9,
+  "end": 63.0
+ },
+ {
+  "word": "ads",
+  "start": 63.0,
+  "end": 63.3
+ },
+ {
+  "word": "never",
+  "start": 63.3,
+  "end": 63.6
+ },
+ {
+  "word": "said",
+  "start": 63.6,
+  "end": 63.92
+ },
+ {
+  "word": "AI.",
+  "start": 63.92,
+  "end": 64.22
+ }
+]

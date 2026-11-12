@@ -1,0 +1,298 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: 144aee7e11459874cfe062ef7f660d137c2355648c71b44b1d1db1a5aa278217.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: 144aee7e11459874cfe062ef7f660d137c2355648c71b44b1d1db1a5aa278217.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 3D render 53% + code / template render 47%; overlays: static sticker, subtitles, title (composited in code / an editor); audio: voice + music 143.6BPM (stock library music) + 14 sound effects; packaging: 1 subtitle lines, styled text ×1, title ×6, text labels ×36, stickers / GIFs ×7, 12 sound effects land on text / sticker pops</p>
+<ul>
+<li>11.933s · 720×720 · 30.0fps · 1:1; 4 shots, 2.98s average; transitions: cut×3</li>
+<li>Confidence (duration-weighted) 90%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 4/4 shots by eye; merged into the verdict</li>
+<li>Remake: 1 3D render shot → 1 generation unit, 1 Seedance 2.5 call; code render / screen capture 3 shots → 1 code project (2 parts) (see “Remake plan”)</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.525;background:rgb(14,165,233)' title='3D render'>3D render 52%</div><div class='bar' style='flex:0.475;background:rgb(245,158,11)' title='code / template render'>code / template render 48%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<ul>
+<li>No cast extracted (needs the VLM whole-video pass, or an agent filling top-level <code>cast</code> in <code>review_answers.json</code>)</li>
+</ul>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Black void, kinetic type + Instagram search demo</td><td>0.00-4.13s</td><td>Black background, white bold type, Instagram gradient logo, glass search pill</td><td>—</td></tr><tr><td>S2</td><td>Pale blue gradient, app UI demo + closing card</td><td>4.13-11.93s</td><td>Airy light blue/white, flat vector UI cards, emoji, hand cursor</td><td>—</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>Instagram logo + wordmark: Real brand asset, centre frame 1.6-4.1s</li>
+<li>Glass search pill: &#x27;Where can I get an editor&#x27; types itself; result &#x27;Kreatively | Motion Design&#x27;</li>
+<li>Phone/app mockup cards: Fly in under &#x27;Get quality edits&#x27;, ~5.0-6.5s; slight perspective tilt, soft shadows</li>
+<li>Hand cursor: Clicks the phone mockups ~5.8s and the &#x27;+ Apply&#x27; pill ~8.3s</li>
+<li>App UI panels: &#x27;Request a Project&#x27; lists (booked/in progress/completed) then &#x27;Client Feedback&#x27; list of 5 items</li>
+<li>Blue check badge: Circled check above &#x27;Project Completed.&#x27;, 11.0-11.9s</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -17.8 dBFS, peak -1.0 dBFS; sound runs across cuts, laid in post as one bed (background changes 10.7dB at cuts vs 15.5dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; music: stock library music; SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>25% of the duration; pitch about 265.7Hz (female-leaning); sung</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>Tempo: 143.6 BPM (or 71.8/287.1); key D minor (confidence 0.81); 38% of the duration (1.5–11.0s); section changes at 5.0s; ending: ends_early</li>
+<li>Cuts vs beat: 0% of cuts land on a beat (chance: about 12%)</li>
+<li>Source: stock library music (existing_library 60%, ai_generated 20%, popular_song 20%)</li>
+<ul>
+<li>The music is a bed under the picture: in a regular video the bed usually comes from a stock library (prior)</li>
+<li>How to confirm: Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; &quot;original sound - @creator&quot; → uploaded by the creator (for music videos, usually an AI song)</li>
+<li>How to confirm: Run it through Shazam / ACRCloud or another song-ID service: a hit means an existing song</li>
+</ul>
+<li>Remake: The original track leans stock library music: search a library by BPM / mood / key for a similar track, or generate a royalty-free track in a similar style with AI</li>
+</ul>
+<p><b>Sound effects</b> (14)</p>
+<details><summary>all 14 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>0.59s</td><td>pop</td><td>text label &quot;foraneditor&quot; appears</td><td>title &quot;foraneditor&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.42s</td><td>whoosh</td><td>text label &quot;Q Where canI&quot; appears</td><td>text label &quot;Q Where canI&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>2.96s</td><td>whoosh</td><td>text label &quot;canI get an edit&quot; appears</td><td>text label &quot;canI get an edit&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.04s</td><td>ding</td><td>text label &quot;1oolk&quot; appears</td><td>title &quot;1oolk&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.46s</td><td>ding</td><td>text label &quot;Look no&quot; appears</td><td>title &quot;Look no&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>5.25s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>5.78s</td><td>pop</td><td>styled text &quot;D&quot; appears</td><td>text label &quot;D&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>7.13s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>8.42s</td><td>pop</td><td>—</td><td>text label &quot;Booked&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>9.11s</td><td>ding</td><td>styled text &quot;RevestaProleot&quot; appears</td><td>title &quot;RevestaProleot&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.42s</td><td>ding</td><td>text label &quot;&lt;Home&quot; appears</td><td>text label &quot;&lt;Home&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>10.87s</td><td>pop</td><td>—</td><td>title &quot;Project Complete&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>10.95s</td><td>pop</td><td>—</td><td>title &quot;Project Complete&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>11.02s</td><td>pop</td><td>—</td><td>title &quot;Project Complete&quot; appears</td><td>signal candidate (low confidence)</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+<ul>
+<li>Separated stems: <code>stems/original.wav</code> (original), <code>stems/vocals.wav</code> (dry voice; transient sound effects land here too), <code>stems/music.wav</code> (music + ambience)</li>
+</ul>
+<div class='stems'><div>original: <audio controls preload='none' src='stems/original.wav'></audio></div><div>dry voice: <audio controls preload='none' src='stems/vocals.wav'></audio></div><div>music + ambience: <audio controls preload='none' src='stems/music.wav'></audio></div></div>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Completely faceless motion-graphics promo ad for a motion-design/editing service. No people, no faces, no presenter. Voice-over only.</li>
+<li>Framing: shot size medium shot 100%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: moving camera (gimbal / handheld pan) 100%; typical move push-in</li>
+<li>Lighting: high key (bright overall, almost no shadows). Key light frontal (from the camera side; both sides of the subject about equally bright), at subject height; lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge); colour temperature cool (daylight / cool-white LED); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>(not live footage: the above describes the light in the picture, for generation prompts, not a shooting plan)</li>
+<li>Grade: airy Japanese-style (bright, low saturation, lifted blacks); low saturation, low contrast, lifted blacks (greyish shadows), overall cool</li>
+<li>Editing: 15.1 cuts per minute, 2.98s average shot; no live-action shots</li>
+</ul>
+<details><summary>Per-item measurements and image readings (9)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium shot</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>moving camera (gimbal / handheld pan)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>No real camera: all movement is graphic — text slides/blur-ins, UI panels sliding, mockups flying in, simulated push-in on the hook type. No handheld, no lens.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>Motion-graphics template (After Effects style); no camera gear</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (almost no lit / shadow edge)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>cool (daylight / cool-white LED)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>Graphic only, no photographed light. Section 1: pure black background, white type. Section 2: pale cool blue-white gradient, soft drop shadows under cards. No key/fill/rim lighting.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>airy Japanese-style (bright, low saturation, lifted blacks)</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Two-tone: high-contrast black + white type (0-4.1s), then airy pale blue/white, low saturation, cool, lifted — matches tool &#x27;airy, low saturation, cool&#x27; for the light section only.</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>1 subtitle lines (middle, up to 1 rows): grey text, line height 5.6%; entrance: scale pop×1</li>
+<li>styled text ×1 (large size, tilted, green fill, multi-colour / gradient): &quot;公&quot;</li>
+<li>title ×10: &quot;looking&quot;, &quot;foraneditor&quot;, &quot;1oolk&quot;, &quot;Look no&quot;, &quot;Get quality ed&quot;, &quot;Book a project&quot; …</li>
+<li>text label ×40: &quot;Q Search&quot;, &quot;Q Where canI&quot;, &quot;canI get an ed&quot;, &quot;Kreatively I M&quot;, &quot;D&quot;, &quot;Apply&quot; …</li>
+<li>Stickers / GIFs: Laptop icon sticker popping in beside &#x27;an editor&#x27; ×1, Instagram logo (gradient camera icon) with pink glow ×1, Emoji stickers: pleading face + fire, under &#x27;Look no further&#x27; ×1, Phone/app mockup cards flying in (3 overlapping cards) ×1, Hand cursor clicking a phone mockup ×1, Hand cursor clicking the &#x27;+ Apply&#x27; pill ×1, Blue circled check badge ×1</li>
+<li>SFX hits on: title in ×7, text label in ×5</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (44 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>4.50–4.70s</td><td>title</td><td>Look no</td><td>grey text, blue outline, line height 8.2% (about 59px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>4.50–4.60s</td><td>styled text</td><td>公</td><td>green text, keywords highlighted in grey, bold, line height 16.2% (about 117px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>5.00–6.10s</td><td>title</td><td>Get quality edits</td><td>black text, line height 11.0% (about 79px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>5.50–6.60s</td><td>title</td><td>Book a project</td><td>red text, keywords highlighted in blue, line height 8.5% (about 61px)</td><td>type-on / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>5.80–6.10s</td><td>text label</td><td>D</td><td>grey text, keywords highlighted in white, line height 30.0% (about 216px)</td><td>fade in / hard out</td><td>pop</td></tr><tr><td>8.00–8.10s</td><td>text label</td><td>Apply</td><td>blue text, white box, line height 10.3% (about 74px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.30–8.60s</td><td>text label</td><td>Booked</td><td>white text, blue outline, line height 7.9% (about 57px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>9.00–9.10s</td><td>title</td><td>RevestaProleot</td><td>blue text, line height 5.0% (about 36px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>MvsotedEingProleet</td><td>grey text, line height 3.9% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>2A045PM</td><td>white text, white outline, line height 3.6% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>DkeySaas ⏎ ImPayress ⏎ DomplatedProjects</td><td>grey text, line height 3.3% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>24hAug19:00PM.</td><td>white text, line height 3.5% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>ewAppWorkflow ⏎ Conpeed</td><td>grey text, line height 2.9% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>WetrBhAug</td><td>white text, line height 3.1% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>11:45AM.</td><td>white text, keywords highlighted in grey, line height 2.8% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>HiessteErpainerSAAS</td><td>grey text, line height 3.1% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>5hA9_913AM</td><td>white text, line height 3.6% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>aerepnimetien</td><td>white text, line height 4.0% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.00–9.10s</td><td>text label</td><td>V12307PM</td><td>white text, line height 3.2% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–10.30s</td><td>text label</td><td>&lt;Home</td><td>white text, line height 3.1% (about 22px)</td><td>type-on / hard out</td><td>ding</td></tr><tr><td>9.50–10.60s</td><td>title</td><td>Client Feedback.</td><td>blue text, blue outline, keywords highlighted in blue, line height 4.7% (about 33px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>9.50–10.10s</td><td>title</td><td>Reques</td><td>blue text, blue outline, keywords highlighted in white, line height 4.9% (about 35px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>NewApplica ⏎ YourBook ⏎ Fri26thAu</td><td>grey text, keywords highlighted in black, line height 3.6% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–10.60s</td><td>text label</td><td>Audience Retention</td><td>grey text, black outline, line height 3.3% (about 24px)</td><td>type-on / fade out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>cInProgre</td><td>black text, line height 3.3% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>Marketing</td><td>black text, line height 4.2% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–10.10s</td><td>text label</td><td>Wedi24thA</td><td>grey text, line height 3.2% (about 23px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>&quot;InProgre ⏎ CompletedR ⏎ NewAppV ⏎ Wed13</td><td>grey text, keywords highlighted in black, line height 3.9% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>Completed</td><td>grey text, line height 2.8% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>Website ExplainerSAAS</td><td>grey text, line height 3.5% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>St5hAug_9:13AM ⏎ Completed</td><td>white text, keywords highlighted in grey, line height 3.2% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.50–9.60s</td><td>text label</td><td>Launcher Animation ⏎ Te2ndAug_Z3:07PM</td><td>grey text, white outline, line height 3.8% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.80–10.30s</td><td>text label</td><td>Wed13thAug</td><td>grey text, line height 3.5% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.80–10.30s</td><td>text label</td><td>WebsiteExplainerSAAS ⏎ Sat5thAug9:13AM.</td><td>white text, line height 3.1% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.90–10.30s</td><td>text label</td><td>New Applicati</td><td>grey text, line height 4.0% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.90–10.30s</td><td>text label</td><td>YourBookel ⏎ Fri 26th Aug ⏎ InProgres</td><td>white text, line height 3.6% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.90–10.30s</td><td>text label</td><td>Completed Pr</td><td>white text, line height 3.3% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.90–10.30s</td><td>text label</td><td>NewAppWonkricw ⏎ Completed</td><td>white text, line height 2.9% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>9.90–10.30s</td><td>text label</td><td>11:45AM.</td><td>grey text, keywords highlighted in black, line height 2.8% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–10.10s</td><td>text label</td><td>QuickTurnover ⏎ Attention to detail</td><td>white text, black outline, line height 3.6% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–10.10s</td><td>text label</td><td>MarketingS</td><td>grey text, line height 2.9% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–10.10s</td><td>text label</td><td>InProgres</td><td>grey text, keywords highlighted in black, line height 3.8% (about 27px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.00–10.20s</td><td>text label</td><td>MainPointsCovered ⏎ Creative &amp;Trending V</td><td>white text, line height 3.5% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>11.00–11.90s</td><td>subtitle</td><td>Thank you for working with us.</td><td>grey text, line height 5.6% (about 41px)</td><td>pop (bounces / changes colour midway)</td><td>—</td></tr></tbody></table>
+</details>
+<p><b>Stickers / GIFs / picture-in-picture</b></p>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Position</th><th>Motion</th><th>Confidence</th><th>Crop</th></tr></thead><tbody><tr><td>0.90–1.60s</td><td>Laptop icon sticker popping in beside &#x27;an editor&#x27;</td><td>centre-left, beside the hook text</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>1.60–4.10s</td><td>Instagram logo (gradient camera icon) with pink glow</td><td>centre, above the wordmark</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>4.10–5.50s</td><td>Emoji stickers: pleading face + fire, under &#x27;Look no further&#x27;</td><td>bottom centre</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>5.00–6.50s</td><td>Phone/app mockup cards flying in (3 overlapping cards)</td><td>centre-right, under &#x27;Get quality edits&#x27;</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>5.80–6.00s</td><td>Hand cursor clicking a phone mockup</td><td>centre-right</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>8.00–8.60s</td><td>Hand cursor clicking the &#x27;+ Apply&#x27; pill</td><td>centre, below the pill</td><td>static</td><td>confirmed</td><td>—</td></tr><tr><td>11.00–11.90s</td><td>Blue circled check badge</td><td>centre, above &#x27;Project Completed.&#x27;</td><td>static</td><td>confirmed</td><td>—</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>1 3D render shot → 1 generation unit, 1 Seedance 2.5 call; code render / screen capture 3 shots → 1 code project (2 parts)</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 1 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 1 call in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the title, styled text, text label, sticker on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#3</td><td>4.1–10.4s</td><td>6.3s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 3&#x27;s first frame (shots/shot_003_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #3 · 6.3s</b></p>
+<ul>
+<li>References: <code>@视频1</code> source clip 4.1–10.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Square 1:1; high key (bright overall, almost no shadows), soft light (almost no lit / shadow edge), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Follow the action, camera movement and cutting rhythm of @视频1.
+4.13-10.40s: the light section. &#x27;Look no further&#x27; with emoji, &#x27;Get quality edits&#x27; with phone mockups flying in, &#x27;Book a project&#x27; assembling, &#x27;+&#x27; tile, &#x27;+ Apply&#x27; pill clicked by a hand cursor, then the &#x27;Request a Project&#x27; app UI (booked / in progress / completed lists) sliding in, overlaid by the &#x27;Client Feedback&#x27; panel (Audience Retention, Quick Turnover, Attention to detail, Main Points Covered, Creative &amp; Trending Visuals).
+</pre>
+<h3>Code composition</h3>
+<p>One Remotion / HTML project rebuilt from the text tracks and layout (text and UI are 100% controllable; changing copy is a data change). An LLM can write this project directly.</p>
+<ul>
+<li>Part 1: shots #1, #2 (0.0–4.1s)</li>
+<li>Part 2: shots #4 (10.4–11.9s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>particles / point cloud: Three.js particle system (points sampled on the target shape, morph between shapes, bloom), rendered frame by frame with @remotion/three</li>
+<li>gradients / colour fields: CSS linear / radial gradients, or a few large circles with filter: blur() drifting slowly; glass cards with backdrop-filter</li>
+<li>line art / dots: SVG paths drawn on with stroke-dashoffset, or Canvas flow lines from a noise field / dots placed on a target shape; match stroke width, colour and density from the frame</li>
+</ul>
+<p>Particle shots: what shape the particles form in each shot and how it moves decides whether the remake works; chapter cards, labels and counters go in an HTML layer on top. Build shot by shot from the table below, not one shared background.</p>
+<table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#1</td><td>0.0–0.9s</td><td>particles / point cloud</td><td>0.00-0.93s: hook. White bold kinetic type on black: &#x27;Still looking&#x27; (small) then &#x27;for an editor&#x27; (larger, bold) slides in blurred and snaps sharp; a laptop icon pops beside it and a light-blue bar wipes across the line. No footage, no faces.</td><td>push in 60%/s, picture drifts up</td><td>ground #151117 · #141a29 #172945 #324c70 #a4b0c3</td><td>—</td></tr><tr><td>#2</td><td>0.9–4.1s</td><td>gradients / colour fields</td><td>0.93-4.13s: Instagram search demo. Instagram logo + wordmark fade in with pink glow, search bar appears, query types itself, then the result pill &#x27;Kreatively / Motion Design&#x27; takes over the frame. All 2D motion graphics.</td><td>push in 3%/s, picture drifts up</td><td>ground #030208 · #2d2c30 #212225 #131417 #484749</td><td>Still looking</td></tr><tr><td>#4</td><td>10.4–11.9s</td><td>line art / dots</td><td>10.40-11.93s: outro. &#x27;Client Feedback&#x27; list holds, then cuts to a white card: blue circled check badge, &#x27;Project Completed.&#x27; and &#x27;Thank you for working with us.&#x27;, fading to dark.</td><td>static frame, elements move inside it</td><td>ground #5f5c61 · #5a5f6c #4e6580 #818289 #94969f</td><td>Project Completed. / Thank you for working with us.</td></tr></tbody></table>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details><summary>Motion #1 0.0–0.9s · 1 events</summary>
+<img class='sb' src="shots/shot_001_strip.jpg" alt="#1 0.0–0.9s" loading="lazy">
+<ul>
+<li>Ground #151117; other main colours #141a29 #172945 #324c70 #a4b0c3</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_001_elements.jpg" alt="#1 0.0–0.9s" loading="lazy">
+<ul>
+<li>Continuous layer: 2% of the frame moves through the whole shot (x 31%–64%, y 47%–53%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>0.07–0.87s · middle (x 0%–96%, y 20%–73%) · appears, unfolds rightward (draw-on / grow / wipe), ease-in · #232735 · text “Siilllooking / looking / foraneditor” · <a href="shots/shot_001_el_01.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #2 0.9–4.1s · 4 events</summary>
+<img class='sb' src="shots/shot_002_strip.jpg" alt="#2 0.9–4.1s" loading="lazy">
+<ul>
+<li>Ground #030208; other main colours #2d2c30 #212225 #131417 #484749</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_002_elements.jpg" alt="#2 0.9–4.1s" loading="lazy">
+<ul>
+<li><a href="shots/shot_002_ly_01.jpg">crop L1</a> <a href="shots/shot_002_ly_02.jpg">crop L2</a> · Continuous layer: 58% of the frame moves through the whole shot (x 0%–100%, y 29%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>1.00–1.07s · middle left (x 11%–40%, y 31%–40%) · disappears, instant · #2c2a33 · <a href="shots/shot_002_el_01.jpg">crop</a></li>
+<li>3.27–3.40s · top (x 42%–58%, y 27%–31%) · disappears, moves rightward, instant · #382165 · <a href="shots/shot_002_el_02.jpg">crop</a></li>
+<li>3.80–4.00s · middle left (x 0%–42%, y 33%–58%) · appears, slides leftward, ease-in · #060407 · <a href="shots/shot_002_el_03.jpg">crop</a></li>
+<li>4.00–4.07s · middle right (x 60%–100%, y 33%–53%) · changes, instant · #040205 · text “an editor” · <a href="shots/shot_002_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details><summary>Motion #4 10.4–11.9s · 0 events</summary>
+<img class='sb' src="shots/shot_004_strip.jpg" alt="#4 10.4–11.9s" loading="lazy">
+<ul>
+<li>Ground #5f5c61; other main colours #5a5f6c #4e6580 #818289 #94969f</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_004_elements.jpg" alt="#4 10.4–11.9s" loading="lazy">
+<ul>
+<li><a href="shots/shot_004_ly_01.jpg">crop L1</a> <a href="shots/shot_004_ly_02.jpg">crop L2</a> · Continuous layer: 100% of the frame moves through the whole shot (x 0%–100%, y 0%–100%), e.g. drifting gradients, particle flow, breathing glow</li>
+</ul>
+</details>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>0.93s</td><td>code / template render 91%</td><td>rendered by the creator</td><td>—</td><td>smooth move</td><td>0.00-0.93s: hook. White bold kinetic typ…</td><td>code render · Part 1</td></tr><tr><td>2</td><td>00:00.933</td><td>3.20s</td><td>code / template render 93%</td><td>rendered by the creator</td><td>static sticker</td><td>smooth move</td><td>0.93-4.13s: Instagram search demo. Insta…</td><td>code render · Part 1</td></tr><tr><td>3</td><td>00:04.133</td><td>6.27s</td><td>3D render 88%</td><td>rendered by the creator</td><td>subtitle, title, static sticker</td><td>smooth move</td><td>4.13-10.40s: the light section. &#x27;Look no…</td><td>AI generation / 3D render · G1</td></tr><tr><td>4</td><td>00:10.400</td><td>1.53s</td><td>code / template render 89%</td><td>rendered by the creator</td><td>static sticker</td><td>handheld shake</td><td>10.40-11.93s: outro. &#x27;Client Feedback&#x27; l…</td><td>code render · Part 2</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Nothing needs a second look</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:00.933 · code / template render</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 82%, 3D render 7%, AI-generated video 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>On a dark ground the lit part is almost all fine dots / thin lines (only 17% of lit pixels shade gently, 7 bright peaks per 100 lit pixels): particle / point-cloud / wireframe graphics, not a shaded photo, 3D surface or AI picture</li>
+<li>Rendered texture: 91% flat colour blocks, 95% of pixels use only 1 colours, 23% axis-aligned edges</li>
+<li>96% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Pure black background, no perspective, lighting or environment — nothing filmed</li>
+<li>[spideyyy-agent review] White kinetic type slides in with horizontal motion-blur smear (0.07-0.57s), glyphs perfectly stable, no deformation, flicker or texture boiling</li>
+<li>[spideyyy-agent review] Blue highlight bar wipes across &#x27;for an editor&#x27; at ~0.83s — a 2D graphic wipe, not a 3D object</li>
+<li>Picture: 0.00-0.93s: hook. White bold kinetic type on black: &#x27;Still looking&#x27; (small) then &#x27;for an editor&#x27; (larger, bold) slides in blurred and snaps sharp; a laptop icon pops beside it and a light-blue bar wipes across the line. No footage, no faces.</li>
+<li>Text track (text in the picture/middle): Siilllooking / looking / foraneditor</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#2 00:00.933–00:04.133 · code / template render + code / editor overlays (static sticker)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 74%, 3D render 16%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>The picture is smooth colour gradients with almost no material texture (3% fine-texture pixels; footage, AI and 3D renders keep fabric / skin / noise texture): vector / gradient graphics drawn by code</li>
+<li>Rendered texture: 73% flat colour blocks, 95% of pixels use only 5 colours, 42% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.42) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Flat black background; Instagram logo is the real brand asset, crisp vector with a 2D glow — not a filmed screen</li>
+<li>[spideyyy-agent review] Glassmorphism search pill with uniform highlight; query &#x27;Where can I get an editor&#x27; types on character by character with a cursor</li>
+<li>[spideyyy-agent review] Result pill &#x27;Kreatively | Motion Design&#x27; slides in; zero geometry wobble, no flicker, no deformation anywhere</li>
+<li>[spideyyy-agent review] Disagree with tool runner-up cg_3d 0.36: nothing here has 3D geometry, depth or shading beyond flat 2D glow/shadow</li>
+<li>Picture: 0.93-4.13s: Instagram search demo. Instagram logo + wordmark fade in with pink glow, search bar appears, query types itself, then the result pill &#x27;Kreatively | Motion Design&#x27; takes over the frame. All 2D motion graphics.</li>
+<li>Text track (text in the picture/middle): Still looking</li>
+<li>Text track (text in the picture/middle): an editor / Instagam / Q Search / Instagzam</li>
+<li>Text track (text in the picture/middle): Q Where canI / canI get an editor</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<details><summary>#3 00:04.133–00:10.400 · 3D render + code / editor overlays (subtitles, title, static sticker)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 57%, code / template render 28%, AI-generated video 5%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 69% flat colour blocks, 95% of pixels use only 10 colours, 24% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.06) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Pale blue/white flat gradient background; all type is flat vector kinetic type (&#x27;Look no further&#x27;, &#x27;Get quality edits&#x27;, &#x27;Book a project&#x27;, &#x27;+ Apply&#x27;)</li>
+<li>[spideyyy-agent review] Phone/app mockup cards fly in with soft drop shadows and slight perspective tilt — the only element that could be 3D-rendered mockups; geometry is perfectly stable, no deformation or flicker, so 2D cards with depth styling is equally plausible</li>
+<li>[spideyyy-agent review] Emoji stickers (pleading face, fire), hand-cursor click on &#x27;Apply&#x27;, app UI panels (&#x27;Request a Project&#x27;, &#x27;Client Feedback&#x27;) slide in as flat vector cards</li>
+<li>[spideyyy-agent review] Lean code/template over the tool&#x27;s cg_3d 0.65: the shot is overwhelmingly 2D motion graphics; 3D is at most the mockup cards</li>
+<li>Picture: 4.13-10.40s: the light section. &#x27;Look no further&#x27; with emoji, &#x27;Get quality edits&#x27; with phone mockups flying in, &#x27;Book a project&#x27; assembling, &#x27;+&#x27; tile, &#x27;+ Apply&#x27; pill clicked by a hand cursor, then the &#x27;Request a Project&#x27; app UI (booked / in progress / completed lists) sliding in, overlaid by the &#x27;Client Feedback&#x27; panel (Audience Retention, Quick Turnover, Attention to detail, Main Points Covered, Creative &amp; Trending Visuals).</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); high key (bright overall, almost no shadows); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): 公 / Website ExplainerSAAS / St5hAug_9:13AM / Completed</li>
+<li>Text track (subtitle/bottom): aerepnimetien / V12307PM / NewAppV / Wed13thAug11:45AM</li>
+<li>Text track (subtitle/bottom): Launcher Animation / Te2ndAug_Z3:07PM / LauncherAnimation / Tue 2ndAug23:07PM.</li>
+<li>Text track (subtitle/middle): Look no / CarrefourSupermarket / D / Book</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: 4.13-10.40s: the light section. &#x27;Look no further&#x27; with emoji, &#x27;Get quality edits&#x27; with phone mockups flying in, &#x27;Book a project&#x27; assembling, &#x27;+&#x27; tile, &#x27;+ Apply&#x27; pill clicked by a hand cursor, then the &#x27;Request a Project&#x27; app UI (booked / in progress / completed lists) sliding in, overlaid by the &#x27;Client Feedback&#x27; panel (Audience Retention, Quick Turnover, Attention to detail, Main Points Covered, Creative &amp; Trending Visuals).</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:10.400–00:11.933 · code / template render + code / editor overlays (static sticker)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: code / template render 80%, 3D render 7%, AI-generated video 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>On a light ground the dark part is almost all thin lines / dots (only 14% shade gently): line art, generative strokes or dot graphics, not a shaded photo or 3D surface</li>
+<li>Rendered texture: 86% flat colour blocks, 95% of pixels use only 1 colours, 24% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.47) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>Nearly colourless frame (saturation 0.01) with only 1 colours: a flat UI / document picture, not a shaded 3D render</li>
+<li>[spideyyy-agent review] Flat white background, flat vector UI list and blue check-badge icon; &#x27;Project Completed. Thank you for working with us.&#x27; in plain bold sans</li>
+<li>[spideyyy-agent review] Frame fades to near-black at the very end; no filmed material, no AI artefacts, no 3D geometry</li>
+<li>Picture: 10.40-11.93s: outro. &#x27;Client Feedback&#x27; list holds, then cuts to a white card: blue circled check badge, &#x27;Project Completed.&#x27; and &#x27;Thank you for working with us.&#x27;, fading to dark.</li>
+<li>Text track (text in the picture/middle): Project Completed.</li>
+<li>Text track (text in the picture/middle): Thank you for working with us.</li>
+<li>Remake: Code render: rebuild in Remotion / HTML from the text tracks and layout, 100% controllable, no generative model needed</li>
+</ul>
+</details>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

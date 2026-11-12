@@ -1,0 +1,47 @@
+{
+  "schema": "brand-identity/sets@1",
+  "sets": [
+    {
+      "identity": {
+        "set": {
+          "id": "A",
+          "name": "",
+          "recommended": false,
+          "mechanism": "",
+          "expression_move": "",
+          "differs_by": ""
+        },
+        "axes": {},
+        "type": null,
+        "logo": null,
+        "palette_build": {},
+        "defaults_used": [],
+        "rationale": []
+      },
+      "palette": null,
+      "symbol_svg": null,
+      "symbol_small_svg": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "B",
+          "name": "",
+          "recommended": false,
+          "mechanism": "",
+          "expression_move": "",
+          "differs_by": ""
+        },
+        "axes": {},
+        "type": null,
+        "logo": null,
+        "palette_build": {},
+        "defaults_used": [],
+        "rationale": []
+      },
+      "palette": null,
+      "symbol_svg": null,
+      "symbol_small_svg": null
+    }
+  ]
+}

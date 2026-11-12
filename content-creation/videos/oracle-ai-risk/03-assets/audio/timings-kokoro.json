@@ -1,0 +1,1100 @@
+{
+ "duration_s": 72.2,
+ "vo_end_s": 70.8,
+ "shots": [
+  {
+   "shot": "S01",
+   "start": 0.0,
+   "end": 5.27,
+   "first_word_start": 0.0,
+   "last_word_end": 4.8
+  },
+  {
+   "shot": "S02",
+   "start": 5.27,
+   "end": 7.67,
+   "first_word_start": 5.42,
+   "last_word_end": 7.24
+  },
+  {
+   "shot": "S03",
+   "start": 7.67,
+   "end": 12.53,
+   "first_word_start": 7.82,
+   "last_word_end": 12.24
+  },
+  {
+   "shot": "S04",
+   "start": 12.53,
+   "end": 17.18,
+   "first_word_start": 12.68,
+   "last_word_end": 16.56
+  },
+  {
+   "shot": "S05",
+   "start": 17.18,
+   "end": 23.83,
+   "first_word_start": 17.33,
+   "last_word_end": 23.64
+  },
+  {
+   "shot": "S06",
+   "start": 23.83,
+   "end": 28.67,
+   "first_word_start": 23.98,
+   "last_word_end": 28.3
+  },
+  {
+   "shot": "S07",
+   "start": 28.67,
+   "end": 33.37,
+   "first_word_start": 28.82,
+   "last_word_end": 33.06
+  },
+  {
+   "shot": "S08",
+   "start": 33.37,
+   "end": 41.35,
+   "first_word_start": 33.52,
+   "last_word_end": 41.02
+  },
+  {
+   "shot": "S09",
+   "start": 41.35,
+   "end": 48.05,
+   "first_word_start": 41.5,
+   "last_word_end": 47.76
+  },
+  {
+   "shot": "S10",
+   "start": 48.05,
+   "end": 54.43,
+   "first_word_start": 48.2,
+   "last_word_end": 54.04
+  },
+  {
+   "shot": "S11",
+   "start": 54.43,
+   "end": 59.31,
+   "first_word_start": 54.58,
+   "last_word_end": 58.7
+  },
+  {
+   "shot": "S12",
+   "start": 59.31,
+   "end": 65.35,
+   "first_word_start": 59.46,
+   "last_word_end": 64.78
+  },
+  {
+   "shot": "S13",
+   "start": 65.35,
+   "end": 72.2,
+   "first_word_start": 65.5,
+   "last_word_end": 70.8
+  }
+ ],
+ "events": {
+  "S01_hook_at": 0.0,
+  "S02_reveal_at": 1.69,
+  "S03_diagram_at": 0.0,
+  "S04_photo_at": 0.0,
+  "S05_countup_at": 0.15,
+  "S05_card_at": 0.0,
+  "S06_balance_at": 0.93,
+  "S07_card_at": 0.0,
+  "S07_75_at": 0.15,
+  "S08_card_at": 0.0,
+  "S08_43_at": 1.65,
+  "S09_card_at": 0.0,
+  "S09_fcf_at": 1.43,
+  "S10_card_at": 0.0,
+  "S10_capex_at": 0.89,
+  "S11_bull_at": 0.37,
+  "S12_bear_at": 0.23,
+  "S13_restate_at": 0.15,
+  "S13_question_at": 2.55
+ },
+ "words": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "AI",
+   "start": 0.12,
+   "end": 0.42
+  },
+  {
+   "text": "boom",
+   "start": 0.42,
+   "end": 0.82
+  },
+  {
+   "text": "could",
+   "start": 0.82,
+   "end": 1.06
+  },
+  {
+   "text": "create",
+   "start": 1.06,
+   "end": 1.38
+  },
+  {
+   "text": "one",
+   "start": 1.38,
+   "end": 1.6
+  },
+  {
+   "text": "of",
+   "start": 1.6,
+   "end": 1.7
+  },
+  {
+   "text": "the",
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "text": "biggest",
+   "start": 1.82,
+   "end": 2.02
+  },
+  {
+   "text": "winners",
+   "start": 2.02,
+   "end": 2.4
+  },
+  {
+   "text": "\u2014",
+   "start": 2.63,
+   "end": 2.83
+  },
+  {
+   "text": "and",
+   "start": 2.86,
+   "end": 3.16
+  },
+  {
+   "text": "one",
+   "start": 3.16,
+   "end": 3.3
+  },
+  {
+   "text": "of",
+   "start": 3.3,
+   "end": 3.4
+  },
+  {
+   "text": "the",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "text": "biggest",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "text": "financial",
+   "start": 3.76,
+   "end": 4.26
+  },
+  {
+   "text": "risks.",
+   "start": 4.26,
+   "end": 4.8
+  },
+  {
+   "text": "The",
+   "start": 5.42,
+   "end": 5.52
+  },
+  {
+   "text": "company",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "text": "at",
+   "start": 5.84,
+   "end": 6.08
+  },
+  {
+   "text": "the",
+   "start": 6.08,
+   "end": 6.16
+  },
+  {
+   "text": "centre",
+   "start": 6.29,
+   "end": 6.49
+  },
+  {
+   "text": "of",
+   "start": 6.49,
+   "end": 6.64
+  },
+  {
+   "text": "it",
+   "start": 6.64,
+   "end": 6.76
+  },
+  {
+   "text": "is",
+   "start": 6.76,
+   "end": 6.96
+  },
+  {
+   "text": "Oracle.",
+   "start": 6.96,
+   "end": 7.24
+  },
+  {
+   "text": "AI",
+   "start": 7.82,
+   "end": 8.14
+  },
+  {
+   "text": "needs",
+   "start": 8.14,
+   "end": 8.6
+  },
+  {
+   "text": "enormous",
+   "start": 8.6,
+   "end": 9.02
+  },
+  {
+   "text": "compute.",
+   "start": 9.02,
+   "end": 9.52
+  },
+  {
+   "text": "Most",
+   "start": 10.04,
+   "end": 10.3
+  },
+  {
+   "text": "companies",
+   "start": 10.3,
+   "end": 10.72
+  },
+  {
+   "text": "would",
+   "start": 10.72,
+   "end": 11.02
+  },
+  {
+   "text": "rather",
+   "start": 11.02,
+   "end": 11.28
+  },
+  {
+   "text": "rent",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "text": "it",
+   "start": 11.52,
+   "end": 11.66
+  },
+  {
+   "text": "than",
+   "start": 11.66,
+   "end": 11.8
+  },
+  {
+   "text": "build",
+   "start": 11.8,
+   "end": 12.04
+  },
+  {
+   "text": "it.",
+   "start": 12.04,
+   "end": 12.24
+  },
+  {
+   "text": "So",
+   "start": 12.68,
+   "end": 12.78
+  },
+  {
+   "text": "Oracle",
+   "start": 12.78,
+   "end": 13.16
+  },
+  {
+   "text": "is",
+   "start": 13.16,
+   "end": 13.44
+  },
+  {
+   "text": "building",
+   "start": 13.44,
+   "end": 13.74
+  },
+  {
+   "text": "the",
+   "start": 13.74,
+   "end": 13.94
+  },
+  {
+   "text": "datacenters",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "text": "\u2014",
+   "start": 14.73,
+   "end": 14.93
+  },
+  {
+   "text": "and",
+   "start": 14.93,
+   "end": 15.16
+  },
+  {
+   "text": "the",
+   "start": 15.16,
+   "end": 15.26
+  },
+  {
+   "text": "orders",
+   "start": 15.26,
+   "end": 15.54
+  },
+  {
+   "text": "are",
+   "start": 15.54,
+   "end": 15.78
+  },
+  {
+   "text": "already",
+   "start": 15.78,
+   "end": 16.14
+  },
+  {
+   "text": "signed.",
+   "start": 16.14,
+   "end": 16.56
+  },
+  {
+   "text": "Six",
+   "start": 17.33,
+   "end": 17.53
+  },
+  {
+   "text": "hundred",
+   "start": 17.82,
+   "end": 18.02
+  },
+  {
+   "text": "thirty-eight",
+   "start": 18.06,
+   "end": 18.26
+  },
+  {
+   "text": "billion",
+   "start": 18.26,
+   "end": 18.56
+  },
+  {
+   "text": "dollars",
+   "start": 18.56,
+   "end": 18.76
+  },
+  {
+   "text": "of",
+   "start": 18.76,
+   "end": 19.24
+  },
+  {
+   "text": "contracted",
+   "start": 19.24,
+   "end": 19.76
+  },
+  {
+   "text": "future",
+   "start": 19.76,
+   "end": 20.14
+  },
+  {
+   "text": "revenue.",
+   "start": 20.14,
+   "end": 20.66
+  },
+  {
+   "text": "Up",
+   "start": 21.2,
+   "end": 21.34
+  },
+  {
+   "text": "three",
+   "start": 22.09,
+   "end": 22.29
+  },
+  {
+   "text": "hundred",
+   "start": 22.56,
+   "end": 22.76
+  },
+  {
+   "text": "sixty-three",
+   "start": 22.8,
+   "end": 23.0
+  },
+  {
+   "text": "percent",
+   "start": 23.0,
+   "end": 23.12
+  },
+  {
+   "text": "in",
+   "start": 23.12,
+   "end": 23.18
+  },
+  {
+   "text": "one",
+   "start": 23.18,
+   "end": 23.4
+  },
+  {
+   "text": "year.",
+   "start": 23.4,
+   "end": 23.64
+  },
+  {
+   "text": "But",
+   "start": 23.98,
+   "end": 24.12
+  },
+  {
+   "text": "that",
+   "start": 24.12,
+   "end": 24.3
+  },
+  {
+   "text": "money",
+   "start": 24.3,
+   "end": 24.54
+  },
+  {
+   "text": "is",
+   "start": 24.54,
+   "end": 24.76
+  },
+  {
+   "text": "promised,",
+   "start": 24.76,
+   "end": 25.1
+  },
+  {
+   "text": "not",
+   "start": 25.1,
+   "end": 25.52
+  },
+  {
+   "text": "paid.",
+   "start": 25.52,
+   "end": 25.86
+  },
+  {
+   "text": "Oracle",
+   "start": 26.52,
+   "end": 26.74
+  },
+  {
+   "text": "builds",
+   "start": 26.74,
+   "end": 27.1
+  },
+  {
+   "text": "first",
+   "start": 27.1,
+   "end": 27.38
+  },
+  {
+   "text": "\u2014",
+   "start": 27.38,
+   "end": 27.58
+  },
+  {
+   "text": "and",
+   "start": 27.58,
+   "end": 27.68
+  },
+  {
+   "text": "pays",
+   "start": 27.68,
+   "end": 27.96
+  },
+  {
+   "text": "now.",
+   "start": 27.96,
+   "end": 28.3
+  },
+  {
+   "text": "Seventy-five",
+   "start": 28.82,
+   "end": 29.22
+  },
+  {
+   "text": "billion",
+   "start": 29.22,
+   "end": 29.82
+  },
+  {
+   "text": "of",
+   "start": 29.82,
+   "end": 29.98
+  },
+  {
+   "text": "the",
+   "start": 29.98,
+   "end": 30.06
+  },
+  {
+   "text": "hardware",
+   "start": 30.06,
+   "end": 30.46
+  },
+  {
+   "text": "is",
+   "start": 30.46,
+   "end": 30.7
+  },
+  {
+   "text": "prepaid",
+   "start": 30.83,
+   "end": 31.03
+  },
+  {
+   "text": "by",
+   "start": 31.03,
+   "end": 31.26
+  },
+  {
+   "text": "customers,",
+   "start": 31.26,
+   "end": 31.68
+  },
+  {
+   "text": "or",
+   "start": 31.68,
+   "end": 32.16
+  },
+  {
+   "text": "supplied",
+   "start": 32.16,
+   "end": 32.58
+  },
+  {
+   "text": "by",
+   "start": 32.58,
+   "end": 32.84
+  },
+  {
+   "text": "them.",
+   "start": 32.84,
+   "end": 33.06
+  },
+  {
+   "text": "Even",
+   "start": 33.52,
+   "end": 33.82
+  },
+  {
+   "text": "so,",
+   "start": 33.82,
+   "end": 34.12
+  },
+  {
+   "text": "Oracle",
+   "start": 34.44,
+   "end": 34.58
+  },
+  {
+   "text": "raised",
+   "start": 34.58,
+   "end": 35.02
+  },
+  {
+   "text": "forty-three",
+   "start": 35.02,
+   "end": 35.54
+  },
+  {
+   "text": "billion",
+   "start": 35.54,
+   "end": 36.04
+  },
+  {
+   "text": "in",
+   "start": 36.04,
+   "end": 36.22
+  },
+  {
+   "text": "debt",
+   "start": 36.22,
+   "end": 36.42
+  },
+  {
+   "text": "last",
+   "start": 36.42,
+   "end": 36.64
+  },
+  {
+   "text": "year,",
+   "start": 36.64,
+   "end": 36.96
+  },
+  {
+   "text": "plus",
+   "start": 36.96,
+   "end": 37.22
+  },
+  {
+   "text": "five",
+   "start": 37.22,
+   "end": 37.62
+  },
+  {
+   "text": "billion",
+   "start": 37.62,
+   "end": 38.02
+  },
+  {
+   "text": "in",
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "text": "equity.",
+   "start": 38.2,
+   "end": 38.48
+  },
+  {
+   "text": "Next",
+   "start": 39.1,
+   "end": 39.44
+  },
+  {
+   "text": "year,",
+   "start": 39.44,
+   "end": 39.7
+  },
+  {
+   "text": "about",
+   "start": 39.84,
+   "end": 39.96
+  },
+  {
+   "text": "forty",
+   "start": 39.96,
+   "end": 40.36
+  },
+  {
+   "text": "billion",
+   "start": 40.36,
+   "end": 40.76
+  },
+  {
+   "text": "more.",
+   "start": 40.76,
+   "end": 41.02
+  },
+  {
+   "text": "Free",
+   "start": 41.5,
+   "end": 41.7
+  },
+  {
+   "text": "cash",
+   "start": 41.7,
+   "end": 42.02
+  },
+  {
+   "text": "flow:",
+   "start": 42.02,
+   "end": 42.3
+  },
+  {
+   "text": "negative",
+   "start": 42.78,
+   "end": 43.02
+  },
+  {
+   "text": "twenty-three",
+   "start": 43.02,
+   "end": 43.5
+  },
+  {
+   "text": "point",
+   "start": 43.5,
+   "end": 43.98
+  },
+  {
+   "text": "seven",
+   "start": 43.98,
+   "end": 44.46
+  },
+  {
+   "text": "billion.",
+   "start": 44.46,
+   "end": 44.8
+  },
+  {
+   "text": "Operating",
+   "start": 45.44,
+   "end": 45.92
+  },
+  {
+   "text": "cash",
+   "start": 45.92,
+   "end": 46.24
+  },
+  {
+   "text": "flow:",
+   "start": 46.24,
+   "end": 46.56
+  },
+  {
+   "text": "thirty-two",
+   "start": 46.98,
+   "end": 47.18
+  },
+  {
+   "text": "billion.",
+   "start": 47.18,
+   "end": 47.76
+  },
+  {
+   "text": "Capex",
+   "start": 48.2,
+   "end": 48.4
+  },
+  {
+   "text": "hit",
+   "start": 48.64,
+   "end": 48.94
+  },
+  {
+   "text": "fifty-five",
+   "start": 48.94,
+   "end": 49.4
+  },
+  {
+   "text": "point",
+   "start": 49.4,
+   "end": 49.86
+  },
+  {
+   "text": "seven",
+   "start": 49.86,
+   "end": 50.32
+  },
+  {
+   "text": "billion",
+   "start": 50.32,
+   "end": 50.7
+  },
+  {
+   "text": "\u2014",
+   "start": 51.76,
+   "end": 51.96
+  },
+  {
+   "text": "a",
+   "start": 52.39,
+   "end": 52.59
+  },
+  {
+   "text": "hundred",
+   "start": 52.7,
+   "end": 52.91
+  },
+  {
+   "text": "and",
+   "start": 52.91,
+   "end": 53.06
+  },
+  {
+   "text": "seventy-four",
+   "start": 53.06,
+   "end": 53.14
+  },
+  {
+   "text": "percent",
+   "start": 53.14,
+   "end": 53.19
+  },
+  {
+   "text": "of",
+   "start": 53.19,
+   "end": 53.24
+  },
+  {
+   "text": "operating",
+   "start": 53.24,
+   "end": 53.3
+  },
+  {
+   "text": "cash",
+   "start": 53.3,
+   "end": 53.72
+  },
+  {
+   "text": "flow.",
+   "start": 53.72,
+   "end": 54.04
+  },
+  {
+   "text": "The",
+   "start": 54.58,
+   "end": 54.8
+  },
+  {
+   "text": "bull",
+   "start": 54.8,
+   "end": 54.98
+  },
+  {
+   "text": "case:",
+   "start": 54.98,
+   "end": 55.22
+  },
+  {
+   "text": "ninety",
+   "start": 55.7,
+   "end": 55.98
+  },
+  {
+   "text": "billion",
+   "start": 55.98,
+   "end": 56.38
+  },
+  {
+   "text": "in",
+   "start": 56.38,
+   "end": 56.56
+  },
+  {
+   "text": "revenue",
+   "start": 56.56,
+   "end": 56.86
+  },
+  {
+   "text": "next",
+   "start": 56.86,
+   "end": 57.12
+  },
+  {
+   "text": "year",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "text": "turns",
+   "start": 57.38,
+   "end": 57.7
+  },
+  {
+   "text": "the",
+   "start": 57.7,
+   "end": 57.9
+  },
+  {
+   "text": "bet",
+   "start": 57.9,
+   "end": 58.08
+  },
+  {
+   "text": "into",
+   "start": 58.08,
+   "end": 58.3
+  },
+  {
+   "text": "a",
+   "start": 58.3,
+   "end": 58.4
+  },
+  {
+   "text": "machine.",
+   "start": 58.4,
+   "end": 58.7
+  },
+  {
+   "text": "The",
+   "start": 59.46,
+   "end": 59.54
+  },
+  {
+   "text": "bear",
+   "start": 59.54,
+   "end": 59.72
+  },
+  {
+   "text": "case:",
+   "start": 59.72,
+   "end": 60.08
+  },
+  {
+   "text": "if",
+   "start": 60.5,
+   "end": 60.62
+  },
+  {
+   "text": "demand",
+   "start": 60.62,
+   "end": 60.94
+  },
+  {
+   "text": "slows,",
+   "start": 60.94,
+   "end": 61.32
+  },
+  {
+   "text": "the",
+   "start": 61.78,
+   "end": 61.84
+  },
+  {
+   "text": "debt",
+   "start": 61.84,
+   "end": 62.02
+  },
+  {
+   "text": "stays",
+   "start": 62.02,
+   "end": 62.36
+  },
+  {
+   "text": "\u2014",
+   "start": 62.59,
+   "end": 62.79
+  },
+  {
+   "text": "and",
+   "start": 62.82,
+   "end": 62.92
+  },
+  {
+   "text": "the",
+   "start": 62.92,
+   "end": 63.04
+  },
+  {
+   "text": "datacenters",
+   "start": 63.31,
+   "end": 63.51
+  },
+  {
+   "text": "still",
+   "start": 63.58,
+   "end": 63.9
+  },
+  {
+   "text": "need",
+   "start": 63.9,
+   "end": 64.16
+  },
+  {
+   "text": "paying",
+   "start": 64.16,
+   "end": 64.48
+  },
+  {
+   "text": "for.",
+   "start": 64.48,
+   "end": 64.78
+  },
+  {
+   "text": "Six",
+   "start": 65.5,
+   "end": 65.7
+  },
+  {
+   "text": "hundred",
+   "start": 65.96,
+   "end": 66.16
+  },
+  {
+   "text": "thirty-eight",
+   "start": 66.19,
+   "end": 66.39
+  },
+  {
+   "text": "billion",
+   "start": 66.39,
+   "end": 66.72
+  },
+  {
+   "text": "promised.",
+   "start": 66.72,
+   "end": 67.16
+  },
+  {
+   "text": "What",
+   "start": 67.9,
+   "end": 68.02
+  },
+  {
+   "text": "is",
+   "start": 68.02,
+   "end": 68.14
+  },
+  {
+   "text": "it",
+   "start": 68.14,
+   "end": 68.26
+  },
+  {
+   "text": "worth",
+   "start": 68.26,
+   "end": 68.48
+  },
+  {
+   "text": "after",
+   "start": 68.48,
+   "end": 68.82
+  },
+  {
+   "text": "the",
+   "start": 68.82,
+   "end": 68.98
+  },
+  {
+   "text": "building,",
+   "start": 68.98,
+   "end": 69.26
+  },
+  {
+   "text": "the",
+   "start": 69.66,
+   "end": 69.7
+  },
+  {
+   "text": "borrowing,",
+   "start": 69.7,
+   "end": 70.06
+  },
+  {
+   "text": "and",
+   "start": 70.42,
+   "end": 70.52
+  },
+  {
+   "text": "the",
+   "start": 70.52,
+   "end": 70.62
+  },
+  {
+   "text": "wait?",
+   "start": 70.62,
+   "end": 70.8
+  }
+ ]
+}

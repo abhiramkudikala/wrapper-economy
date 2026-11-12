@@ -1,0 +1,22 @@
+{
+ "assumptions": [
+  "Gate A script + verified facts supplied by parent task (2026-11-10 23:38 IST); hook H1 used as default per task order.",
+  "Kokoro TTS (af_heart) placeholder VO per task order \u2014 see FLAG below on the 23:53 IST Chatterbox decision.",
+  "No fab-cleanroom photo passed the 1600px gate; chip-die macro (a03) carries the factory beat."
+ ],
+ "decisions": [
+  "Accent signal orange #FF7A1A (automotive/industrial).",
+  "White-stage flip at S05 (36.53-45.77), the ~50% pattern interrupt.",
+  "S04/S08 fades removed (black frames on dark stages); S04 none, S08 punch.",
+  "S05 cards use GentlePop (1.12 overshoot) \u2014 1.35 clipped the frame edge.",
+  "Watermark dark ink on S01/S05/S06/S08 (bright photo bottoms / white stage), white elsewhere."
+ ],
+ "flags": [
+  "VOICE: memory updated 23:53 IST (after this task was issued) \u2014 Abhiram picked Chatterbox TTS, replacing Kokoro which he rejected as robotic. This build uses the Kokoro placeholder exactly as the task ordered. A Chatterbox re-render of the VO (new timings + re-render) is a separate job for the parent to approve."
+ ],
+ "pillar": "economics \u00b7 infrastructure \u00b7 companies",
+ "slug": "ai-steals-car-chips",
+ "source": "Reuters Nov 10, 2026 \u2014 https://www.reuters.com/business/autos-transportation/chipmakers-warn-ai-demand-is-creating-bottlenecks-automotive-supply-chain-2026-11-10/",
+ "stage": "done \u2014 QA passed, awaiting Abhiram approval to post",
+ "title": "AI Is Quietly Stealing Chips From the Automotive Industry"
+}

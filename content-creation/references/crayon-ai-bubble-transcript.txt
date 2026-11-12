@@ -1,0 +1,140 @@
+[0:00] Picture this. The CEO of the most hyped tech company on Earth just admitted his
+[0:05] $200 per month subscription loses money on every single customer. Not a little
+[0:10] money, not break even with growth potential. Loses money. And Wall
+[0:16] Street's response, they valued his company at $500  billion. Anyway,
+[0:21] welcome to the AI bubble, where we went from cool chatbot to $7 trillion gamble
+[0:26] in 24 months, and why the people writing the checks might be in for the rudest
+[0:30] awakening since 2008.
+[0:35] November 30th, 2022. Just a regular Wednesday. Unremarkable
+[0:40] cold brew flowing. Engineers debugging code. Then Open AAI dropped chat GPT.
+[0:47] Within 48 hours, the internet had a new obsession. People were using it to write
+[0:52] breakup texts, debug code, explain black holes, and generate bedtime stories.
+[0:57] Dad, I'm talking to an AI that knows everything. It just explained quantum
+[1:02] entanglement using Minecraft terms. And did I hear Minecraft? It has 1 million
+[1:07] users in the first 5 days of launch. 2 months later, 100 million users. Fastest
+[1:13] growing app in history. Instagram took 2.5 years to hit 100 million. Facebook
+[1:20] took 4.5 years. Chat GPT did it in 60 days and Silicon Valley absolute panic.
+[1:27] Inside Google's headquarters, executives were having a meltdown. We invented this
+[1:32] technology. The transformer model that was us. The research paper has our names
+[1:37] on it. Then why is my son using chat GPT and not Google AI? because we were too
+[1:43] scared to release it. Well, release  something now. Call it barred,
+[1:48] Gemini, whatever. Ship it. Google scrambled. They had the tech. They'd had
+[1:54] it for years, but they were terrified of what it might say. Of lawsuits, of bad
+[1:59] press. Open AI had no such fears. They shipped first. And in tech, first mover
+[2:05] advantage is everything. Within weeks, Microsoft threw $10 billion at OpenAI
+[2:11] with another $3 billion on standby. Google panic launched Bard, which
+[2:16] immediately hallucinated in its first  demo. Amazon started dumping
+[2:20] billions into Anthropic. We're a dog walking app, but the root optimization
+[2:24] uses machine learning. Say no more. Here's $50 million. Don't you want to
+[2:30] see our demo? Shut up and take my money. By mid 2023, if your slide deck
+[2:36] mentioned neural networks or large language models, you were basically
+[2:39] printing money. Companies with zero revenue, no product, just a team and a
+[2:45] Google doc or raising $100 million rounds. The bubble gave us technological
+[2:50] marvels like AI powered toothbrushes, AI recipe generators, AI dating coaches.
+[2:57] One company raised $30 million to build an AI that summarizes potentially other
+[3:02] AI outputs. We'd reached peak absurdity. But the real insanity,  the GPU
+[3:09] shortage, these little computer chips, which look like harmless circuit boards,
+[3:13] became more valuable than gold or oil. Nvidia became one of the most valuable
+[3:18] companies on Earth. Their CEO Jensen Huang started wearing leather jackets to
+[3:22] conferences like he was the Mcjagger of semiconductors and he kind of was
+[3:27] renting a single top tier age 100 GPU
+[3:31] costs about $3 an hour. Sounds cheap, right? But startups don't need one, they
+[3:36] need hundreds. A small startup trying to train  just one model might rent
+[3:41] a 500 chip cluster. That's $1,500 per hour. $36,000 per day. over $1.1 million
+[3:49] per month just for renting GPU. Yet, companies were still hoarding GPUs like
+[3:54] doomsday  preppers stockpile canned beans. Nvidia couldn't
+[3:58] manufacture them fast enough. The wait list was at one point up to 12 months
+[4:02] long. Black markets  emerged. Seriously, people were smuggling $100
+[4:07] bills across borders. By 2024, everything  was AI powered. Your
+[4:13] toaster burns bread with 10% more efficiency.
+[4:16] Your calendar app suggests meeting times using algorithms. Your grocery store
+[4:21] selfch  checkout. Just a camera, but now it's machine learning. The party
+[4:26] was in full swing. Champagne flowing. Checks clearing.
+[4:30] Then somebody asked the uncomfortable question. How much does this actually
+[4:34] cost? January 2025.
+[4:39] Sam Alman, CEO of OpenAI, face of the AI revolution, tweeted something that made
+[4:44] every investor's blood pressure spike. Insane thing. We are currently losing
+[4:49] money on OpenAI Pro subscriptions. People use it much more than we
+[4:53] expected. Yep, you heard it right. Open AAI charges $200 per month for their pro
+[4:59] tier, and they lose money on every single subscriber, which means the more
+[5:04] successful they are, the more money they lose at this rate. When they launched
+[5:08] ChatGpt Plus at $20 per month, their entire pricing strategy was test two
+[5:14] prices, $20 and $42.  See which people complain about less. Pick that
+[5:19] one. No market research, no cost analysis, just Vibes. That's how a $500
+[5:25] billion of company priced its flagship product, Vibes. But wait, it gets worse.
+[5:31] Open AAI's 2024 finances revenue $3.7 billion losses $5 billion. They didn't
+[5:40] just fail to make a profit. They lost more money than they made by a lot. Now,
+[5:45] here's where it gets truly insane. Industry forecasts show AI
+[5:49] infrastructure will require $6.7 trillion by 2030. Let me break that
+[5:54] down. $5.2 $2 trillion directly for AI infrastructure, GPUs, accelerators,
+[6:00] power upgrades, cooling, and data center construction. While the remaining $ 1.5
+[6:05] trillion goes to traditional nonAI cloud infrastructure, the four largest tech
+[6:10] companies alone are expected to spend $350 billion in 2025,
+[6:16] one year. And here's the kicker. To justify these costs, the AI industry
+[6:21] needs to generate $2 trillion in annual revenue by 2030. Current total AI
+[6:26] revenues, somewhere around $200 billion. That's a 10 times gap.
+[6:33] 100 billion. Yep,  that's the number. Sam, our projections show us at
+[6:39] 20 billion in 2025. You're proposing we hit 100 billion by 2029.  It's
+[6:45] the necessary growth trajectory. That's not a trajectory, Sam. That's a
+[6:50] hockey stick drawn by someone who's never played hockey. Do you know what it
+[6:54] costs to even attempt this? 115 billion in cash burn by 2029.
+[7:00] When do we become profitable? 2029,  maybe 2030 or 2031?
+[7:07] And if revenue doesn't hit $100 billion, if this hockey stick of yours snaps,
+[7:13] then we raise more money. From whom? Who is left? Microsoft? Saudi Arabia? A
+[7:20] really optimistic pension fund? Plenty of fish in the sea, guys. Since 2021,
+[7:26] private investors have pumped hundreds of billions into AI startups. Most of
+[7:30] that went to  just 10 companies whose combined valuations swelled by
+[7:34] nearly $1 trillion. Everyone's betting they'll become the next Google. Then the
+[7:39] failures started rolling in. Chat GPT hallucinated. Tech speak for completely
+[7:44] making things up and cited research papers  that don't exist, legal
+[7:48] cases that never happened, and statistics from an alternate dimension.
+[7:52] Google's AI told users to put glue on pizza to make cheese stick better. It
+[7:57] learned this from a Reddit joke. Yes, really. The lawsuits arrived next.
+[8:02] artists, writers, musicians, journalists, all asking the same
+[8:06] question.  Did you train your AI on my copyrighted work? Answer: Um, yes.
+[8:14] The New York Times sued Open AI. Getty Images sued Stability AI. Authors sued
+[8:21] everyone. Musicians sued everyone else.  We didn't steal. We learned from
+[8:27] publicly available data. You scraped  the entire internet without
+[8:31] permission. and used it commercially. Well, when you say it like that, it
+[8:35] sounds &gt;&gt;
+[8:36] &gt;&gt; illegal. By mid 2024, the cracks were showing. The vibe shifted from euphoria
+[8:41] to something more dangerous. Doubt.
+[8:48] The hype was loud. The math was ugly. And now everyone had the same
+[8:52] uncomfortable question buzzing in their heads like a mosquito at 3:00 a.m. So,
+[8:58] when does this whole  thing explode? This looks like a bubble. The
+[9:02] losses are insane. The valuations are dulu. But this bubble isn't popping the
+[9:07] same way the dot bubble did. Why?  Because the people inflating it
+[9:11] are also the people with the biggest wallets on Earth. Unlike 1999 when
+[9:16] startups had zero revenue and 17 foosball tables, today's AI bubble is
+[9:20] being funded by big tech companies that actually make money. Real money. Buy an
+[9:26] entire country if we feel bored. Money. Microsoft prints billions from Azure.
+[9:31] Google prints billions from ads. Meta prints billions from showing you memes
+[9:35] your cousin already sent on WhatsApp. These giants aren't  investing in
+[9:39] AI because it's profitable. They're investing because they're terrified of
+[9:44] being the ones who didn't. If AI becomes the next  iPhone moment, the next
+[9:49] Google moment, the next entire world changes overnight moment, then the
+[9:53] company that slowed down becomes Blackberry. And nobody wants to be
+[9:57] Blackberry. Think of big tech like poker players who all brought unlimited chips.
+[10:02] If Microsoft folds, Google wins. If Google folds, Amazon wins. If Amazon
+[10:09] folds, Meta  wins. No one blinks, no one folds, everyone keeps raising the
+[10:16] stakes. And that brings  us to the real uncomfortable question. If
+[10:20] everyone keeps spending, how do bubbles ever pop? Short answer is they burst
+[10:26] when a real world event forces everyone to stop pretending.  And
+[10:30] historically, that event usually comes in three forms. One, the money suddenly
+[10:36] disappears. The dot bubble didn't collapse because websites were dumb. It
+[10:40] collapsed because the cash spigot shut off.
+[10:43] Interest rates rose. Borrowing got expensive. Funding vanished. And
+[10:48] thousands of  companies evaporated overnight. If interest rates
+[10:51] rise anytime soon and big techs tighten their budgets, the AI bubble ends
+[10:56] instantly. Two, a big  embarrassing meltdown
+[11:00] happens. Every bubble has a moment. One spectacular failure that freaks everyone
+[11:05] out. Do had earnings disasters. 2008 had layman. Crypto had FTX. AI's version
+[11:12] could be a giant lab revealing massive losses, a botched model launch or a
+[11:18] lawsuit that freezes everything. So, where are we  right now? Big tech
+[11:24] is still spending. No meltdown earnings call yet. No FTX  level scandal.
+[11:29] Reality is showing cracks, but not enough to break confidence. So, yes,
+[11:34] this bubble is inflated. Yes, the numbers are insane, but it won't burst
+[11:39] because of hype. It bursts when one of the giants finally says, "All right,
+[11:44] that's enough." Until then, the bubble floats. We're not at the explosion.
+[11:51] We're at the tightening. The inhale before the scream. The tension before
+[11:55] the snap. The episode right before the season finale.

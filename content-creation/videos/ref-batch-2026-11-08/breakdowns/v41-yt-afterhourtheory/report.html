@@ -1,0 +1,1016 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breakdown: reel-WHS5YOQmmOQ.mp4</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--card:#fff;--line:#e7e5e4;--accent:#0d9488}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto} h1{font-size:22px} h2{font-size:18px;margin:4px 0 10px} h3{font-size:15px;margin:16px 0 6px} h4{font-size:13px;color:var(--muted);margin:10px 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.mix{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:12px 0} .bar{color:#fff;font-size:12px;padding:6px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:6px} img.sb{display:block;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto} th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+td img{max-height:70px}
+ul,ol{margin:4px 0;padding-left:20px} li{margin:2px 0} p{margin:6px 0}
+pre.prompt{background:var(--bg);padding:10px;border-radius:6px;font-size:13px;white-space:pre-wrap;word-break:break-word}
+code{background:var(--bg);padding:1px 4px;border-radius:4px;font-size:13px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px} summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:4px 0} audio{vertical-align:middle;max-width:100%}
+</style></head><body><main>
+<h1>Video breakdown: reel-WHS5YOQmmOQ.mp4</h1>
+<p><b>Verdict</b>: Mixed production: 3D render 59% + AI-generated video 38% + live action 3%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: live footage (3.9s), UI screenshot (2.4s); audio: voice + music 83.4BPM (stock library music) + 129 sound effects; packaging: 39 subtitle lines, styled text ×7, text labels ×235, 115 sound effects land on text / sticker pops</p>
+<ul>
+<li>113.4s · 360×640 · 30.0fps · 9:16; 31 shots, 3.66s average; transitions: cut×27, dissolve×2, jump cut×1</li>
+<li>Confidence (duration-weighted) 54%; decided by: deterministic forensics + agent image review; spideyyy-agent reviewed 31/31 shots by eye; merged into the verdict</li>
+<li>Remake: 25 3D render shots + 5 AI video shots → 23 generation units, 24 Seedance 2.5 calls; live action 1 shot → 1 scene, 1 camera setup (see “Remake plan”)</li>
+<li>⚠️ 8 open questions, see “Open questions” first: Shot #12 (20.4–23.3s): AI-generated video at only 39% confidence, runner-up live…</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.588;background:rgb(14,165,233)' title='3D render'>3D render 59%</div><div class='bar' style='flex:0.378;background:rgb(217,70,239)' title='AI-generated video'>AI-generated video 38%</div><div class='bar' style='flex:0.034;background:rgb(46,160,67)' title='live action'>live action 3%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+<section class='card'><h2>Content and structure</h2>
+<ul>
+<li>No whole-video summary (needs the VLM or an agent watching the full video); subtitle text is under “Packaging layer”</li>
+</ul>
+</section>
+<section class='card'><h2>Cast, scenes and props</h2>
+<p>For the remake, give every character one reference image (<code>@image</code>) used across all generation units and copy the look below into the first-frame prompts, so the character stays the same from shot to shot.</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>The stick-figure man</td><td>other</td><td>White round head, brown hair, thin black stick limbs; black suit in the opening, orange shirt in the middle; same face and proportions in every shot</td><td>The &#x27;you&#x27; (Google) and the user; the continuity device - he walks through every</td><td>None on screen; narrated by the VO</td><td>#2, #15, #16, #22, #27, #30, #31</td></tr><tr><td>B</td><td>iPhone character</td><td>other</td><td>White iPhone with arms and legs, purple 9:41 lock screen, Apple logo on the back</td><td>Apple walks in and picks Gemini</td><td>None</td><td>#19, #20, #21</td></tr><tr><td>C</td><td>Truck driver</td><td>other</td><td>Stick figure with a blue cap in a truck cab</td><td>Nvidia&#x27;s GPU delivery</td><td>None</td><td>#8</td></tr><tr><td>D</td><td>Second stick figure (lab)</td><td>other</td><td>Stick figure with brown hair, light shirt, standing next to character A</td><td>Witness to the quantum computer</td><td>None</td><td>#27</td></tr></tbody></table>
+<p><b>Scenes</b></p>
+<table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>Rainy night city with the blue Google tower</td><td>Opening, and the Gemini city returns</td><td>Deep blue/purple night, glowing windows, rain, neon</td><td>#1, #3, #4, #11, #14, #15, #25, #26, #30</td></tr><tr><td>S2</td><td>Workshop with pegboard tools and workbench</td><td>&#x27;But how?&#x27; / chips beat</td><td>Warm beige pegboard, blue stripe, workbench</td><td>#5, #6</td></tr><tr><td>S3</td><td>NVIDIA warehouse and truck queue at night</td><td>GPUs beat</td><td>Dark blue night, lit warehouse door, white trucks</td><td>#7, #8, #9</td></tr><tr><td>S4</td><td>TPU assembly lab</td><td>&#x27;Tensor Processing Unit&#x27;</td><td>Pale green walls, robotic arms, pedestal</td><td>#10</td></tr><tr><td>S5</td><td>YouTube library building and bookshelf corridor</td><td>Data / YouTube beat</td><td>White classical facade, red carpet, tall bookshelves</td><td>#12, #13</td></tr><tr><td>S6</td><td>Gemini orb city (night diorama)</td><td>Data, personal-data litany, Gemini revea</td><td>Purple starry sky, glowing orb, DATA gauge, neon rings</td><td>#11, #14, #15, #25, #26</td></tr><tr><td>S7</td><td>Android globe stage</td><td>Android 7/10 beat</td><td>Night sky, globe on gold pedestal, phone rows</td><td>#17, #18</td></tr><tr><td>S8</td><td>Teal Apple Store room</td><td>iPhone picks Gemini</td><td>Teal walls, Apple logos, wood floor, white table</td><td>#19, #20, #21</td></tr><tr><td>S9</td><td>Desk with corkboard, calendar, laptop, town map</td><td>Time-travel / reconstruction beat</td><td>Warm desk lamp light, sticky notes, 2015 calendar</td><td>#23, #24</td></tr><tr><td>S10</td><td>Quantum lab</td><td>Quantum computer beat and closer</td><td>Teal walls, golden chandelier machine, Google sign</td><td>#27, #28</td></tr><tr><td>S11</td><td>Race track with FINISH gantry</td><td>&#x27;you own the AI race&#x27;</td><td>Bright day, checkered gantry, grandstand</td><td>#29</td></tr><tr><td>S12</td><td>Living room, couch</td><td>Final line</td><td>Blue night room, warm lamp, takeout on the table</td><td>#31</td></tr></tbody></table>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>Gemini orb (shots #11, #14, #15, #25, #26): Glowing sphere with the Gemini star; reused across shots 11, 14, 15, 25, 26 - the same prop, not a new generation</li>
+<li>TPU chip (shots #6, #10): Green chip that assembles from fragments on the workbench, then appears on a pedestal</li>
+<li>500 HOURS / MINUTE counter (shots #13): Ticking number in the library corridor: 0 -&gt; 470 -&gt; 500; a moving number, shown counting, not printed</li>
+<li>7 / 10 phone counter (shots #17, #18): Phones fill in row by row under a &#x27;7 / 10&#x27; title; then 3 flip to iPhone</li>
+<li>2015 April 14 calendar (shots #23): Desk calendar flips backwards 2026 -&gt; 2019 -&gt; 2015; the time-travel visual for &#x27;reconstruct what someone was doing years before AI existed&#x27;</li>
+<li>Quantum computer (shots #27, #28): Golden chandelier-like machine hanging in the lab; the closer&#x27;s hero object</li>
+<li>App-icon ring (shots #22, #30): Ring of Google product icons around the stick figure; blooms in shot 22, returns in shot 30</li>
+<li>Musk X-post card (shots #3, #4): &#x27;Google will win the AI race in the West.&#x27; - the inciting post, shown as a phone UI card</li>
+<li>Newspapers (shots #1): &#x27;THE DAILY CIRCUIT - GOOGLE AI FAILS&#x27; / &#x27;IS GOOGLE FINISHED?&#x27; flying over the night city in the hook</li>
+</ul>
+</section>
+<section class='card'><h2>Sound</h2>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>loudness -14.7 dBFS, peak -1.4 dBFS; sound runs across cuts, laid in post as one bed (background changes 6.4dB at cuts vs 5.9dB within shots)</li>
+<li>Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; music: stock library music (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)</li>
+</ul>
+<p><b>Voice</b></p>
+<ul>
+<li>54% of the duration; pitch about 110.8Hz (male-leaning); sung</li>
+<li>Source: TTS voice-over (tts 64%, human_recording 27%, ai_video_native 9%)</li>
+<ul>
+<li>Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)</li>
+</ul>
+<li>Remake: capsule-cinema DoubaoTTSTool / UniversalTTSTool (or a MiniMax cloned voice); use duration-controlled TTS when it must fit the original time window</li>
+</ul>
+<p><b>Music</b></p>
+<ul>
+<li>Tempo: 83.4 BPM (or 41.7/166.7); key F major (confidence 0.869); 42% of the duration (5.0–113.0s); section changes at 6.0s, 10.0s, 14.0s, 29.0s, 45.5s, 61.5s, 95.5s, 107.5s; ending: ends_with_video</li>
+<li>Cuts vs beat: 20% of cuts land on a beat (chance: about 8%)</li>
+<li>Source: stock library music (existing_library 52%, ai_generated 30%, popular_song 17%)</li>
+<ul>
+<li>The music is a bed under the picture: in a regular video the bed usually comes from a stock library (prior)</li>
+<li>Music and video end together: edited to length or custom-made (either source possible, weak evidence)</li>
+<li>How to confirm: Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; &quot;original sound - @creator&quot; → uploaded by the creator (for music videos, usually an AI song)</li>
+<li>How to confirm: Run it through Shazam / ACRCloud or another song-ID service: a hit means an existing song</li>
+</ul>
+<li>Remake: The original track leans stock library music: search a library by BPM / mood / key for a similar track, or generate a royalty-free track in a similar style with AI</li>
+</ul>
+<p><b>Sound effects</b> (129)</p>
+<details><summary>all 60 sound effects</summary>
+<table><thead><tr><th>Time</th><th>Type</th><th>Description</th><th>On screen</th><th>Basis</th></tr></thead><tbody><tr><td>1.89s</td><td>pop</td><td>text label &quot;Butthen&quot; appears</td><td>text label &quot;Butthen&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.10s</td><td>ding</td><td>text label &quot;posted&quot; appears</td><td>text label &quot;posted&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.50s</td><td>pop</td><td>text label &quot;Elon Musk&quot; appears</td><td>subtitle &quot;X&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>3.90s</td><td>whoosh</td><td>text label &quot;O4M&quot; appears</td><td>text label &quot;O4M&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.47s</td><td>ding</td><td>text label &quot;win theAlrace&quot; appears</td><td>text label &quot;win theAlrace&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>4.85s</td><td>pop</td><td>text label &quot;ElonMusk&quot; appears</td><td>text label &quot;ElonMusk&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>6.97s</td><td>ding</td><td>text label &quot;Buthow?&quot; appears</td><td>text label &quot;Buthow?&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.58s</td><td>pop</td><td>text label &quot;youneed&quot; appears</td><td>text label &quot;youneed&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>8.89s</td><td>whoosh</td><td>text label &quot;chips.&quot; appears</td><td>text label &quot;chips.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>9.91s</td><td>pop</td><td>text label &quot;to wait&quot; appears</td><td>text label &quot;to wait&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>13.51s</td><td>pop</td><td>text label &quot;own,&quot; appears</td><td>text label &quot;own,&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.16s</td><td>ding</td><td>—</td><td>text label &quot;Tensor&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>14.30s</td><td>whoosh</td><td>text label &quot;Tensor&quot; appears</td><td>text label &quot;Tensor&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>14.76s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>15.91s</td><td>ding</td><td>—</td><td>styled text &quot;TPU&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>16.03s</td><td>whoosh</td><td>—</td><td>styled text &quot;TPU&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>16.27s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>17.00s</td><td>ding</td><td>text label &quot;Nowyou need&quot; appears</td><td>subtitle &quot;DATA&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.57s</td><td>pop</td><td>text label &quot;to.train&quot; appears</td><td>text label &quot;to.train&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>17.91s</td><td>whoosh</td><td>text label &quot;your&quot; appears</td><td>text label &quot;your&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>18.52s</td><td>pop</td><td>text label &quot;Al.&quot; appears</td><td>text label &quot;Al.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>18.87s</td><td>pop</td><td>—</td><td>text label &quot;AI.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>19.25s</td><td>ding</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>20.52s</td><td>pop</td><td>text label &quot;Youownthelargest&quot; appears</td><td>text label &quot;Youownthelargest&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.22s</td><td>whoosh</td><td>text label &quot;D&quot; appears</td><td>text label &quot;D&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>21.49s</td><td>pop</td><td>text label &quot;library&quot; appears</td><td>text label &quot;library&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>23.44s</td><td>whoosh</td><td>text label &quot;HOURS MINUTE&quot; appears</td><td>subtitle &quot;0&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>25.94s</td><td>ding</td><td>text label &quot;single&quot; appears</td><td>text label &quot;single&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>26.93s</td><td>whoosh</td><td>—</td><td>text label &quot;and you useit.to&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>27.30s</td><td>pop</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>27.99s</td><td>whoosh</td><td>—</td><td>text label &quot;your&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>28.12s</td><td>whoosh</td><td>—</td><td>text label &quot;your&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>28.92s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>29.27s</td><td>pop</td><td>—</td><td>cut</td><td>signal candidate (low confidence)</td></tr><tr><td>30.30s</td><td>pop</td><td>styled text &quot;DNT&quot; appears</td><td>styled text &quot;DNT&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>32.93s</td><td>ding</td><td>text label &quot;own products.&quot; appears</td><td>text label &quot;own products.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>33.19s</td><td>whoosh</td><td>—</td><td>text label &quot;own products.&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>33.58s</td><td>pop</td><td>text label &quot;日&quot; appears</td><td>text label &quot;日&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>34.02s</td><td>ding</td><td>text label &quot;You ownpeople&#x27;s&quot; appears</td><td>text label &quot;You ownpeople&#x27;s&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>34.54s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>34.74s</td><td>pop</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>35.11s</td><td>ding</td><td>text label &quot;lives.&quot; appears</td><td>text label &quot;lives.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>35.53s</td><td>pop</td><td>text label &quot;田&quot; appears</td><td>text label &quot;田&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>36.00s</td><td>ding</td><td>—</td><td>text label &quot;H&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>36.54s</td><td>ding</td><td>text label &quot;aperson&quot; appears</td><td>text label &quot;aperson&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>37.26s</td><td>pop</td><td>text label &quot;from&quot; appears</td><td>text label &quot;from&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>37.65s</td><td>whoosh</td><td>text label &quot;Google&quot; appears</td><td>text label &quot;Google&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>38.45s</td><td>pop</td><td>text label &quot;Photos.&quot; appears</td><td>text label &quot;Photos.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.52s</td><td>ding</td><td>text label &quot;DATA&quot; appears</td><td>text label &quot;DATA&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>39.80s</td><td>whoosh</td><td>—</td><td>text label &quot;and places&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>40.48s</td><td>pop</td><td>text label &quot;田&quot; appears</td><td>text label &quot;田&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>40.88s</td><td>pop</td><td>text label &quot;every&quot; appears</td><td>text label &quot;every&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>41.32s</td><td>pop</td><td>text label &quot;from&quot; appears</td><td>text label &quot;from&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>43.12s</td><td>pop</td><td>—</td><td>text label &quot;at3AM,&quot; appears</td><td>signal candidate (low confidence)</td></tr><tr><td>43.27s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>43.70s</td><td>whoosh</td><td>—</td><td>—</td><td>signal candidate (low confidence)</td></tr><tr><td>44.84s</td><td>whoosh</td><td>text label &quot;Gwiry canL-Lsieo&quot; appears</td><td>text label &quot;Gwiry canL-Lsieo&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>47.90s</td><td>whoosh</td><td>text label &quot;Music.&quot; appears</td><td>text label &quot;Music.&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>49.51s</td><td>whoosh</td><td>text label &quot;Jaotie&quot; appears</td><td>text label &quot;Jaotie&quot; appears</td><td>deterministic_anchored</td></tr><tr><td>50.09s</td><td>whoosh</td><td>text label &quot;Contacts.&quot; appears</td><td>text label &quot;Contacts.&quot; appears</td><td>deterministic_anchored</td></tr></tbody></table>
+</details>
+<ul>
+<li>Source: added in post from an SFX library / editor (library_editor 57%, ai_native 29%, live_sync 14%)</li>
+<ul>
+<li>Cartoon SFX in 3D / animated videos are also often procedurally synthesised or added from a library (e.g. the capsule-cinema plush recipe synthesises them)</li>
+</ul>
+<li>Remake: Place by timestamp: capsule-cinema SoundEffectsTool / an SFX library, or synthesise procedurally like the plush recipe (pitched to the music key)</li>
+</ul>
+<ul>
+<li>Separated stems: <code>stems/original.wav</code> (original), <code>stems/vocals.wav</code> (dry voice; transient sound effects land here too), <code>stems/music.wav</code> (music + ambience)</li>
+</ul>
+<div class='stems'><div>original: <audio controls preload='none' src='stems/original.wav'></audio></div><div>dry voice: <audio controls preload='none' src='stems/vocals.wav'></audio></div><div>music + ambience: <audio controls preload='none' src='stems/music.wav'></audio></div></div>
+</section>
+<section class='card'><h2>Camera, lighting and editing</h2>
+<ul>
+<li>Visual style: Full 3D cartoon / stick-figure animated world; no presenter, no live footage. One recurring stick-figure man carries the whole 113s.</li>
+<li>Framing: shot size medium close-up 100%; subject is the in-focus region (no face; shot size is an estimate)</li>
+<li>Camera: moving camera (gimbal / handheld pan) 100%; typical move push-in</li>
+<li>Lighting: three-quarter key + fill (standard set-up). Key light frame right, three-quarter front, at subject height; lighting ratio about 1.6:1 (0.7 stops); soft light (wide lit-to-shadow ramp); colour temperature neutral (about 5000K); background clearly blurred (shallow depth of field / portrait mode)</li>
+<li>Grade: vivid, high saturation; high saturation, normal contrast, normal blacks, overall cool</li>
+<li>Editing: 15.9 cuts per minute, 3.9s average live-action shot; 1 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 97%</li>
+</ul>
+<p><b>Shooting plan for the remake</b></p>
+<ol>
+<li>Framing: mostly medium close-up</li>
+<li>Camera: moving camera (gimbal / handheld pan) 100%; typical move push-in</li>
+<li>Lighting: three-quarter key + fill (standard set-up) — key from the front-side of the subject, fill light or bounce board on the other side lifting the shadows</li>
+<li>Editing: 15.9 cuts per minute, 3.9s average live-action shot; 1 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 97%</li>
+</ol>
+<p>Gear:</p>
+<ul>
+<li>key: LED + softbox from 45° high on one side of the desk</li>
+<li>white card / bounce board as fill on the other side</li>
+<li>optional: a rim light from behind for edge</li>
+<li>Note: background clearly blurred (shallow depth of field / portrait mode)</li>
+</ul>
+<details><summary>Per-item measurements and image readings (10)</summary>
+<table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>medium close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>moving camera (gimbal / handheld pan)</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>One continuous 3D world, no camera: smooth pans, push-ins and a 34.7s orbit inside scenes (shot 15), hard cuts between scenes. No locked-off shot; every scene has camera movement. The tool&#x27;s &#x27;moving camera 100%&#x27; is the 3D camera move, not a gimbal.</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>3D animation package (Blender-style) with one built world and reused sets/props; no filmed camera involved.</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (wide lit-to-shadow ramp)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>neutral (about 5000K)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>Dark throughout: deep blue/purple night skies, glowing windows and neon rims; warm practicals in interiors (workshop, Apple room, desk, living room). The darkness is the palette discipline - one cool night grade with warm interior islands.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>vivid, high saturation</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Dark, cool, vivid: high saturation on neon accents (Gemini star, YouTube red, TPU green) against deep blue/purple; interiors warm. No grade shift between sections - the night grade is constant for 113s.</td><td>agent review</td></tr><tr><td>Editing</td><td>editing style</td><td>Hard cuts between scenes, one scene per sentence (~2.5-4s per scene; the tool counts 15.9 cuts/min but the real grammar is a cut per VO sentence). One exception: shot 15 is a single 34.7s continuous camera move carrying a whole 35s litany, not cuts. Cuts land on sentence boundaries, never mid-word. No dissolves; the only transition effect is the motion-blur truck whoosh (shot 8) and the white flash that assembles the chip (shot 6).</td><td>agent review</td></tr></tbody></table>
+</details>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</section>
+<section class='card'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>39 subtitle lines (bottom/middle/top, up to 3 rows): white text, keywords highlighted in grey, line height 2.5%; entrance: hard in×24, fade in×6, slide in×3, type-on×2, scale pop×1; keywords change colour as they are spoken; bounce / colour-change motion inside lines</li>
+<li>styled text ×7 (large size, multi-colour / gradient, blue fill, pop-in entrance, tilted, yellow fill, thick outline, green fill, red fill): &quot;TPU&quot;, &quot;DNT&quot;, &quot;buymik&quot;, &quot;Android&quot;, &quot;Android&quot;, &quot;TUESDAY&quot; …</li>
+<li>text label ×235 (3 of them follow an object): &quot;e&quot;, &quot;GGLE&quot;, &quot;HED?&quot;, &quot;said&quot;, &quot;GOOGLEAI&quot;, &quot;IS GOOGLE&quot; …</li>
+<li>SFX hits on: text label in ×105, subtitle in ×7, styled text in ×3, cut ×3</li>
+<li>Placed by spoken line ×7 (with new wording they follow the line, not the old second): text label &quot;GOOGLEAI&quot; → 0.5s into &quot;Goog&quot;, on &quot;goog&quot;, text label &quot;IS GOOGLE&quot; → 1.5s into &quot;Goog&quot;, on &quot;goog&quot;, text label &quot;Sheets.&quot; → 0.5s into &quot;Sheets&quot;, on &quot;sheets&quot; …</li>
+<li>Exports: <code>packaging/subtitles.srt</code>, <code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code> (SRT is the subtitle timeline; ASS carries colour, outline, position and entrance animation, swap in the original font; timeline.json is the full timeline)</li>
+</ul>
+<details><summary>text timeline (120 rows)</summary>
+<table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–2.10s</td><td>subtitle · follows an object</td><td>Goog</td><td>white text, bold, line height 4.1% (about 26px)</td><td>hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>0.00–0.40s</td><td>text label</td><td>e</td><td>red text, line height 1.9% (about 12px)</td><td>fade out</td><td>—</td></tr><tr><td>0.00–0.20s</td><td>text label</td><td>GGLE</td><td>grey text, line height 8.0% (about 51px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.10s</td><td>text label</td><td>HED?</td><td>grey text, line height 9.1% (about 58px)</td><td>hard out</td><td>—</td></tr><tr><td>0.00–0.20s</td><td>text label</td><td>said</td><td>white text, black outline, white box, line height 3.8% (about 24px)</td><td>hard out</td><td>—</td></tr><tr><td>0.50–1.60s</td><td>subtitle</td><td>THEDAILY CIRCUIT ⏎ GOOGLEAI</td><td>white text, keywords highlighted in grey, line height 4.3% (about 28px)</td><td>slide in / fade out</td><td>—</td></tr><tr><td>0.50–0.60s</td><td>text label</td><td>GOOGLEAI</td><td>grey text, white box, line height 4.5% (about 29px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>0.50–1.60s</td><td>subtitle</td><td>THEDAILYCIRCUTT ⏎ IS GOOGLE</td><td>white text, keywords highlighted in grey, line height 4.4% (about 28px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.00–1.60s</td><td>subtitle</td><td>FAILS</td><td>white text, line height 3.6% (about 23px)</td><td>hard out</td><td>—</td></tr><tr><td>1.50–1.60s</td><td>text label</td><td>IS GOOGLE</td><td>grey text, line height 4.7% (about 30px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>1.80–2.10s</td><td>text label</td><td>Butthen</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>2.30–3.00s</td><td>text label</td><td>Musk</td><td>white text, black outline, line height 2.8% (about 18px)</td><td>hard in</td><td>—</td></tr><tr><td>3.00–3.10s</td><td>text label</td><td>posted</td><td>white text, line height 3.8% (about 24px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>3.40–4.50s</td><td>text label</td><td>onX:&quot;Google</td><td>white text, black outline, line height 3.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.50–4.60s</td><td>subtitle</td><td>X</td><td>grey text, keywords highlighted in grey, line height 4.2% (about 27px)</td><td>pop / fade out (bounces / changes colour midway)</td><td>pop</td></tr><tr><td>3.50–4.60s</td><td>text label</td><td>Elon Musk</td><td>grey text, line height 2.5% (about 16px)</td><td>pop / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>3.50–4.80s</td><td>text label</td><td>Google will win the Al race</td><td>grey text, line height 3.3% (about 21px)</td><td>fade in</td><td>—</td></tr><tr><td>3.50–4.80s</td><td>subtitle</td><td>in the West.</td><td>white text, keywords highlighted in grey, line height 3.1% (about 20px)</td><td>fade in</td><td>—</td></tr><tr><td>3.90–4.20s</td><td>text label</td><td>O4M</td><td>white text, line height 1.9% (about 12px)</td><td>hard in / shrink out</td><td>whoosh</td></tr><tr><td>4.00–4.10s</td><td>text label</td><td>O20MK</td><td>white text, line height 1.7% (about 11px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>4.50–5.10s</td><td>text label</td><td>win theAlrace</td><td>white text, black outline, bold, line height 2.2% (about 14px)</td><td>hard out</td><td>ding</td></tr><tr><td>4.80–6.60s</td><td>text label</td><td>ElonMusk</td><td>grey text, line height 2.0% (about 13px)</td><td>fade out (bounces / changes colour midway)</td><td>pop</td></tr><tr><td>5.00–6.60s</td><td>subtitle</td><td>Googlewill win theAlrace</td><td>white text, keywords highlighted in grey, line height 2.2% (about 14px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>5.00–6.60s</td><td>subtitle · follows an object</td><td>e</td><td>white text, keywords highlighted in orange, line height 2.5% (about 16px)</td><td>fade in / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>5.50–6.60s</td><td>text label</td><td>intheWest.</td><td>grey text, keywords highlighted in grey, line height 2.3% (about 15px)</td><td>pop</td><td>—</td></tr><tr><td>5.50–6.80s</td><td>text label</td><td>in theWest.</td><td>white text, black outline, line height 4.2% (about 27px)</td><td>hard out</td><td>—</td></tr><tr><td>7.00–7.90s</td><td>text label</td><td>Buthow?</td><td>white text, black outline, line height 3.8% (about 24px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>8.00–8.10s</td><td>text label</td><td>First,</td><td>white text, black outline, line height 3.8% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>8.50–8.60s</td><td>text label</td><td>youneed</td><td>white text, black outline, cyan box, line height 3.4% (about 22px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>8.80–9.50s</td><td>text label</td><td>chips.</td><td>white text, black outline, cyan box, line height 4.4% (about 28px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>10.00–10.20s</td><td>text label</td><td>to wait</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>10.50–10.60s</td><td>text label</td><td>forNvidia</td><td>white text, black outline, bold, line height 2.8% (about 18px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>10.70–12.50s</td><td>text label</td><td>you GPUs.</td><td>white text, black outline, line height 4.2% (about 27px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>12.90–13.40s</td><td>text label</td><td>So you build</td><td>white text, black outline, grey box, line height 3.6% (about 23px)</td><td>hard in</td><td>—</td></tr><tr><td>13.50–14.10s</td><td>text label</td><td>own,</td><td>white text, black outline, line height 3.0% (about 19px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>13.90–14.10s</td><td>text label</td><td>G</td><td>green text, keywords highlighted in blue, line height 9.7% (about 62px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>14.30–15.30s</td><td>text label</td><td>Tensor</td><td>white text, line height 4.1% (about 26px)</td><td>hard in / shrink out</td><td>ding, whoosh</td></tr><tr><td>14.30–15.60s</td><td>subtitle</td><td>Tensor ⏎ Processing ⏎ Unit</td><td>white text, line height 4.8% (about 31px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>Processing</td><td>white text, black outline, line height 3.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>14.50–14.60s</td><td>text label</td><td>TPU</td><td>grey text, line height 3.3% (about 21px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.00–16.10s</td><td>subtitle</td><td>TPU</td><td>grey text, line height 3.8% (about 24px)</td><td>fade in</td><td>—</td></tr><tr><td>15.00–15.60s</td><td>text label</td><td>Unit.</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>15.90–17.10s</td><td>styled text</td><td>TPU</td><td>white text, grey box, keywords highlighted in grey, line height 13.4% (about 86px)</td><td>type-on / hard out</td><td>ding, whoosh</td></tr><tr><td>15.90–16.60s</td><td>text label</td><td>TPU</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>fade in</td><td>—</td></tr><tr><td>16.50–16.80s</td><td>text label</td><td>TheTPU.</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>16.90–17.10s</td><td>text label</td><td>Nowyou need</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard out</td><td>—</td></tr><tr><td>17.00–19.10s</td><td>subtitle</td><td>DATA</td><td>blue text, keywords highlighted in blue, line height 1.2% (about 8px)</td><td>hard in (bounces / changes colour midway)</td><td>ding</td></tr><tr><td>17.50–17.70s</td><td>text label</td><td>to.train</td><td>black text, white outline, white box, line height 2.8% (about 18px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>17.80–18.20s</td><td>text label</td><td>your</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard out</td><td>whoosh</td></tr><tr><td>18.50–18.60s</td><td>text label</td><td>Al.</td><td>white text, black outline, line height 3.3% (about 21px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>19.00–19.10s</td><td>text label</td><td>AI.</td><td>white text, black outline, line height 2.8% (about 18px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>19.50–20.10s</td><td>text label</td><td>to worry.</td><td>white text, black outline, line height 3.2% (about 20px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>20.00–20.10s</td><td>text label</td><td>100</td><td>blue text, line height 1.1% (about 7px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>20.40–21.30s</td><td>text label</td><td>Youownthelargest</td><td>white text, black outline, line height 3.5% (about 23px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>21.30–21.70s</td><td>text label</td><td>D</td><td>red text, white box, bold, line height 7.8% (about 50px)</td><td>fade in / fade out</td><td>whoosh</td></tr><tr><td>21.40–21.60s</td><td>text label</td><td>library</td><td>white text, black outline, line height 3.9% (about 25px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>22.00–22.70s</td><td>text label</td><td>onEarth</td><td>white text, black outline, line height 3.0% (about 19px)</td><td>hard in</td><td>—</td></tr><tr><td>23.00–24.60s</td><td>text label</td><td>ofhours</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>(bounces / changes colour midway)</td><td>—</td></tr><tr><td>23.40–23.80s</td><td>subtitle</td><td>0</td><td>white text, bold, line height 3.3% (about 21px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>23.50–26.60s</td><td>text label</td><td>HOURS ⏎ MINUTE</td><td>blue text, line height 2.2% (about 14px)</td><td>fade in / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>24.00–26.60s</td><td>text label</td><td>500</td><td>white text, grey outline, line height 5.0% (about 32px)</td><td>fade in (bounces / changes colour midway)</td><td>—</td></tr><tr><td>24.60–25.60s</td><td>text label</td><td>areuploaded</td><td>white text, black outline, keywords highlighted in black, line height 3.0% (about 20px)</td><td>—</td><td>—</td></tr><tr><td>25.80–26.20s</td><td>text label</td><td>single</td><td>white text, black outline, line height 4.2% (about 27px)</td><td>hard in</td><td>ding</td></tr><tr><td>26.40–26.90s</td><td>text label</td><td>minute,</td><td>white text, black outline, line height 3.3% (about 21px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>27.00–27.80s</td><td>text label</td><td>and you useit.to train</td><td>white text, black outline, line height 2.7% (about 18px)</td><td>hard out</td><td>whoosh</td></tr><tr><td>28.00–28.10s</td><td>text label</td><td>your</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / hard out</td><td>whoosh, whoosh</td></tr><tr><td>28.40–29.60s</td><td>text label</td><td>Alneeds</td><td>white text, black outline, keywords highlighted in blue, line height 3.2% (about 21px)</td><td>type-on (bounces / changes colour midway)</td><td>—</td></tr><tr><td>30.00–31.20s</td><td>text label</td><td>tobe personal.</td><td>white text, black outline, keywords highlighted in blue, line height 3.3% (about 21px)</td><td>—</td><td>—</td></tr><tr><td>30.20–31.00s</td><td>styled text</td><td>DNT</td><td>blue text, line height 0.8% (about 5px)</td><td>pop / slide out</td><td>pop</td></tr><tr><td>31.50–32.10s</td><td>subtitle</td><td>DATA</td><td>blue text, keywords highlighted in blue, line height 1.5% (about 10px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>31.50–32.30s</td><td>text label</td><td>you remember.</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.30–32.60s</td><td>text label</td><td>You don&#x27;t</td><td>white text, black outline, line height 3.6% (about 23px)</td><td>hard out</td><td>—</td></tr><tr><td>33.00–33.70s</td><td>text label</td><td>own products.</td><td>white text, black outline, blue box, line height 3.3% (about 21px)</td><td>hard in</td><td>ding, whoosh</td></tr><tr><td>33.50–33.60s</td><td>text label</td><td>日</td><td>blue text, blue outline, keywords highlighted in blue, line height 7.3% (about 47px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>34.00–34.80s</td><td>text label</td><td>You ownpeople&#x27;s</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>fade out</td><td>ding</td></tr><tr><td>35.00–35.80s</td><td>text label</td><td>lives.</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard out</td><td>ding</td></tr><tr><td>35.50–35.60s</td><td>text label</td><td>田</td><td>green text, line height 1.7% (about 11px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>35.90–36.10s</td><td>text label</td><td>You know</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>36.00–36.10s</td><td>text label</td><td>H</td><td>grey text, line height 1.2% (about 8px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>36.50–36.80s</td><td>text label</td><td>aperson</td><td>white text, black outline, line height 2.5% (about 16px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>37.00–37.10s</td><td>text label</td><td>fittil</td><td>grey text, line height 1.7% (about 11px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>37.00–37.30s</td><td>text label</td><td>like</td><td>white text, black outline, line height 3.3% (about 21px)</td><td>hard in</td><td>—</td></tr><tr><td>37.30–37.70s</td><td>text label</td><td>from</td><td>white text, black outline, line height 2.8% (about 18px)</td><td>hard out</td><td>pop</td></tr><tr><td>37.50–37.60s</td><td>text label</td><td>田</td><td>grey text, line height 1.7% (about 11px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>37.50–39.10s</td><td>text label</td><td>2011</td><td>white text, grey outline, keywords highlighted in grey, line height 1.4% (about 9px)</td><td>type-on / fade out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>37.70–38.20s</td><td>text label</td><td>Google</td><td>white text, black outline, line height 4.1% (about 26px)</td><td>hard out</td><td>whoosh</td></tr><tr><td>38.40–39.30s</td><td>text label</td><td>Photos.</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>39.40–39.60s</td><td>text label</td><td>locations</td><td>white text, black outline, keywords highlighted in blue, line height 2.8% (about 18px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>39.50–39.60s</td><td>text label</td><td>DATA</td><td>blue text, line height 1.6% (about 10px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>39.80–40.10s</td><td>text label</td><td>and places</td><td>white text, black outline, line height 3.3% (about 21px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>40.20–40.70s</td><td>text label</td><td>they</td><td>white text, black outline, line height 3.8% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>40.50–40.60s</td><td>text label</td><td>田</td><td>green text, line height 1.9% (about 12px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>40.80–41.10s</td><td>text label</td><td>every</td><td>white text, black outline, line height 3.4% (about 22px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>41.40–41.70s</td><td>text label</td><td>from</td><td>white text, black outline, line height 3.0% (about 19px)</td><td>hard out</td><td>pop</td></tr><tr><td>41.80–42.10s</td><td>text label</td><td>Google</td><td>white text, black outline, line height 4.1% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>42.30–42.90s</td><td>text label</td><td>Maps.</td><td>white text, black outline, line height 3.6% (about 23px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>43.00–44.10s</td><td>text label</td><td>at3AM,</td><td>white text, black outline, line height 3.8% (about 24px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>43.50–43.60s</td><td>text label</td><td>hitb</td><td>white text, line height 1.4% (about 9px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>44.00–44.10s</td><td>text label</td><td>田</td><td>green text, line height 1.9% (about 12px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>44.50–44.60s</td><td>text label</td><td>from</td><td>white text, black outline, line height 3.3% (about 21px)</td><td>—</td><td>—</td></tr><tr><td>44.90–45.10s</td><td>text label</td><td>Gwiry canL-Lsieop</td><td>white text, line height 2.0% (about 13px)</td><td>fade in / hard out</td><td>whoosh</td></tr><tr><td>45.00–45.30s</td><td>text label</td><td>browsing</td><td>white text, black outline, line height 3.9% (about 25px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>45.40–46.20s</td><td>text label</td><td>history.</td><td>white text, black outline, line height 3.9% (about 25px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>46.40–46.60s</td><td>text label</td><td>they</td><td>white text, black outline, line height 4.1% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>47.00–47.10s</td><td>text label</td><td>to,</td><td>white text, black outline, line height 3.6% (about 23px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>47.30–47.70s</td><td>text label</td><td>YouTube</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>pop / hard out</td><td>—</td></tr><tr><td>47.90–48.90s</td><td>text label</td><td>Music.</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>49.00–49.10s</td><td>text label</td><td>DAT</td><td>blue text, keywords highlighted in blue, line height 2.2% (about 14px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>49.00–49.10s</td><td>text label</td><td>JRTIiH!</td><td>grey text, line height 1.4% (about 9px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>49.00–49.20s</td><td>text label</td><td>talk</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>49.20–49.60s</td><td>text label</td><td>from</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard out</td><td>—</td></tr><tr><td>49.40–49.60s</td><td>text label</td><td>Jaotie</td><td>grey text, line height 2.7% (about 17px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>50.00–51.20s</td><td>text label</td><td>Contacts.</td><td>white text, black outline, line height 3.0% (about 20px)</td><td>hard in</td><td>whoosh</td></tr><tr><td>50.50–51.10s</td><td>text label</td><td>田</td><td>green text, green outline, grey box, line height 2.0% (about 13px)</td><td>fade in / fade out</td><td>—</td></tr><tr><td>51.00–51.10s</td><td>text label</td><td>Jamie</td><td>purple text, keywords highlighted in white, line height 4.1% (about 26px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>51.50–51.70s</td><td>text label</td><td>from</td><td>white text, black outline, line height 3.1% (about 20px)</td><td>hard in</td><td>ding</td></tr><tr><td>51.80–52.10s</td><td>text label</td><td>Google</td><td>white text, black outline, line height 4.1% (about 26px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>51.90–53.40s</td><td>subtitle</td><td>Meet</td><td>white text, keywords highlighted in grey, bold, line height 1.9% (about 12px)</td><td>fade in / hard out</td><td>—</td></tr><tr><td>52.00–52.20s</td><td>subtitle</td><td>oe</td><td>white text, line height 2.0% (about 13px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>52.40–52.70s</td><td>text label</td><td>Meet.</td><td>white text, black outline, line height 3.0% (about 19px)</td><td>hard in / fade out</td><td>pop</td></tr></tbody></table>
+</details>
+<table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>0.50s</td><td>text label &quot;GOOGLEAI&quot;</td><td>0.5s into &quot;Goog&quot;, on &quot;goog&quot;</td></tr><tr><td>1.50s</td><td>text label &quot;IS GOOGLE&quot;</td><td>1.5s into &quot;Goog&quot;, on &quot;goog&quot;</td></tr><tr><td>56.00s</td><td>styled text &quot;buymik&quot;</td><td>0.5s before &quot;rallwom&quot;</td></tr><tr><td>58.50s</td><td>text label &quot;Sheets.&quot;</td><td>0.5s into &quot;Sheets&quot;, on &quot;sheets&quot;</td></tr><tr><td>87.50s</td><td>text label &quot;Lisbon!&quot;</td><td>0.0s into &quot;sbon!&quot;, on &quot;sbon&quot;</td></tr><tr><td>87.50s</td><td>styled text &quot;TUESDAY&quot;</td><td>0.0s into &quot;sbon!&quot;</td></tr><tr><td>90.00s</td><td>styled text &quot;1&quot;</td><td>0.4s after &quot;sbon!&quot;</td></tr></tbody></table>
+<p>Remake: burn subtitles and styled text in with <code>packaging/overlays.ass</code> (ffmpeg -vf ass=overlays.ass), or rebuild them from timeline.json in CapCut / Remotion; stickers and GIFs need matching assets (meme / GIF libraries), crops are under packaging/.</p>
+</section>
+<section class='card'><h2>Remake plan</h2>
+<p><b>25 3D render shots + 5 AI video shots → 23 generation units, 24 Seedance 2.5 calls; live action 1 shot → 1 scene, 1 camera setup</b></p>
+<ul>
+<li>The default engine Seedance 2.0（含 Mini / Fast） cannot generate several shots in one call; with it you would generate shot by shot, 30 times. This plan is for Seedance 2.5 (≤30s per call, multi-shot in one call), 24 calls in total</li>
+<li>Grouping: AI shots in the same scene joined by hard cuts are generated in one call; ≤30s per call; consecutive hard cuts inside a unit preferably ≤8s, at most 10s; split at dissolves / fades and scene changes</li>
+<li>Audio: the model can generate action sound effects and ambience along with the picture; voice-over is better done as separate TTS and mixed in, so copy and timing stay editable</li>
+<li>Packaging: the subtitle, text label, styled text on the generated shots is post-production packaging: keep it out of the prompts, erase it from reference frames, and lay it back on from the packaging timeline after generation (assemble --overlays)</li>
+</ul>
+<h3>Generation units</h3>
+<table><thead><tr><th>Unit</th><th>Shots</th><th>Time</th><th>Duration</th><th>Mode</th><th>Continuity</th></tr></thead><tbody><tr><td>G1</td><td>#1</td><td>0.0–2.1s</td><td>2.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 1&#x27;s first frame (shots/shot_001_first.jpg)</td></tr><tr><td>G2</td><td>#2</td><td>2.1–4.8s</td><td>2.7s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 2&#x27;s first frame (shots/shot_002_first.jpg)</td></tr><tr><td>G3</td><td>#3</td><td>4.8–5.2s</td><td>0.4s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 3&#x27;s first frame (shots/shot_003_first.jpg)</td></tr><tr><td>G4</td><td>#4</td><td>5.2–7.0s</td><td>1.7s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 4&#x27;s first frame (shots/shot_004_first.jpg)</td></tr><tr><td>G5</td><td>#5–#6</td><td>7.0–9.8s</td><td>2.8s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 5&#x27;s first frame (shots/shot_005_first.jpg)</td></tr><tr><td>G6</td><td>#7</td><td>9.8–11.6s</td><td>1.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 7&#x27;s first frame (shots/shot_007_first.jpg)</td></tr><tr><td>G7</td><td>#8–#9</td><td>11.6–14.3s</td><td>2.6s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 8&#x27;s first frame (shots/shot_008_first.jpg)</td></tr><tr><td>G8</td><td>#10</td><td>14.3–17.0s</td><td>2.8s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 10&#x27;s first frame (shots/shot_010_first.jpg)</td></tr><tr><td>G9</td><td>#11</td><td>17.0–20.4s</td><td>3.4s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 11&#x27;s first frame (shots/shot_011_first.jpg)</td></tr><tr><td>G10</td><td>#12</td><td>20.4–23.3s</td><td>2.9s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 12&#x27;s first frame (shots/shot_012_first.jpg)</td></tr><tr><td>G11</td><td>#14</td><td>27.2–29.3s</td><td>2.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 14&#x27;s first frame (shots/shot_014_first.jpg)</td></tr><tr><td>G12</td><td>#15</td><td>29.3–64.0s</td><td>34.7s</td><td>long shot, split (2 calls)</td><td>first frame = last frame of G11, continue the action</td></tr><tr><td>G13</td><td>#16</td><td>64.0–74.0s</td><td>10.0s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 16&#x27;s first frame (shots/shot_016_first.jpg)</td></tr><tr><td>G14</td><td>#17–#18</td><td>74.0–79.4s</td><td>5.4s</td><td>multi-shot</td><td>first frame = last frame of G13, continue the action</td></tr><tr><td>G15</td><td>#19–#21</td><td>79.4–83.3s</td><td>3.9s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 19&#x27;s first frame (shots/shot_019_first.jpg)</td></tr><tr><td>G16</td><td>#22</td><td>83.3–85.1s</td><td>1.8s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 22&#x27;s first frame (shots/shot_022_first.jpg)</td></tr><tr><td>G17</td><td>#23</td><td>85.1–89.9s</td><td>4.8s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 23&#x27;s first frame (shots/shot_023_first.jpg)</td></tr><tr><td>G18</td><td>#24</td><td>89.9–96.2s</td><td>6.3s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 24&#x27;s first frame (shots/shot_024_first.jpg)</td></tr><tr><td>G19</td><td>#25–#26</td><td>96.2–99.7s</td><td>3.5s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 25&#x27;s first frame (shots/shot_025_first.jpg)</td></tr><tr><td>G20</td><td>#27–#28</td><td>99.7–104.8s</td><td>5.1s</td><td>multi-shot</td><td>first frame: generate an image matching the composition of source shot 27&#x27;s first frame (shots/shot_027_first.jpg)</td></tr><tr><td>G21</td><td>#29</td><td>104.8–107.1s</td><td>2.3s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 29&#x27;s first frame (shots/shot_029_first.jpg)</td></tr><tr><td>G22</td><td>#30</td><td>107.1–109.3s</td><td>2.2s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 30&#x27;s first frame (shots/shot_030_first.jpg)</td></tr><tr><td>G23</td><td>#31</td><td>109.3–113.4s</td><td>4.1s</td><td>single shot</td><td>first frame: generate an image matching the composition of source shot 31&#x27;s first frame (shots/shot_031_first.jpg)</td></tr></tbody></table>
+<p><b>G1 · 3D render · shots #1 · 2.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 0.0–2.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.1s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Rainy night city; blue Google HQ tower centre frame; newspapers fly in: &#x27;THE DAILY CIRCUIT - GOOGLE AI FAILS&#x27; / &#x27;IS GOOGLE FINISHED?&#x27;. Slow push-in.
+</pre>
+<p><b>G2 · 3D render · shots #2 · 2.7s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 2.1–4.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.7s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Stick-figure man (white round head, brown hair, black suit) in a dark room, purple carpet, night-city window; smug grin, holds a phone. &#x27;But then [Elon Musk] posted&#x27;.
+</pre>
+<p><b>G3 · 3D render · shots #3 · 0.4s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 4.8–5.2s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 0.4s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+0.43s flash frame: same night city, Musk X-post card on top: &#x27;Google will win the AI race in the West.&#x27; Tool over-segmentation of shot 4&#x27;s scene.
+</pre>
+<p><b>G4 · 3D render · shots #4 · 1.7s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 5.2–7.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.7s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Same city; Musk tweet card stays up; sun rises behind the Google tower and rays burst out. &#x27;on X: Google will win the AI race in the West.&#x27;
+</pre>
+<p><b>G5 · 3D render · shots #5, #6 · 2.8s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 7.0–9.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–1.7s): Workshop: pegboard wall of tools over a workbench; big blue 3D &#x27;?&#x27; drops in and spins. &#x27;But how?&#x27;
+Shot 2 (1.7–2.8s): Same workbench; white flash, green TPU chip assembles from flying fragments on the bench. &#x27;First, you need chips.&#x27;
+</pre>
+<p><b>G6 · 3D render · shots #7 · 1.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 9.8–11.6s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.9s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Night exterior, NVIDIA warehouse; queue of white delivery trucks. &#x27;But you don&#x27;t [want to wait] in line for Nvidia to give you GPUs.&#x27;
+</pre>
+<p><b>G7 · 3D render · shots #8, #9 · 2.6s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 11.6–14.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–1.2s): Fast motion-blur truck pass (whoosh transition); stick-figure driver with blue cap in the cab. &#x27;to give you GPUs.&#x27;
+Shot 2 (1.2–2.6s): Google warehouse dock; truck reverses in, robotic arm loads a white server box. &#x27;So you build your own,&#x27;
+</pre>
+<p><b>G8 · 3D render · shots #10 · 2.8s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 14.3–17.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.8s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Lab bench; two robotic arms assemble a TPU chip on a pedestal; wall text &#x27;Tensor Processing Unit&#x27;, big &#x27;TPU&#x27; title. &#x27;the Tensor Processing Unit, the TPU.&#x27;
+</pre>
+<p><b>G9 · 3D render · shots #11 · 3.4s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 17.0–20.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 3.4s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Night-city diorama; giant glowing Gemini orb on a pedestal, YouTube logo, &#x27;DATA&#x27; gauge. &#x27;Now you need data to train your AI.&#x27;
+</pre>
+<p><b>G10 · AI-generated video · shots #12 · 2.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 20.4–23.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.9s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+White classical building with red YouTube play button, red carpet, bookshelf walls = the video library. &#x27;You own the largest video [library] on Earth, YouTube.&#x27;
+</pre>
+<p><b>G11 · 3D render · shots #14 · 2.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 27.2–29.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.1s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Back to the Gemini orb city; video thumbnails fly into the orb. &#x27;and you use it to train AI.&#x27;
+</pre>
+<p><b>G12 · AI-generated video · shots #15 · 34.7s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 29.3–64.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Single shot of 34.7s exceeds the Seedance 2.5 per-call limit of 30s: split into 2 parts at pauses in the action, each part starting from the previous part&#x27;s last frame (S02)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+ONE 34.7s continuous shot: slow orbit/push through the Gemini orb city; stick figure (orange shirt) stands on the central disc as app screens fly in around him - Maps, Meet, Chrome, Password Manager, Drive, Keep, Sheets, Fitbit, Gmail - one per product named. &#x27;But your AI needs to be personal... you own people&#x27;s lives.&#x27;
+</pre>
+<p><b>G13 · 3D render · shots #16 · 10.0s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 64.0–74.0s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Night room; stick figure holds a giant phone showing messages/codes. &#x27;And even if you didn&#x27;t know their password... codes land right in Gmail.&#x27;
+</pre>
+<p><b>G14 · 3D render · shots #17, #18 · 5.4s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 74.0–79.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–3.0s): Globe on a pedestal; row of phones fills in, &#x27;7 / 10&#x27; counter appears. &#x27;you own the world&#x27;s biggest phone platform, Android. Android already runs 7 out of 10 phones on Earth.&#x27;
+Shot 2 (3.0–5.4s): Same globe set; lower row flips to white iPhones. &#x27;And the other 3 phones? iPhone.&#x27;
+</pre>
+<p><b>G15 · 3D render · shots #19, #20, #21 · 3.9s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 79.4–83.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–1.5s): Teal Apple Store room; iPhone character (purple 9:41 lock screen, arms and legs) walks in through the door. &#x27;So this year, [Apple] walks in&#x27;
+Shot 2 (1.5–2.9s): iPhone character at a table picks up the Gemini spark. &#x27;and picks Gemini&#x27;
+Shot 3 (2.9–3.9s): Close on the iPhone; screen shows the Gemini star and &#x27;How can I help? the new Siri.&#x27; &#x27;to power the new Siri.&#x27;
+</pre>
+<p><b>G16 · 3D render · shots #22 · 1.8s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 83.3–85.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 1.8s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Stick figure alone on a blue disc under stars; a ring of Google app icons blooms around him. &#x27;Every dot is connected.&#x27; Diagram-like radial layout, but same 3D world, disc and figure as shots 15/30.
+</pre>
+<p><b>G17 · 3D render · shots #23 · 4.8s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 85.1–89.9s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Desk with corkboard of sticky notes; desk calendar flips 2026 -&gt; 2019 -&gt; 2015 APRIL 14 TUESDAY. &#x27;In theory, you could reconstruct what someone was doing years before AI even existed,&#x27;
+</pre>
+<p><b>G18 · 3D render · shots #24 · 6.3s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 89.9–96.2s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Same desk; laptop with a Google search, sticky note &#x27;Sat, Apr 14&#x27;, miniature town map with route pins. &#x27;which tabs were open in Chrome that day... where they went.&#x27;
+</pre>
+<p><b>G19 · 3D render · shots #25, #26 · 3.5s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 96.2–99.7s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–2.3s): Night city; Gemini orb on a pedestal, a dark silhouette passes. &#x27;And now you release a new class of model called Gemini&#x27;
+Shot 2 (2.3–3.5s): Same orb; title &#x27;GEMINI ARGON&#x27; appears above it, spark lands on the orb. &#x27;Argon.&#x27;
+</pre>
+<p><b>G20 · 3D render · shots #27, #28 · 5.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 99.7–104.8s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1. Hard cuts between shots.
+Shot 1 (0.0–3.7s): Lab; golden chandelier-like quantum computer hangs centre, Google sign on the wall; two stick figures look up at it. &#x27;Also, don&#x27;t forget you have [a] quantum computer lying around in your lab.&#x27;
+Shot 2 (3.7–5.1s): Same lab; camera pushes in on the quantum machine. &#x27;Give it a few years to train on,&#x27;
+</pre>
+<p><b>G21 · AI-generated video · shots #29 · 2.3s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 104.8–107.1s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.3s (very short shots are unstable when generated on their own)</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Race track; FINISH gantry, Google F1 car crosses the line. &#x27;and now you own the AI race.&#x27;
+</pre>
+<p><b>G22 · 3D render · shots #30 · 2.2s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 107.1–109.3s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Generate 4s and trim to 2.2s (very short shots are unstable when generated on their own)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+Stick figure at the centre of a ring of app icons under stars. &#x27;And you own people&#x27;s lives.&#x27;
+</pre>
+<p><b>G23 · 3D render · shots #31 · 4.1s</b></p>
+<ul>
+<li>References: <code>@图片1</code> character reference images (one frontal face + one half-body per character) so the look stays consistent across shots; <code>@视频1</code> source clip 109.3–113.4s: reference for action, camera movement and cutting rhythm (reference only, do not copy the picture)</li>
+<li>Alternative: a 3D project. Have an LLM write a Blender script or a Three.js scene; model the characters / props once and render each shot from its own camera. Best for multiple angles and character consistency, and changing copy or shots is just a code change</li>
+</ul>
+<pre class='prompt'>
+Vertical 9:16; night / low-light ambient, no dedicated fill, soft light (wide lit-to-shadow ramp), cool (daylight / cool-white LED), background clearly blurred (shallow depth of field / portrait mode). Characters follow @图片1. Follow the action, camera movement and cutting rhythm of @视频1.
+YouTube &#x27;Watching&#x27; diagram (figure at the centre of icons), then the figure on a couch with a tablet, takeout on the table. &#x27;Oh, in case you forgot, you are watching the video on YouTube.&#x27; No end card; loops.
+</pre>
+<h3>Shooting scenes</h3>
+<p>Shoot every shot of one scene before moving to the next; within a scene, shoot the wider sizes first and the close-ups last so the lighting is set only once. Leave about 1s of handle at both ends of every take.</p>
+<p><b>S1</b>: shots #13 (3.9s on screen); Red-carpet corridor between tall bookshelves; hanging sign ticks 0 -&gt; 470 -&gt; 500 HOURS / MINUTE. &#x27;Hundreds of hours of video are uploaded every single minute.&#x27;</p>
+<ul>
+<li>Lighting: three-quarter key + fill (standard set-up), frame right, three-quarter front, about 1.6:1 (0.7 stops), neutral (about 5000K)</li>
+<li>Setup medium close-up · moving camera (gimbal / handheld pan) · push-in: shots #13, 3.9s on screen, shoot about 5.9s</li>
+</ul>
+<h3>Real material in the picture (the original files are needed)</h3>
+<p>2 shots, 6.3s (6%) contain real material (screen recordings, screenshots, photos, embedded video); a model cannot stand in for them:</p>
+<ul>
+<li>Shot #13 (00:23.333): live footage, whole frame</li>
+<li>Shot #18 (01:17.000): UI screenshot, part of the frame x19% y42% w66% h24%</li>
+</ul>
+</section>
+<section class='card'><h2>Shot list</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>Length</th><th>Base picture</th><th>Material</th><th>Overlays</th><th>Camera</th><th>Picture</th><th>Remake</th></tr></thead><tbody><tr><td>1</td><td>00:00.000</td><td>2.10s</td><td>3D render 62%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Rainy night city; blue Google HQ tower c…</td><td>AI generation / 3D render · G1</td></tr><tr><td>2</td><td>00:02.100</td><td>2.70s</td><td>3D render 74%</td><td>rendered by the creator</td><td>subtitle, title</td><td>smooth move</td><td>Stick-figure man (white round head, brow…</td><td>AI generation / 3D render · G2</td></tr><tr><td>3</td><td>00:04.800</td><td>0.43s</td><td>3D render 63%</td><td>rendered by the creator</td><td>text, subtitle</td><td>smooth move</td><td>0.43s flash frame: same night city, Musk…</td><td>AI generation / 3D render · G3</td></tr><tr><td>4</td><td>00:05.233</td><td>1.73s</td><td>3D render 60%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Same city; Musk tweet card stays up; sun…</td><td>AI generation / 3D render · G4</td></tr><tr><td>5</td><td>00:06.967</td><td>1.67s</td><td>3D render 64%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Workshop: pegboard wall of tools over a …</td><td>AI generation / 3D render · G5</td></tr><tr><td>6</td><td>00:08.633</td><td>1.13s</td><td>3D render 62%</td><td>rendered by the creator</td><td>—</td><td>smooth move</td><td>Same workbench; white flash, green TPU c…</td><td>AI generation / 3D render · G5</td></tr><tr><td>7</td><td>00:09.767</td><td>1.87s</td><td>3D render 65%</td><td>rendered by the creator</td><td>subtitle, text</td><td>smooth move</td><td>Night exterior, NVIDIA warehouse; queue …</td><td>AI generation / 3D render · G6</td></tr><tr><td>8</td><td>00:11.633</td><td>1.23s</td><td>3D render 64%</td><td>rendered by the creator</td><td>text</td><td>smooth move</td><td>Fast motion-blur truck pass (whoosh tran…</td><td>AI generation / 3D render · G7</td></tr><tr><td>9</td><td>00:12.867</td><td>1.40s</td><td>3D render 71%</td><td>rendered by the creator</td><td>subtitle, text</td><td>smooth move</td><td>Google warehouse dock; truck reverses in…</td><td>AI generation / 3D render · G7</td></tr><tr><td>10</td><td>00:14.267</td><td>2.77s</td><td>3D render 69%</td><td>rendered by the creator</td><td>subtitle, text, styled text</td><td>smooth move</td><td>Lab bench; two robotic arms assemble a T…</td><td>AI generation / 3D render · G8</td></tr><tr><td>11</td><td>00:17.033</td><td>3.37s</td><td>3D render 67%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Night-city diorama; giant glowing Gemini…</td><td>AI generation / 3D render · G9</td></tr><tr><td>12</td><td>00:20.400</td><td>2.93s</td><td>AI-generated video 39%</td><td>AI-generated</td><td>subtitle, text</td><td>smooth move</td><td>White classical building with red YouTub…</td><td>AI generation (first / last frame) · G10</td></tr><tr><td>13</td><td>00:23.333</td><td>3.90s</td><td>live action 45%</td><td>the user&#x27;s real material: live footage</td><td>subtitle, text</td><td>smooth move</td><td>Red-carpet corridor between tall bookshe…</td><td>reshoot · S1</td></tr><tr><td>14</td><td>00:27.233</td><td>2.10s</td><td>3D render 63%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Back to the Gemini orb city; video thumb…</td><td>AI generation / 3D render · G11</td></tr><tr><td>15</td><td>00:29.333</td><td>34.70s</td><td>AI-generated video 36%</td><td>AI-generated</td><td>subtitle, styled text</td><td>smooth move</td><td>ONE 34.7s continuous shot: slow orbit/pu…</td><td>AI generation (first / last frame) · G12</td></tr><tr><td>16</td><td>01:04.033</td><td>10.00s</td><td>3D render 69%</td><td>rendered by the creator</td><td>subtitle, text</td><td>smooth move</td><td>Night room; stick figure holds a giant p…</td><td>AI generation / 3D render · G13</td></tr><tr><td>17</td><td>01:14.033</td><td>2.97s</td><td>3D render 75%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Globe on a pedestal; row of phones fills…</td><td>AI generation / 3D render · G14</td></tr><tr><td>18</td><td>01:17.000</td><td>2.40s</td><td>3D render 65%</td><td>mixed (includes real material): UI screenshot</td><td>subtitle, styled text</td><td>smooth move</td><td>Same globe set; lower row flips to white…</td><td>AI generation / 3D render · G14</td></tr><tr><td>19</td><td>01:19.400</td><td>1.47s</td><td>AI-generated video 36%</td><td>AI-generated</td><td>subtitle</td><td>smooth move</td><td>Teal Apple Store room; iPhone character …</td><td>AI generation (first / last frame) · G15</td></tr><tr><td>20</td><td>01:20.867</td><td>1.47s</td><td>3D render 59%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>iPhone character at a table picks up the…</td><td>AI generation / 3D render · G15</td></tr><tr><td>21</td><td>01:22.333</td><td>1.00s</td><td>3D render 62%</td><td>rendered by the creator</td><td>text, subtitle</td><td>smooth move</td><td>Close on the iPhone; screen shows the Ge…</td><td>AI generation / 3D render · G15</td></tr><tr><td>22</td><td>01:23.333</td><td>1.77s</td><td>3D render 70%</td><td>rendered by the creator</td><td>subtitle, text, title</td><td>smooth move</td><td>Stick figure alone on a blue disc under …</td><td>AI generation / 3D render · G16</td></tr><tr><td>23</td><td>01:25.100</td><td>4.83s</td><td>3D render 60%</td><td>rendered by the creator</td><td>subtitle, text, styled text</td><td>smooth move</td><td>Desk with corkboard of sticky notes; des…</td><td>AI generation / 3D render · G17</td></tr><tr><td>24</td><td>01:29.933</td><td>6.30s</td><td>3D render 60%</td><td>rendered by the creator</td><td>subtitle, styled text</td><td>smooth move</td><td>Same desk; laptop with a Google search, …</td><td>AI generation / 3D render · G18</td></tr><tr><td>25</td><td>01:36.233</td><td>2.30s</td><td>3D render 72%</td><td>rendered by the creator</td><td>subtitle, text, title</td><td>smooth move</td><td>Night city; Gemini orb on a pedestal, a …</td><td>AI generation / 3D render · G19</td></tr><tr><td>26</td><td>01:38.533</td><td>1.20s</td><td>3D render 69%</td><td>rendered by the creator</td><td>text, subtitle, title</td><td>smooth move</td><td>Same orb; title &#x27;GEMINI ARGON&#x27; appears a…</td><td>AI generation / 3D render · G19</td></tr><tr><td>27</td><td>01:39.733</td><td>3.67s</td><td>3D render 64%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Lab; golden chandelier-like quantum comp…</td><td>AI generation / 3D render · G20</td></tr><tr><td>28</td><td>01:43.400</td><td>1.43s</td><td>AI-generated video 36%</td><td>AI-generated</td><td>subtitle</td><td>smooth move</td><td>Same lab; camera pushes in on the quantu…</td><td>AI generation (first / last frame) · G20</td></tr><tr><td>29</td><td>01:44.833</td><td>2.30s</td><td>AI-generated video 43%</td><td>AI-generated</td><td>subtitle, text</td><td>smooth move</td><td>Race track; FINISH gantry, Google F1 car…</td><td>AI generation (first / last frame) · G21</td></tr><tr><td>30</td><td>01:47.133</td><td>2.20s</td><td>3D render 70%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>Stick figure at the centre of a ring of …</td><td>AI generation / 3D render · G22</td></tr><tr><td>31</td><td>01:49.333</td><td>4.07s</td><td>3D render 61%</td><td>rendered by the creator</td><td>subtitle</td><td>smooth move</td><td>YouTube &#x27;Watching&#x27; diagram (figure at th…</td><td>AI generation / 3D render · G23</td></tr></tbody></table>
+</section>
+<section class='card'><h2>Open questions</h2>
+<ul>
+<li>Shot #12 (20.4–23.3s): AI-generated video at only 39% confidence, runner-up live_action</li>
+<li>Shot #13 (23.3–27.2s): Tools say live action, the image review says 3D render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Shot #15 (29.3–64.0s): AI-generated video at only 36% confidence, runner-up live_action</li>
+<li>Shot #19 (79.4–80.9s): AI-generated video at only 36% confidence, runner-up live_action</li>
+<li>Shot #20 (80.9–82.3s): 3D render at only 59% confidence, runner-up ai_video</li>
+<li>Shot #28 (103.4–104.8s): AI-generated video at only 36% confidence, runner-up live_action</li>
+<li>Shot #29 (104.8–107.1s): AI-generated video at only 43% confidence, runner-up live_action</li>
+<li>music source to confirm: leaning stock library music (52%). Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; &quot;original sound - @creator&quot; → uploaded by the creator (for music videos, usually an AI song)</li>
+</ul>
+</section>
+<section class='card'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Evidence, probabilities, text tracks and prompts per shot. Folded by default.</p>
+<details><summary>#1 00:00.000–00:02.100 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 58%, AI-generated video 26%, film / TV footage 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.19, 115 colours, 12% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Rainy night city; blue Google HQ tower centre frame; newspapers fly in: &#x27;THE DAILY CIRCUIT - GOOGLE AI FAILS&#x27; / &#x27;IS GOOGLE FINISHED?&#x27;. Slow push-in.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): said / HED? / Butthen</li>
+<li>Text track (subtitle/middle): Google / e / Goog</li>
+<li>Text track (subtitle/middle): GGLE / IS GOOGLE</li>
+<li>Text track (subtitle/middle): THEDABA CIRCUIT / GOOGLEAI / THEDAILY CIRCUIT</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Rainy night city; blue Google HQ tower centre frame; newspapers fly in: &#x27;THE DAILY CIRCUIT - GOOGLE AI FAILS&#x27; / &#x27;IS GOOGLE FINISHED?&#x27;. Slow push-in.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#2 00:02.100–00:04.800 · 3D render + code / editor overlays (subtitles, title)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 69%, AI-generated video 18%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 3.00s</li>
+<li>Rendered texture: 32% flat colour blocks, 95% of pixels use only 84 colours, 42% axis-aligned edges</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Stick-figure man (white round head, brown hair, black suit) in a dark room, purple carpet, night-city window; smug grin, holds a phone. &#x27;But then [Elon Musk] posted&#x27;.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.7:1 (0.8 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): Musk / posted / onX:&quot;Google / onX:“Google</li>
+<li>Text track (subtitle/middle): Googlewill win the Al race / in theWest. / Google will win the Al race / in the West.</li>
+<li>Text track (subtitle/middle): O20MK / O4M</li>
+<li>Text track (title/top): Elon Musk / X / ElonMusk</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Stick-figure man (white round head, brown hair, black suit) in a dark room, purple carpet, night-city window; smug grin, holds a phone. &#x27;But then [Elon Musk] posted&#x27;.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#3 00:04.800–00:05.233 · 3D render + code / editor overlays (text labels, subtitles)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 59%, AI-generated video 24%, film / TV footage 4%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.15, 99 colours, 11% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>Temporal noise 1.68, 30% of pixels unchanged frame to frame: sensor noise is present, consistent with live action</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: 0.43s flash frame: same night city, Musk X-post card on top: &#x27;Google will win the AI race in the West.&#x27; Tool over-segmentation of shot 4&#x27;s scene.</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): win theAlrace</li>
+<li>Text track (subtitle/middle): BonMusk / Google will win the Alrace</li>
+<li>Text track (text/middle): in the West.</li>
+<li>Text track (subtitle/middle): Googl / e</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: 0.43s flash frame: same night city, Musk X-post card on top: &#x27;Google will win the AI race in the West.&#x27; Tool over-segmentation of shot 4&#x27;s scene.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#4 00:05.233–00:06.967 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 56%, AI-generated video 32%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.24, 152 colours, 4% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.15) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same city; Musk tweet card stays up; sun rises behind the Google tower and rays burst out. &#x27;on X: Google will win the AI race in the West.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): in theWestp / in theWest.</li>
+<li>Text track (subtitle/middle): Elon Musk / Googlewillwin theAlrace / ElonMusk / Googlewill win theAlrace</li>
+<li>Text track (subtitle/middle): in theWest. / intheWest.</li>
+<li>Text track (subtitle/middle): Goog / e / Google / Googl</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Same city; Musk tweet card stays up; sun rises behind the Google tower and rays burst out. &#x27;on X: Google will win the AI race in the West.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#5 00:06.967–00:08.633 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 60%, AI-generated video 30%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.12, 124 colours, 14% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Workshop: pegboard wall of tools over a workbench; big blue 3D &#x27;?&#x27; drops in and spins. &#x27;But how?&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); coloured ambient light (RGB lights / neon); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Buthow? / First, / youneed</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Workshop: pegboard wall of tools over a workbench; big blue 3D &#x27;?&#x27; drops in and spins. &#x27;But how?&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#6 00:08.633–00:09.767 · 3D render</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 58%, AI-generated video 30%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.16, 151 colours, 13% flat blocks</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same workbench; white flash, green TPU chip assembles from flying fragments on the bench. &#x27;First, you need chips.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): chips.</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Same workbench; white flash, green TPU chip assembles from flying fragments on the bench. &#x27;First, you need chips.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#7 00:09.767–00:11.633 · 3D render + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 61%, AI-generated video 29%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.14) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Night exterior, NVIDIA warehouse; queue of white delivery trucks. &#x27;But you don&#x27;t [want to wait] in line for Nvidia to give you GPUs.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame right, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): to wait / forNvidia / to give / you GPUs.</li>
+<li>Text track (text/middle): NVIDIA</li>
+<li>Text track (text/middle): nVIDIA</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Night exterior, NVIDIA warehouse; queue of white delivery trucks. &#x27;But you don&#x27;t [want to wait] in line for Nvidia to give you GPUs.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#8 00:11.633–00:12.867 · 3D render + code / editor overlays (text labels)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 60%, AI-generated video 30%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Fast motion-blur truck pass (whoosh transition); stick-figure driver with blue cap in the cab. &#x27;to give you GPUs.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame right, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): you GPUs.</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Fast motion-blur truck pass (whoosh transition); stick-figure driver with blue cap in the cab. &#x27;to give you GPUs.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#9 00:12.867–00:14.267 · 3D render + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 67%, AI-generated video 23%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.10) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Google warehouse dock; truck reverses in, robotic arm loads a white server box. &#x27;So you build your own,&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): So you build / own,</li>
+<li>Text track (text/middle): G</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Google warehouse dock; truck reverses in, robotic arm loads a white server box. &#x27;So you build your own,&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#10 00:14.267–00:17.033 · 3D render + code / editor overlays (subtitles, text labels, styled text)</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 65%, AI-generated video 25%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Lab bench; two robotic arms assemble a TPU chip on a pedestal; wall text &#x27;Tensor Processing Unit&#x27;, big &#x27;TPU&#x27; title. &#x27;the Tensor Processing Unit, the TPU.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Processing / Unit. / TheTPU. / Nowyou need</li>
+<li>Text track (text/bottom): TPU</li>
+<li>Text track (subtitle/middle): Tensor / Processing</li>
+<li>Text track (subtitle/middle): Processlng / Processing / Unit / TPU</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Lab bench; two robotic arms assemble a TPU chip on a pedestal; wall text &#x27;Tensor Processing Unit&#x27;, big &#x27;TPU&#x27; title. &#x27;the Tensor Processing Unit, the TPU.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#11 00:17.033–00:20.400 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 63%, AI-generated video 23%, film / TV footage 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Night-city diorama; giant glowing Gemini orb on a pedestal, YouTube logo, &#x27;DATA&#x27; gauge. &#x27;Now you need data to train your AI.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); medium-soft</li>
+<li>Text track (subtitle/bottom): to.train / your / Al. / AI.</li>
+<li>Text track (subtitle/middle): DATA / OATA / 100</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Night-city diorama; giant glowing Gemini orb on a pedestal, YouTube logo, &#x27;DATA&#x27; gauge. &#x27;Now you need data to train your AI.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#12 00:20.400–00:23.333 · AI-generated video + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 39%, live action 29%, 3D render 18%（fused_agent）</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.18, 286 colours, 3% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: White classical building with red YouTube play button, red carpet, bookshelf walls = the video library. &#x27;You own the largest video [library] on Earth, YouTube.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Youown thelargest / Youownthelargest / library / on Earth,</li>
+<li>Text track (text/middle): D</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: White classical building with red YouTube play button, red carpet, bookshelf walls = the video library. &#x27;You own the largest video [library] on Earth, YouTube.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#13 00:23.333–00:27.233 · live action + code / editor overlays (subtitles, text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<ul>
+<li>Probabilities: live action 45%, AI-generated video 36%, 3D render 8%（fused_agent）</li>
+<li>⚠️ Disputed: Tools say live action, the image review says 3D render; on the AI / live-action axis the fusion follows the tools (eval-calibrated): check the frames to see whether the review&#x27;s evidence is really visible</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Photographic texture: noise σ=0.43, 270 colours, 4% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Red-carpet corridor between tall bookshelves; hanging sign ticks 0 -&gt; 470 -&gt; 500 HOURS / MINUTE. &#x27;Hundreds of hours of video are uploaded every single minute.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame right, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): ofhours / are uploaded / areuploaded / single</li>
+<li>Text track (subtitle/middle): 0 / HOURS/MINUTE / 260 / 500</li>
+<li>Text track (text/middle): HOURS/MINUTE</li>
+<li>Text track (text/middle): DATA</li>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); only fall back to AI image-to-video (first frame as reference) when a shoot is not possible; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>Video prompt: Red-carpet corridor between tall bookshelves; hanging sign ticks 0 -&gt; 470 -&gt; 500 HOURS / MINUTE. &#x27;Hundreds of hours of video are uploaded every single minute.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#14 00:27.233–00:29.333 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 59%, AI-generated video 26%, film / TV footage 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): DATA</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.18, 293 colours, 22% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Back to the Gemini orb city; video thumbnails fly into the orb. &#x27;and you use it to train AI.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): and you useit.to train / your / AI.</li>
+<li>Text track (text/middle): DATA</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Back to the Gemini orb city; video thumbnails fly into the orb. &#x27;and you use it to train AI.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#15 00:29.333–01:04.033 · AI-generated video + code / editor overlays (subtitles, styled text)</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 36%, live action 28%, 3D render 18%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): DATA, DNT, DAIA, 日, 田, H</li>
+<li>Material: AI-generated</li>
+<li>Motion beats within the shot: 30.10s</li>
+<li>Photographic texture: noise σ=0.24, 306 colours, 15% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: ONE 34.7s continuous shot: slow orbit/push through the Gemini orb city; stick figure (orange shirt) stands on the central disc as app screens fly in around him - Maps, Meet, Chrome, Password Manager, Drive, Keep, Sheets, Fitbit, Gmail - one per product named. &#x27;But your AI needs to be personal... you own people&#x27;s lives.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.4:1 (0.5 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/bottom): Alneeds / to be personal. / tobe personal. / you remember.</li>
+<li>Text track (subtitle/middle): DATA / DNT / DAIA / OATA</li>
+<li>Text track (subtitle/middle): 日 / 田 / H / fittil</li>
+<li>Text track (subtitle/middle): DATA / 201 / DAT / 2011</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: ONE 34.7s continuous shot: slow orbit/push through the Gemini orb city; stick figure (orange shirt) stands on the central disc as app screens fly in around him - Maps, Meet, Chrome, Password Manager, Drive, Keep, Sheets, Fitbit, Gmail - one per product named. &#x27;But your AI needs to be personal... you own people&#x27;s lives.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#16 01:04.033–01:14.033 · 3D render + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_016.jpg" alt="shot_016" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 65%, AI-generated video 21%, film / TV footage 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): OO, Android</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 65.80s, 69.07s, 71.20s</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Night room; stick figure holds a giant phone showing messages/codes. &#x27;And even if you didn&#x27;t know their password... codes land right in Gmail.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 2.1:1 (1.1 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): ifyou didn&#x27;t / password, / worry. / password</li>
+<li>Text track (subtitle/middle): OO / Android</li>
+<li>Text track (text/middle): X</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Night room; stick figure holds a giant phone showing messages/codes. &#x27;And even if you didn&#x27;t know their password... codes land right in Gmail.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#17 01:14.033–01:17.000 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_017.jpg" alt="shot_017" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 70%, AI-generated video 17%, 2D animation 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): AndroidAndroid, Android</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 33% flat colour blocks, 95% of pixels use only 228 colours, 55% axis-aligned edges</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Globe on a pedestal; row of phones fills in, &#x27;7 / 10&#x27; counter appears. &#x27;you own the world&#x27;s biggest phone platform, Android. Android already runs 7 out of 10 phones on Earth.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); medium-soft</li>
+<li>Text track (subtitle/bottom): 7outof10phones / onEarth. / AndroOnEarth.</li>
+<li>Text track (subtitle/middle): 7. / 7 / 7/10 / 7./10</li>
+<li>Text track (subtitle/middle): AndroidAndroid / Android</li>
+<li>Text track (subtitle/middle): Andro / Andr / Android / Androi</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Globe on a pedestal; row of phones fills in, &#x27;7 / 10&#x27; counter appears. &#x27;you own the world&#x27;s biggest phone platform, Android. Android already runs 7 out of 10 phones on Earth.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#18 01:17.000–01:19.400 · 3D render + code / editor overlays (subtitles, styled text); brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_018.jpg" alt="shot_018" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 61%, AI-generated video 28%, 2D animation 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): Android, roid, bid, T10, Android, ndroid</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 6 text items (6 of them small type)</li>
+</ul>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.06) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same globe set; lower row flips to white iPhones. &#x27;And the other 3 phones? iPhone.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): And theother / 3phones? / iPhone.</li>
+<li>Text track (subtitle/middle): Android / roid / bid</li>
+<li>Text track (text/middle): Android</li>
+<li>Text track (subtitle/middle): Aodoid / Android</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender; real material the user must supply: UI screenshot (part of the frame x19% y42% w66% h24%)</li>
+<ul>
+<li>Video prompt: Same globe set; lower row flips to white iPhones. &#x27;And the other 3 phones? iPhone.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#19 01:19.400–01:20.867 · AI-generated video + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_019.jpg" alt="shot_019" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 36%, live action 31%, 3D render 19%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): 9:41</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.24, 218 colours, 4% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Teal Apple Store room; iPhone character (purple 9:41 lock screen, arms and legs) walks in through the door. &#x27;So this year, [Apple] walks in&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): year, / walks / inand picks</li>
+<li>Text track (text/middle): 9:41</li>
+<li>Text track (text/middle): 9:41</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Teal Apple Store room; iPhone character (purple 9:41 lock screen, arms and legs) walks in through the door. &#x27;So this year, [Apple] walks in&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#20 01:20.867–01:22.333 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_020.jpg" alt="shot_020" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 55%, AI-generated video 34%, 2D animation 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): 9:41</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.19, 181 colours, 7% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.45) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: iPhone character at a table picks up the Gemini spark. &#x27;and picks Gemini&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Gemini / topower / thenewSiri.</li>
+<li>Text track (text/middle): 9:41</li>
+<li>Text track (subtitle/middle): 9:41 / Tuesday,January 13</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: iPhone character at a table picks up the Gemini spark. &#x27;and picks Gemini&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#21 01:22.333–01:23.333 · 3D render + code / editor overlays (text labels, subtitles)</summary>
+<img class='sb' src="shots/shot_021.jpg" alt="shot_021" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 58%, AI-generated video 32%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.25, 225 colours, 9% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.06) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Close on the iPhone; screen shows the Gemini star and &#x27;How can I help? the new Siri.&#x27; &#x27;to power the new Siri.&#x27;</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (text/bottom): thenewSiri.</li>
+<li>Text track (text/middle): 9:41</li>
+<li>Text track (subtitle/middle): HowcanIhelp? / How canIhelp?</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Close on the iPhone; screen shows the Gemini star and &#x27;How can I help? the new Siri.&#x27; &#x27;to power the new Siri.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#22 01:23.333–01:25.100 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
+<img class='sb' src="shots/shot_022.jpg" alt="shot_022" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 53%, AI-generated video 17%, code / template render 14%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Stick figure alone on a blue disc under stars; a ring of Google app icons blooms around him. &#x27;Every dot is connected.&#x27; Diagram-like radial layout, but same 3D world, disc and figure as shots 15/30.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): dotis connected. / dot is connected. / In theory,</li>
+<li>Text track (subtitle/middle): CC / APRIL</li>
+<li>Text track (text/middle): fitbit</li>
+<li>Text track (subtitle/middle): ideas: / lear gufar</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Stick figure alone on a blue disc under stars; a ring of Google app icons blooms around him. &#x27;Every dot is connected.&#x27; Diagram-like radial layout, but same 3D world, disc and figure as shots 15/30.</li>
+</ul>
+</ul>
+</details>
+<details><summary>#23 01:25.100–01:29.933 · 3D render + code / editor overlays (subtitles, text labels, styled text)</summary>
+<img class='sb' src="shots/shot_023.jpg" alt="shot_023" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 56%, AI-generated video 33%, 2D animation 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): ideas:, Dikotng, leamguitai, 2023, APRIL, 2021</li>
+<li>Material: rendered by the creator</li>
+<li>Photographic texture: noise σ=0.22, 223 colours, 4% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Desk with corkboard of sticky notes; desk calendar flips 2026 -&gt; 2019 -&gt; 2015 APRIL 14 TUESDAY. &#x27;In theory, you could reconstruct what someone was doing years before AI even existed,&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): In theory, / reconstruct / what / was doing</li>
+<li>Text track (subtitle/middle): ideas: / Dikotng / leamguitai / Lidbon!</li>
+<li>Text track (subtitle/middle): 2023 / APRIL / 2021 / 2019</li>
+<li>Text track (subtitle/middle): 2016 / 2015 / sbon! / bon!</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Desk with corkboard of sticky notes; desk calendar flips 2026 -&gt; 2019 -&gt; 2015 APRIL 14 TUESDAY. &#x27;In theory, you could reconstruct what someone was doing years before AI even existed,&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#24 01:29.933–01:36.233 · 3D render + code / editor overlays (subtitles, styled text)</summary>
+<img class='sb' src="shots/shot_024.jpg" alt="shot_024" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 56%, AI-generated video 28%, film / TV footage 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): Google, eep, Satpr14</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 90.83s, 91.60s, 92.63s, 93.50s</li>
+<li>Photographic texture: noise σ=0.19, 170 colours, 5% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same desk; laptop with a Google search, sticky note &#x27;Sat, Apr 14&#x27;, miniature town map with route pins. &#x27;which tabs were open in Chrome that day... where they went.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): tabs / open / that / ep</li>
+<li>Text track (subtitle/middle): Google / eep / Satpr14</li>
+<li>Text track (subtitle/middle): HOW / Howr to fix a bike chain in 5 mioutes</li>
+<li>Text track (title/top): 26 / 2015 / APRIL / 14</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Same desk; laptop with a Google search, sticky note &#x27;Sat, Apr 14&#x27;, miniature town map with route pins. &#x27;which tabs were open in Chrome that day... where they went.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#25 01:36.233–01:38.533 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
+<img class='sb' src="shots/shot_025.jpg" alt="shot_025" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 67%, AI-generated video 20%, 2D animation 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Rendered texture: 39% flat colour blocks, 95% of pixels use only 109 colours, 37% axis-aligned edges</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Night city; Gemini orb on a pedestal, a dark silhouette passes. &#x27;And now you release a new class of model called Gemini&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): And nowyou release / anew class / ofmodel / called</li>
+<li>Text track (text/middle): ARGON</li>
+<li>Text track (title/top): GEMINI</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Night city; Gemini orb on a pedestal, a dark silhouette passes. &#x27;And now you release a new class of model called Gemini&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#26 01:38.533–01:39.733 · 3D render + code / editor overlays (text labels, subtitles, title)</summary>
+<img class='sb' src="shots/shot_026.jpg" alt="shot_026" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 65%, AI-generated video 25%, 2D animation 2%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same orb; title &#x27;GEMINI ARGON&#x27; appears above it, spark lands on the orb. &#x27;Argon.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right (side light); lighting ratio about 4.9:1 (2.3 stops); medium-soft</li>
+<li>Text track (text/bottom): Argon.</li>
+<li>Text track (text/middle): ARGON</li>
+<li>Text track (subtitle/middle): Googl / e</li>
+<li>Text track (title/top): GEMINI</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Same orb; title &#x27;GEMINI ARGON&#x27; appears above it, spark lands on the orb. &#x27;Argon.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#27 01:39.733–01:43.400 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_027.jpg" alt="shot_027" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 60%, AI-generated video 25%, film / TV footage 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): Googl, e, Google</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 101.73s</li>
+<li>Photographic texture: noise σ=0.21, 295 colours, 4% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Lab; golden chandelier-like quantum computer hangs centre, Google sign on the wall; two stick figures look up at it. &#x27;Also, don&#x27;t forget you have [a] quantum computer lying around in your lab.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): AIso, / you have / computer / lying</li>
+<li>Text track (subtitle/middle): Googl / e / Google / Goog</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Lab; golden chandelier-like quantum computer hangs centre, Google sign on the wall; two stick figures look up at it. &#x27;Also, don&#x27;t forget you have [a] quantum computer lying around in your lab.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#28 01:43.400–01:44.833 · AI-generated video + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_028.jpg" alt="shot_028" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 36%, live action 30%, 3D render 20%（fused_agent）</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.22, 229 colours, 3% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Same lab; camera pushes in on the quantum machine. &#x27;Give it a few years to train on,&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): itafewyears / to train / on,</li>
+<li>Text track (text/middle): Google</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Same lab; camera pushes in on the quantum machine. &#x27;Give it a few years to train on,&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#29 01:44.833–01:47.133 · AI-generated video + code / editor overlays (subtitles, text labels)</summary>
+<img class='sb' src="shots/shot_029.jpg" alt="shot_029" loading="lazy">
+<ul>
+<li>Probabilities: AI-generated video 43%, live action 38%, 3D render 9%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): EINISH, FINISH, FINLSH</li>
+<li>Material: AI-generated</li>
+<li>Photographic texture: noise σ=0.27, 259 colours, 4% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Race track; FINISH gantry, Google F1 car crosses the line. &#x27;and now you own the AI race.&#x27;</li>
+<li>Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): andnowyouowntheAlrace. / andnowyou own theAlrace. / andnowyou own theAl race. / andnowyouown theAlrace.</li>
+<li>Text track (subtitle/middle): EINISH / FINISH / FINLSH</li>
+<li>Text track (text/middle): fitbit</li>
+<li>Remake: Source is AI-generated: use the shot&#x27;s first and last frames for first/last-frame generation to closely match composition and motion; to change the subject, edit the first frame with an image model first</li>
+<ul>
+<li>Video prompt: Race track; FINISH gantry, Google F1 car crosses the line. &#x27;and now you own the AI race.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#30 01:47.133–01:49.333 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_030.jpg" alt="shot_030" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 64%, AI-generated video 21%, code / template render 3%（fused_agent）</li>
+<li>Text on objects in the scene (not subtitles): fitbit, fitbrt</li>
+<li>Material: rendered by the creator</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: Stick figure at the centre of a ring of app icons under stars. &#x27;And you own people&#x27;s lives.&#x27;</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)</li>
+<li>Text track (subtitle/bottom): Andyou own people&#x27;s / And you own people&#x27;s / lives.</li>
+<li>Text track (subtitle/middle): fitbit / fitbrt</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: Stick figure at the centre of a ring of app icons under stars. &#x27;And you own people&#x27;s lives.&#x27;</li>
+</ul>
+</ul>
+</details>
+<details><summary>#31 01:49.333–01:53.400 · 3D render + code / editor overlays (subtitles)</summary>
+<img class='sb' src="shots/shot_031.jpg" alt="shot_031" loading="lazy">
+<ul>
+<li>Probabilities: 3D render 57%, AI-generated video 27%, film / TV footage 3%（fused_agent）</li>
+<li>Material: rendered by the creator</li>
+<li>Motion beats within the shot: 111.40s</li>
+<li>Photographic texture: noise σ=0.18, 254 colours, 15% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (97% of the duration): typical of straight-from-phone footage, generators mostly output 24fps</li>
+<li>[spideyyy-agent review] Same stick-figure character, same sets and props recur identically across shots with stable geometry, no morphing, flicker or deformation; smooth camera move inside the scene; flat cartoon shading with soft shadows. Consistent with a 3D-rendered (Blender-style) animation, not AI video generation; 360p limits fine-detail checks.</li>
+<li>Picture: YouTube &#x27;Watching&#x27; diagram (figure at the centre of icons), then the figure on a couch with a tablet, takeout on the table. &#x27;Oh, in case you forgot, you are watching the video on YouTube.&#x27; No end card; loops.</li>
+<li>Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); hard light (sharp shadow edge)</li>
+<li>Text track (subtitle/bottom): in case / you forgot / you arewatching / you are watching</li>
+<li>Text track (subtitle/middle): ONY / FONY / ONC / OOY</li>
+<li>Text track (subtitle/middle): Ideas: / Diketop / an guator / ideas:</li>
+<li>Remake: 3D render: AI first/last-frame generation gives an approximation; for precise multiple angles, model in 3D and render in Blender</li>
+<ul>
+<li>Video prompt: YouTube &#x27;Watching&#x27; diagram (figure at the centre of icons), then the figure on a couch with a tablet, takeout on the table. &#x27;Oh, in case you forgot, you are watching the video on YouTube.&#x27; No end card; loops.</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>Google</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D relies on the VLM and human review.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; agents read the compact view with <code>rea-video summary</code>.</li>
+</ul>
+</section>
+</main></body></html>

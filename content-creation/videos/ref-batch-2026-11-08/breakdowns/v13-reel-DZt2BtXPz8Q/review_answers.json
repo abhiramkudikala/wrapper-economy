@@ -1,0 +1,327 @@
+{
+ "by": "spideyyy-agent",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-4.73",
+   "label_probs": {
+    "still_motion": 0.5,
+    "ai_video": 0.25,
+    "cg_3d": 0.25
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "First frame is blank white; the statue slides up from below (vertical slide-in), not a camera move on a scene",
+    "Rigid motion only: 94% rigid inliers, local-motion ratio 0.04 - no deformation, flicker or morphing inside the figure, so the picture is a STILL animated in the editor, not true AI video",
+    "Statue is a smooth grey stone-like veiled figure wearing an ornate crown; shading is perfectly smooth with no sensor noise, stone grain or photographic texture - looks AI-generated or 3D-rendered, not a photo of a real statue (to confirm: no source file)",
+    "Second half of the shot swaps to a silver 3D-looking seal/badge with a checkmark and a barcode underneath - a graphic element, hard cut/slide inside the same tool shot"
+   ],
+   "description": "White background. A grey stone statue of a veiled figure wearing a crown slides up from the bottom of frame; on-screen text builds word by word: \"here's the branding secret / no one tells you / The highest-status brands don't chase approval\". Mid-shot the statue is replaced by a silver rosette seal with a checkmark and a barcode below it. Black 4-point starburst shapes sweep in from the corners as a wipe.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Monochrome grey stone statue of a veiled woman wearing an ornate royal crown, classical sculpture, smooth marble, plain white background, centred, medium shot",
+    "video_prompt": "Still image: slow vertical slide-in from below, then a gentle slow zoom-out; hold 4.7s total",
+    "video_prompt_en": "Still image: slow vertical slide-in from below, then a gentle slow zoom-out; hold 4.7s total"
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "4.73-5.80",
+   "label_probs": {
+    "still_motion": 0.55,
+    "code_render": 0.45
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Pure black card - no picture at all, only red text and red 4-point starburst shapes in the corners",
+    "Whole frame moves as one rigid transform (93% inliers per tool) - a designed graphic with a slow zoom, not footage",
+    "Text \"They set standards\" in red, type-on entrance"
+   ],
+   "description": "Black card with large red 4-point starburst shapes in the corners. Red text types on in the centre: \"They set standards\". This is a 1.1s interstitial card, not a scene.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Static graphic card: slow zoom-out, 1.1s",
+    "video_prompt_en": "Static graphic card: slow zoom-out, 1.1s"
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "5.80-8.67",
+   "label_probs": {
+    "still_motion": 0.5,
+    "live_action": 0.3,
+    "cg_3d": 0.2
+   },
+   "image_source": "photo",
+   "evidence": [
+    "The Coca-Cola can photo: the Spencerian \"Coca-Cola\" script logo is spelled correctly with no garbled letters - AI image generators routinely garble trademark script, so a correct logo leans real product photo (leaning, to confirm - recompression could hide other tells)",
+    "Ice cubes show realistic irregular refraction, condensation and highlights; the can has realistic metallic shading",
+    "The photo is presented inside a rounded-rectangle card on a white background and slides in from below - the motion is editor keyframes on a still, not camera footage",
+    "Image is desaturated to near black-and-white to match the reel grade"
+   ],
+   "description": "White background, black starburst wipes at the edges. A rounded-rectangle card in the centre holds a black-and-white photo of a Coca-Cola can surrounded by ice cubes. Text builds above and below the card: \"When a brand is clear about what it believes / who it serves\".",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Still photo in a card: slide-in from below, slow zoom, hold 2.9s",
+    "video_prompt_en": "Still photo in a card: slide-in from below, slow zoom, hold 2.9s"
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "8.67-11.33",
+   "label_probs": {
+    "code_render": 0.7,
+    "still_motion": 0.3
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Pure black card - no picture, only typography and red starburst shapes sweeping across the corners",
+    "Text is flat vector-style with a soft glow, no material texture (6% fine-texture pixels per tool)",
+    "Two lines: white \"and what it refuses to do\" then red \"people respect it more\", fading/popping in word by word"
+   ],
+   "description": "Black card with red 4-point starbursts sweeping the corners. White text \"and what it refuses to do\" appears, then red text \"people respect it more\" pops in below it. Pure kinetic-typography card, 2.7s.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Static graphic card: text pops/fades in word by word, starbursts drift across corners, 2.7s",
+    "video_prompt_en": "Static graphic card: text pops/fades in word by word, starbursts drift across corners, 2.7s"
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "11.33-14.17",
+   "label_probs": {
+    "still_motion": 0.5,
+    "ai_video": 0.3,
+    "cg_3d": 0.2
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "A suited man whose head is wrapped in white bandages/cloth, with a flat graphic eye-and-shushing-finger symbol drawn on the wrap - a surreal concept portrait, not a real person or a real photo setup",
+    "Skin, suit and steepled hands are implausibly smooth and plasticky with no pores, fabric weave or sensor noise; hands are over-smooth (classic AI-image look). No deformation or flicker across frames: rigid motion only, so it is a STILL animated in the editor, not AI video",
+    "First frame shows only the top of the head rising from the bottom - vertical slide-in, then a slow zoom",
+    "To confirm: no source file; AI vs 3D render undecidable from these pixels alone, but the concept (bandaged head + eye symbol) reads as a Midjourney-style AI image"
+   ],
+   "description": "White background. A man in a dark suit and tie with steepled hands; his head is wrapped in white cloth with a black line-art eye and a finger-to-lips \"shush\" symbol drawn on it. The figure slides up from below. Text builds above: \"Constantly trying to please everyone weakens perception\".",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "Surreal portrait of a businessman in a dark suit, head completely wrapped in white bandages, a black line-art eye with a shushing finger drawn on the bandage, steepled hands, plain white background, monochrome, centred medium shot",
+    "video_prompt": "Still image: vertical slide-in from below, slow zoom-out, hold 2.8s",
+    "video_prompt_en": "Still image: vertical slide-in from below, slow zoom-out, hold 2.8s"
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "14.17-16.00",
+   "label_probs": {
+    "code_render": 0.6,
+    "still_motion": 0.4
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Pure black end card: white serif wordmark \"kayn.\" with a small TM, and \"Follow for more branding secrets\" typing on underneath",
+    "Whole frame moves as one rigid transform (100% inliers, 0.02px residual per tool) - a designed graphic with a slow zoom-out, not footage",
+    "No picture, no person, no product - typography only"
+   ],
+   "description": "Black end card. Large white serif wordmark \"kayn.\" with a small TM mark, centred; below it the line \"Follow for more branding secrets\" types on. Slow zoom-out, 1.8s.",
+   "embedded_assets": [],
+   "ai_edits": [],
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Static graphic end card: slow zoom-out, text types on, 1.8s",
+    "video_prompt_en": "Static graphic end card: slow zoom-out, text types on, 1.8s"
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "No real camera work anywhere: every move is editor keyframes on stills/graphics - vertical slide-in from below (shots 1, 3, 5), slow zoom-out on cards (shots 2, 4, 6), starburst wipe transitions between beats.",
+   "gear_guess": "No camera; edited in a mobile/desktop editor (CapCut-style) from AI images + one real product photo + vector text cards."
+  },
+  "lighting": {
+   "lighting_overall": "High-key studio look: pure white backgrounds on the image beats, pure black on the text cards. Soft, even, shadowless light on the figures; no directional key light. Near-monochrome grade throughout."
+  },
+  "grade": {
+   "grade_overall": "Near black-and-white / monochrome, high contrast, cool. Single accent colour only: red (#d31e20 / #ea2527) used for the starbursts and the punchline words (\"They set standards\", \"people respect it more\"). White text with black outline on white cards; red text on black cards."
+  },
+  "editing": {
+   "editing": "6 tool shots in 16.0s = 22.5 cuts/min raw, 2.67s average shot. Real structure is 5 beats + end card, joined by black/red 4-point-starburst wipe transitions, not hard cuts. Inside each beat, text builds word by word (type-on / hard pop) roughly every 0.5-1.0s, so the perceived pace is ~1 text pop per second. Cuts land on voice onsets, not on the music beat (beat-synced: False)."
+  },
+  "format": {
+   "format": "9:16 vertical, 720x1280, 30fps, 16.0s. Instagram reel."
+  }
+ },
+ "cast": {
+  "style": "No real people on camera. Two surreal AI-style figures (crowned veiled statue; bandaged-head suited man) + one real product photo (Coca-Cola can) + pure typography cards. Faceless/monumental visual language: status conveyed by statues, seals, crowns, barcodes - never a face.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Crowned veiled statue",
+    "kind": "AI image / 3D render (leaning AI image)",
+    "look": "Grey stone veiled figure with an ornate crown, monochrome, white background",
+    "role": "Hook visual: the \"highest-status brand\" embodied as a monument",
+    "voice": "Male TTS voice-over throughout (not the character speaking)",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Bandaged-head suited man",
+    "kind": "AI image (leaning)",
+    "look": "Dark suit and tie, steepled hands, head wrapped in white cloth with a black eye-and-shush symbol drawn on it",
+    "role": "The people-pleaser: \"constantly trying to please everyone weakens perception\"",
+    "voice": "Male TTS voice-over",
+    "shots": [
+     "shot_005"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "White void (image beats) / black void (text cards)",
+    "when": "N/A - graphic reel, no time or place",
+    "look": "Monochrome + red accent, starburst wipes",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004",
+     "shot_005",
+     "shot_006"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Silver rosette seal with checkmark + barcode",
+    "note": "Status/approval symbol under the \"don't chase approval\" line - ironic: the seal is the approval they do NOT chase",
+    "shots": [
+     "shot_001"
+    ]
+   },
+   {
+    "name": "Coca-Cola can with ice cubes (real product photo, desaturated)",
+    "note": "The one real-brand proof point: a brand clear about what it believes",
+    "shots": [
+     "shot_003"
+    ]
+   },
+   {
+    "name": "Red 4-point starburst shapes",
+    "note": "Recurring graphic motif: corner starbursts on black cards, sweeping wipe transitions between beats",
+    "shots": [
+     "shot_001",
+     "shot_002",
+     "shot_003",
+     "shot_004"
+    ]
+   },
+   {
+    "name": "kayn. wordmark",
+    "note": "Creator brand: white serif \"kayn.\" + TM on the black end card",
+    "shots": [
+     "shot_006"
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

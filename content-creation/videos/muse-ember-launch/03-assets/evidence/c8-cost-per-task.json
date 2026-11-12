@@ -1,0 +1,21 @@
+{
+  "id": "c8-cost-per-task",
+  "claim_id": "c8",
+  "url": "https://research.meta.ai/blog/muse-ember",
+  "publisher": "Meta Research \u2014 Muse Ember blog",
+  "date": "Published 2026-11-09",
+  "highlight_text": "Cost Per Intelligence Index Task",
+  "bbox": [
+    371.54998779296875,
+    714.6166381835938,
+    144.85003662109375,
+    31.433349609375
+  ],
+  "clip": [
+    0,
+    414.61663818359375,
+    1080,
+    700
+  ],
+  "label": "Cost table: $0.14 per task vs Muse Spark $2.39"
+}
