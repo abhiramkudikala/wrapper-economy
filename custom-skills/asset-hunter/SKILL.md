@@ -90,6 +90,29 @@ Licence rule: **pins are usually reposts — trace the pin to its ORIGINAL sourc
 - Rate-limit rule (still in force): **one Instagram fetch at a time, ≥60s pause between fetches.** The first attempt in this test hit `exceeded the rate-limit ... redirected to the login page` because earlier probes had spent the anonymous quota; after a >5 min pause the page loaded again. If rate-limited: wait 60s+, retry ONCE, then stop — do not hammer, do not use `--cookies` / login (public-only rule).
 - Fallback for photo posts: the browser / igram.world route (needs the live browser). Re-test photo posts after `yt-dlp -U` — a newer yt-dlp may fix them.
 
+## Video clip sourcing — the ladder (2026-11-17 upgrade)
+
+Image sourcing is reliable. Clip sourcing was the weak point, so clips now use one command and a fixed fallback order:
+
+```sh
+tools/fetch-clip.sh <commons|mixkit|coverr|pexels|pixabay|reel> <url-or-query> <out-stem>
+```
+
+It downloads one clip, verifies it with `ffprobe`, prints the manifest JSON on stdout and the licence/credit on stderr. Set `CLIP_OUTDIR` to the video folder. Clips over 200 MB are rejected.
+
+Ladder, in order:
+1. **Wikimedia Commons video** (`commons`) — no key, no watermark, licence and artist in the API response. Best for real events, space, science, machinery. Watch the file size; prefer short clips.
+2. **Mixkit** (`mixkit`) — no key, free commercial licence, no attribution required. Good generic motion and scenery. Scrapes the public preview MP4 from the clip page.
+3. **Coverr** (`coverr`) — free REST API, commercial use, no attribution. Needs `COVERR_API_KEY` in the environment (free key). If the key is missing, the helper says so and stops.
+4. **Pexels** (`pexels`) / **Pixabay** (`pixabay`) — free API tiers, commercial use. Need `PEXELS_API_KEY` / `PIXABAY_API_KEY` in the environment. The helper selects a 1080p-or-better MP4 automatically.
+5. **Platform clip** (`reel`) — `yt-dlp` for a known Instagram reel, YouTube Short, or TikTok. One at a time, at least 60 seconds between Instagram fetches, retry once, then stop. Never use `--cookies` or log in. If rate-limited, wait and report the gap.
+
+Never: paid stock, watermarked previews, footage whose terms forbid reuse, or AI-generated video presented as real footage. Built-in video generation is region-blocked in India for this account and Veo/Runway are unavailable, so real stock is the only route for generated-looking gaps.
+
+Quality gate before the clip enters the manifest: at least 1080px wide and 3 seconds usable, no visible watermark, no burned-in text, under 200 MB. Verify with `ffprobe` (the helper does this). If no clip passes, write a gap entry with what you tried; never leave a beat silent or fake evidence.
+
+Manifest entry uses `"type": "video"` with `source_url`, `publisher`, `license`, `credit`, `width`, `height`, `duration`. Credit goes in the manifest and publish pack only, never on a video frame.
+
 ## Per-beat search
 For each beat/shot in the script, collect 3 candidates, pick the best, flag gaps.
 - Query patterns: `<entity> factory aerial`, `<product> press photo`, `<entity> keynote`, `<place> drone footage`, `<entity> logo svg press kit`.
