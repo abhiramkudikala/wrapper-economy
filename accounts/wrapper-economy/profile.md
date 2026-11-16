@@ -20,6 +20,9 @@
 ## References
 See `references/index.md`. Flagship style references are in `content-creation/references/STYLE-SKILLS.md`: @speedy_devv (AI explainer), Vidiotics (person/company), @she.explained (women's health). Borrow style and grammar only.
 
+## Confirmed accounts
+- Instagram: **@the.wrappereconomy** (Abhiram, 2026-11-17). This account is the active content target.
+- Other handles from the operation docs are unconfirmed. The locked watermark text remains `@thewrapper.economy` until he changes it.
+
 ## Assumptions
-- Handles taken from `content-creation/README.md`; they differ from the root export README and should be confirmed before publishing.
 - Chatterbox as locked TTS and Kokoro as fallback come from `content-creation/voice-test/` and the user's standing instruction.

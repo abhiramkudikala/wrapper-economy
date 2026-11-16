@@ -20,8 +20,13 @@ Dry, terminal-pilled, specific. Tension first, reveal at the end. Numbers over
 adjectives. Fact then implication. One idea per beat.
 
 ## Platforms
-X @WrapperEconomy, LinkedIn "The Wrapper Economy", IG @wrapper.economy, Reddit
+X @WrapperEconomy, LinkedIn "The Wrapper Economy",
+**Instagram @the.wrappereconomy (confirmed by Abhiram 2026-11-17)**, Reddit
 u/WrapperEconomy.
+
+Note: older operation docs list IG as @wrapper.economy and the locked watermark as
+@thewrapper.economy. The handle above is the confirmed one. Watermark text stays
+as locked until Abhiram changes it.
 
 ## Constraints
 Zero budget, free/open-source tools only. Never publish without Abhiram's go.
