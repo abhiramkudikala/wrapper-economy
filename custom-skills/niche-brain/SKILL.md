@@ -14,6 +14,7 @@ The Brain turns "here is my account and here are references I like" into the con
 4. **One clarifying question maximum.** Ask only if the niche is genuinely ambiguous. Otherwise record assumptions in `profile.md` and proceed.
 5. **Zero budget.** yt-dlp, ffmpeg, local Whisper, Firecrawl keyless. No paid API, no secrets in files, no keys in chat.
 6. **Chatterbox is the locked TTS voice**, Kokoro `af_heart` is the fallback. Every video task must also deliver the editable source project beside `final.mp4`.
+7. **Style belongs to the account, not the video.** Never offer a per-video style menu. When onboarding an account, extract its signature style from the reference library (`own-style.md`, `references/STYLE-SKILLS.md`, and the reference breakdowns) and write it into `style-spec.json`. Every later task reads that file and builds in that grammar. If no reference exists, say so and derive from the brief, marking it as an assumption.
 
 ## Flow
 

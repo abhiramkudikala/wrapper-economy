@@ -1,26 +1,49 @@
 {
   "account": "wrapper-economy",
+  "style_source": "content-creation/videos/ref-batch-2026-11-08/own-style.md §3a (v20 @speedy_devv) + §3b for person/company specials",
+  "rule": "This style is owned by the account. Never offer a per-video style choice. Every video for this account uses this grammar unless Abhiram changes the profile.",
   "video": {
     "aspect": "9:16",
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_seconds": "45-60",
-    "backgrounds": "static solid colours only; no animated or shader backdrops",
+    "duration_seconds": "45-90",
+    "backgrounds": "static solid only; black for diagrams, white for evidence; max 5 stage flips per video; movement lives on the diagram layer, never the backdrop",
     "watermark": "@thewrapper.economy",
     "brand_name_on_screen": false,
-    "reveal": "hero never in frame 1; hold the reveal",
-    "b_roll": "real evidence shown full-screen at the exact moment the claim is spoken"
+    "reveal": "hero never in frame 1; first frame is already the hook",
+    "b_roll": "one object per claim, and the object changes state to prove the claim; real evidence rebuilt as readable components, shown at the exact moment spoken"
+  },
+  "hook": {
+    "pattern": "biggest number rolling live (mono bold counter) + shorter on-screen hook line read before heard",
+    "dual_hook": true,
+    "score_before_script": true,
+    "rehook_at_midpoint": true
   },
   "type": {
-    "hero": "Anton / Archivo Black",
-    "captions": "Inter 800, word-synced, max 2 lines",
-    "active_word": "bold keyword + restrained corner-dotted selection box; no flood highlight"
+    "fonts": {
+      "narration": "Inter ExtraBold 800",
+      "data": "JetBrains Mono / IBM Plex Mono Bold",
+      "hero": "Anton / Archivo Black",
+      "connective": "Playfair Display italic"
+    },
+    "roles": "hero 8-19% of frame height; caption 2.8-3.5%; data 2.3-6%; connective 2-3%",
+    "captions": "kinetic, no separate subtitle track, 1-4 words per phrase, top band 15-20%",
+    "active_word": "bold + restrained corner-dotted selection box; never a flood highlight",
+    "accent": "one accent colour per video; loudest treatment rationed to at most two punchlines"
+  },
+  "diagram_grammar": {
+    "word_chips": "one colour per token, curved arcs with thickness equal to importance, legend inside the diagram",
+    "rebuild_per_beat": true,
+    "hero_device": "one 3D hero device per video with an output strip beneath it, built in code, never AI video",
+    "counters": "a rolling counter is a scene, not a decoration",
+    "source_footer": "persistent 1.4% mono footer for the whole act, AI niche only"
   },
   "audio": {
     "voice": "chatterbox (locked default); kokoro af_heart fallback",
     "loudness": "-14 LUFS",
-    "music": "free/licensed beds only; credits in the description, never on frame"
+    "music": "free/licensed beds only; credits in the description, never on frame",
+    "word_timing": "whisper alignment only, never beat-timed"
   },
   "deliverables": {
     "final": "final.mp4",
@@ -37,12 +60,7 @@
     "rule": "a video is not complete until the editable source project is delivered beside final.mp4"
   },
   "palette": {
-    "stage": ["#FFFFFF", "#0B0D10"],
+    "stages": ["#FFFFFF", "#0B0D10"],
     "accent": "#2E6BFF"
-  },
-  "reference_styles": {
-    "ai_explainer": "v20 @speedy_devv",
-    "person_company": "v21 Vidiotics",
-    "womens_health": "@she.explained + @femalebrief"
   }
 }

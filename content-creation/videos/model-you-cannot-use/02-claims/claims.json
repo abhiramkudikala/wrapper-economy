@@ -1,0 +1,29 @@
+{
+  "c1": {
+    "claim": "Claude Fable 5.2 max scores 65 on the Artificial Analysis Intelligence Index v5.0.1, the highest score",
+    "source": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+    "publisher": "Artificial Analysis",
+    "date": "2026-11",
+    "status": "VERIFIED 2026-11-17",
+    "needs_onscreen_evidence": true,
+    "visual": "rebuilt index bar chart"
+  },
+  "c2": {
+    "claim": "Claude Fable 5.2 max costs $26.54 per task on Artificial Analysis, the most expensive model on the chart",
+    "source": "https://artificialanalysis.ai/models/claude-fable-5-2/providers",
+    "publisher": "Artificial Analysis",
+    "date": "2026-11",
+    "status": "VERIFIED 2026-11-17",
+    "needs_onscreen_evidence": true,
+    "visual": "rebuilt cost-per-task chart"
+  },
+  "c3": {
+    "claim": "Gemini 4 Carbon was #1 on the Artificial Analysis Intelligence Index v5 at launch in October 2026, with access limited through the Fairwind program. General availability began 2026-11-10.",
+    "source": "https://venturebeat.com/technology/google-unveils-gemini-4-carbon-retaking-the-worlds-no-1-spot-on-updated-harder-benchmarks-but-access-is-limited",
+    "publisher": "VentureBeat / Google DeepMind model card",
+    "date": "2026-10-29",
+    "status": "VERIFIED 2026-11-17 with time-bound wording mandatory",
+    "needs_onscreen_evidence": true,
+    "visual": "rebuilt access card labelled AT LAUNCH"
+  }
+}

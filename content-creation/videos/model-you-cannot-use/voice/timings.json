@@ -1,0 +1,41 @@
+{
+  "voice": "chatterbox-default",
+  "lines": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "text": "Number one in the world. You cannot use it.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\hook.wav"
+    },
+    {
+      "id": "chart",
+      "start": 3.0,
+      "text": "Every week a new model tops the chart. Then you try to call it. There is a waitlist. Or a price that makes no sense for the task you actually have.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\chart.wav"
+    },
+    {
+      "id": "price",
+      "start": 12.0,
+      "text": "Fable 5.2 scored sixty five on Artificial Analysis. The highest score on the chart. It also cost twenty six dollars and fifty four cents per task at max. The most expensive win on it.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\price.wav"
+    },
+    {
+      "id": "access",
+      "start": 25.0,
+      "text": "Gemini four Carbon was number one too. At launch, access was limited to the Fairwind program. The best model you could actually call was a different model.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\access.wav"
+    },
+    {
+      "id": "point",
+      "start": 38.0,
+      "text": "So the ranking is not the product. Access is the product. Cost per task is the product.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\point.wav"
+    },
+    {
+      "id": "closer",
+      "start": 50.0,
+      "text": "The best model is the one you can call. Everything else is a screenshot.",
+      "file": "C:\\Users\\home\\OneDrive\\Documents\\side hustles\\content automation\\creator office\\wrapper-economy\\content-creation\\videos\\model-you-cannot-use\\voice\\lines\\closer.wav"
+    }
+  ]
+}

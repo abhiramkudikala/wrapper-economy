@@ -44,3 +44,8 @@ node_modules/
 **/manual_frames/
 **/frames1fps/
 **/.hyperframes/
+
+# Local QA frames and copied system fonts
+**/07-qa/*.png
+**/06-build/fonts/
+

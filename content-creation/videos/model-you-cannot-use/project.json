@@ -1,0 +1,16 @@
+{
+  "slug": "model-you-cannot-use",
+  "account": "wrapper-economy",
+  "status": "DRAFT_DELIVERED_NOT_PUBLISHED",
+  "gates": {
+    "gate_a": "APPROVED 2026-11-17, hook 1",
+    "gate_b": "APPROVED 2026-11-17, revised to account signature style (v20 grammar)"
+  },
+  "format": "9:16 1080x1920 30fps, ~58s",
+  "voice": "chatterbox locked; kokoro af_heart fallback; environment not installed on this machine",
+  "deliverables": ["final.mp4", "editable source project", "publish-pack.md"],
+  "assumptions": [
+    "Carbon access claim is time-bounded to launch; general availability began 2026-11-10",
+    "Fable score and cost verified 2026-11-17 against Artificial Analysis"
+  ]
+}
