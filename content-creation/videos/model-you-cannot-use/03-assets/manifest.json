@@ -1,0 +1,46 @@
+[
+  {
+    "id": "a01",
+    "type": "image",
+    "path": "03-assets/evidence/aa-index.png",
+    "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+    "publisher": "Artificial Analysis",
+    "license": "press/fair-use-commentary",
+    "credit": "Source: artificialanalysis.ai, screenshot 2026-11-17",
+    "claim_id": "c1",
+    "notes": "Source capture for the index evidence card. Shown large and legible with a slow push-in; never zoomed as decoration."
+  },
+  {
+    "id": "a02",
+    "type": "image",
+    "path": "03-assets/evidence/aa-providers.png",
+    "source_url": "https://artificialanalysis.ai/models/claude-fable-5-2/providers",
+    "publisher": "Artificial Analysis",
+    "license": "press/fair-use-commentary",
+    "credit": "Source: artificialanalysis.ai, screenshot 2026-11-17",
+    "claim_id": "c2",
+    "notes": "Shows Lowest Cost per Task: Anthropic, $26.54. Evidence for the cost-per-task claim."
+  },
+  {
+    "id": "a03",
+    "type": "image",
+    "path": "03-assets/evidence/carbon-model-card.png",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "publisher": "Google DeepMind",
+    "license": "press/fair-use-commentary",
+    "credit": "Source: deepmind.google, screenshot 2026-11-17",
+    "claim_id": "c3",
+    "notes": "Official model card for Gemini 4 Carbon."
+  },
+  {
+    "id": "a04",
+    "type": "image",
+    "path": "03-assets/evidence/carbon-access.png",
+    "source_url": "https://venturebeat.com/technology/google-unveils-gemini-4-carbon-retaking-the-worlds-no-1-spot-on-updated-harder-benchmarks-but-access-is-limited",
+    "publisher": "VentureBeat",
+    "license": "press/fair-use-commentary",
+    "credit": "Source: VentureBeat, screenshot 2026-11-17",
+    "claim_id": "c3",
+    "notes": "Reports Carbon as #1 on AA Intelligence Index v5 with limited access. Used only with AT LAUNCH time-bounding."
+  }
+]
