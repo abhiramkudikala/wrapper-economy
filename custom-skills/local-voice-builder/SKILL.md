@@ -1,3 +1,8 @@
+---
+name: local-voice-builder
+description: Extract a reproducible voice.md from real writing samples. Use when building or refreshing a brand voice profile.
+---
+
 # Voice Builder
 
 Turns real writing into a **reproducible voice** — a `voice.md` any writer or

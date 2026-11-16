@@ -1,3 +1,8 @@
+---
+name: local-cross-platform-repurposing
+description: Atomize one idea and adapt it natively per platform, never cross-post verbatim. Use when turning one story into posts for X, LinkedIn, Instagram, and Reddit.
+---
+
 # Cross-Platform Repurposing
 
 The single biggest lever for producing sustainably. The principle — and the trap:

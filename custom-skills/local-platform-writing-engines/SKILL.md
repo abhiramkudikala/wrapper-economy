@@ -1,3 +1,8 @@
+---
+name: local-platform-writing-engines
+description: Formula-level writing craft per platform, in our voice. Use when writing native posts for X, LinkedIn, Instagram, or Reddit.
+---
+
 # Platform Writing Engines
 
 Formula-level craft per platform, in our voice. Always: read

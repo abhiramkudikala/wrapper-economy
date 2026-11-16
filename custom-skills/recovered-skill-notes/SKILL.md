@@ -1,3 +1,8 @@
+---
+name: recovered-skill-notes
+description: Archive of earlier local learning that may be unverified or out of date. Use only to find methods worth moving into current skills.
+---
+
 # Recovered skill notes
 
 These files preserve earlier local learning. Some instructions may be unverified

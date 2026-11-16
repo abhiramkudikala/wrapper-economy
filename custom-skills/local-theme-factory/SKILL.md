@@ -1,3 +1,8 @@
+---
+name: local-theme-factory
+description: Build reusable themes for slides, docs, and HTML pages with measured colour and type tokens. Use for artifact themes; video rules win inside video work.
+---
+
 
 
 # Theme Factory Skill

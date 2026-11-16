@@ -1,3 +1,8 @@
+---
+name: local-hook-writer
+description: Write opening lines that open a curiosity, tension, or stakes gap and earn the next beat. Use when a post, script, or caption needs a stronger first line.
+---
+
 # Hook Writer
 
 The hook is the highest-leverage line in any piece. Two ideas run through

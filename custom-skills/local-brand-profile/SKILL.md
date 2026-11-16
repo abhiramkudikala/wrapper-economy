@@ -1,3 +1,8 @@
+---
+name: local-brand-profile
+description: Brand identity and voice foundation that every writing skill reads first. Use before drafting captions, threads, carousels, or calendars to avoid generic AI output.
+---
+
 # Brand Profile
 
 Every other skill reads this before writing a single word, so captions, threads,

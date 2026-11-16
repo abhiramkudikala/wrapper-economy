@@ -1,3 +1,8 @@
+---
+name: local-ui-ux-pro-max
+description: UI and UX design intelligence for web and artifact interfaces. Use for interface design and review; video house rules outrank it inside video work.
+---
+
 
 
 # UI/UX Pro Max — Design Intelligence

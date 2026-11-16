@@ -1,3 +1,8 @@
+---
+name: remotion
+description: Remotion 4.0.541 local skill for code-driven video builds: composition, animation, captions, and rendering, with house video rules. Use when building video in code.
+---
+
 # Remotion (local skill)
 
 > ## House rules outrank this skill (Abhiram's orders — apply to every video build)

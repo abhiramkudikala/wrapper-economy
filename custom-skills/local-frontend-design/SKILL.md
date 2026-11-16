@@ -1,3 +1,8 @@
+---
+name: local-frontend-design
+description: Web and artifact UI design skill for landing pages, dashboards, components, and HTML artifacts. Use for frontend work; video house rules outrank it inside video.
+---
+
 
 
 # Frontend Design

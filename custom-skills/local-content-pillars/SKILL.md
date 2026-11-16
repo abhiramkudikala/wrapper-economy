@@ -1,3 +1,8 @@
+---
+name: local-content-pillars
+description: Define themes you own, not intents or formats. Use when choosing or auditing content pillars for The Wrapper Economy.
+---
+
 # Content Pillars
 
 The single most important idea:

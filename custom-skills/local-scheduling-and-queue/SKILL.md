@@ -1,3 +1,8 @@
+---
+name: local-scheduling-and-queue
+description: Approval-first bridge from finished post to scheduled post: Buffer queues, approval rules, and cadence. Use when scheduling or queueing content.
+---
+
 
 # Scheduling & Queue
 

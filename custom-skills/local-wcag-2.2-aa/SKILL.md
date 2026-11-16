@@ -1,3 +1,8 @@
+---
+name: local-wcag-2.2-aa
+description: WCAG 2.2 Level A and AA accessibility rules and audits for web content. Use when checking or building accessible interfaces.
+---
+
 
 
 # WCAG 2.2 AA Accessibility

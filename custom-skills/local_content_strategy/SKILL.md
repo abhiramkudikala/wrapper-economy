@@ -1,3 +1,8 @@
+---
+name: local_content_strategy
+description: Strategic foundation for The Wrapper Economy feed: pillars, audience, voice, positioning. Read before drafting so every post sounds like one brand. Use when planning content strategy or reviewing the foundation.
+---
+
 # Content strategy
 
 Build the strategic foundation once, then review it quarterly. Every drafting skill reads this foundation before writing a word, so the feed sounds like one brand and not generic AI output.

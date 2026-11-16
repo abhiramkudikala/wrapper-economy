@@ -1,3 +1,8 @@
+---
+name: local-audience-research
+description: Research the audience by jobs-to-be-done and build a language bank from their real words. Use when defining who the content is for or when copy misses the reader.
+---
+
 # Audience Research
 
 Two ideas drive it:

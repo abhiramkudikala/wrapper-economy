@@ -1,3 +1,8 @@
+---
+name: local-content-calendar
+description: Build a sustainable posting rhythm from recurring pillar, format, and slot buckets. Use when planning a week or month of content, or when the calendar is blank.
+---
+
 # Content Calendar
 
 A calendar isn't a blank grid filled by heroics — it's a **sustainable operating

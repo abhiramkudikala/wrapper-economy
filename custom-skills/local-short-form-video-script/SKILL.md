@@ -1,3 +1,8 @@
+---
+name: local-short-form-video-script
+description: Write un-skippable short-form scripts with the silent version first, a strong hook, and a loop. Use for reels and watch-through improvements.
+---
+
 # Short-Form Video Script
 
 The script's only job is to be **un-skippable**. The deciding metric is

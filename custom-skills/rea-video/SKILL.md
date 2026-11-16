@@ -1,3 +1,8 @@
+---
+name: rea-video
+description: Reverse-engineer a reference video shot by shot: filmed versus AI versus code, captions, cuts, audio, and how to remake it in our style. Use when a reference video is shared.
+---
+
 # rea-video: reverse-engineer a video, shot by shot
 
 Use when Abhiram sends a reference video and asks how it was made, whether it is AI, what素材 it uses, or how to remake it in his style. It tells you, per shot, whether the picture was filmed, AI-generated, 3D-rendered or code-rendered, how the captions, cuts and audio were made, and how to remake it.

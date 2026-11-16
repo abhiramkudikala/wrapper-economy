@@ -1,3 +1,8 @@
+---
+name: local-content-writing
+description: Core writing doctrine for every draft: curiosity-gap hooks, dopamine pacing, reveal at the end, platform-native formats, and Abhiram's voice. Use for any content draft.
+---
+
 # Content Writing Skill — The Curiosity Engine
 
 Use this skill for every draft in the content-creation operation. It encodes

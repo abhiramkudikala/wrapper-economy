@@ -1,3 +1,8 @@
+---
+name: local-caption-writer
+description: Write the caption that earns the tap: first line, body, single ask, search terms, three hashtags, plus a lint pass. Use when a reel or carousel needs its text.
+---
+
 
 # Caption Writer
 

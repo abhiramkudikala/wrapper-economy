@@ -1,3 +1,8 @@
+---
+name: local-viral-hooks
+description: Find and score hook formulas that earn the next beat, avoiding dead templates. Use when writing hooks or diagnosing a weak opening.
+---
+
 # Write hooks that earn the next beat
 
 The hook is the highest-leverage line in any piece. Two ideas run through everything.

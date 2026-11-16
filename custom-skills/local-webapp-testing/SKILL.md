@@ -1,3 +1,8 @@
+---
+name: local-webapp-testing
+description: Playwright-based testing of web apps with helper scripts for server lifecycle. Use when testing a web app UI end to end.
+---
+
 # Web Application Testing
 
 *Source: Anthropic's official skill (anthropics/skills, Apache-2.0). Uses native Python Playwright scripts.*

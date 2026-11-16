@@ -1,3 +1,8 @@
+---
+name: local-short-video
+description: Write and produce short-form video: script then build, with the locked caption system, static-solid stages, and real-evidence B-roll. Use for reels and short video production.
+---
+
 # Script and produce short-form video
 
 Two jobs, one skill: write the script, then build the video. The script's only job is to be un-skippable. The deciding metric is watch-through, not likes.
