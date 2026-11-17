@@ -1,0 +1,274 @@
+<?svml using="@hypit/markup@1"?>
+
+<!-- The leaderboard is branding (2026-11-14). First ORIGINAL-content build on
+     Hypit: the kayn. v13 production grammar (monochrome + one red accent,
+     kinetic type, starburst wipes) carrying OUR script and OUR facts.
+     Gate A approved by Abhiram 02:01 IST Nov 14, ~30s. $0, code-rendered only.
+     VO: Kokoro af_heart (Abhiram's explicit go 02:11 IST Nov 14), rendered
+     27.26s / 73 words (~161 wpm); word times from faster-whisper small.
+     Timeline RE-TIMED to the real word times (858f = 28.6s): every beat cuts
+     on its first word's onset, every text window starts on its phrase's
+     first-word onset. DO NOT publish the silent render.
+     Authoring rules applied (from the v13 v2/v3 fixes):
+     - Body 40px, measured with the real Inter 800 font; longest line 494px
+       in a 634px frame, so no line wraps at all. All wraps at word boundaries.
+     - Two text flows never share one frame while their windows overlap;
+       second lines use their own lower frame (text-frame-2).
+     - Bars are a rebuilt code component (PIL, Inter 800), NOT the dense
+       source chart: bars-1 (Fable 65), bars-2 (+Carbon 60, +Opus 59),
+       bars-3 (+Hydrogen 54, green arrow). Static holds, hard cuts tick the
+       numbers in one by one. No settle motion on bars (avoids scale jumps).
+     - Starburst wipe: crisp 4-point star PNG, diagonal sweep over 12f,
+       straddling each cut. Red corner starbursts baked into black-stars.png. -->
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="text" from="@hypit/text@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="typo" from="@hypit/text-fine@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="look" source="./look.svs"/>
+
+  <!-- Spoken narrative (OUR words, Gate A approved). Segments map 1:1 onto
+       the 5 beats. VO is Kokoro af_heart (out/vo_full-kokoro.wav, 27.26s);
+       windows are re-timed to the real faster-whisper word times. -->
+  <script id="story">
+    <hook><HOST>One number decides || which AI looks smartest.</hook>
+    <thesis><HOST>The Intelligence Index. || Nine tests, one score. || That score is the status.</thesis>
+    <proof><HOST>Claude Fable 5.2 sits at 65. || The top. || Gemini Carbon at 60. || That gap is the whole story.</proof>
+    <counter><HOST>But the top score never wins every test. || Hydrogen beats Argon on the index, || and still loses rows to Claude. || On Terminal-Bench, on OSWorld, on science tests.</counter>
+    <close><HOST>The leaderboard is branding. || The product is the proof. || Follow for more.</close>
+  </script>
+
+  <space:Canvas id="canvas" width="720" height="1280"/>
+  <time:Clock id="clock" frame-rate="30"/>
+  <space:Frame id="full" within={canvas.bounds}
+    left="0%" top="0%" right="100%" bottom="100%"/>
+  <!-- White-stage text sits in the top band, ABOVE the picture (bars start
+       at ~33%), so text never sits over an image. Flows are vertically
+       centred in their frame. -->
+  <space:Frame id="text-frame" within={canvas.bounds}
+    left="6%" top="8%" right="94%" bottom="28%"/>
+  <!-- Second line of a two-line phrase, just below the first line. -->
+  <space:Frame id="text-frame-2" within={canvas.bounds}
+    left="6%" top="19%" right="94%" bottom="28%"/>
+  <!-- Black-card / counter numbers text, centred. -->
+  <space:Frame id="text-center" within={canvas.bounds}
+    left="6%" top="35%" right="94%" bottom="65%"/>
+  <!-- Test names under the counter numbers, one frame each so they can
+       accumulate (appear one by one, each staying). -->
+  <space:Frame id="name-1" within={canvas.bounds}
+    left="6%" top="66%" right="94%" bottom="72%"/>
+  <space:Frame id="name-2" within={canvas.bounds}
+    left="6%" top="72%" right="94%" bottom="78%"/>
+  <space:Frame id="name-3" within={canvas.bounds}
+    left="6%" top="78%" right="94%" bottom="84%"/>
+  <!-- End card: two close lines stacked, follow line below. -->
+  <space:Frame id="close-1" within={canvas.bounds}
+    left="6%" top="36%" right="94%" bottom="48%"/>
+  <space:Frame id="close-2" within={canvas.bounds}
+    left="6%" top="50%" right="94%" bottom="62%"/>
+  <space:Frame id="follow-frame" within={canvas.bounds}
+    left="0%" top="66%" right="100%" bottom="74%"/>
+
+  <!-- Local assets only. No generation imports anywhere. VO is the Kokoro
+       af_heart render, padded with silence to the 28.6s timeline. -->
+  <asset:Audio id="vo-audio" src="./assets/vo-kokoro.wav"/>
+  <asset:Image id="white-bg" src="./assets/white.png"/>
+  <asset:Image id="black-bg" src="./assets/black.png"/>
+  <asset:Image id="black-stars" src="./assets/black-stars.png"/>
+  <asset:Image id="bars-1" src="./assets/bars-1.png"/>
+  <asset:Image id="bars-2" src="./assets/bars-2.png"/>
+  <asset:Image id="bars-3" src="./assets/bars-3.png"/>
+  <asset:Image id="starburst-black" src="./assets/starburst-black.png"/>
+  <asset:Font id="inter" src="./assets/fonts/Inter-Variable.woff2" weight="800" style="normal"/>
+
+  <mediaop:Normalize id="vo-media" source={vo-audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+
+  <space:Extent id="still-extent" width="720" height="1280"/>
+  <space:Extent id="star-extent" width="600" height="600"/>
+
+  <!-- 5 beats, 858 frames = 28.6s at 30fps. All durations frame-exact.
+       Beat boundaries cut on the first word's onset (faster-whisper small):
+       hook "One" 0f, thesis "The" 83f, proof "Claude" 223f, counter "But"
+       435f, close "The" 731f. VO ends 811f; close holds to 858f. -->
+  <time:Timeline id="tl" clock={clock} end="close.end">
+    <time:Window id="hook" from="start" for="78f"/>
+    <time:Window id="thesis" from="hook.end" for="135f"/>
+    <time:Window id="proof" from="thesis.end" for="219f"/>
+    <time:Window id="counter" from="proof.end" for="291f"/>
+    <time:Window id="close" from="counter.end" for="135f"/>
+    <!-- Starburst wipes straddle each cut by 6f. -->
+    <time:Window id="wipe1" from="hook.start+72f" for="12f"/>
+    <time:Window id="wipe2" from="thesis.start+129f" for="12f"/>
+    <time:Window id="wipe3" from="proof.start+213f" for="12f"/>
+    <time:Window id="wipe4" from="counter.start+285f" for="12f"/>
+    <!-- Bars tick in on the spoken numbers: Fable 65 at "Claude" (proof
+         start), Carbon 60 + Opus 59 at "Gemini" (+121f), Hydrogen 54 at
+         "That gap" (+173f). -->
+    <time:Window id="bars1" from="proof.start" for="121f"/>
+    <time:Window id="bars2" from="proof.start+121f" for="52f"/>
+    <time:Window id="bars3" from="proof.start+173f" for="46f"/>
+    <!-- Text cues, re-timed to real word onsets (frames = seconds x 30).
+         Hook: "One" 0f, "which" 27f. Thesis: "The" 83f, "Nine" 128f,
+         "that" 172f. Proof: "Claude" 223f, "sits" 266f, "Gemini" 334f,
+         "at" 356f, "That" 386f. Counter: "But" 435f, "wins" 467f,
+         "Hydrogen" 513f, "on" 554f, numbers at "and still" 575f,
+         "On" (Terminal-Bench) 634f, "on" (OSWorld) 664f, "on" (Science)
+         692f. Close: "The" 731f, "The" (product) 781f, "Follow" 825f. -->
+    <time:Window id="h1" from="hook.start+0f" for="78f"/>
+    <time:Window id="h2" from="hook.start+27f" for="51f"/>
+    <time:Window id="th1" from="thesis.start+5f" for="45f"/>
+    <time:Window id="th2" from="thesis.start+50f" for="44f"/>
+    <time:Window id="th3" from="thesis.start+94f" for="41f"/>
+    <time:Window id="p1a" from="proof.start+10f" for="111f"/>
+    <time:Window id="p1b" from="proof.start+53f" for="68f"/>
+    <time:Window id="p2a" from="proof.start+121f" for="52f"/>
+    <time:Window id="p2b" from="proof.start+143f" for="30f"/>
+    <time:Window id="p3" from="proof.start+173f" for="46f"/>
+    <time:Window id="c1a" from="counter.start+3f" for="78f"/>
+    <time:Window id="c1b" from="counter.start+35f" for="46f"/>
+    <time:Window id="c2a" from="counter.start+81f" for="62f"/>
+    <time:Window id="c2b" from="counter.start+122f" for="21f"/>
+    <time:Window id="numbers" from="counter.start+143f" for="148f"/>
+    <time:Window id="n1" from="counter.start+202f" for="89f"/>
+    <time:Window id="n2" from="counter.start+232f" for="59f"/>
+    <time:Window id="n3" from="counter.start+260f" for="31f"/>
+    <time:Window id="e1" from="close.start+8f" for="127f"/>
+    <time:Window id="e2" from="close.start+58f" for="77f"/>
+    <time:Window id="e3" from="close.start+102f" for="33f"/>
+  </time:Timeline>
+
+  <!-- Starburst wipe: crisp 4-point star sweeping diagonally from
+       bottom-left (off-frame) to top-right (off-frame) over 12f. -->
+  <visual:Motion id="sweep">
+    <visual:Pose at="start" x="-500" y="500" scale="1.1" opacity="1" easing="ease-in-out"/>
+    <visual:Pose at="end" x="500" y="-500" scale="1.1" opacity="1"/>
+  </visual:Motion>
+
+  <visual:Track id="picture" timeline={tl.timeline}>
+    <visual:Clip id="hook" image={white-bg} extent={still-extent}
+      during={tl.hook} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="thesis" image={black-stars} extent={still-extent}
+      during={tl.thesis} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="bars1" image={bars-1} extent={still-extent}
+      during={tl.bars1} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="bars2" image={bars-2} extent={still-extent}
+      during={tl.bars2} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="bars3" image={bars-3} extent={still-extent}
+      during={tl.bars3} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="counter" image={white-bg} extent={still-extent}
+      during={tl.counter} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="close" image={black-bg} extent={still-extent}
+      during={tl.close} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="wipe1" image={starburst-black} extent={star-extent}
+      during={tl.wipe1} frame={full} z="10" fit="contain" motion={sweep}/>
+    <visual:Clip id="wipe2" image={starburst-black} extent={star-extent}
+      during={tl.wipe2} frame={full} z="10" fit="contain" motion={sweep}/>
+    <visual:Clip id="wipe3" image={starburst-black} extent={star-extent}
+      during={tl.wipe3} frame={full} z="10" fit="contain" motion={sweep}/>
+    <visual:Clip id="wipe4" image={starburst-black} extent={star-extent}
+      during={tl.wipe4} frame={full} z="10" fit="contain" motion={sweep}/>
+  </visual:Track>
+
+  <audio:Track id="mix" timeline={tl.timeline}>
+    <audio:Clip id="vo-source" source={vo-media.media} during={tl.window}/>
+  </audio:Track>
+
+  <!-- Text. Fill colours: monochrome + red punchlines only. -->
+  <typo:Style id="ink-black" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="ink-white" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+  <typo:Style id="ink-red" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <typo:Style id="ink-red-numbers" recipe={look.text.numbers} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <typo:Style id="ink-black-names" recipe={look.text.names} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="follow" recipe={look.text.follow} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+
+  <typo:Flow id="h1" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.h1}>One number decides</typo:Flow>
+  <typo:Flow id="h2" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.h2}>which AI looks smartest.</typo:Flow>
+  <typo:Flow id="th1" timeline={tl.timeline} within={text-center} style={ink-red}
+    z="20" align="center" during={tl.th1}>The Intelligence Index.</typo:Flow>
+  <typo:Flow id="th2" timeline={tl.timeline} within={text-center} style={ink-red}
+    z="20" align="center" during={tl.th2}>Nine tests, one score.</typo:Flow>
+  <typo:Flow id="th3" timeline={tl.timeline} within={text-center} style={ink-red}
+    z="20" align="center" during={tl.th3}>That score is the status.</typo:Flow>
+  <typo:Flow id="p1a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.p1a}>Claude Fable 5.2</typo:Flow>
+  <typo:Flow id="p1b" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.p1b}>sits at 65.</typo:Flow>
+  <typo:Flow id="p2a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.p2a}>Gemini Carbon</typo:Flow>
+  <typo:Flow id="p2b" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.p2b}>at 60.</typo:Flow>
+  <typo:Flow id="p3" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.p3}>That gap is the whole story.</typo:Flow>
+  <typo:Flow id="c1a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.c1a}>But the top score never</typo:Flow>
+  <typo:Flow id="c1b" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.c1b}>wins every test.</typo:Flow>
+  <typo:Flow id="c2a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.c2a}>Hydrogen beats Argon</typo:Flow>
+  <typo:Flow id="c2b" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.c2b}>on the index,</typo:Flow>
+  <typo:Flow id="numbers" timeline={tl.timeline} within={text-center} style={ink-red-numbers}
+    z="20" align="center" during={tl.numbers}>Claude 63.9 vs Hydrogen 57.0</typo:Flow>
+  <typo:Flow id="n1" timeline={tl.timeline} within={name-1} style={ink-black-names}
+    z="20" align="center" during={tl.n1}>Terminal-Bench.</typo:Flow>
+  <typo:Flow id="n2" timeline={tl.timeline} within={name-2} style={ink-black-names}
+    z="20" align="center" during={tl.n2}>OSWorld.</typo:Flow>
+  <typo:Flow id="n3" timeline={tl.timeline} within={name-3} style={ink-black-names}
+    z="20" align="center" during={tl.n3}>Science tests.</typo:Flow>
+  <typo:Flow id="e1" timeline={tl.timeline} within={close-1} style={ink-white}
+    z="20" align="center" block-align="center" during={tl.e1}>The leaderboard is branding.</typo:Flow>
+  <typo:Flow id="e2" timeline={tl.timeline} within={close-2} style={ink-white}
+    z="20" align="center" block-align="center" during={tl.e2}>The product is the proof.</typo:Flow>
+  <typo:Flow id="e3" timeline={tl.timeline} within={follow-frame} style={follow}
+    z="20" align="center" during={tl.e3}>Follow for more.</typo:Flow>
+
+  <film:Film id="main" canvas={canvas.canvas} timeline={tl.timeline}
+    appearance={look.film.main}>
+    <film:Track source={picture.visual}/>
+    <film:Track source={mix.audio}/>
+    <film:Track source={h1.visual}/>
+    <film:Track source={h2.visual}/>
+    <film:Track source={th1.visual}/>
+    <film:Track source={th2.visual}/>
+    <film:Track source={th3.visual}/>
+    <film:Track source={p1a.visual}/>
+    <film:Track source={p1b.visual}/>
+    <film:Track source={p2a.visual}/>
+    <film:Track source={p2b.visual}/>
+    <film:Track source={p3.visual}/>
+    <film:Track source={c1a.visual}/>
+    <film:Track source={c1b.visual}/>
+    <film:Track source={c2a.visual}/>
+    <film:Track source={c2b.visual}/>
+    <film:Track source={numbers.visual}/>
+    <film:Track source={n1.visual}/>
+    <film:Track source={n2.visual}/>
+    <film:Track source={n3.visual}/>
+    <film:Track source={e1.visual}/>
+    <film:Track source={e2.visual}/>
+    <film:Track source={e3.visual}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={tl.timeline}/>
+</svml>

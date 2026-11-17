@@ -15,7 +15,10 @@
 - **Hook patterns:** contrast, scale, contradiction, ticking number, stakes question. Never name or show the hero in frame 1.
 - **Five questions every post orbits:** how intelligence gets better; what it takes to run it; who makes money; who controls it; what happens when it is cheap and widespread.
 - **Credibility bar:** benchmarks from Artificial Analysis; best-of posts cover four cuts (best quality, best cheap, best closed, best open). Every number maps to a verified claim.
-- **Audio:** Chatterbox locked default voice, Kokoro af_heart fallback. Every video ships with editable source files.
+- **Audio:** Kokoro af_heart is the working voice since 2026-11-16.
+  Chatterbox was deleted on 2026-11-17 on Abhiram's order. Do not
+  reinstall it, and do not use Coqui XTTS or Piper as the default. Every
+  video ships with editable source files.
 
 ## References
 See `references/index.md`. Flagship style references are in `content-creation/references/STYLE-SKILLS.md`: @speedy_devv (AI explainer), Vidiotics (person/company), @she.explained (women's health). Borrow style and grammar only.
@@ -25,4 +28,7 @@ See `references/index.md`. Flagship style references are in `content-creation/re
 - Other handles from the operation docs are unconfirmed. The locked watermark text remains `@thewrapper.economy` until he changes it.
 
 ## Assumptions
-- Chatterbox as locked TTS and Kokoro as fallback come from `content-creation/voice-test/` and the user's standing instruction.
+- Voice was Kokoro af_heart as fallback with Chatterbox locked when this
+  profile was generated (2026-11-16). That changed on 2026-11-17: Abhiram
+  ordered Chatterbox deleted, so Kokoro af_heart is now the working voice.
+  The Audio line above carries the current rule.

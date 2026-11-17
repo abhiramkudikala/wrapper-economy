@@ -18,5 +18,8 @@ Pick by task, not by habit. Load the first matching row.
 | Scheduling / queue | local-scheduling-and-queue |
 
 ## Audio and editable deliverables (all video tasks)
-- **TTS:** Chatterbox is the locked default voice. Kokoro `af_heart` is the fallback. Do not substitute another voice without asking. Abhiram voices finals himself when he chooses; Chatterbox/Kokoro are the placehold voices for drafts.
+- **Audio:** Kokoro af_heart is the working voice since 2026-11-16.
+  Chatterbox was deleted on 2026-11-17 on Abhiram's order; do not
+  reinstall it. Abhiram voices finals himself when he chooses; Kokoro is
+  the placeholder voice for drafts.
 - **Editable files:** every video delivers the source project beside `final.mp4`: raw thoughts, script, hooks, claims JSON, asset manifest, storyboard JSON, the Remotion/HyperFrames build project, and the publish pack. A video without its editable files is not complete.

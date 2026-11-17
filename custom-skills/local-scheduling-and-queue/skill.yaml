@@ -1,6 +1,6 @@
 name: local_scheduling_and_queue
 title: Local scheduling and queue
-description: Bridge finished Wrapper Economy content into the schedulers — Buffer (X + LinkedIn, Abhiram's personal accounts). Reddit parked; Instagram uploads are Abhiram's own — never queue either. Validates against platform rules, pins timezone, and schedules NOTHING without Abhiram's explicit approval.
+description: Bridge finished Wrapper Economy content into the schedulers, Buffer for X, LinkedIn, and Instagram reels plus the Instagram native scheduler where it works, and schedule nothing without Abhiram explicit approval.
 category: Communication
 include_in_prompt: true
 availability:
@@ -8,17 +8,21 @@ availability:
   needs_speech: false
 skill_improvement:
   managed: true
+  status: active
   needs_review: false
   evidence_handles:
-  - MEMORY.md:content-creation-operation:tier-1 breaking-news exception revoked 2026-09-29
-  - message:assistant-msg-ace19b69-9e9c-0599-71a0-6a0ad8a401b2
-  - load_evidence:skill_inventory:local_scheduling_and_queue:3c5dd6f40b52e8710b4983f985bd62b84d24f2fcb09e0efa6370433af7b5b33a
+  - load_evidence:skill_inventory:local_scheduling_and_queue:0e5b3d58de875bb8b244b5d1e1bac5ba70bb3f45078d864b96fe06dc47060a3a
+  - MEMORY.md:content-creation-operation:linkedin-one-post-daily-2026-11-11
+  - MEMORY.md:content-creation-operation:instagram-native-scheduler-preferred-2026-11-11
+  - MEMORY.md:content-creation-operation:four-platforms-reddit-added-2026-11-11
+  - ALIGNMENT_SYNTHESIS.md:instagram-native-scheduling-403-blocked-2026-11-12
+  - ~/workspace/custom-skills/local-content-calendar/SKILL.md
+  - ~/workspace/custom-skills/local-cross-platform-repurposing/SKILL.md
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Scheduling-related runs queue nothing without Abhiram's explicit approval across the window, and the stale one-post-per-day cadence and tier-1 exception language do not reappear in any run output.
+    success_criterion: Scheduling runs follow the new rules across the window, LinkedIn once daily at 10:00 IST, Instagram native tried with a plain 403 fallback to Buffer, Reddit never queued without a setup, scheduling runs follow this skill over local_content_calendar on LinkedIn cadence and over the Reddit parked lines on queue status, and the stale two per day LinkedIn, Reddit parked, and Instagram never queue lines do not reappear in any run output.
     window_days: 21
-  rationale: Two staleness defects in local_scheduling_and_queue contradict Abhiram's standing rules. First, the skill.yaml description (the discovery line the model sees in the skill list) still says 'except tier-1 breaking news, which may go immediately with a report to him', but he revoked the tier-1 exception on 2026-09-29 (MEMORY.md) and the SKILL.md body was already corrected then; the Oct 14 Gemini 4 Argon tier-1 draft correctly awaited his go/no-go (message:assistant-msg-ace19b69-9e9c-0599-71a0-6a0ad8a401b2) instead of queueing. Second, the Cadence section says 'ONE post per day per platform' and points at WEEKLY_PLAN.md, while the standing 2x2 operating rule since 2026-09-30 is two posts per day (9:00 AM flagship + 8:00 PM signal) under CONTENT_CALENDAR.md. Both are fixed here.
-  review_after: 2026-11-05T00:51:00.119727+00:00
-  reviewed_at: 2026-10-15T00:51:00.119727+00:00
-  run_id: sirun_5b5a8ce55d7243959ae12cd4c42c1cce
-  status: active
+  rationale: 'Consolidation was reviewed first and rejected again: the 12 active learned skills are pipeline stages or complementary design skills with no mergeable pair without losing a distinct method, as the 2026-10-31 audit already found, and the design cluster is complementary by design. The three needs_review design skills were read and are sound and current, carrying the November 10 video house rules scope notes. The 120 terminal tool failures carry no error detail and no reusable pattern, and the deterministic handoff suppression hypotheses were already rejected on 2026-10-31 as policy, not skill evidence, with no new transcript evidence to reopen them. The one measured, skill-addressable defect is staleness in local_scheduling_and_queue: its description and body still say LinkedIn runs twice a day, Reddit is parked, and Instagram is never queued by Muse, contradicting his November 11 orders and the November 12 native scheduler 403 for the Jensen future video. Its prior measurement window expired 2026-11-05, so re-proposing it is allowed, and local_cross_platform_repurposing with review_after 2026-11-21 was left untouched even though it shares the stale Reddit parked line, because one proposal per finding is the rule. Repair for the conflict verdict: the proposed skill now carries an explicit precedence line stating it supersedes local_content_calendar on LinkedIn cadence and supersedes the Reddit parked lines in local_content_calendar and local_cross_platform_repurposing for queue status only, without changing calendar planning ownership or authorizing Reddit repurposing outputs.'
+  reviewed_at: 2026-11-15T10:14:41.334860+00:00
+  review_after: 2026-12-06T10:14:41.334860+00:00
+  run_id: sirun_1b83a97908bc45e49c10c8b2ee020f53

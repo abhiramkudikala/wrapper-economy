@@ -1,0 +1,29 @@
+<?svml using="@hypit/recipe@1"?>
+
+<sheet version="1">
+  film.main { background: #000000; }
+
+  /* v4 (2026-11-14): two-size hierarchy, measured with the real Inter 800
+     font (fontTools, instantiated wght 800). Frame is 634px wide (6%-94%).
+     - small: 34px — t3a "When a brand is clear about" (source: 34px), 467px.
+     - emphasis-74: 74px — t1b "no one tells you" (source: 90px; 90px is
+       698px and wraps, 74px is 574px and is the source's own low-end
+       emphasis size). - emphasis-60: 60px — t2 "They set standards."
+       (source: 68px; 68px is 674px and wraps, 60px is 595px) and t5b
+       "weakens perception" (source: 62px; 62px is 625px, 9px margin, too
+       tight; 60px is 605px). - emphasis-51: 51px — t3b "who it" (source:
+       51px, 153px) and t4b "people respect it more" (51px, 565px; 62px
+       would be 687px and wrap). - wordmark: 180px, weight 700 — Liberation
+       Serif Bold (see SVML font asset). Source wordmark is a Didone serif
+       (~166-180px); no Didone is installed, Liberation Serif Bold is the
+       closest installed serif (narrowest bold serif, cap height ~118px
+       matches the source's ~120px; DejaVu Serif Bold is 539px wide and
+       much chunkier). Body stays 40px; follow stays 34px. */
+  text.subtitle { size: 40; weight: 800; }
+  text.small { size: 34; weight: 800; }
+  text.emphasis-74 { size: 74; weight: 800; }
+  text.emphasis-60 { size: 60; weight: 800; }
+  text.emphasis-51 { size: 51; weight: 800; }
+  text.wordmark { size: 180; weight: 700; }
+  text.follow { size: 34; weight: 800; }
+</sheet>

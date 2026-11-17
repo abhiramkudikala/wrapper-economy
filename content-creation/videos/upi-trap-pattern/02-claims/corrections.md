@@ -1,0 +1,8 @@
+# Corrections — UPI trap Reel 1 (claim-verifier, 16 Nov 2026)
+Gate A script was approved with these corrections baked in. One NEW error found at claim-verification (c12) needs a one-word fix before rendering.
+
+1. **c12 CONTRADICTED — "raised tariffs 12 to 25% last year" is wrong on the date.** The Jio hike was July 2024 (announced 27 Jun 2024, effective 3 Jul 2024). From Nov 2026 that is ~28 months ago, not "last year". The 12-25% range is verified. Fix: "raised tariffs 12 to 25% in July 2024" (or "two years ago"). Needs Abhiram's go on the one-word fix; do NOT render the line as written.
+2. **c10 PARTLY — Jio "April 2017, the bill arrived" omits the Summer Surprise caveat.** Jio Prime (₹99 + ₹303/month) did start 1 Apr 2017, but Jio announced Summer Surprise on 31 Mar 2017 (3 months free on a ₹303+ recharge), softening the start. Headline is true; the caveat is a footnote, not a beat.
+3. **c2 PARTLY — "Zero charges for six years" compresses the timeline.** The anchor is zero MDR since Jan 2020 (≈6y8m to Sep 2026), not from the 2016 launch. Defensible as spoken; the storyboard does not print a date range for it.
+4. **c14 — "4.3 billion euros" is the original 2018 fine.** The final confirmed amount is €4.125bn (Sep 2022 appeal cut, confirmed Jul 2026). The script's figure is the original fine and is correct as stated.
+5. **Hold-the-reveal conflict (B1).** The Gate A evidence note puts the three logos on one frame in beat 1, but the permanent rule bars any logo/wordmark in frame 1. Resolution in the storyboard: frame 1 is a "FREE" tease with no logos; each logo lands exactly on its spoken word ("UPI" / "Jio" / "Android"), so all three are on screen by the end of beat 1 without any of them opening the video.

@@ -1,0 +1,382 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "number",
+  "start": 0.2,
+  "end": 0.44
+ },
+ {
+  "word": "decides",
+  "start": 0.44,
+  "end": 0.9
+ },
+ {
+  "word": "which",
+  "start": 0.9,
+  "end": 1.16
+ },
+ {
+  "word": "AI",
+  "start": 1.16,
+  "end": 1.48
+ },
+ {
+  "word": "looks",
+  "start": 1.48,
+  "end": 1.88
+ },
+ {
+  "word": "smartest.",
+  "start": 1.88,
+  "end": 2.28
+ },
+ {
+  "word": "The",
+  "start": 2.78,
+  "end": 2.88
+ },
+ {
+  "word": "Intelligence",
+  "start": 2.88,
+  "end": 3.32
+ },
+ {
+  "word": "Index.",
+  "start": 3.32,
+  "end": 3.66
+ },
+ {
+  "word": "Nine",
+  "start": 4.28,
+  "end": 4.48
+ },
+ {
+  "word": "tests,",
+  "start": 4.48,
+  "end": 4.82
+ },
+ {
+  "word": "one",
+  "start": 5.04,
+  "end": 5.18
+ },
+ {
+  "word": "score,",
+  "start": 5.18,
+  "end": 5.5
+ },
+ {
+  "word": "that",
+  "start": 5.72,
+  "end": 5.86
+ },
+ {
+  "word": "score",
+  "start": 5.86,
+  "end": 6.16
+ },
+ {
+  "word": "is",
+  "start": 6.16,
+  "end": 6.34
+ },
+ {
+  "word": "the",
+  "start": 6.34,
+  "end": 6.48
+ },
+ {
+  "word": "status.",
+  "start": 6.48,
+  "end": 6.78
+ },
+ {
+  "word": "Claude",
+  "start": 7.44,
+  "end": 7.76
+ },
+ {
+  "word": "Fable",
+  "start": 7.76,
+  "end": 8.0
+ },
+ {
+  "word": "5",
+  "start": 8.0,
+  "end": 8.4
+ },
+ {
+  "word": ".2",
+  "start": 8.4,
+  "end": 8.88
+ },
+ {
+  "word": "sits",
+  "start": 8.88,
+  "end": 9.04
+ },
+ {
+  "word": "at",
+  "start": 9.04,
+  "end": 9.24
+ },
+ {
+  "word": "65.",
+  "start": 9.24,
+  "end": 9.62
+ },
+ {
+  "word": "The",
+  "start": 10.26,
+  "end": 10.34
+ },
+ {
+  "word": "top,",
+  "start": 10.34,
+  "end": 10.58
+ },
+ {
+  "word": "Gemini",
+  "start": 11.12,
+  "end": 11.52
+ },
+ {
+  "word": "Carbon",
+  "start": 11.52,
+  "end": 11.86
+ },
+ {
+  "word": "at",
+  "start": 11.86,
+  "end": 12.08
+ },
+ {
+  "word": "60.",
+  "start": 12.08,
+  "end": 12.42
+ },
+ {
+  "word": "That",
+  "start": 12.86,
+  "end": 13.0
+ },
+ {
+  "word": "gap",
+  "start": 13.0,
+  "end": 13.22
+ },
+ {
+  "word": "is",
+  "start": 13.22,
+  "end": 13.4
+ },
+ {
+  "word": "the",
+  "start": 13.4,
+  "end": 13.5
+ },
+ {
+  "word": "whole",
+  "start": 13.5,
+  "end": 13.68
+ },
+ {
+  "word": "story.",
+  "start": 13.68,
+  "end": 14.1
+ },
+ {
+  "word": "But",
+  "start": 14.5,
+  "end": 14.62
+ },
+ {
+  "word": "the",
+  "start": 14.62,
+  "end": 14.74
+ },
+ {
+  "word": "top",
+  "start": 14.74,
+  "end": 14.96
+ },
+ {
+  "word": "score",
+  "start": 14.96,
+  "end": 15.28
+ },
+ {
+  "word": "never",
+  "start": 15.28,
+  "end": 15.56
+ },
+ {
+  "word": "wins",
+  "start": 15.56,
+  "end": 15.86
+ },
+ {
+  "word": "every",
+  "start": 15.86,
+  "end": 16.18
+ },
+ {
+  "word": "test.",
+  "start": 16.18,
+  "end": 16.52
+ },
+ {
+  "word": "Hydrogen",
+  "start": 17.1,
+  "end": 17.54
+ },
+ {
+  "word": "beats",
+  "start": 17.54,
+  "end": 17.86
+ },
+ {
+  "word": "Argonne",
+  "start": 17.86,
+  "end": 18.46
+ },
+ {
+  "word": "on",
+  "start": 18.46,
+  "end": 18.52
+ },
+ {
+  "word": "the",
+  "start": 18.52,
+  "end": 18.64
+ },
+ {
+  "word": "index",
+  "start": 18.64,
+  "end": 18.96
+ },
+ {
+  "word": "and",
+  "start": 18.96,
+  "end": 19.18
+ },
+ {
+  "word": "still",
+  "start": 19.18,
+  "end": 19.44
+ },
+ {
+  "word": "loses",
+  "start": 19.44,
+  "end": 19.8
+ },
+ {
+  "word": "Rose",
+  "start": 19.8,
+  "end": 20.14
+ },
+ {
+  "word": "to",
+  "start": 20.14,
+  "end": 20.38
+ },
+ {
+  "word": "Claude.",
+  "start": 20.38,
+  "end": 20.82
+ },
+ {
+  "word": "On",
+  "start": 21.14,
+  "end": 21.32
+ },
+ {
+  "word": "Terminal",
+  "start": 21.32,
+  "end": 21.7
+ },
+ {
+  "word": "Bench,",
+  "start": 21.7,
+  "end": 22.06
+ },
+ {
+  "word": "on",
+  "start": 22.14,
+  "end": 22.22
+ },
+ {
+  "word": "OS",
+  "start": 22.22,
+  "end": 22.62
+ },
+ {
+  "word": "World,",
+  "start": 22.62,
+  "end": 22.86
+ },
+ {
+  "word": "on",
+  "start": 23.06,
+  "end": 23.14
+ },
+ {
+  "word": "Science",
+  "start": 23.14,
+  "end": 23.48
+ },
+ {
+  "word": "Tests.",
+  "start": 23.48,
+  "end": 23.94
+ },
+ {
+  "word": "The",
+  "start": 24.38,
+  "end": 24.5
+ },
+ {
+  "word": "leaderboard",
+  "start": 24.5,
+  "end": 24.96
+ },
+ {
+  "word": "is",
+  "start": 24.96,
+  "end": 25.14
+ },
+ {
+  "word": "branding.",
+  "start": 25.14,
+  "end": 25.48
+ },
+ {
+  "word": "The",
+  "start": 26.02,
+  "end": 26.12
+ },
+ {
+  "word": "product",
+  "start": 26.12,
+  "end": 26.44
+ },
+ {
+  "word": "is",
+  "start": 26.44,
+  "end": 26.7
+ },
+ {
+  "word": "the",
+  "start": 26.7,
+  "end": 26.84
+ },
+ {
+  "word": "proof.",
+  "start": 26.84,
+  "end": 27.02
+ }
+]

@@ -1,0 +1,19 @@
+[0.0-1.8] The whole world is stuck in line for chips.
+[2.4-5.3] The richest man alive refused to wait, two-year wait.
+[6.2-9.5] TSMC three-nanometer lines are booked through 2027.
+[10.1-13.7] The two-nanometer lines, 2028, every tech giant
+[13.7-14.5] in the same queue.
+[15.1-16.8] Musk looked at the line and said no,
+[17.1-18.8] so he's building his own chip factory,
+[19.2-21.2] not to sell, just for his own companies.
+[21.8-23.0] Tesla, SpaceX.
+[23.8-25.7] XAI, two and a half miles long,
+[25.7-28.1] 10 times the size of giga-Texas,
+[28.4-30.0] up to $119 billion.
+[30.9-33.0] Musk calls it the largest building on Earth.
+[33.5-35.8] The goal, 100,000 wafers a month.
+[36.4-39.7] About what TSMC entire two-nanometer line makes today,
+[40.1-43.4] a line it took TSMC nearly 40 years to be able to build.
+[43.9-45.1] Everyone else waits in line.
+[45.7-47.6] Musk builds a world where he never has to.
+LANG: en prob: 1

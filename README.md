@@ -1,115 +1,125 @@
-# The Wrapper Economy — Content Operation Export
+# The Wrapper Economy, Content Operation Repo
 
-This is the full working copy of Abhiram's AI content operation ("The Wrapper Economy"),
-exported from Muse's workspace so it can be run independently in VS Code with
-OpenCode (or any coding agent) if Muse is unavailable or its system is rebuilt.
+Private repo. Owner: Abhiram. Content manager: Musebot (this agent, or any AI
+coding agent working from this repo).
 
-**Brand:** The Wrapper Economy — AI, explained from underneath. The models, the chips,
-the money. One video a day, plus fast-update carousels, LinkedIn daily, and a
-weekly YouTube documentary.
+This repo is the whole content operation for **The Wrapper Economy**: AI
+explained from underneath. The models, the chips, the money, what actually
+powers it. It also holds the planned multi-account studio and the Sakhi
+women's-health brand channel. Everything in it runs on free and open-source
+tools only. No paid tool, API, or subscription is required to build, QA, or
+publish from this repo.
 
-**Accounts:** Instagram @thewrapper.economy · X AbhiAbhyyy559 · LinkedIn Abhiram Kudikala
+## Start here with any AI coding agent
 
----
+Clone the repo, then paste this one line as the brief:
 
-## How to use this with OpenCode (VS Code)
+```
+You are the content manager for The Wrapper Economy. Read AGENT-GUIDE.md,
+then the account profile in accounts/wrapper-economy/ and the style profile
+in styles/ for the account you are building for, then the skills in
+custom-skills/ that the guide names. Do not build anything before Gate A.
+Do not guess facts, numbers, or Abhiram's answers.
+```
 
-1. Clone this repo and open the folder in VS Code.
-2. Install the OpenCode extension (or run `opencode` in the terminal).
-3. Point OpenCode at the rules first. Tell it:
-   - "Read `content-creation/README.md` for the operation brief and writing doctrine."
-   - "Read the skill files in `custom-skills/` before doing any content work."
-   - "Follow the permanent rules in `content-creation/WORKFLOW.md` and the Gate A / Gate B process."
-4. For a new video, OpenCode should: pick the skill first (`video-pipeline` for news/tech,
-   `explainer-video` for concepts, `cinecode` for long YouTube, `local-short-video` for reels),
-   then research from primary sources, write the script for Gate A approval, build the
-   visual track, render the voiceover, mix to -14 LUFS, and run the QA gate.
-5. For a fast-update carousel, OpenCode should: use the UPDATES template in
-   `content-creation/carousels/templates/updates/` (Python + HTML/CSS + Playwright Firefox),
-   fill `post.json`, render the slides, and deliver the caption.
+That is the whole onboarding. The guide carries the pipeline, the locked
+rules, and the open questions. The account profiles carry the niche,
+audience, and skill routing per account. The style profiles carry the look
+and voice per account. The skills carry the craft.
 
-**Do not skip the rules.** The skills carry the permanent rules: no em dashes in any
-audience-visible text, Gate A script approval before any build, real media first with
-credit, sources on screen for leak videos, one locked caption system, hide counts on
-every Instagram post, and zero budget (free and open-source tools only).
+## What lives here
 
----
-
-## What is in this export
-
-| Folder | What it is |
+| Path | What it is |
 |---|---|
-| `content-creation/README.md` | The operation brief: 13 pillars, 5 core questions, writing doctrine, voice, zero budget, hardware limits. Start here. |
-| `content-creation/WORKFLOW.md` | The build pipeline: script, verify, Gate A, assets, design, storyboard, Gate B, build, QA. |
-| `content-creation/STRUCTURE.md` | How the content-creation folder is organised. |
-| `content-creation/videos/` | One folder per video: `00-raw/` (research), `01-script/` (Gate A script), `02-claims/` (verified claims), `03-assets/` (real media + manifest), `06-remotion/` (Remotion source), `07-qa/` (QA reports). The finished `final.mp4` files are NOT included (too large); they are rebuilt from the source here. |
-| `content-creation/carousels/` | Carousel templates (`templates/updates/`, `templates/explainer/`, `templates/roundup/`) and built carousels. UPDATES is the approved template. |
-| `content-creation/linkedin/` | The Tharun Naik style guide and the 10-day queue (text-only; media rule: exact image only). |
-| `content-creation/references/` | Breakdown reports for the 50 reference reels that taught the style. The reference video files are NOT included; each report lists the source URL to re-download. |
-| `content-creation/buffer-queue/` | The Instagram Buffer queue (19:00 IST daily). |
-| `content-creation/content-calendar/` | The weekly content calendar image and mapping. |
-| `content-creation/brand/` | Brand assets (profile picture, logo). |
-| `content-creation/voice-test/` | Voice comparison work (Chatterbox default is the locked voice; Kokoro af_heart is the fallback). |
-| `custom-skills/` | The playbooks. Read the SKILL.md of the skill you need before starting that kind of work. |
+| `AGENT-GUIDE.md` | The full how-to-make-a-video guide. Read this first. |
+| `accounts/` | Per-account profiles: niche, audience, voice, skill routing. `accounts/registry.md` lists the accounts; `accounts/wrapper-economy/` is the active account. A new account starts from `accounts/_template/`. |
+| `styles/wrapper-economy.md` | Style profile for the main account, @thewrapper.economy. |
+| `styles/sakhi.md` | Style profile for the Sakhi brand channel (planned, separate account). |
+| `styles/studio.md` | Style profile for the planned multi-account studio. |
+| `custom-skills/` | The skill library. Video stack, Instagram skills, content skills. |
+| `content-creation/videos/` | One folder per finished video, same layout every time. |
+| `content-creation/videos/IDEAS-BANK.md` | The live video ideas bank, queued to done. |
+| `content-creation/videos/FEEDBACK-LOG.md` | Every feedback Abhiram gave and the rule it became. |
+| `content-creation/references/` | Reference reels he sent, plus breakdowns of each. |
+| `content-creation/README.md` | The standing brand brief (pillars, 5 questions, house rules). |
+| `content-creation/WORKFLOW.md` | His operating doctrine, thought to publish. |
+| `content-creation/STRUCTURE.md` | Full structure map of the operation. |
+| `content-creation/POSTING-PLAN-wrapper-economy.md` | The posting plan and the Buffer queue. |
+| `content-creation/own-style.md` | The house style distilled from all references. |
+| `VIDEOS-INDEX.md` | Index of every video project: status, duration, voice, style note. |
+| `SKILLS-INDEX.md` | Index of skills and when to use each. |
 
-## Key skills (in `custom-skills/`)
+## Pipeline at a glance
 
-| Skill | Use it for |
-|---|---|
-| `local-content-writing` | Every draft: hooks, pacing, platform-native formats, Abhiram's voice. |
-| `local-viral-hooks` | Opening lines that earn the next beat. |
-| `local-caption-writer` | Captions for Instagram, LinkedIn, X. |
-| `local-short-video` | Short-form reel scripts and the production pipeline. |
-| `video-pipeline` | News/tech story videos (photos + evidence). |
-| `explainer-video` | Concept explainers (flat-vector, diagram-first). |
-| `cinecode` | Long-form documentary / YouTube (10+ min). |
-| `video-design-system` | The design system: fonts, colours, caption grammar, watermark, loudness. |
-| `video-qa-gate` | The QA gate every finished video must pass. |
-| `local-content-calendar` | The posting rhythm and weekly rotation. |
-| `local-cross-platform-repurposing` | One idea, many platform-native posts. |
-| `local-scheduling-and-queue` | Buffer scheduling (X + LinkedIn; Instagram via native scheduler or cron). |
-| `womens-health-explainer` | The Sakhi brand channel (women's health). |
-| `storyboard-builder`, `raw-to-script` | Script and storyboard craft. |
+1. **Research.** Verify every fact against a primary or official source.
+   Unverified means labelled "reportedly" or dropped. Never invent a number.
+2. **Gate A, script approval.** The script comes from Abhiram's own thought.
+   Short, just what the video targets. He marks changes, the script is
+   redone from his feedback. Nothing is built before he approves the exact
+   script.
+3. **Gate B, storyboard approval.** Storyboard plus visuals approved before
+   the build. Every beat names its one visual and its evidence.
+4. **Build.** Remotion (React) for publishable videos. Hypit for reference
+   ingest and code-rendered template builds. Kokoro af_heart voice.
+   Word timings from faster-whisper. Final mix -14 LUFS, true peak below
+   -1.0 dBTP.
+5. **QA gate.** Transcript against the locked script, black and frozen
+   frame checks, sync frame checks, loudness. At most 2 fix loops after the
+   full render, then deliver with remaining issues listed.
+6. **Publish pack.** Caption, hashtags, pinned sources comment, thumbnail.
+   Nothing is scheduled or published without his go.
+7. **Schedule.** Buffer, 19:00 IST daily, one video a day. Buffer free caps
+   at 10 scheduled posts per channel, so top the queue up as slots free.
 
----
+The full version, with commands, file layout, and every locked rule, is in
+`AGENT-GUIDE.md`.
 
-## What was left out (and how to get it back)
+## Setup (free tools only)
 
-- **Finished videos (`final.mp4`) and voiceover audio.** Too large for git. They are rebuilt
-  from the source in each video folder (Remotion + Chatterbox/Kokoro). The 26 canonical
-  videos were delivered to Abhiram as attachments on 2026-11-11.
-- **Reference reel video files.** Re-download from the Instagram URLs in each breakdown report.
-- **Large QA frame dumps, stills, and render intermediates.** Regenerated by the QA scripts.
-- **High-resolution source images over 2 MB.** The manifests in each video folder list the
-  source URL and licence for every image, so they can be re-downloaded.
-- **API keys, passwords, and credentials.** Never in this repo. Buffer, Instagram, and Canva
-  are connected through Muse's secure vault; in OpenCode, set them up the same way (never
-  paste a key into a file or chat).
+- **Node.js v24** and **pnpm** (verified in this operation: Node v24.22.1,
+  pnpm 10.33.4, npm 10.9.4). npm global installs land in
+  `~/.npm-global/bin`, which is not on the default PATH. Export
+  `PATH="$HOME/.npm-global/bin:$PATH"` before invoking global CLIs.
+- **Remotion 4.0.541 + GSAP**, the renderer for published videos. Run
+  `pnpm install` inside each `06-remotion/` project before rendering;
+  `node_modules/` is gitignored and not in the repo.
+- **Kokoro TTS, voice af_heart**, the working voice. Local, free,
+  `~/kokoroenv` with kokoro_onnx. Chatterbox was deleted on 2026-11-17 on
+  Abhiram's order. Do not reinstall it.
+- **faster-whisper** for word timings, in `~/whispenv` (tiny model for
+  voice notes, small model for video word timings, `word_timestamps=True`).
+  If model download fails, unset the malformed proxy vars:
+  `env -u no_proxy -u NO_PROXY -u NODE_USE_ENV_PROXY HF_HUB_DISABLE_XET=1`.
+- **ffmpeg 8.1.2 + ffprobe** on PATH, for loudness, frame checks, and
+  contact sheets.
+- **Hypit 0.3.2** (`npm install --global @hypit/hypit@0.3.2`), code-rendered
+  mode only. No HypiHub, no signup, no paid generation.
+- **Chrome headless shell**, manually installed at
+  `~/.remotion/chrome-headless-shell/`. Remotion's own downloader stalls
+  in this sandbox.
+- **TMPDIR:** set `TMPDIR=$HOME/workspace/.hyperframes-tmp` on every render.
+  `/tmp` is full.
+- **Buffer** (free plan) for scheduling. No paid scheduler is required.
+  SocialPilot is the recorded pick for the future studio only, and it is a
+  paid tool, so it is not part of this setup. See `styles/studio.md`.
 
----
+## The rules that never bend
 
-## Permanent rules (the short list — the skills have the full text)
+- Zero budget. Free and open-source tools only.
+- No em dashes in any text the audience sees. Use commas, full stops, or
+  restructure the sentence.
+- Scripts come from Abhiram's thoughts, never invented.
+- Approval before scheduling everything: topic, exact text, visual.
+- Evidence on screen at the exact moment the claim is spoken.
+- One locked caption system everywhere. Static minimal backgrounds only.
+- Hold the reveal: no hero, wordmark, name, or answer in frame 1.
+- No brand name inside any video.
+- Delivered videos are not rebuilt for minor feedback. Feedback becomes a
+  rule for future videos, unless the storyboard is completely wrong.
 
-1. **No em dashes** in any text the audience sees. Use commas or full stops.
-2. **Gate A:** script first, from Abhiram's thoughts. Nothing built before he approves the script.
-3. **Gate B:** storyboard and visuals approved before the full build.
-4. **Real media first, with credit.** Generate an image only as the last resort.
-5. **Leak videos show the source on screen** (outlet + date, leaker handle) at the moment of the claim.
-6. **One locked caption system** everywhere. Do not redesign it.
-7. **Hide counts** on every Instagram post (share count via connector; like/view counts in the app).
-8. **Zero budget.** Free and open-source tools only. No paid APIs or subscriptions.
-9. **Fast updates are carousels, not reels.** Facts and media from the official announcement.
-10. **Approval before scheduling anything.** Topic, exact text, and visual all need his go-ahead.
-11. **Never present an assistant draft as his words.** Label assistant drafts clearly.
-12. **Benchmarks come from Artificial Analysis** (artificialanalysis.ai, X @ArtificialAnlys).
-13. **Best-of posts cover four cuts:** best quality, best cheap, best closed source, best open source.
+## Status notes
 
----
-
-## Export info
-
-- Exported: 2026-11-13 from Muse's workspace (`~/workspace/content-creation/` + `~/workspace/custom-skills/`).
-- Size: ~318 MB, 3,497 files. The full operation on disk is ~11 GB; the rest is finished
-  videos and render intermediates, excluded per the list above.
-- This export is a snapshot. The live operation continues in Muse; keep this repo in sync
-  when the rules or skills change.
+- The Instagram queue runs at 19:00 IST daily via Buffer. The 365-day
+  challenge (365 videos in 365 days) started Tue Nov 10, 2026.
+- The Sakhi channel and the studio are planned, not yet running. Their
+  profiles say so plainly, with the decisions still open.

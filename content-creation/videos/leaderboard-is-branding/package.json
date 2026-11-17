@@ -1,0 +1,7 @@
+{
+  "name": "leaderboard-is-branding",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "hypit": { "project": true }
+}

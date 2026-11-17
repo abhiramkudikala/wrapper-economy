@@ -1,0 +1,179 @@
+<?svml using="@hypit/markup@1"?>
+
+<!-- TEST CLONE of reference reel-DZt2BtXPz8Q (v13, "kayn." branding reel).
+     STRUCTURE ONLY. The reference's topic, hook and script are the original
+     creator's content; they are reproduced here ONLY to verify that Hypit can
+     rebuild the structure (timing, captions, layout, motion) in code-rendered
+     mode. This file is a test artifact in hypit-test/ and is NEVER published,
+     posted, scheduled or queued. The reusable template derived from it strips
+     the reference's words, images and wordmark and takes OUR script (Gate A)
+     as input. See productions/v13-clone/TEMPLATE.md.
+     Cost: $0. No generation call exists in this file: no seedance, no gpt-image,
+     no fishaudio. All media is local (extracted stills + reference audio). -->
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="text" from="@hypit/text@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="typo" from="@hypit/text-fine@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="look" source="./look.svs"/>
+
+  <!-- Spoken narrative (reference's own words, test only). Segments map 1:1
+       onto the 6 shots. Word times verified by faster-whisper small against
+       the reference audio: references/v13/transcript.json (52 words). -->
+  <script id="story">
+    <hook><HOST>Here's the branding secret no one tells you. || The highest status brands don't chase approval.</hook>
+    <thesis><HOST>They set standards.</thesis>
+    <proof1><HOST>When a brand is clear about what it believes, || who it serves, and what it refuses to do,</proof1>
+    <proof2><HOST>people respect it more.</proof2>
+    <counter><HOST>Constantly trying to please everyone || weakens perception.</counter>
+    <endcard><HOST>Follow for more branding secrets.</endcard>
+  </script>
+
+  <space:Canvas id="canvas" width="720" height="1280"/>
+  <time:Clock id="clock" frame-rate="30"/>
+  <space:Frame id="full" within={canvas.bounds}
+    left="0%" top="0%" right="100%" bottom="100%"/>
+  <space:Frame id="text-frame" within={canvas.bounds}
+    left="6%" top="28%" right="94%" bottom="72%"/>
+
+  <!-- Local assets only. Stills are frames extracted from the reference at the
+       start of each shot (before on-screen text appears), so no baked-in text
+       duplicates the rendered flows. -->
+  <asset:Audio id="ref-audio" src="./assets/ref-audio.wav"/>
+  <asset:Image id="shot-1" src="./assets/shot-1.jpg"/>
+  <asset:Image id="shot-3" src="./assets/shot-3.jpg"/>
+  <asset:Image id="shot-5" src="./assets/shot-5.jpg"/>
+  <asset:Image id="black-bg" src="./assets/black.png"/>
+  <asset:Font id="inter" src="./assets/fonts/Inter-Variable.woff2" weight="800" style="normal"/>
+
+  <mediaop:Normalize id="ref-media" source={ref-audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+
+  <space:Extent id="still-extent" width="720" height="1280"/>
+
+  <!-- 6 shots, 483 frames = 16.1s at 30fps. Boundaries verified by
+       `hypit media boundaries` (strong changes at 4.75, 5.83, 8.67, 11.33,
+       14.17s) and the manual v13 breakdown. All durations are frame-exact:
+       the Timeline requires durations that resolve to a whole frame count. -->
+  <time:Timeline id="tl" clock={clock} end="endcard.end">
+    <time:Window id="shot1" from="start" for="142f"/>
+    <time:Window id="thesis" from="shot1.end" for="32f"/>
+    <time:Window id="shot3" from="thesis.end" for="86f"/>
+    <time:Window id="shot4" from="shot3.end" for="80f"/>
+    <time:Window id="shot5" from="shot4.end" for="85f"/>
+    <time:Window id="endcard" from="shot5.end" for="58f"/>
+    <!-- Text cues, word-timed from transcript.json (faster-whisper small),
+         converted to frames (30fps). -->
+    <time:Window id="t1a" from="shot1.start+15f" for="60f"/>
+    <time:Window id="t1b" from="shot1.start+45f" for="18f"/>
+    <time:Window id="t1c" from="shot1.start+90f" for="51f"/>
+    <time:Window id="t2" from="thesis.start" for="23f"/>
+    <time:Window id="t3a" from="shot3.start+6f" for="80f"/>
+    <time:Window id="t3b" from="shot3.start+63f" for="23f"/>
+    <time:Window id="t4a" from="shot4.start+7f" for="33f"/>
+    <time:Window id="t4b" from="shot4.start+39f" for="32f"/>
+    <time:Window id="t5a" from="shot5.start+20f" for="48f"/>
+    <time:Window id="t5b" from="shot5.start+53f" for="32f"/>
+    <time:Window id="t6a" from="endcard.start" for="58f"/>
+    <time:Window id="t6b" from="endcard.start+3f" for="43f"/>
+  </time:Timeline>
+
+  <!-- Slide-in from below + slow zoom-out (the reference's per-shot motion). -->
+  <visual:Motion id="slide-zoom">
+    <visual:Pose at="start" y="80" scale="1.06" opacity="0" easing="ease-out"/>
+    <visual:Pose at="6f" y="0" scale="1.06" opacity="1"/>
+    <visual:Pose at="end" y="0" scale="1.0" opacity="1"/>
+  </visual:Motion>
+
+  <visual:Track id="picture" timeline={tl.timeline}>
+    <visual:Clip id="shot1" image={shot-1} extent={still-extent}
+      during={tl.shot1} frame={full} z="0" fit="cover" motion={slide-zoom}/>
+    <visual:Clip id="thesis" image={black-bg} extent={still-extent}
+      during={tl.thesis} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="shot3" image={shot-3} extent={still-extent}
+      during={tl.shot3} frame={full} z="0" fit="cover" motion={slide-zoom}/>
+    <visual:Clip id="shot4" image={black-bg} extent={still-extent}
+      during={tl.shot4} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="shot5" image={shot-5} extent={still-extent}
+      during={tl.shot5} frame={full} z="0" fit="cover" motion={slide-zoom}/>
+    <visual:Clip id="endcard" image={black-bg} extent={still-extent}
+      during={tl.endcard} frame={full} z="0" fit="cover"/>
+  </visual:Track>
+
+  <audio:Track id="mix" timeline={tl.timeline}>
+    <audio:Clip id="ref-source" source={ref-media.media} during={tl.window}/>
+  </audio:Track>
+
+  <!-- Text. Fill colours follow the reference's palette (monochrome + red
+       punchlines). KNOWN DEVIATION: the reference uses white text with a thin
+       black outline on white backgrounds; typo:Style has no outline child in
+       this build, so white-background shots use black fill instead. The
+       caption-fine recipe DOES support stroke, so the caption path is the
+       fix for a production template. -->
+  <typo:Style id="ink-black" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="ink-white" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+  <typo:Style id="ink-red" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <typo:Style id="wordmark" recipe={look.text.wordmark} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+  <typo:Style id="follow" recipe={look.text.follow} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+
+  <typo:Flow id="t1a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t1a}>here's the branding secret</typo:Flow>
+  <typo:Flow id="t1b" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t1b}>no one tells you</typo:Flow>
+  <typo:Flow id="t1c" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t1c}>The highest-status brands</typo:Flow>
+  <typo:Flow id="t2" timeline={tl.timeline} within={text-frame} style={ink-red}
+    z="20" align="center" during={tl.t2}>They set standards.</typo:Flow>
+  <typo:Flow id="t3a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t3a}>When a brand is clear about</typo:Flow>
+  <typo:Flow id="t3b" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t3b}>who it</typo:Flow>
+  <typo:Flow id="t4a" timeline={tl.timeline} within={text-frame} style={ink-white}
+    z="20" align="center" during={tl.t4a}>and what it refuses to do</typo:Flow>
+  <typo:Flow id="t4b" timeline={tl.timeline} within={text-frame} style={ink-red}
+    z="20" align="center" during={tl.t4b}>people respect it more</typo:Flow>
+  <typo:Flow id="t5a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t5a}>Constantly trying to please everyone</typo:Flow>
+  <typo:Flow id="t5b" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t5b}>weakens perception</typo:Flow>
+  <typo:Flow id="t6a" timeline={tl.timeline} within={full} style={wordmark}
+    z="20" align="center" block-align="center" during={tl.t6a}>kayn.</typo:Flow>
+  <typo:Flow id="t6b" timeline={tl.timeline} within={full} style={follow}
+    z="20" align="center" during={tl.t6b}>Follow for more branding secrets</typo:Flow>
+
+  <film:Film id="main" canvas={canvas.canvas} timeline={tl.timeline}
+    appearance={look.film.main}>
+    <film:Track source={picture.visual}/>
+    <film:Track source={mix.audio}/>
+    <film:Track source={t1a.visual}/>
+    <film:Track source={t1b.visual}/>
+    <film:Track source={t1c.visual}/>
+    <film:Track source={t2.visual}/>
+    <film:Track source={t3a.visual}/>
+    <film:Track source={t3b.visual}/>
+    <film:Track source={t4a.visual}/>
+    <film:Track source={t4b.visual}/>
+    <film:Track source={t5a.visual}/>
+    <film:Track source={t5b.visual}/>
+    <film:Track source={t6a.visual}/>
+    <film:Track source={t6b.visual}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={tl.timeline}/>
+</svml>

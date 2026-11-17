@@ -1,0 +1,8 @@
+Why are there 40 UPI apps? Because UPI is not an app. It's a railway line. Anyone can run a train on it.
+Here's how it works. You pay in an app. Your bank debits you. NPCI, the switch in the middle, moves the money. The other bank credits the seller. The app is just the window.
+Google Pay, PhonePe, Paytm, Navi, super.money. None of them are banks. They're called TPAPs. They ride on a real bank to reach NPCI. That's why 40 of them can exist on the same rails.
+The shares tell the story. PhonePe, 46%. Google Pay, 32%. Together, nearly 8 out of 10 UPI payments. Navi is fourth at 5%. super.money at under 2%.
+UPI itself earns nothing. Zero charges. So how do the apps make money? They make it after they own you.
+PhonePe has 657 million users. Its lending and insurance revenue went from 28 crore to 558 crore in two years. Navi gives you UPI free, then sells you loans. super.money gives you cashback, then sells you credit cards.
+And the referrals? Navi pays you in Navi Coins. One coin is one paisa, and they expire. super.money matches your friend's cashback for 30 days, capped at 100 rupees per friend.
+Own the distribution first. Then make the sales. That's the whole game.

@@ -1,0 +1,5 @@
+One number decides which AI looks smartest.
+The Intelligence Index. Nine tests, one score. That score is the status.
+Claude Fable 5.2 sits at 65. The top. Gemini Carbon at 60. That gap is the whole story.
+But the top score never wins every test. Hydrogen beats Argon on the index, and still loses rows to Claude. On Terminal-Bench, on OSWorld, on science tests.
+The leaderboard is branding. The product is the proof.

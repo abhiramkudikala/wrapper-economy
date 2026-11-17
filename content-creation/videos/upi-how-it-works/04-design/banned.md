@@ -1,0 +1,19 @@
+# Banned (live list for this video, grows after every render)
+- The Wrapper Economy name as on-screen text.
+- Source/credit text on any frame (credits live in the manifest + publish pack only).
+- Black-on-#FFD400 flood box behind the active caption word.
+- Animated/moving backgrounds of any kind (ShaderBackground, Pixelfx backdrop, animated gradient, particles, drifting texture).
+- Same transition twice in a row.
+- Parked camera (no camera movement in a shot).
+- Code-drawn vector/emoji/SVG standing in for a hero object.
+- Centered title on a gradient; everything fading in at once; fade-and-slide-up on every element; purple/blue gradients; glow/bloom/neon/lens flares; decorative particles; corner labels; frame borders.
+- Any logo/wordmark in frame 1 (hold the reveal: S01 opens on the railway photo + "WHY 40 UPI APPS?" only; the UPI logo first lands in S02, app logos in S04).
+- The NIPL logo (NPCI International) presented as NPCI. The flow diagram uses a plain text "NPCI" node.
+- The Navi Coins line "they expire in 90 days" as written (c12 partly, expiry contested by Oct 2026 in-app screenshots showing 1 year). Blocked until the expiry is confirmed against Navi's current terms.
+- "Super Cash" as an app (use super.money; SuperCash is MobiKwik's reward currency).
+- Any single Navi referral rupee figure (Rs.100/250/850 conflict; only the Navi-Coin terms are stable).
+- Any super.money referral figure beyond the official Cashback Match (Rs.100 cap per friend).
+- The 30% TPAP cap as enforced on 1 Jan 2027 (deadline 31 Dec 2026, no enforcement announced).
+- "Own the distribution, then make the sales" attributed to any company (it is a strategy summary).
+- Navi gold loans (not verified; Navi sells digital gold).
+- Any voiceover render before Abhiram picks the voice for Reel 2 (Kokoro af_heart was Reel 1 only).

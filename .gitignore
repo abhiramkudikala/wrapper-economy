@@ -3,6 +3,9 @@
 *.mov
 *.wav
 *.mp3
+*.m4a
+*.ogg
+*.flac
 *.webm
 *.mkv
 *.avi
@@ -14,10 +17,24 @@
 *.log
 *.pyc
 __pycache__/
-node_modules/
+node_modules
 .DS_Store
 
+# Reference frame dumps: the breakdown reports and curated key frames stay,
+# the per-shot and manual frame dumps do not (thousands of files).
+**/ref-batch-2026-11-08/breakdowns/*/shots/
+**/ref-batch-2026-11-08/breakdowns/*/manual/
+
 # Render intermediates and QA frame dumps
+# (07-qa/ itself IS included: qa-report.md is style evidence. Only its
+# frame dumps and binaries stay out. The negation re-includes the text
+# reports directly under 07-qa/; every subdir under it stays excluded.)
+**/07-qa/*
+!**/07-qa/*.md
+!**/07-qa/*.txt
+!**/07-qa/*.json
+!**/07-qa/*.log
+!**/07-qa/*.err
 **/out/stills/
 **/out/stills2/
 **/out/frames/
@@ -38,7 +55,6 @@ node_modules/
 **/out/rebuild-stills-v2/
 **/out/rebuild-stills-v3/
 **/out/rebuild-stills-v4/
-**/07-qa/
 **/manual-frames/
 **/manual/
 **/manual_frames/

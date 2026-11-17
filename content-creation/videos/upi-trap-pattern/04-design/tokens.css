@@ -1,0 +1,7 @@
+:root{
+  --bg:#0B0D10; --text:#F5F5F2; --accent:#FFD400;
+  --android-green:#3DDC84; --jio-blue:#0A2885;
+  --good:#3DDC97; --bad:#FF4D4D; --muted:#9AA0A6;
+  --hero-font:'Anton', sans-serif; --body-font:'Inter', sans-serif;
+  --mono-font:'JetBrains Mono', monospace;
+}

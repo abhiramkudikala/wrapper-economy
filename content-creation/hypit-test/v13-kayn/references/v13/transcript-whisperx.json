@@ -1,0 +1,362 @@
+{
+  "format": "hypit.transcript@1",
+  "source": "/home/hatch/workspace/content-creation/hypit-test/v13-kayn/references/v13/source.mp4",
+  "language": "en",
+  "audio_seconds": 16,
+  "passages": [
+    {
+      "text": "Here's the branding secret no one tells you.",
+      "start_seconds": 0.031,
+      "end_seconds": 2.072,
+      "words": [
+        {
+          "text": "Here's",
+          "start_seconds": 0.031,
+          "end_seconds": 0.271,
+          "score": 0.77
+        },
+        {
+          "text": "the",
+          "start_seconds": 0.291,
+          "end_seconds": 0.391,
+          "score": 0.688
+        },
+        {
+          "text": "branding",
+          "start_seconds": 0.431,
+          "end_seconds": 0.811,
+          "score": 0.826
+        },
+        {
+          "text": "secret",
+          "start_seconds": 0.851,
+          "end_seconds": 1.192,
+          "score": 0.896
+        },
+        {
+          "text": "no",
+          "start_seconds": 1.292,
+          "end_seconds": 1.412,
+          "score": 0.876
+        },
+        {
+          "text": "one",
+          "start_seconds": 1.492,
+          "end_seconds": 1.592,
+          "score": 0.85
+        },
+        {
+          "text": "tells",
+          "start_seconds": 1.632,
+          "end_seconds": 1.892,
+          "score": 0.792
+        },
+        {
+          "text": "you.",
+          "start_seconds": 1.932,
+          "end_seconds": 2.072,
+          "score": 0.994
+        }
+      ]
+    },
+    {
+      "text": "The highest status brands don't chase approval.",
+      "start_seconds": 2.192,
+      "end_seconds": 4.633,
+      "words": [
+        {
+          "text": "The",
+          "start_seconds": 2.192,
+          "end_seconds": 2.292,
+          "score": 0.976
+        },
+        {
+          "text": "highest",
+          "start_seconds": 2.352,
+          "end_seconds": 2.712,
+          "score": 0.748
+        },
+        {
+          "text": "status",
+          "start_seconds": 2.752,
+          "end_seconds": 3.152,
+          "score": 0.868
+        },
+        {
+          "text": "brands",
+          "start_seconds": 3.192,
+          "end_seconds": 3.553,
+          "score": 0.804
+        },
+        {
+          "text": "don't",
+          "start_seconds": 3.653,
+          "end_seconds": 3.893,
+          "score": 0.798
+        },
+        {
+          "text": "chase",
+          "start_seconds": 3.953,
+          "end_seconds": 4.193,
+          "score": 0.962
+        },
+        {
+          "text": "approval.",
+          "start_seconds": 4.233,
+          "end_seconds": 4.633,
+          "score": 0.923
+        }
+      ]
+    },
+    {
+      "text": "They set standards.",
+      "start_seconds": 4.733,
+      "end_seconds": 5.633,
+      "words": [
+        {
+          "text": "They",
+          "start_seconds": 4.733,
+          "end_seconds": 4.853,
+          "score": 0.998
+        },
+        {
+          "text": "set",
+          "start_seconds": 4.913,
+          "end_seconds": 5.113,
+          "score": 0.886
+        },
+        {
+          "text": "standards.",
+          "start_seconds": 5.173,
+          "end_seconds": 5.633,
+          "score": 0.817
+        }
+      ]
+    },
+    {
+      "text": "When a brand is clear about what it believes, who it serves, and what it refuses to do, people respect it more.",
+      "start_seconds": 5.794,
+      "end_seconds": 11.156,
+      "words": [
+        {
+          "text": "When",
+          "start_seconds": 5.794,
+          "end_seconds": 5.914,
+          "score": 0.977
+        },
+        {
+          "text": "a",
+          "start_seconds": 5.954,
+          "end_seconds": 5.974,
+          "score": 0.995
+        },
+        {
+          "text": "brand",
+          "start_seconds": 6.034,
+          "end_seconds": 6.314,
+          "score": 0.827
+        },
+        {
+          "text": "is",
+          "start_seconds": 6.354,
+          "end_seconds": 6.414,
+          "score": 0.812
+        },
+        {
+          "text": "clear",
+          "start_seconds": 6.494,
+          "end_seconds": 6.734,
+          "score": 0.684
+        },
+        {
+          "text": "about",
+          "start_seconds": 6.774,
+          "end_seconds": 6.954,
+          "score": 0.999
+        },
+        {
+          "text": "what",
+          "start_seconds": 6.994,
+          "end_seconds": 7.114,
+          "score": 0.758
+        },
+        {
+          "text": "it",
+          "start_seconds": 7.134,
+          "end_seconds": 7.194,
+          "score": 0.75
+        },
+        {
+          "text": "believes,",
+          "start_seconds": 7.234,
+          "end_seconds": 7.674,
+          "score": 0.705
+        },
+        {
+          "text": "who",
+          "start_seconds": 7.854,
+          "end_seconds": 7.994,
+          "score": 0.883
+        },
+        {
+          "text": "it",
+          "start_seconds": 8.035,
+          "end_seconds": 8.095,
+          "score": 0.997
+        },
+        {
+          "text": "serves,",
+          "start_seconds": 8.175,
+          "end_seconds": 8.595,
+          "score": 0.861
+        },
+        {
+          "text": "and",
+          "start_seconds": 8.835,
+          "end_seconds": 8.915,
+          "score": 0.65
+        },
+        {
+          "text": "what",
+          "start_seconds": 8.935,
+          "end_seconds": 9.055,
+          "score": 0.825
+        },
+        {
+          "text": "it",
+          "start_seconds": 9.075,
+          "end_seconds": 9.135,
+          "score": 0.75
+        },
+        {
+          "text": "refuses",
+          "start_seconds": 9.175,
+          "end_seconds": 9.575,
+          "score": 0.804
+        },
+        {
+          "text": "to",
+          "start_seconds": 9.615,
+          "end_seconds": 9.695,
+          "score": 0.786
+        },
+        {
+          "text": "do,",
+          "start_seconds": 9.735,
+          "end_seconds": 9.935,
+          "score": 0.848
+        },
+        {
+          "text": "people",
+          "start_seconds": 9.995,
+          "end_seconds": 10.275,
+          "score": 0.928
+        },
+        {
+          "text": "respect",
+          "start_seconds": 10.336,
+          "end_seconds": 10.736,
+          "score": 0.838
+        },
+        {
+          "text": "it",
+          "start_seconds": 10.776,
+          "end_seconds": 10.856,
+          "score": 0.77
+        },
+        {
+          "text": "more.",
+          "start_seconds": 10.916,
+          "end_seconds": 11.156,
+          "score": 0.894
+        }
+      ]
+    },
+    {
+      "text": "Constantly trying to please everyone weakens perception.",
+      "start_seconds": 11.256,
+      "end_seconds": 14.137,
+      "words": [
+        {
+          "text": "Constantly",
+          "start_seconds": 11.256,
+          "end_seconds": 11.836,
+          "score": 0.852
+        },
+        {
+          "text": "trying",
+          "start_seconds": 11.916,
+          "end_seconds": 12.196,
+          "score": 0.838
+        },
+        {
+          "text": "to",
+          "start_seconds": 12.216,
+          "end_seconds": 12.276,
+          "score": 0.802
+        },
+        {
+          "text": "please",
+          "start_seconds": 12.356,
+          "end_seconds": 12.617,
+          "score": 0.746
+        },
+        {
+          "text": "everyone",
+          "start_seconds": 12.697,
+          "end_seconds": 13.097,
+          "score": 0.791
+        },
+        {
+          "text": "weakens",
+          "start_seconds": 13.197,
+          "end_seconds": 13.537,
+          "score": 0.902
+        },
+        {
+          "text": "perception.",
+          "start_seconds": 13.617,
+          "end_seconds": 14.137,
+          "score": 0.965
+        }
+      ]
+    },
+    {
+      "text": "Follow for more branding secrets.",
+      "start_seconds": 14.417,
+      "end_seconds": 15.838,
+      "words": [
+        {
+          "text": "Follow",
+          "start_seconds": 14.417,
+          "end_seconds": 14.697,
+          "score": 0.898
+        },
+        {
+          "text": "for",
+          "start_seconds": 14.717,
+          "end_seconds": 14.837,
+          "score": 0.979
+        },
+        {
+          "text": "more",
+          "start_seconds": 14.878,
+          "end_seconds": 15.038,
+          "score": 0.797
+        },
+        {
+          "text": "branding",
+          "start_seconds": 15.078,
+          "end_seconds": 15.438,
+          "score": 0.963
+        },
+        {
+          "text": "secrets.",
+          "start_seconds": 15.478,
+          "end_seconds": 15.838,
+          "score": 0.94
+        }
+      ]
+    }
+  ]
+}

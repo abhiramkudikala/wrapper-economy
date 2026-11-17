@@ -1,0 +1,1097 @@
+[
+ {
+  "word": "Why",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "are",
+  "start": 0.2,
+  "end": 0.3
+ },
+ {
+  "word": "there",
+  "start": 0.3,
+  "end": 0.42
+ },
+ {
+  "word": "40",
+  "start": 0.42,
+  "end": 0.74
+ },
+ {
+  "word": "UPI",
+  "start": 0.74,
+  "end": 1.28
+ },
+ {
+  "word": "apps?",
+  "start": 1.28,
+  "end": 1.64
+ },
+ {
+  "word": "Because",
+  "start": 1.94,
+  "end": 2.16
+ },
+ {
+  "word": "UPI",
+  "start": 2.16,
+  "end": 2.76
+ },
+ {
+  "word": "is",
+  "start": 2.76,
+  "end": 2.96
+ },
+ {
+  "word": "not",
+  "start": 2.96,
+  "end": 3.12
+ },
+ {
+  "word": "an",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "word": "app.",
+  "start": 3.28,
+  "end": 3.48
+ },
+ {
+  "word": "It's",
+  "start": 3.7,
+  "end": 3.82
+ },
+ {
+  "word": "a",
+  "start": 3.82,
+  "end": 3.92
+ },
+ {
+  "word": "railway",
+  "start": 3.92,
+  "end": 4.18
+ },
+ {
+  "word": "line.",
+  "start": 4.18,
+  "end": 4.64
+ },
+ {
+  "word": "Anyone",
+  "start": 5.2,
+  "end": 5.44
+ },
+ {
+  "word": "can",
+  "start": 5.44,
+  "end": 5.74
+ },
+ {
+  "word": "run",
+  "start": 5.74,
+  "end": 5.9
+ },
+ {
+  "word": "a",
+  "start": 5.9,
+  "end": 5.98
+ },
+ {
+  "word": "train",
+  "start": 5.98,
+  "end": 6.2
+ },
+ {
+  "word": "on",
+  "start": 6.2,
+  "end": 6.4
+ },
+ {
+  "word": "it.",
+  "start": 6.4,
+  "end": 6.54
+ },
+ {
+  "word": "Here's",
+  "start": 6.7,
+  "end": 6.96
+ },
+ {
+  "word": "how",
+  "start": 6.96,
+  "end": 7.12
+ },
+ {
+  "word": "it",
+  "start": 7.12,
+  "end": 7.22
+ },
+ {
+  "word": "works.",
+  "start": 7.22,
+  "end": 7.44
+ },
+ {
+  "word": "You",
+  "start": 7.96,
+  "end": 8.1
+ },
+ {
+  "word": "pay",
+  "start": 8.1,
+  "end": 8.28
+ },
+ {
+  "word": "in",
+  "start": 8.28,
+  "end": 8.4
+ },
+ {
+  "word": "an",
+  "start": 8.4,
+  "end": 8.54
+ },
+ {
+  "word": "app.",
+  "start": 8.54,
+  "end": 8.74
+ },
+ {
+  "word": "Your",
+  "start": 8.98,
+  "end": 9.06
+ },
+ {
+  "word": "bank",
+  "start": 9.06,
+  "end": 9.26
+ },
+ {
+  "word": "debits",
+  "start": 9.26,
+  "end": 9.64
+ },
+ {
+  "word": "you.",
+  "start": 9.64,
+  "end": 9.84
+ },
+ {
+  "word": "NPCI,",
+  "start": 10.86,
+  "end": 11.3
+ },
+ {
+  "word": "the",
+  "start": 11.4,
+  "end": 11.48
+ },
+ {
+  "word": "switch",
+  "start": 11.48,
+  "end": 11.68
+ },
+ {
+  "word": "in",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "word": "the",
+  "start": 11.84,
+  "end": 11.92
+ },
+ {
+  "word": "middle,",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "word": "moves",
+  "start": 12.26,
+  "end": 12.5
+ },
+ {
+  "word": "the",
+  "start": 12.5,
+  "end": 12.68
+ },
+ {
+  "word": "money.",
+  "start": 12.68,
+  "end": 12.88
+ },
+ {
+  "word": "The",
+  "start": 13.42,
+  "end": 13.54
+ },
+ {
+  "word": "other",
+  "start": 13.54,
+  "end": 13.68
+ },
+ {
+  "word": "bank",
+  "start": 13.68,
+  "end": 13.96
+ },
+ {
+  "word": "credits",
+  "start": 13.96,
+  "end": 14.24
+ },
+ {
+  "word": "the",
+  "start": 14.24,
+  "end": 14.5
+ },
+ {
+  "word": "seller.",
+  "start": 14.5,
+  "end": 14.74
+ },
+ {
+  "word": "The",
+  "start": 15.26,
+  "end": 15.38
+ },
+ {
+  "word": "app",
+  "start": 15.38,
+  "end": 15.64
+ },
+ {
+  "word": "is",
+  "start": 15.64,
+  "end": 15.8
+ },
+ {
+  "word": "just",
+  "start": 15.8,
+  "end": 15.98
+ },
+ {
+  "word": "the",
+  "start": 15.98,
+  "end": 16.14
+ },
+ {
+  "word": "window.",
+  "start": 16.14,
+  "end": 16.36
+ },
+ {
+  "word": "Google",
+  "start": 17.08,
+  "end": 17.36
+ },
+ {
+  "word": "Pay,",
+  "start": 17.36,
+  "end": 17.72
+ },
+ {
+  "word": "PhonePe,",
+  "start": 18.27,
+  "end": 18.47
+ },
+ {
+  "word": "Paytm,",
+  "start": 18.81,
+  "end": 19.01
+ },
+ {
+  "word": "Navi,",
+  "start": 19.36,
+  "end": 19.7
+ },
+ {
+  "word": "super.money.",
+  "start": 20.24,
+  "end": 20.44
+ },
+ {
+  "word": "None",
+  "start": 20.78,
+  "end": 21.0
+ },
+ {
+  "word": "of",
+  "start": 21.0,
+  "end": 21.12
+ },
+ {
+  "word": "them",
+  "start": 21.12,
+  "end": 21.24
+ },
+ {
+  "word": "are",
+  "start": 21.24,
+  "end": 21.32
+ },
+ {
+  "word": "banks.",
+  "start": 21.32,
+  "end": 21.64
+ },
+ {
+  "word": "They're",
+  "start": 21.94,
+  "end": 22.12
+ },
+ {
+  "word": "called",
+  "start": 22.12,
+  "end": 22.34
+ },
+ {
+  "word": "TPAPs.",
+  "start": 22.8,
+  "end": 23.0
+ },
+ {
+  "word": "They",
+  "start": 23.26,
+  "end": 23.4
+ },
+ {
+  "word": "ride",
+  "start": 23.4,
+  "end": 23.64
+ },
+ {
+  "word": "on",
+  "start": 23.64,
+  "end": 23.82
+ },
+ {
+  "word": "a",
+  "start": 23.82,
+  "end": 23.94
+ },
+ {
+  "word": "real",
+  "start": 23.94,
+  "end": 24.1
+ },
+ {
+  "word": "bank",
+  "start": 24.1,
+  "end": 24.44
+ },
+ {
+  "word": "to",
+  "start": 24.44,
+  "end": 24.62
+ },
+ {
+  "word": "reach",
+  "start": 24.62,
+  "end": 24.88
+ },
+ {
+  "word": "NPCI.",
+  "start": 24.88,
+  "end": 25.82
+ },
+ {
+  "word": "That's",
+  "start": 26.18,
+  "end": 26.5
+ },
+ {
+  "word": "why",
+  "start": 26.5,
+  "end": 26.66
+ },
+ {
+  "word": "40",
+  "start": 26.66,
+  "end": 26.96
+ },
+ {
+  "word": "of",
+  "start": 26.96,
+  "end": 27.12
+ },
+ {
+  "word": "them",
+  "start": 27.12,
+  "end": 27.22
+ },
+ {
+  "word": "can",
+  "start": 27.22,
+  "end": 27.34
+ },
+ {
+  "word": "exist",
+  "start": 27.34,
+  "end": 27.72
+ },
+ {
+  "word": "on",
+  "start": 27.72,
+  "end": 27.94
+ },
+ {
+  "word": "the",
+  "start": 27.94,
+  "end": 28.04
+ },
+ {
+  "word": "same",
+  "start": 28.04,
+  "end": 28.28
+ },
+ {
+  "word": "rails.",
+  "start": 28.28,
+  "end": 28.56
+ },
+ {
+  "word": "The",
+  "start": 28.92,
+  "end": 29.24
+ },
+ {
+  "word": "shares",
+  "start": 29.24,
+  "end": 29.5
+ },
+ {
+  "word": "tell",
+  "start": 29.5,
+  "end": 29.82
+ },
+ {
+  "word": "the",
+  "start": 29.82,
+  "end": 29.98
+ },
+ {
+  "word": "story.",
+  "start": 29.98,
+  "end": 30.32
+ },
+ {
+  "word": "PhonePe,",
+  "start": 30.9,
+  "end": 31.1
+ },
+ {
+  "word": "46%.",
+  "start": 31.48,
+  "end": 32.56
+ },
+ {
+  "word": "Google",
+  "start": 32.56,
+  "end": 33.16
+ },
+ {
+  "word": "Pay,",
+  "start": 33.16,
+  "end": 33.5
+ },
+ {
+  "word": "32%.",
+  "start": 33.66,
+  "end": 34.76
+ },
+ {
+  "word": "Together,",
+  "start": 34.76,
+  "end": 35.16
+ },
+ {
+  "word": "nearly",
+  "start": 35.42,
+  "end": 35.56
+ },
+ {
+  "word": "8",
+  "start": 35.56,
+  "end": 35.98
+ },
+ {
+  "word": "out",
+  "start": 35.98,
+  "end": 36.1
+ },
+ {
+  "word": "of",
+  "start": 36.1,
+  "end": 36.2
+ },
+ {
+  "word": "10",
+  "start": 36.2,
+  "end": 36.46
+ },
+ {
+  "word": "UPI",
+  "start": 36.46,
+  "end": 37.0
+ },
+ {
+  "word": "payments.",
+  "start": 37.0,
+  "end": 37.38
+ },
+ {
+  "word": "Navi",
+  "start": 38.16,
+  "end": 38.56
+ },
+ {
+  "word": "is",
+  "start": 38.56,
+  "end": 38.66
+ },
+ {
+  "word": "fourth",
+  "start": 38.66,
+  "end": 38.92
+ },
+ {
+  "word": "at",
+  "start": 38.92,
+  "end": 39.16
+ },
+ {
+  "word": "5%.",
+  "start": 39.16,
+  "end": 39.96
+ },
+ {
+  "word": "super.money",
+  "start": 40.67,
+  "end": 40.87
+ },
+ {
+  "word": "at",
+  "start": 41.38,
+  "end": 41.66
+ },
+ {
+  "word": "under",
+  "start": 41.66,
+  "end": 41.86
+ },
+ {
+  "word": "2%.",
+  "start": 41.86,
+  "end": 42.58
+ },
+ {
+  "word": "UPI",
+  "start": 42.58,
+  "end": 43.6
+ },
+ {
+  "word": "itself",
+  "start": 43.6,
+  "end": 43.84
+ },
+ {
+  "word": "earns",
+  "start": 43.84,
+  "end": 44.22
+ },
+ {
+  "word": "nothing.",
+  "start": 44.22,
+  "end": 44.52
+ },
+ {
+  "word": "Zero",
+  "start": 45.12,
+  "end": 45.38
+ },
+ {
+  "word": "charges.",
+  "start": 45.38,
+  "end": 45.8
+ },
+ {
+  "word": "So",
+  "start": 46.44,
+  "end": 46.6
+ },
+ {
+  "word": "how",
+  "start": 46.6,
+  "end": 46.78
+ },
+ {
+  "word": "do",
+  "start": 46.78,
+  "end": 46.9
+ },
+ {
+  "word": "the",
+  "start": 46.9,
+  "end": 47.02
+ },
+ {
+  "word": "apps",
+  "start": 47.02,
+  "end": 47.26
+ },
+ {
+  "word": "make",
+  "start": 47.26,
+  "end": 47.48
+ },
+ {
+  "word": "money?",
+  "start": 47.48,
+  "end": 47.74
+ },
+ {
+  "word": "They",
+  "start": 48.18,
+  "end": 48.32
+ },
+ {
+  "word": "make",
+  "start": 48.32,
+  "end": 48.52
+ },
+ {
+  "word": "it",
+  "start": 48.52,
+  "end": 48.72
+ },
+ {
+  "word": "after",
+  "start": 48.72,
+  "end": 48.98
+ },
+ {
+  "word": "they",
+  "start": 48.98,
+  "end": 49.14
+ },
+ {
+  "word": "own",
+  "start": 49.14,
+  "end": 49.38
+ },
+ {
+  "word": "you.",
+  "start": 49.38,
+  "end": 49.56
+ },
+ {
+  "word": "PhonePe",
+  "start": 50.12,
+  "end": 50.32
+ },
+ {
+  "word": "has",
+  "start": 50.68,
+  "end": 50.96
+ },
+ {
+  "word": "657",
+  "start": 50.96,
+  "end": 52.24
+ },
+ {
+  "word": "million",
+  "start": 52.24,
+  "end": 52.56
+ },
+ {
+  "word": "users.",
+  "start": 52.56,
+  "end": 52.94
+ },
+ {
+  "word": "Its",
+  "start": 53.58,
+  "end": 53.76
+ },
+ {
+  "word": "lending",
+  "start": 53.76,
+  "end": 54.12
+ },
+ {
+  "word": "and",
+  "start": 54.12,
+  "end": 54.44
+ },
+ {
+  "word": "insurance",
+  "start": 54.44,
+  "end": 54.82
+ },
+ {
+  "word": "revenue",
+  "start": 54.82,
+  "end": 55.42
+ },
+ {
+  "word": "went",
+  "start": 55.42,
+  "end": 55.68
+ },
+ {
+  "word": "from",
+  "start": 55.68,
+  "end": 55.88
+ },
+ {
+  "word": "28",
+  "start": 55.88,
+  "end": 56.36
+ },
+ {
+  "word": "crore",
+  "start": 56.36,
+  "end": 56.84
+ },
+ {
+  "word": "to",
+  "start": 56.84,
+  "end": 57.0
+ },
+ {
+  "word": "558",
+  "start": 57.0,
+  "end": 58.06
+ },
+ {
+  "word": "crore",
+  "start": 58.06,
+  "end": 58.4
+ },
+ {
+  "word": "in",
+  "start": 58.4,
+  "end": 58.56
+ },
+ {
+  "word": "two",
+  "start": 58.56,
+  "end": 58.74
+ },
+ {
+  "word": "years.",
+  "start": 58.74,
+  "end": 59.0
+ },
+ {
+  "word": "Navi",
+  "start": 59.76,
+  "end": 60.1
+ },
+ {
+  "word": "gives",
+  "start": 60.1,
+  "end": 60.28
+ },
+ {
+  "word": "you",
+  "start": 60.28,
+  "end": 60.42
+ },
+ {
+  "word": "UPI",
+  "start": 60.42,
+  "end": 60.92
+ },
+ {
+  "word": "free,",
+  "start": 60.92,
+  "end": 61.22
+ },
+ {
+  "word": "then",
+  "start": 61.68,
+  "end": 61.78
+ },
+ {
+  "word": "sells",
+  "start": 61.78,
+  "end": 62.08
+ },
+ {
+  "word": "you",
+  "start": 62.08,
+  "end": 62.26
+ },
+ {
+  "word": "loans.",
+  "start": 62.26,
+  "end": 62.5
+ },
+ {
+  "word": "super.money",
+  "start": 63.16,
+  "end": 63.36
+ },
+ {
+  "word": "gives",
+  "start": 63.82,
+  "end": 64.06
+ },
+ {
+  "word": "you",
+  "start": 64.06,
+  "end": 64.22
+ },
+ {
+  "word": "cashback,",
+  "start": 64.22,
+  "end": 64.72
+ },
+ {
+  "word": "then",
+  "start": 64.88,
+  "end": 64.98
+ },
+ {
+  "word": "sells",
+  "start": 64.98,
+  "end": 65.28
+ },
+ {
+  "word": "you",
+  "start": 65.28,
+  "end": 65.42
+ },
+ {
+  "word": "credit",
+  "start": 65.42,
+  "end": 65.64
+ },
+ {
+  "word": "cards.",
+  "start": 65.64,
+  "end": 66.06
+ },
+ {
+  "word": "And",
+  "start": 66.56,
+  "end": 66.72
+ },
+ {
+  "word": "the",
+  "start": 66.72,
+  "end": 66.82
+ },
+ {
+  "word": "referrals?",
+  "start": 66.82,
+  "end": 67.2
+ },
+ {
+  "word": "Navi",
+  "start": 67.76,
+  "end": 68.16
+ },
+ {
+  "word": "pays",
+  "start": 68.16,
+  "end": 68.36
+ },
+ {
+  "word": "you",
+  "start": 68.36,
+  "end": 68.54
+ },
+ {
+  "word": "in",
+  "start": 68.54,
+  "end": 68.62
+ },
+ {
+  "word": "Navi",
+  "start": 68.62,
+  "end": 68.92
+ },
+ {
+  "word": "Coins.",
+  "start": 68.92,
+  "end": 69.18
+ },
+ {
+  "word": "One",
+  "start": 69.74,
+  "end": 69.96
+ },
+ {
+  "word": "coin",
+  "start": 69.96,
+  "end": 70.24
+ },
+ {
+  "word": "is",
+  "start": 70.24,
+  "end": 70.44
+ },
+ {
+  "word": "one",
+  "start": 70.44,
+  "end": 70.66
+ },
+ {
+  "word": "paisa,",
+  "start": 70.66,
+  "end": 71.14
+ },
+ {
+  "word": "and",
+  "start": 71.14,
+  "end": 71.46
+ },
+ {
+  "word": "they",
+  "start": 71.46,
+  "end": 71.6
+ },
+ {
+  "word": "expire.",
+  "start": 71.6,
+  "end": 71.92
+ },
+ {
+  "word": "super.money",
+  "start": 72.94,
+  "end": 73.14
+ },
+ {
+  "word": "matches",
+  "start": 73.96,
+  "end": 74.32
+ },
+ {
+  "word": "your",
+  "start": 74.32,
+  "end": 74.52
+ },
+ {
+  "word": "friend's",
+  "start": 74.52,
+  "end": 74.82
+ },
+ {
+  "word": "cashback",
+  "start": 74.82,
+  "end": 75.3
+ },
+ {
+  "word": "for",
+  "start": 75.3,
+  "end": 75.48
+ },
+ {
+  "word": "30",
+  "start": 75.48,
+  "end": 75.78
+ },
+ {
+  "word": "days,",
+  "start": 75.78,
+  "end": 76.14
+ },
+ {
+  "word": "capped",
+  "start": 76.34,
+  "end": 76.64
+ },
+ {
+  "word": "at",
+  "start": 76.64,
+  "end": 76.76
+ },
+ {
+  "word": "100",
+  "start": 76.76,
+  "end": 77.3
+ },
+ {
+  "word": "rupees",
+  "start": 77.3,
+  "end": 77.72
+ },
+ {
+  "word": "per",
+  "start": 77.72,
+  "end": 78.04
+ },
+ {
+  "word": "friend.",
+  "start": 78.04,
+  "end": 78.4
+ },
+ {
+  "word": "Own",
+  "start": 78.92,
+  "end": 79.1
+ },
+ {
+  "word": "the",
+  "start": 79.1,
+  "end": 79.24
+ },
+ {
+  "word": "distribution",
+  "start": 79.24,
+  "end": 79.72
+ },
+ {
+  "word": "first.",
+  "start": 79.72,
+  "end": 80.12
+ },
+ {
+  "word": "Then",
+  "start": 80.7,
+  "end": 80.94
+ },
+ {
+  "word": "make",
+  "start": 80.94,
+  "end": 81.12
+ },
+ {
+  "word": "the",
+  "start": 81.12,
+  "end": 81.26
+ },
+ {
+  "word": "sales.",
+  "start": 81.26,
+  "end": 81.62
+ },
+ {
+  "word": "That's",
+  "start": 82.0,
+  "end": 82.26
+ },
+ {
+  "word": "the",
+  "start": 82.26,
+  "end": 82.36
+ },
+ {
+  "word": "whole",
+  "start": 82.36,
+  "end": 82.54
+ },
+ {
+  "word": "game.",
+  "start": 82.54,
+  "end": 82.78
+ }
+]

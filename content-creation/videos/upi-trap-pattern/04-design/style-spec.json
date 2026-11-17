@@ -1,0 +1,22 @@
+{
+  "video": "upi-trap-pattern (Reel 1: The UPI trap)",
+  "format": "9:16, 1080x1920, 30fps",
+  "duration_draft_s": 81.6,
+  "duration_note": "Draft timing at 2.5 words/sec. Script is 204 words (header said ~165; actual count 204). Re-time to real VO word timestamps after voice render.",
+  "framing_device": "One solid colour per case (palette flip per act): black for UPI (beats 1-4), Jio blue for Jio (beat 5), black for Android (beat 6) and the close (beat 7). The flip IS the transition between cases.",
+  "pattern_interrupt": "Stage flip to Jio blue at S08 (~44s, ~54% of the video).",
+  "backgrounds": {"upi": "#0B0D10", "jio": "#0A2885", "android": "#0B0D10", "close": "#0B0D10"},
+  "colors": {"bg": "#0B0D10", "text": "#F5F5F2", "accent": "#FFD400", "android_green": "#3DDC84", "jio_blue": "#0A2885", "good": "#3DDC97", "bad": "#FF4D4D", "muted": "#9AA0A6"},
+  "typography": {"hero": "Anton, uppercase, 140-180px", "body": "Inter 800, 72-88px, line-height 1.05, max 2 lines", "data_tag": "JetBrains Mono 700, min 28px"},
+  "captions": "Inter 800 word-synced, max 2 lines, active word BOLD + restrained selection-style box (thin corner-dotted outline). NEVER the black-on-#FFD400 flood box. Captions at y ~1250-1450.",
+  "watermark": "@thewrapper.economy, bottom-right, Inter 700 ~30px, white 60% opacity, no box/animation, never over faces/captions. On every frame.",
+  "safe_zones": {"top": 220, "bottom": 380, "left": 60, "right": 120},
+  "voice": "Chatterbox TTS default (LOCKED narrator voice). NO voiceover rendered in this turn: sandbox MemAvailable is 688 MB, Chatterbox needs ~4.5 GB free. Voice decision pending Abhiram's pick (wait / Kokoro with explicit go / hold). Do NOT render Kokoro without his explicit go for this video.",
+  "loudness": "-14 LUFS, true peak < -1.0 dBTP (at render time)",
+  "transitions": "Vary, never the same twice in a row. Circular wipe ONLY at stage boundaries (S07->S08 black to Jio blue). Hard cut is the default.",
+  "motion": "Camera movement in every shot (slow push-in/drift on the photo/diagram layer, never on the backdrop). One hero move per shot. Easing: ease-out-expo for reveals, ease-out-quint for premium entrances. Hero reveals 600-900ms (18-27 frames).",
+  "no_em_dash": true,
+  "no_brand_name_on_screen": true,
+  "no_source_text_on_frames": true,
+  "no_link_or_dm_promise": true
+}

@@ -1,0 +1,325 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.06,
+  "text": "Here's the branding secret no one tells you.",
+  "words": [
+   {
+    "w": "Here's",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "the",
+    "start": 0.26,
+    "end": 0.36
+   },
+   {
+    "w": "branding",
+    "start": 0.36,
+    "end": 0.66
+   },
+   {
+    "w": "secret",
+    "start": 0.66,
+    "end": 1.1
+   },
+   {
+    "w": "no",
+    "start": 1.1,
+    "end": 1.38
+   },
+   {
+    "w": "one",
+    "start": 1.38,
+    "end": 1.54
+   },
+   {
+    "w": "tells",
+    "start": 1.54,
+    "end": 1.82
+   },
+   {
+    "w": "you.",
+    "start": 1.82,
+    "end": 2.06
+   }
+  ]
+ },
+ {
+  "start": 2.18,
+  "end": 4.52,
+  "text": "The highest status brands don't chase approval.",
+  "words": [
+   {
+    "w": "The",
+    "start": 2.18,
+    "end": 2.28
+   },
+   {
+    "w": "highest",
+    "start": 2.28,
+    "end": 2.58
+   },
+   {
+    "w": "status",
+    "start": 2.58,
+    "end": 2.98
+   },
+   {
+    "w": "brands",
+    "start": 2.98,
+    "end": 3.42
+   },
+   {
+    "w": "don't",
+    "start": 3.42,
+    "end": 3.92
+   },
+   {
+    "w": "chase",
+    "start": 3.92,
+    "end": 4.1
+   },
+   {
+    "w": "approval.",
+    "start": 4.1,
+    "end": 4.52
+   }
+  ]
+ },
+ {
+  "start": 4.74,
+  "end": 5.52,
+  "text": "They set standards.",
+  "words": [
+   {
+    "w": "They",
+    "start": 4.74,
+    "end": 4.82
+   },
+   {
+    "w": "set",
+    "start": 4.82,
+    "end": 5.06
+   },
+   {
+    "w": "standards.",
+    "start": 5.06,
+    "end": 5.52
+   }
+  ]
+ },
+ {
+  "start": 5.82,
+  "end": 7.5,
+  "text": "When a brand is clear about what it believes,",
+  "words": [
+   {
+    "w": "When",
+    "start": 5.82,
+    "end": 5.88
+   },
+   {
+    "w": "a",
+    "start": 5.88,
+    "end": 5.98
+   },
+   {
+    "w": "brand",
+    "start": 5.98,
+    "end": 6.22
+   },
+   {
+    "w": "is",
+    "start": 6.22,
+    "end": 6.4
+   },
+   {
+    "w": "clear",
+    "start": 6.4,
+    "end": 6.66
+   },
+   {
+    "w": "about",
+    "start": 6.66,
+    "end": 6.88
+   },
+   {
+    "w": "what",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "w": "it",
+    "start": 7.08,
+    "end": 7.18
+   },
+   {
+    "w": "believes,",
+    "start": 7.18,
+    "end": 7.5
+   }
+  ]
+ },
+ {
+  "start": 7.84,
+  "end": 9.88,
+  "text": "who it serves, and what it refuses to do,",
+  "words": [
+   {
+    "w": "who",
+    "start": 7.84,
+    "end": 7.96
+   },
+   {
+    "w": "it",
+    "start": 7.96,
+    "end": 8.08
+   },
+   {
+    "w": "serves,",
+    "start": 8.08,
+    "end": 8.5
+   },
+   {
+    "w": "and",
+    "start": 8.74,
+    "end": 8.9
+   },
+   {
+    "w": "what",
+    "start": 8.9,
+    "end": 9.02
+   },
+   {
+    "w": "it",
+    "start": 9.02,
+    "end": 9.12
+   },
+   {
+    "w": "refuses",
+    "start": 9.12,
+    "end": 9.44
+   },
+   {
+    "w": "to",
+    "start": 9.44,
+    "end": 9.7
+   },
+   {
+    "w": "do,",
+    "start": 9.7,
+    "end": 9.88
+   }
+  ]
+ },
+ {
+  "start": 9.98,
+  "end": 11.06,
+  "text": "people respect it more.",
+  "words": [
+   {
+    "w": "people",
+    "start": 9.98,
+    "end": 10.18
+   },
+   {
+    "w": "respect",
+    "start": 10.18,
+    "end": 10.6
+   },
+   {
+    "w": "it",
+    "start": 10.6,
+    "end": 10.84
+   },
+   {
+    "w": "more.",
+    "start": 10.84,
+    "end": 11.06
+   }
+  ]
+ },
+ {
+  "start": 11.28,
+  "end": 13.02,
+  "text": "Constantly trying to please everyone",
+  "words": [
+   {
+    "w": "Constantly",
+    "start": 11.28,
+    "end": 11.76
+   },
+   {
+    "w": "trying",
+    "start": 11.76,
+    "end": 12.1
+   },
+   {
+    "w": "to",
+    "start": 12.1,
+    "end": 12.26
+   },
+   {
+    "w": "please",
+    "start": 12.26,
+    "end": 12.52
+   },
+   {
+    "w": "everyone",
+    "start": 12.52,
+    "end": 13.02
+   }
+  ]
+ },
+ {
+  "start": 13.02,
+  "end": 14.02,
+  "text": "weakens perception.",
+  "words": [
+   {
+    "w": "weakens",
+    "start": 13.02,
+    "end": 13.5
+   },
+   {
+    "w": "perception.",
+    "start": 13.5,
+    "end": 14.02
+   }
+  ]
+ },
+ {
+  "start": 14.26,
+  "end": 15.7,
+  "text": "Follow for more branding secrets.",
+  "words": [
+   {
+    "w": "Follow",
+    "start": 14.26,
+    "end": 14.6
+   },
+   {
+    "w": "for",
+    "start": 14.6,
+    "end": 14.8
+   },
+   {
+    "w": "more",
+    "start": 14.8,
+    "end": 14.98
+   },
+   {
+    "w": "branding",
+    "start": 14.98,
+    "end": 15.3
+   },
+   {
+    "w": "secrets.",
+    "start": 15.3,
+    "end": 15.7
+   }
+  ]
+ }
+]

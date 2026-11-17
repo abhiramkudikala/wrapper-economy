@@ -1,0 +1,11 @@
+<?svml using="@hypit/recipe@1"?>
+
+<sheet version="1">
+  film.main { background: #000000; }
+
+  /* Kinetic-type sizes for the 720x1280 test canvas. The reference sets text
+     at ~4-6% of frame height for subtitles and ~13% for the wordmark. */
+  text.subtitle { size: 58; weight: 800; }
+  text.wordmark { size: 150; weight: 800; }
+  text.follow { size: 44; weight: 800; }
+</sheet>

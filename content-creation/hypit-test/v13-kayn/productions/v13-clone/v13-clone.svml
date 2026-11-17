@@ -1,0 +1,282 @@
+<?svml using="@hypit/markup@1"?>
+
+<!-- v4 (2026-11-14). Match the original look (Abhiram's pick):
+     1. Serif wordmark: "kayn." now renders in Liberation Serif Bold
+        (assets/fonts/LiberationSerif-Bold.woff2, converted from the
+        system TTF; weight 700 in the asset and the wordmark recipe).
+        Source is a Didone serif; no Didone is installed, Liberation
+        Serif Bold is the closest installed serif (narrowest bold serif
+        at 180px: 425px wide; cap height ~118px matches the source's
+        ~120px; DejaVu Serif Bold is 539px wide and far chunkier).
+        Size stays 180px, end card frames unchanged.
+     2. Two-size hierarchy (measured with the real Inter 800 font):
+        t1b "no one tells you" 40 -> 74px (source 90px; 90px wraps),
+        t2 "They set standards." 40 -> 60px (source 68px; 68px wraps),
+        t3a "When a brand is clear about" 40 -> 34px (source 34px),
+        t3b "who it" 40 -> 51px (source 51px),
+        t4b "people respect it more" 40 -> 51px (62px would wrap),
+        t5b "weakens perception" 40 -> 60px (source 62px; 62px is 625px
+        in a 634px frame, 9px margin, too tight). Body lines stay 40px.
+     3. Speck: the faint light-grey remnant in shot-1b.jpg (x 380-399,
+        y 200-327, darkest 241) painted out with a white box
+        (x 375-405, y 195-330); the seal content starts at y 486, so
+        the paint box touches nothing. Original saved as
+        assets/shot-1b-v3.jpg. Nothing else changes.
+     v3 (2026-11-14). Fixes found in v2 frame QA:
+     - shot-1b top-right starburst painted out: it crossed the
+       "The highest-status brands" text (black-on-black on "brands").
+     - t1b and t3b moved to text-frame-2: they overlap t1a / t3a in time
+       AND shared the same frame, so the two lines superimposed and
+       garbled (v2 frames at 1.8s and 8.3s). They now stack as a second
+       line below the first, like the reference's two-line phrases.
+     - t4b starts at shot4.start+40f (was +39f) so it abuts t4a exactly
+       instead of overlapping it by one frame.
+     v2 fixes (kept):
+     1. Captions 58 -> 40px (look.svs). Measured with the actual Inter 800
+        font: the longest body line is 549px in a 634px frame, so no line
+        wraps at all. The one long phrase is split at a word boundary
+        (t5a1 "Constantly trying to please" + t5a2 "everyone", two lines).
+     2/3. Small grey labels + the stray "When" were baked into the v1 stills
+        (extracted at 0.15s / 5.85s, mid-slide-in, with the source's own text
+        on screen). Stills are now settled frames with the baked-in text band
+        painted out with pure white (median of the band region).
+     4. End card: dedicated wordmark/follow frames, wordmark 180px (source:
+        14.1% of frame height), follow line below it, both inside margins.
+     5/6. Stills are settled frames (sharp, fully in frame); slide settles in
+        15f (0.5s) then holds still with a slow zoom-out.
+     7. Starburst rebuilt as a crisp 4-point star PNG (diagonal points),
+        animated in a diagonal sweep at the two white->black transitions;
+        red corner starbursts baked into the black-card background.
+     8. Shot 1 split: statue 0-2.5s, seal + barcode 2.5-4.7s, so the seal
+        actually appears. 9. Audio: -14 LUFS loudnorm pass after the build.
+     STRUCTURE ONLY test artifact, never published. $0, no generation. -->
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="text" from="@hypit/text@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="typo" from="@hypit/text-fine@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="look" source="./look.svs"/>
+
+  <!-- Spoken narrative (reference's own words, test only). Segments map 1:1
+       onto the 6 shots. Word times verified by faster-whisper small against
+       the reference audio: references/v13/transcript.json (52 words). -->
+  <script id="story">
+    <hook><HOST>Here's the branding secret no one tells you. || The highest status brands don't chase approval.</hook>
+    <thesis><HOST>They set standards.</thesis>
+    <proof1><HOST>When a brand is clear about what it believes, || who it serves, and what it refuses to do,</proof1>
+    <proof2><HOST>people respect it more.</proof2>
+    <counter><HOST>Constantly trying to please everyone || weakens perception.</counter>
+    <endcard><HOST>Follow for more branding secrets.</endcard>
+  </script>
+
+  <space:Canvas id="canvas" width="720" height="1280"/>
+  <time:Clock id="clock" frame-rate="30"/>
+  <space:Frame id="full" within={canvas.bounds}
+    left="0%" top="0%" right="100%" bottom="100%"/>
+  <!-- White-stage text sits in the top band, ABOVE the picture (the statue
+       crown / card top start at ~26-37%), so text never sits over an image.
+       Flows are vertically centred in their frame. -->
+  <space:Frame id="text-frame" within={canvas.bounds}
+    left="6%" top="8%" right="94%" bottom="28%"/>
+  <!-- Second line of a two-line phrase (t1b, t3b, t5a2), just below the
+       first line. Centre 23.5% so the line gap is ~23px and the bottom
+       clears the Coke card top (~26%). -->
+  <space:Frame id="text-frame-2" within={canvas.bounds}
+    left="6%" top="19%" right="94%" bottom="28%"/>
+  <!-- Black-card text, centred on the card like the reference. -->
+  <space:Frame id="text-center" within={canvas.bounds}
+    left="6%" top="35%" right="94%" bottom="65%"/>
+  <!-- End card: wordmark above the follow line, both inside safe margins. -->
+  <space:Frame id="wordmark-frame" within={canvas.bounds}
+    left="0%" top="40%" right="100%" bottom="62%"/>
+  <space:Frame id="follow-frame" within={canvas.bounds}
+    left="0%" top="62%" right="100%" bottom="70%"/>
+
+  <!-- Local assets only. Stills are SETTLED frames from the reference with
+       the baked-in text band painted out (prep_assets.py), so no baked-in
+       text duplicates the rendered flows. -->
+  <asset:Audio id="ref-audio" src="./assets/ref-audio.wav"/>
+  <asset:Image id="shot-1" src="./assets/shot-1.jpg"/>
+  <asset:Image id="shot-1b" src="./assets/shot-1b.jpg"/>
+  <asset:Image id="shot-3" src="./assets/shot-3.jpg"/>
+  <asset:Image id="shot-5" src="./assets/shot-5.jpg"/>
+  <asset:Image id="black-bg" src="./assets/black.png"/>
+  <asset:Image id="black-stars" src="./assets/black-stars.png"/>
+  <asset:Image id="starburst-black" src="./assets/starburst-black.png"/>
+  <asset:Font id="inter" src="./assets/fonts/Inter-Variable.woff2" weight="800" style="normal"/>
+  <asset:Font id="serif" src="./assets/fonts/LiberationSerif-Bold.woff2" weight="700" style="normal"/>
+
+  <mediaop:Normalize id="ref-media" source={ref-audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+
+  <space:Extent id="still-extent" width="720" height="1280"/>
+  <space:Extent id="star-extent" width="600" height="600"/>
+
+  <!-- 6 shots, 483 frames = 16.1s at 30fps. Boundaries verified by
+       `hypit media boundaries` (strong changes at 4.75, 5.83, 8.67, 11.33,
+       14.17s) and the manual v13 breakdown. Shot 1 is split at 2.5s
+       (statue -> seal) so the seal + barcode actually appear. All durations
+       are frame-exact: the Timeline requires durations that resolve to a
+       whole frame count. -->
+  <time:Timeline id="tl" clock={clock} end="endcard.end">
+    <time:Window id="shot1a" from="start" for="75f"/>
+    <time:Window id="shot1b" from="shot1a.end" for="67f"/>
+    <time:Window id="thesis" from="shot1b.end" for="32f"/>
+    <time:Window id="shot3" from="thesis.end" for="86f"/>
+    <time:Window id="shot4" from="shot3.end" for="80f"/>
+    <time:Window id="shot5" from="shot4.end" for="85f"/>
+    <time:Window id="endcard" from="shot5.end" for="58f"/>
+    <!-- Starburst wipes straddle the two white -> black transitions. -->
+    <time:Window id="wipe1" from="shot1b.start+61f" for="12f"/>
+    <time:Window id="wipe2" from="shot3.start+80f" for="12f"/>
+    <!-- Text cues, word-timed from transcript.json (faster-whisper small),
+         converted to frames (30fps). -->
+    <time:Window id="t1a" from="shot1a.start+15f" for="60f"/>
+    <time:Window id="t1b" from="shot1a.start+45f" for="18f"/>
+    <time:Window id="t1c" from="shot1b.start+15f" for="51f"/>
+    <time:Window id="t2" from="thesis.start" for="23f"/>
+    <time:Window id="t3a" from="shot3.start+6f" for="80f"/>
+    <time:Window id="t3b" from="shot3.start+63f" for="23f"/>
+    <time:Window id="t4a" from="shot4.start+7f" for="33f"/>
+    <time:Window id="t4b" from="shot4.start+40f" for="32f"/>
+    <time:Window id="t5a1" from="shot5.start" for="51f"/>
+    <time:Window id="t5a2" from="shot5.start+36f" for="15f"/>
+    <time:Window id="t5b" from="shot5.start+51f" for="30f"/>
+    <time:Window id="t6a" from="endcard.start" for="58f"/>
+    <time:Window id="t6b" from="endcard.start+3f" for="43f"/>
+  </time:Timeline>
+
+  <!-- Settle: slide up 80px + fade in over 15f (0.5s), then HOLD STILL with
+       a slow zoom-out. The fade masks the translation so no canvas
+       background is exposed at the top of the frame. -->
+  <visual:Motion id="settle">
+    <visual:Pose at="start" y="80" scale="1.06" opacity="0" easing="ease-out"/>
+    <visual:Pose at="15f" y="0" scale="1.06" opacity="1"/>
+    <visual:Pose at="end" y="0" scale="1.0" opacity="1"/>
+  </visual:Motion>
+
+  <!-- Starburst wipe: crisp 4-point star sweeping diagonally from
+       bottom-left (off-frame) to top-right (off-frame) over 12f. -->
+  <visual:Motion id="sweep">
+    <visual:Pose at="start" x="-500" y="500" scale="1.1" opacity="1" easing="ease-in-out"/>
+    <visual:Pose at="end" x="500" y="-500" scale="1.1" opacity="1"/>
+  </visual:Motion>
+
+  <visual:Track id="picture" timeline={tl.timeline}>
+    <visual:Clip id="shot1a" image={shot-1} extent={still-extent}
+      during={tl.shot1a} frame={full} z="0" fit="cover" motion={settle}/>
+    <visual:Clip id="shot1b" image={shot-1b} extent={still-extent}
+      during={tl.shot1b} frame={full} z="0" fit="cover" motion={settle}/>
+    <visual:Clip id="thesis" image={black-stars} extent={still-extent}
+      during={tl.thesis} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="shot3" image={shot-3} extent={still-extent}
+      during={tl.shot3} frame={full} z="0" fit="cover" motion={settle}/>
+    <visual:Clip id="shot4" image={black-stars} extent={still-extent}
+      during={tl.shot4} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="shot5" image={shot-5} extent={still-extent}
+      during={tl.shot5} frame={full} z="0" fit="cover" motion={settle}/>
+    <visual:Clip id="endcard" image={black-bg} extent={still-extent}
+      during={tl.endcard} frame={full} z="0" fit="cover"/>
+    <visual:Clip id="wipe1" image={starburst-black} extent={star-extent}
+      during={tl.wipe1} frame={full} z="10" fit="contain" motion={sweep}/>
+    <visual:Clip id="wipe2" image={starburst-black} extent={star-extent}
+      during={tl.wipe2} frame={full} z="10" fit="contain" motion={sweep}/>
+  </visual:Track>
+
+  <audio:Track id="mix" timeline={tl.timeline}>
+    <audio:Clip id="ref-source" source={ref-media.media} during={tl.window}/>
+  </audio:Track>
+
+  <!-- Text. Fill colours follow the reference's palette (monochrome + red
+       punchlines). Text sits in its own band above the picture on white
+       stages (never over an image), so black fill is high-contrast; the
+       typo:Style outline question is moot for this layout. -->
+  <typo:Style id="ink-black" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="ink-white" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+  <typo:Style id="ink-red" recipe={look.text.subtitle} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <!-- v4 two-size styles (recipes in look.svs, measured with Inter 800). -->
+  <typo:Style id="small-black" recipe={look.text.small} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="emphasis74-black" recipe={look.text.emphasis-74} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="emphasis60-red" recipe={look.text.emphasis-60} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <typo:Style id="emphasis51-black" recipe={look.text.emphasis-51} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="emphasis51-red" recipe={look.text.emphasis-51} font={inter}>
+    <typo:Fill color="#D31E20"/>
+  </typo:Style>
+  <typo:Style id="emphasis60-black" recipe={look.text.emphasis-60} font={inter}>
+    <typo:Fill color="#000000"/>
+  </typo:Style>
+  <typo:Style id="wordmark" recipe={look.text.wordmark} font={serif}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+  <typo:Style id="follow" recipe={look.text.follow} font={inter}>
+    <typo:Fill color="#FFFFFF"/>
+  </typo:Style>
+
+  <typo:Flow id="t1a" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t1a}>here's the branding secret</typo:Flow>
+  <typo:Flow id="t1b" timeline={tl.timeline} within={text-frame-2} style={emphasis74-black}
+    z="20" align="center" during={tl.t1b}>no one tells you</typo:Flow>
+  <typo:Flow id="t1c" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t1c}>The highest-status brands</typo:Flow>
+  <typo:Flow id="t2" timeline={tl.timeline} within={text-center} style={emphasis60-red}
+    z="20" align="center" during={tl.t2}>They set standards.</typo:Flow>
+  <typo:Flow id="t3a" timeline={tl.timeline} within={text-frame} style={small-black}
+    z="20" align="center" during={tl.t3a}>When a brand is clear about</typo:Flow>
+  <typo:Flow id="t3b" timeline={tl.timeline} within={text-frame-2} style={emphasis51-black}
+    z="20" align="center" during={tl.t3b}>who it</typo:Flow>
+  <typo:Flow id="t4a" timeline={tl.timeline} within={text-center} style={ink-white}
+    z="20" align="center" during={tl.t4a}>and what it refuses to do</typo:Flow>
+  <typo:Flow id="t4b" timeline={tl.timeline} within={text-center} style={emphasis51-red}
+    z="20" align="center" during={tl.t4b}>people respect it more</typo:Flow>
+  <typo:Flow id="t5a1" timeline={tl.timeline} within={text-frame} style={ink-black}
+    z="20" align="center" during={tl.t5a1}>Constantly trying to please</typo:Flow>
+  <typo:Flow id="t5a2" timeline={tl.timeline} within={text-frame-2} style={ink-black}
+    z="20" align="center" during={tl.t5a2}>everyone</typo:Flow>
+  <typo:Flow id="t5b" timeline={tl.timeline} within={text-frame} style={emphasis60-black}
+    z="20" align="center" during={tl.t5b}>weakens perception</typo:Flow>
+  <typo:Flow id="t6a" timeline={tl.timeline} within={wordmark-frame} style={wordmark}
+    z="20" align="center" block-align="center" during={tl.t6a}>kayn.</typo:Flow>
+  <typo:Flow id="t6b" timeline={tl.timeline} within={follow-frame} style={follow}
+    z="20" align="center" during={tl.t6b}>Follow for more branding secrets</typo:Flow>
+
+  <film:Film id="main" canvas={canvas.canvas} timeline={tl.timeline}
+    appearance={look.film.main}>
+    <film:Track source={picture.visual}/>
+    <film:Track source={mix.audio}/>
+    <film:Track source={t1a.visual}/>
+    <film:Track source={t1b.visual}/>
+    <film:Track source={t1c.visual}/>
+    <film:Track source={t2.visual}/>
+    <film:Track source={t3a.visual}/>
+    <film:Track source={t3b.visual}/>
+    <film:Track source={t4a.visual}/>
+    <film:Track source={t4b.visual}/>
+    <film:Track source={t5a1.visual}/>
+    <film:Track source={t5a2.visual}/>
+    <film:Track source={t5b.visual}/>
+    <film:Track source={t6a.visual}/>
+    <film:Track source={t6b.visual}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={tl.timeline}/>
+</svml>

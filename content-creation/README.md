@@ -54,6 +54,10 @@ across all platforms. We chase reach first; audience compounds later.
   posts per channel queued at a time (refills as posts publish — not a monthly
   cap). Muse tops up the queue daily as part of the drafting loop. Reddit stays
   manual. Paid fallback if we outgrow it: Buffer Essentials $5/channel/mo.
+- **Video stack:** Remotion 4.0.541 + GSAP is the renderer for published videos.
+  **Hypit** (open-source, code-rendered mode only, $0, no paid generation) is the
+  reference-ingest tool: reference reel in, SVML structure template out. Skill:
+  `~/workspace/custom-skills/hypit/SKILL.md`. Test: `content-creation/hypit-test/`.
 - Account creation, Metricool signup, and connecting accounts are Abhiram-side
   (needs his identity/phone). Everything after that is Muse's.
 1. Topic picked (by Abhiram or from calendar backlog).

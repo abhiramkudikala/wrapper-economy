@@ -1,0 +1,11 @@
+# Banned (live list for this video — grows after every render)
+- The Wrapper Economy name as on-screen text.
+- Source/credit text on any frame (credits live in the manifest + publish pack only).
+- Black-on-#FFD400 flood box behind the active caption word.
+- Animated/moving backgrounds of any kind (ShaderBackground, Pixelfx backdrop, animated gradient, particles, drifting texture).
+- Same transition twice in a row.
+- Parked camera (no camera movement in a shot).
+- Code-drawn vector/emoji/SVG standing in for a hero object.
+- Centered title on a gradient; everything fading in at once; fade-and-slide-up on every element; purple/blue gradients; glow/bloom/neon/lens flares; decorative particles; corner labels; frame borders.
+- Any logo/wordmark in frame 1 (hold the reveal — S01 opens on "FREE" only; logos land on their spoken words).
+- The VO line "raised tariffs 12 to 25% last year" as written (c12 contradicted — hike was July 2024). Blocked until the one-word fix is approved.
