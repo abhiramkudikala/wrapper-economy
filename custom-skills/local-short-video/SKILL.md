@@ -1,9 +1,3 @@
----
-name: local-short-video
-description: Write and produce short-form video: script then build, with the locked caption system, static-solid stages, and real-evidence B-roll. Use for reels and short video production.
----
-
-
 # Script and produce short-form video
 
 Two jobs, one skill: write the script, then build the video. The script's only job is to be un-skippable, and the deciding metric is watch-through, not likes.
@@ -39,6 +33,14 @@ Two jobs, one skill: write the script, then build the video. The script's only j
 - A physical hero object gets a real photo or press-render PNG, never a drawn vector, emoji, or SVG. Code graphics are for diagrams only.
 
 - Never use The Wrapper Economy name in a video. Vary transitions, never the same twice in a row. Use camera movement in every shot. Visuals must look like the thing. Sync exactly, never before the voice. Make the first 3 seconds a top-notch showstopper.
+
+- **Mixture, never one visual type alone (his order, 2026-11-18).** Every video mixes stock IMAGES, stock VIDEOS, and built VISUALIZATIONS (diagrams, charts, number graphics), each used where it fits best. Never a video that is all stock video, never all images. A person named in the VO gets shown (image or video). A number named in the VO gets shown as a visual. Eyes and ears work simultaneously: if the ears fail, the eyes carry it; if the eyes fail, the ears carry it. Never a beat where the visual is unrelated to the spoken word.
+
+- **Solid background when speaking (his order, 2026-11-18).** The stage is a solid background (black, white, or a whiteboard-style solid) when the voice is speaking. The speaker's words live on the solid stage, with the visual (image, video, or diagram) appearing on it at the exact moment the VO names it.
+
+- **Typography highlights the key words (his order, 2026-11-18).** Captions stay the locked system (Inter 800 word-synced, max 2 lines, active word bold with a restrained selection-style box). On top of that, the MAIN WORDS in a sentence get different typography that highlights them (bigger, bolder, or a colour accent) so the eye catches them even on mute. The caption system does not change; the highlight is an additional layer on the key words.
+
+- **Script carries the visual plan (his order, 2026-11-18).** Every beat in the script names its visual type (VIDEO / IMAGE / VISUALIZATION) and what it shows. No beat without a visual plan. The script is written as: this is the script, and this is the editing style, here we use videos, here we use visuals, here we use images.
 
 - Growth rules (2026-11-18, his takeaways from the growth playbook):
   target duration 25-35 seconds (down from 60-90s) for better engagement

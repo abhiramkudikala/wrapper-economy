@@ -9,6 +9,7 @@ Real moving footage first. A beat that owns a real video clip plays that clip, n
 
 ## House rules (permanent, Abhiram's orders)
 
+- **Mixture, never one visual type alone (his order, 2026-11-18).** Video is one of three visual types (video, image, visualization), not the whole video. A beat gets the type that fits it best: moving footage for action, a still image for a person or a moment, a built visualization for a number or a process. Never a video that is all stock video. This skill finds the video half; asset-hunter finds the image half; the build assembles the mixture.
 - **Video over stills for the hook and proof beats.** The hook (first 3 seconds) and every proof beat must be moving footage when real footage exists. A still image with a push-in is a fallback, never the first choice.
 - **Real footage only for real people and real events.** Never AI-generate video of a real person, a real event, or evidence. Built-in video generation is blocked for his account in India (region restriction, lasting, do not retry). Veo API is dead. For beats that demand video, use real stock or B-roll only.
 - **Trim to the beat, never dump the whole clip.** Every clip is cut to the exact seconds the beat needs (usually 2-4s). A 10-minute source video becomes a 3-second B-roll clip.
