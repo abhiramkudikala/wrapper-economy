@@ -22,6 +22,37 @@ Owner: Abhiram. Channel: The Wrapper Economy, Instagram @thewrapper.economy
    and quote on screen or in the voiceover maps to a verified claim. If a
    claim cannot be verified, label it "reportedly" or drop it.
 
+## 0a. Growth rules (18 Nov 2026)
+
+Abhiram's takeaways from the growth playbook. These are standing rules,
+same weight as the three laws above.
+
+- **LinkedIn: carousels always.** Every LinkedIn post carries a carousel
+  (doc/image) or exact media. Never post text-only on LinkedIn. A carousel
+  made for Instagram goes on LinkedIn too when the topic fits, or make a
+  separate LinkedIn version. LinkedIn text is crisp, clear, straight,
+  sharp: proper information but NOT essay-length, not tiny like X, never
+  a wall of text that overwhelms the reader.
+- **Instagram Reels: 25-35 seconds.** Shorter videos for better
+  engagement and completion (down from 60-90s). The intro must be very
+  clear and proper, with the strong hook in the first second. Every
+  script must give the viewer a reason to save the post, send it to
+  someone, or comment.
+- **Comments: mature questions, not cheap tricks.** Drive comments with
+  a real question that makes someone actually open the comment section
+  and answer. No engagement-bait.
+- **X outbound is Abhiram's job.** He does 10-20 comments a day
+  manually on bigger accounts in the niche. The agent handles the
+  posting, not the replies.
+- **DM automation: OpenReply.** "DM to get the link" is a proven
+  Instagram growth driver. OpenReply is the approved pick, setup after
+  2026-11-28. Never promise a DM reply in any post until the automation
+  is live and tested.
+- **Weekly targets.** Targets and the baseline live in
+  `content-creation/growth-targets.md`. Measure every Sunday. A missed
+  target means fixing the craft problem behind it (hook, length, save
+  reason, question), not posting more.
+
 ## 1. The pipeline
 
 The pipeline is the video-pipeline skill. Pick the skill that fits before

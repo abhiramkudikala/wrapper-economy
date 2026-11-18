@@ -3,6 +3,7 @@ name: local-content-writing
 description: Core writing doctrine for every draft: curiosity-gap hooks, dopamine pacing, reveal at the end, platform-native formats, and Abhiram's voice. Use for any content draft.
 ---
 
+
 # Content Writing Skill — The Curiosity Engine
 
 Use this skill for every draft in the content-creation operation. It encodes
@@ -43,6 +44,18 @@ end, platform-native formats.
   Media is mandatory on every post — no text-only posts; source real media
   first with credit; he must approve the visual BEFORE it is attached or
   queued.
+- **Growth rules (2026-11-18, his takeaways from the growth playbook):**
+  LinkedIn posts MUST include a carousel (doc/image) or exact media. Never
+  post text-only on LinkedIn. This OVERRIDES the old text-only LinkedIn
+  queue rule. When a carousel is made for Instagram, post it on LinkedIn
+  too when the topic fits, or make a separate LinkedIn version. LinkedIn
+  text is crisp, clear, straight, sharp: proper information but NOT
+  essay-length, not tiny like X, never a wall of text that overwhelms the
+  reader. Drive comments with mature, real questions, not cheap tricks;
+  the question must make someone actually open the comment section and
+  answer. On X, outbound replies are Abhiram's job: he does 10-20 comments
+  a day manually on bigger accounts in the niche; this skill handles the
+  posting, not the replies.
 
 ## The core doctrine
 
@@ -134,17 +147,27 @@ Rules:
 - Last: the reveal + the one-line takeaway + (optional) question.
 
 ### LinkedIn
+- ALWAYS a carousel or exact media (2026-11-18, his growth rule, which
+  OVERRIDES the old text-only LinkedIn queue rule). Never post text-only on
+  LinkedIn: doc/image carousels get better engagement, and media is
+  mandatory on every LinkedIn post. When a carousel is made for Instagram,
+  post it on LinkedIn too when the topic fits, or make a separate LinkedIn
+  version. Carousel templates live in
+  `content-creation/calendar/LINKEDIN_CAROUSEL_TEMPLATES.md`.
 - Lines 1-2: the entire hook (fold happens fast). This is the most
   important line of the post. The OPINION goes here, not in paragraph 5 —
   90% of readers never scroll past line 3.
 - Body: 120-150 words MAX (tightened 2026-10-02 — the 250-word essays don't
   travel from small accounts), short paragraphs, take → numbers → "so what".
-  Human rewrite pass mandatory — must read like Abhiram, not AI.
-- Close with a genuine question OR a fightable claim. Comments are
-  distribution — give people something to argue with or answer.
+  Crisp, clear, straight, sharp: proper information but NOT essay-length,
+  not tiny like X, never a wall of text that overwhelms the reader. Human
+  rewrite pass mandatory — must read like Abhiram, not AI.
+- Close with a mature, real question OR a fightable claim. Comments are
+  distribution — give people something to argue with or answer. The
+  question must make someone actually open the comment section and answer,
+  not a cheap trick. No engagement-bait.
 - No hashtag spam (3 max).
-- Limit: 3000 chars. Carousels: use the templates in
-  `content-creation/calendar/LINKEDIN_CAROUSEL_TEMPLATES.md`.
+- Limit: 3000 chars.
 
 ### Instagram — NOT in scope for text posts
 - Abhiram uploads himself. Never draft, queue, or schedule IG text content.

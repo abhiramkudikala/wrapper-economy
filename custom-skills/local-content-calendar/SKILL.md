@@ -3,6 +3,7 @@ name: local-content-calendar
 description: Build a sustainable posting rhythm from recurring pillar, format, and slot buckets. Use when planning a week or month of content, or when the calendar is blank.
 ---
 
+
 # Content Calendar
 
 A calendar isn't a blank grid filled by heroics — it's a **sustainable operating
@@ -36,6 +37,10 @@ rhythm**. Two ideas drive everything:
   promised to a video — before Abhiram has seen and approved its script.
   Scripts come from his own thought/view; never invent a script's
   perspective to fill a calendar slot.
+- **Carousels cross-post (2026-11-18, his growth rule):** when a carousel
+  is made for Instagram, post it on LinkedIn too when the topic fits both,
+  or make a separate version per platform. LinkedIn never goes text-only;
+  every LinkedIn slot carries a carousel or exact media.
 - **Feedback → skills, no-rebuild (upload-72/73):** feedback updates the
   skills and future weeks; delivered posts are NOT rebuilt for minor
   feedback, and the calendar is not re-planned around a delivered post.

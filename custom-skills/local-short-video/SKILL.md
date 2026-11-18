@@ -3,6 +3,7 @@ name: local-short-video
 description: Write and produce short-form video: script then build, with the locked caption system, static-solid stages, and real-evidence B-roll. Use for reels and short video production.
 ---
 
+
 # Script and produce short-form video
 
 Two jobs, one skill: write the script, then build the video. The script's only job is to be un-skippable, and the deciding metric is watch-through, not likes.
@@ -39,6 +40,14 @@ Two jobs, one skill: write the script, then build the video. The script's only j
 
 - Never use The Wrapper Economy name in a video. Vary transitions, never the same twice in a row. Use camera movement in every shot. Visuals must look like the thing. Sync exactly, never before the voice. Make the first 3 seconds a top-notch showstopper.
 
+- Growth rules (2026-11-18, his takeaways from the growth playbook):
+  target duration 25-35 seconds (down from 60-90s) for better engagement
+  and completion. The intro must be very clear and proper, with the strong
+  hook in the first second for retention. Every script must give the viewer
+  a reason to save the post, send it to someone, or comment. Drive comments
+  with mature, real questions, not cheap tricks; the question must make
+  someone actually open the comment section and answer.
+
 - Videos over about 90 seconds need a continuity device, such as a persistent nav or pipeline bar or a recurring proof object. A number that changes over time is shown moving: a ticking counter is proof, a printed number is a claim.
 
 - House defaults: 9:16 1080x1920 30fps, Anton or Archivo Black hero, Inter 800 captions, -14 LUFS, no source or credit text on any frame, credits in the description or publish pack only. Originality means style, format, and grammar only, never copying a reference creator's topic, title, hook, or script.
@@ -47,7 +56,7 @@ Two jobs, one skill: write the script, then build the video. The script's only j
 
 - Start from the sound-off version. About 80 percent watch on mute, so write the silent version first. If the on-screen text does not carry the story, the script fails before audio matters.
 
-- Follow the WATCH framework. Win the first 3 seconds with the most striking frame first, a tease, never the hero, its logo or name, or the answer. Arc with open loops: hook, one idea per beat with a visual change every 2 to 4 seconds, payoff, then one CTA. Keep sound-off and sound-on tracks: on-screen text carries it, audio adds, captions are burned in from word one. Cash the promise: the payoff delivers exactly what the hook sold. The payoff is the reveal: name the subject at the end, then the one-line takeaway. End so it flows back to frame 1, about 15 to 35 seconds, with one fitting CTA, never rote like and subscribe.
+- Follow the WATCH framework. Win the first 3 seconds with the most striking frame first, a tease, never the hero, its logo or name, or the answer. Arc with open loops: hook, one idea per beat with a visual change every 2 to 4 seconds, payoff, then one CTA. Keep sound-off and sound-on tracks: on-screen text carries it, audio adds, captions are burned in from word one. Cash the promise: the payoff delivers exactly what the hook sold. The payoff is the reveal: name the subject at the end, then the one-line takeaway. End so it flows back to frame 1, about 25 to 35 seconds (2026-11-18 growth rule, down from 60-90s), with one fitting CTA, never rote like and subscribe.
 
 - Draft 5 hook variants for the first 3 seconds with the hooks skill (local_viral_hooks). Never fabricate a metric or guarantee virality. Every number in the script needs a source.
 
