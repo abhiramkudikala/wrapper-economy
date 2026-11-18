@@ -32,6 +32,7 @@ actually runs on. The rest are in the library and stay available.
 | `local-short-form-video-script` | Short-form video script writing. | Yes |
 | `faceless-shorts-tsx` | Faceless short-form video builds in TSX. | Yes |
 | `broll-loop` | B-roll looping for video builds. | Yes |
+| `video-broll` | Find real video footage (not still images) for B-roll, download it, trim it to the exact beat, crop it to 9:16, and catalog it in the asset manifest. The video half of `asset-hunter`. | Yes |
 | `paper-reel-local` | Paper-style reel builds, local. | Yes |
 
 ## Content and writing
@@ -113,5 +114,5 @@ actually runs on. The rest are in the library and stay available.
 - Every piece of feedback updates the skills, and every video in production uses the updated rules. A delivered video is changed only if its storyboard is completely wrong.
 - The `local-ig-*` skills and the `local-*` content skills were produced by the daily skill-review loop from recurring work for this user. Treat them like any other trusted playbook.
 - Skills carry YAML frontmatter (`name` and `description`) so OpenCode advertises them when picking a skill. Do not strip the frontmatter. New skills get frontmatter at creation.
-- 70 skills in `custom-skills/` as of 2026-11-17: 65 in the Nov 13 export, plus `hypit`, `niche-brain`, `faceless-shorts-tsx`, `broll-loop`, and `paper-reel-local`. `recovered-skill-notes` holds notes, not a working skill, and is not a pickable entry.
+- 71 skills in `custom-skills/` as of 2026-11-18: 65 in the Nov 13 export, plus `hypit`, `niche-brain`, `faceless-shorts-tsx`, `broll-loop`, `paper-reel-local`, and `video-broll`. `recovered-skill-notes` holds notes, not a working skill, and is not a pickable entry.
 - `recovered-skill-notes` holds recovered skill notes, not a working skill. Read it only when tracing where a rule came from.
