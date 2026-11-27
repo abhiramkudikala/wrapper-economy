@@ -4,9 +4,12 @@ Pick by task, not by habit. Load the first matching row.
 
 | Task / genre | Skills to load |
 |---|---|
+| Qualify a swing pitch | [local_content_strategy](../../custom-skills/local_content_strategy/SKILL.md), then the [proof and Short checks](../../tools/editorial/README.md) |
+| Hook-test Short or film trailer | [local-short-video](../../custom-skills/local-short-video/SKILL.md), local-viral-hooks, local-content-writing, video-qa-gate |
+| Review experiments or monthly cash | [local-content-calendar](../../custom-skills/local-content-calendar/SKILL.md) and the [measurement commands](../../tools/editorial/README.md) |
 | News or tech story video | video-pipeline, raw-to-script, claim-verifier, asset-hunter, video-design-system, storyboard-builder, hyperframes-build, video-qa-gate |
 | Concept explainer | explainer-video, video-design-system, video-qa-gate |
-| Long-form documentary | cinecode, cinematic-director, video-qa-gate |
+| Long-form documentary | [local-longform-documentary](../../custom-skills/local-longform-documentary/SKILL.md) for the swing, then cinecode or cinematic-director as appropriate, storyboard-builder and video-qa-gate |
 | Reel / short video | local-short-video, local-ig-reel, video-qa-gate |
 | Person / company special | video-pipeline + cinematic-director |
 | Women's health niche (Sakhi) | womens-health-explainer, drama-skills (if serial) |
