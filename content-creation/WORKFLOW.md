@@ -3,6 +3,9 @@
 Transcribed locally (tiny, no-VAD, 217s). This is how the whole content operation runs from now on.
 
 ## The pipeline
+
+For the main channel's December swing cadence, use the [account routing table](../accounts/wrapper-economy/skill-routing.md) and [editorial checks](../tools/editorial/README.md) alongside the stages below. The hook-test decision is read at 72h. The paired editing experiments are evaluated at 7d.
+
 1. **He shares a thought.**
 2. **I understand it and confirm SHORT.** "Are you thinking in this way? Are you speaking about this topic?" — a few words, never a long paragraph. He approves, or corrects me if I'm going the wrong way. (He does not like long paragraph text.)
 3. **Research team** researches the topic completely — all of his thoughts on it.

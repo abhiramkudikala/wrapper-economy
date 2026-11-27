@@ -27,6 +27,8 @@ rules, and the open questions. The account profiles carry the niche,
 audience, and skill routing per account. The style profiles carry the look
 and voice per account. The skills carry the craft.
 
+For the main channel, start each pitch in the [editorial workflow](tools/editorial/README.md). It uses the checked-in research kit and connects topic proof, the script, the Gate B board, the final encode and post-release measurements. The [TSMC pilot](tools/editorial/examples/tsmc.md) shows the decisions on a real cut.
+
 ## What lives here
 
 | Path | What it is |
@@ -59,7 +61,7 @@ and voice per account. The skills carry the craft.
    script.
 3. **Gate B, storyboard approval.** Storyboard plus visuals approved before
    the build. Every beat names its one visual and its evidence.
-4. **Build.** Remotion (React) for publishable videos. Hypit for reference
+4. **Build.** Use the approved episode's pinned HyperFrames or Remotion project. Hypit for reference
    ingest and code-rendered template builds. Kokoro af_heart voice.
    Word timings from faster-whisper. Final mix -14 LUFS, true peak below
    -1.0 dBTP.
@@ -68,8 +70,10 @@ and voice per account. The skills carry the craft.
    full render, then deliver with remaining issues listed.
 6. **Publish pack.** Caption, hashtags, pinned sources comment, thumbnail.
    Nothing is scheduled or published without his go.
-7. **Schedule.** Buffer, 19:00 IST daily, one video a day. Buffer free caps
-   at 10 scheduled posts per channel, so top the queue up as slots free.
+7. **Release cadence for The Wrapper Economy.** The existing daily queue ends
+   1 December 2026. From 2 December, plan three hook-test or trailer Shorts
+   per week and one proof-qualified film every 10–14 days. Use the main
+   account's release slots and Abhiram's approval for the exact package.
 
 The full version, with commands, file layout, and every locked rule, is in
 `AGENT-GUIDE.md`.

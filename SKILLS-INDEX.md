@@ -13,6 +13,7 @@ actually runs on. The rest are in the library and stay available.
 
 | Skill | Pick it when | In daily use |
 |---|---|---|
+| [local-longform-documentary](custom-skills/local-longform-documentary/SKILL.md) | The main channel's 8–12 minute swings. Pair it with local-short-video for the hook test and the [editorial checks](tools/editorial/README.md) for proof and measurement. | Yes, swing workflow |
 | `video-pipeline` | News or tech story, photos plus evidence. The master workflow for faceless AI-made tech and explainer shorts, 9:16, 45-60s, from raw thoughts to final video. | Yes |
 | `explainer-video` | A concept that needs diagrams and flat-vector motion graphics, 9:16, 60-90s. | Yes |
 | `local-short-video` | A short-form reel, scripted and produced end to end. | Yes |

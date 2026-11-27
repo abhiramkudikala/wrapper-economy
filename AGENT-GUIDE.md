@@ -53,6 +53,12 @@ same weight as the three laws above.
   target means fixing the craft problem behind it (hook, length, save
   reason, question), not posting more.
 
+## 0b. The Wrapper Economy swing workflow
+
+From 2 December 2026 the main channel runs three 30–40s hook tests or trailers per week and one qualified 8–12 minute film every 10–14 days. Use the [account’s skill routes](accounts/wrapper-economy/skill-routing.md) and [runnable editorial checks](tools/editorial/README.md). Keep the verbatim thought, script, claims, assets, storyboard and QA in the existing episode folders.
+
+During intake, use the last ten comparable public uploads per proof channel for the swing decision. Weekly discovery can also inspect the last twenty. Three distinct videos at 3× qualify the topic. Before committing to the film, compare the test Short’s **72h** stayed-to-watch with the preceding twenty comparable Shorts at **72h**. The separate opening experiment compares three pairs at **7d**. Save ten titles and three cover concepts before the film script. Abhiram approves the exact script, storyboard/visuals and finished release package. The [existing research kit](content-creation/research/creator-performance-2026-11-27) supplies the scorecard and experiment design.
+
 ## 1. The pipeline
 
 The pipeline is the video-pipeline skill. Pick the skill that fits before
