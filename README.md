@@ -1,3 +1,5 @@
+> **Repo layout (28 Nov 2026):** this repo was reorganized around the Faceless YouTube layout. See [REORG-2026-11-28.md](REORG-2026-11-28.md) for the full old-path to new-path map. Note: SKILLS-INDEX.md, VIDEOS-INDEX.md, AGENT-GUIDE.md and tools/editorial/README.md still use pre-reorg paths and need a path-refresh pass.
+
 # The Wrapper Economy, Content Operation Repo
 
 Private repo. Owner: Abhiram. Content manager: Musebot (this agent, or any AI

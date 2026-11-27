@@ -11,7 +11,7 @@ from statistics import median
 
 
 TEMPLATES = Path(__file__).resolve().parent / "templates"
-RESEARCH = Path(__file__).resolve().parents[2] / "content-creation" / "research" / "creator-performance-2026-11-27"
+RESEARCH = Path(__file__).resolve().parents[2] / "Channel Strategy" / "Competitor Research" / "creator-performance-2026-11-27"
 RESEARCH_FORMS = {"topic-scorecard.csv", "30-video-experiments.csv", "channel-measurement-log.csv"}
 
 
