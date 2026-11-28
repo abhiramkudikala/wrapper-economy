@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "episode": "paypal-mafia",
+  "verified_on": "2026-11-28",
+  "claims": [
+    {
+      "id": "p1",
+      "claim": "Karim, Chen and Hurley had worked together at PayPal. PayPal's former CFO Roelof Botha was at Sequoia when shown the early YouTube.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://articles.sequoiacap.com/youtube-story",
+          "publisher": "Sequoia Capital, interviews with the founders and Roelof Botha",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://sequoiacap.com/podcast/crucible-moments-youtube",
+          "publisher": "Sequoia Capital, Crucible Moments with Steve Chen and Jawed Karim",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Show founders and CFO as different roles."
+    },
+    {
+      "id": "p2",
+      "claim": "Botha received a digital camera as a wedding gift in 2003 and shared previously unshared honeymoon clips using YouTube two years later. Karim recalls watching signups and seeing Botha use the product. The team initially used Sequoia office space.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://articles.sequoiacap.com/youtube-story",
+          "publisher": "Sequoia Capital, interviews with the founders and Roelof Botha",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://sequoiacap.com/founder/steve-chen",
+          "publisher": "Sequoia Capital, Steve Chen founder page",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Karim is describing the investors he observed. Do not claim possession of the private videos or original activity logs."
+    },
+    {
+      "id": "p3",
+      "claim": "Fortune staged and published the PayPal alumni portrait in 2007 in San Francisco. Its caption includes Karim, Hoffman, Thiel and Botha. Hurley and Chen are absent from the identified people.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://fortune.com/article/paypal-mafia/",
+          "publisher": "Fortune, original 2007 portrait and caption",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Caption is historical evidence. Secure any necessary reproduction permission or use the original diagram fallback."
+    },
+    {
+      "id": "p4",
+      "claim": "eBay completed the PayPal purchase in October 2002 in stock. The announcement valued it at approximately $1.5 billion on its stated share-price basis and specified a share exchange ratio. Auction transaction is an explanatory example.",
+      "type": "number",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161802004533/f84762exv99w1.htm",
+          "publisher": "eBay acquisition completion announcement, SEC exhibit, 3 October 2002",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Announced valuation, not cash proceeds or a later mark."
+    },
+    {
+      "id": "p5",
+      "claim": "Karim uploaded the early zoo video in San Diego in April 2005. YouTube handled file conversion and returned a shareable URL.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+          "publisher": "Jawed Karim, original first upload",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://blog.youtube/news-and-events/youtube-to-z-happybirthdayyoutube/",
+          "publisher": "YouTube, platform history",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://articles.sequoiacap.com/youtube-story",
+          "publisher": "Sequoia Capital, interviews with the founders and Roelof Botha",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Use the genuine upload or a cleared still."
+    },
+    {
+      "id": "p6",
+      "claim": "Reid Hoffman was a PayPal alumnus and helped found LinkedIn.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://fortune.com/article/paypal-mafia/",
+          "publisher": "Fortune, original 2007 portrait and caption",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.linkedin.com/blog/member/archive/linkedin-turns-10",
+          "publisher": "LinkedIn, tenth anniversary",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "No claim that all LinkedIn founders came from PayPal."
+    },
+    {
+      "id": "p7",
+      "claim": "YouTube allowed embedding on other websites. Chen, Karim and Botha describe the early role of embeds and MySpace.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://sequoiacap.com/podcast/crucible-moments-youtube",
+          "publisher": "Sequoia Capital, Crucible Moments with Steve Chen and Jawed Karim",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "eBay seller is an illustration of an actual supported type of embed."
+    },
+    {
+      "id": "p8",
+      "claim": "Thiel co-founded PayPal and Palantir. Karp was a Palantir co-founder. Cohen recounts the anti-fraud idea that informed the later company.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://ecorner.stanford.edu/wp-content/uploads/sites/2/2013/02/3090.pdf",
+          "publisher": "Stanford eCorner, Palantir co-founder Stephen Cohen’s talk",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://investors.palantir.com/governance/board-of-directors",
+          "publisher": "Palantir investor relations, board of directors",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm",
+          "publisher": "Palantir registration statement, 2020",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "A problem or idea travelled. No claim PayPal sold software or customer data to Palantir."
+    },
+    {
+      "id": "p9",
+      "claim": "Google announced an agreement in October 2006 to acquire YouTube for $1.65 billion in stock.",
+      "type": "number",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+          "publisher": "Google announces proposed YouTube acquisition, SEC exhibit, 9 October 2006",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Announcement date and stated stock consideration."
+    },
+    {
+      "id": "p10",
+      "claim": "Palantir described Gotham as integrating information and helping government analysts identify patterns across sources.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm",
+          "publisher": "Palantir registration statement, 2020",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Parcel records are an original analogy, not a screenshot or a measured product outcome."
+    },
+    {
+      "id": "p11",
+      "claim": "Sequoia identifies Keith Rabois as the colleague who emailed the link to Botha and says Botha spent about an hour using the service.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://sequoiacap.com/founder/steve-chen",
+          "publisher": "Sequoia Capital, Steve Chen founder page",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://articles.sequoiacap.com/youtube-story",
+          "publisher": "Sequoia Capital, interviews with the founders and Roelof Botha",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Use the public account as the receipt. No staged email presented as real."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Transcribed locally (tiny, no-VAD, 217s). This is how the whole content operatio
 
 ## The pipeline
 
-For the main channel's December swing cadence, use the [account routing table](../accounts/wrapper-economy/skill-routing.md) and [editorial checks](../tools/editorial/README.md) alongside the stages below. The hook-test decision is read at 72h. The paired editing experiments are evaluated at 7d.
+For the main channel's December swing cadence, use the [account routing table](../Accounts/wrapper-economy/skill-routing.md) and [editorial checks](../../tools/editorial/README.md) alongside the stages below. The hook-test decision is read at 72h. The paired editing experiments are evaluated at 7d.
 
 1. **He shares a thought.**
 2. **I understand it and confirm SHORT.** "Are you thinking in this way? Are you speaking about this topic?" — a few words, never a long paragraph. He approves, or corrects me if I'm going the wrong way. (He does not like long paragraph text.)
@@ -41,3 +41,15 @@ Every permanent rule now has a home in a pipeline step above or a named skill �
 
 ## Meme page (same voice note)
 - Canva connector (connect when ready) or image generation for the text-image template. See `meme-page/MEME-PAGE-IDEA.md` (parked under the Focus rule; batch of four is active).
+
+## Founder and company films | owner feedback, 28 November 2026
+
+At script review, give Abhi a complete spoken draft, alternative hooks, proposed cover compositions and an example of what changes on screen during the first 30 seconds. Identify the exact script revision under review. After script approval, present the visual board for approval, then render the approved cut. Put the final film, cover, captions, sources and editable project in the episode delivery path. Abhi handles publishing in Muse.
+
+- **Brand at the spoken cue.** Put a recognizable product, matching-period mark, verified founder portrait or actual filing on screen when that entity enters the narration. Distinguish the founder from a CEO, an investor from an owner and a product from its maker. Stock can establish place or atmosphere. Use a genuine identity or product to make the identification.
+- **Readable opening.** Play the opening muted at phone size. The viewer should be able to tell what changed and what question is open by five seconds. Pay off one piece of the promise within the opening 30 seconds. Plan an observable change roughly every 3–5 seconds in the opening and 5–10 seconds later as useful to the explanation. A deliberate reading hold can stay longer. A zoom alone does not advance a claim.
+- **Type and sound.** Give the number, action or ownership change the largest type on its cue. Keep the approved word-synced captions legible in their own area. Plan sound for a concrete action such as a scan, upload or completed order and leave room for silence. Verify comprehension with sound both off and on.
+- **Cover and outcome.** Each cover needs a recognizable subject, a brief legible promise and a payoff in the opening. Evaluate long-form thumbnails using CTR by traffic source, watch time and the 0:30 audience. On Shorts, track stayed-to-watch and average percentage viewed. Abhi’s Shorts floor is 60% stayed-to-watch, with 70% and 90% as target and stretch. His 80–130% APV aspiration applies to Shorts, including possible repeat viewing. His nine-minute AVD ambition on a ten-minute film is a separate long-form stretch target.
+- **Learn from the actual release.** Record format, run time, traffic source, new viewers, denominator or sample size if available, observation age, timestamp, owner feedback and the next edit in the existing measurement and feedback records. Compare matched windows. Use the new-viewer and impressions reports before diagnosing distribution. Append the date and the specific reusable change when the evidence or the owner’s decision warrants it.
+
+[Worked founder-network scripts and hook tests](../../Scripts/Script%20Writer%20Briefs/founder-networks-2026-11-28.md) · [Reference breakdown and metric definitions](../../Channel%20Strategy/Competitor%20Research/founder-networks-2026-11-28.md)

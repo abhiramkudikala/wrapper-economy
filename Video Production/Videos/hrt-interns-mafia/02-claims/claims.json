@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "episode": "hrt-interns-mafia",
+  "verified_on": "2026-11-28",
+  "claims": [
+    {
+      "id": "h1",
+      "claim": "In the reported account of HRT’s first internship, ten interns competed for three weeks. Scott Wu and Jeffrey Yan occupied the top two spots in each round. Alexandr Wang and Jesse Zhang were in the cohort. Wu and Yan knew each other at Harvard. Yan later joined HRT full-time in US equities and co-founded Hyperliquid.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/",
+          "publisher": "Colossus, Beyond the Sky, reported profile with Jeffrey Yan and Scott Wu",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://colossus.com/article/scott-wu-tapes-cognition/",
+          "publisher": "Colossus, direct interview with Scott Wu",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Attribute to the profile based on interviews. Do not assign round-by-round scores, individual first places, a full roster or a precise calendar year."
+    },
+    {
+      "id": "h2",
+      "claim": "Wu describes the pre-existing competitive community and his path through HRT to Cognition. The Yan profile describes their shared interests and Harvard friendship including the common-room piano and games.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://colossus.com/article/scott-wu-tapes-cognition/",
+          "publisher": "Colossus, direct interview with Scott Wu",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/",
+          "publisher": "Colossus, Beyond the Sky, reported profile with Jeffrey Yan and Scott Wu",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "These are the participants' recollections."
+    },
+    {
+      "id": "h3",
+      "claim": "Scott Wu won the 2011 national middle-school MATHCOUNTS championship as an eighth grader from Louisiana.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://raytheon.mediaroom.com/index.php?item=1820",
+          "publisher": "2011 competition sponsor, winner announcement",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.mathcounts.org/sites/default/files/2025%20National%20Competition/National%20and%20MVC%20Winners%20Historical.pdf",
+          "publisher": "MATHCOUNTS, official historical winners table",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "The maths contest, the HRT competition and competitive programming are separate events."
+    },
+    {
+      "id": "h4",
+      "claim": "Alexandr Wang and Lucy Guo co-founded Scale AI in 2016. The company supplied data-related services, including work for automotive customers and Waymo.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/",
+          "publisher": "Colossus, Beyond the Sky, reported profile with Jeffrey Yan and Scott Wu",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.ycombinator.com/founders/lucy-guo",
+          "publisher": "Y Combinator, Lucy Guo founder profile",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://scale.com/blog/ten-years-of-scale",
+          "publisher": "Scale AI, tenth anniversary and customer history",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://scale.com/automotive",
+          "publisher": "Scale AI automotive product",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Wang is the documented HRT connection. The cyclist example illustrates a class of annotation decisions."
+    },
+    {
+      "id": "h5",
+      "claim": "Wu’s company Cognition introduced Devin in March 2024 with a shell, editor and browser. Its launch includes helping debug a competitive programming book.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://cognition.com/blog/introducing-devin",
+          "publisher": "Cognition, Scott Wu’s Devin launch and named product demos",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://colossus.com/article/scott-wu-tapes-cognition/",
+          "publisher": "Colossus, direct interview with Scott Wu",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Devin is the product. A vendor demo is evidence of that demonstration only."
+    },
+    {
+      "id": "h6",
+      "claim": "Hyperliquid documents an order book that matches compatible orders in price-time order. Yan's prior full-time HRT role and co-founder role are documented.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/order-book",
+          "publisher": "Hyperliquid, HyperCore order book and price-time priority",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/",
+          "publisher": "Colossus, Beyond the Sky, reported profile with Jeffrey Yan and Scott Wu",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Use invented example units 10 and 11, with no live price or trading suggestion."
+    },
+    {
+      "id": "h7",
+      "claim": "Jesse Zhang and Ashwin Sreenivas founded Decagon. It sells customer-service AI agents. Zhang is the documented HRT cohort connection.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://decagon.ai/about",
+          "publisher": "Decagon, company, co-founders and product",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid/",
+          "publisher": "Colossus, Beyond the Sky, reported profile with Jeffrey Yan and Scott Wu",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "A reservation change is an explanatory example, not a client outcome claim."
+    },
+    {
+      "id": "h8",
+      "claim": "Scale offers sensor and camera data annotation for autonomous driving. Its retrospective describes its early Waymo work.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://scale.com/automotive",
+          "publisher": "Scale AI automotive product",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://scale.com/blog/ten-years-of-scale",
+          "publisher": "Scale AI, tenth anniversary and customer history",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Do not attribute a specific staged street scene to a Scale client."
+    },
+    {
+      "id": "h13",
+      "claim": "Hudson River Trading is a quantitative trading firm using computational research and algorithms.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.hudsonrivertrading.com/about/",
+          "publisher": "Hudson River Trading, company profile",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Yesterday’s prices example is invented for explanation. It is not an HRT interview or trading rule."
+    }
+  ]
+}

@@ -73,3 +73,11 @@ Standing rule (upload-73): feedback is a NOTE for future videos — delivered vi
 - Apple CEO is John Ternus, not Tim Cook (Cook stepped down Sept 1, 2026).
 - "Gemini 4 Krypton" — UNVERIFIED, never present as released. Gemini CLI shut down June 18, 2026 — never list as live.
 - DeepSeek Harness repo is `deepseek-ai/deepseek-harness`, NOT `/dsh` (277,224 stars, checked 2026-11-09).
+
+## 2026-11-28 | Brand recognition, sound and the first 30 seconds
+
+Abhi reported 20–30 seconds AVD across unspecified uploads and 50–54% stayed-to-watch for some Shorts. He liked the captions. He asked for real brand identifiers when named, strong display typography throughout, sound tied to the action, and covers that earn the click. He requested written approval before producing the three founder films and will post the final assets with Muse.
+
+Applied to Gate A v1 in three different ways. The PayPal film follows a former colleague’s email and a real use of YouTube. HRT follows four identified people from one cohort into recognizably different products. Flipkart follows two acquisitions and one ownership separation through a familiar payment counter. These are decisions in the drafts. Viewer outcomes are pending publication. Add a dated row here or to the individual episode’s feedback file when an actual time-coded edit earns a change.
+
+[Scripts under review](../../Scripts/Script%20Writer%20Briefs/founder-networks-2026-11-28.md) · [Updated workflow](../../Automation/SOPs/WORKFLOW.md) · [Reference breakdown and measurement rules](../../Channel%20Strategy/Competitor%20Research/founder-networks-2026-11-28.md)

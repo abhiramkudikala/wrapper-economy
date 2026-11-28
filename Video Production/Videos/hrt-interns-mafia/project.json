@@ -1,0 +1,19 @@
+{
+  "title": "10 Trading Interns. Four Future Founders. What Happened in That Room?",
+  "episode": "hrt-interns-mafia",
+  "account": "wrapper-economy",
+  "format": "16:9 long-form with a script for a 9:16 hook test",
+  "stage": "Gate A awaiting owner approval",
+  "script_revision": "v1",
+  "script_path": "01-script/script.md",
+  "hook_candidates": "01-script/hooks.md",
+  "claims_path": "02-claims/claims.json",
+  "planning_voice_wpm": 146,
+  "estimated_runtime_seconds": 580,
+  "script_approved": false,
+  "approved_script_revision": null,
+  "visuals_approved": false,
+  "release_approved": false,
+  "publication_owner": "Abhi via Muse",
+  "owner_direction": "Research three separate founder-network stories. Deliver the scripts first. Make the films and thumbnails following the applicable approvals."
+}

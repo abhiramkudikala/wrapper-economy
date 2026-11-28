@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "episode": "flipkart-mafia",
+  "verified_on": "2026-11-28",
+  "claims": [
+    {
+      "id": "f1",
+      "claim": "Sameer Nigam came to Flipkart through its 2011 acquisition of Mime360, a digital media distribution startup, and held senior engineering and marketing roles there.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://corporate.walmart.com/about/leadership/sameer-nigam",
+          "publisher": "Walmart, Sameer Nigam biography",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "A purchase of a company is distinguished from a founder's employment."
+    },
+    {
+      "id": "f2",
+      "claim": "PhonePe was founded in 2015. Sameer Nigam, Rahul Chari and Burzin Engineer are its founders. Flipkart bought it in 2016.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.phonepe.com/about-us/",
+          "publisher": "PhonePe, history and founder identities",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://corporate.walmart.com/about/leadership/sameer-nigam",
+          "publisher": "Walmart, Sameer Nigam biography",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000088/exhibit991-pressrelease122.htm",
+          "publisher": "Flipkart and PhonePe joint announcement filed by Walmart, 23 December 2022",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Do not attribute previous Flipkart employment to all three founders on the strength of Nigam’s biography."
+    },
+    {
+      "id": "f3",
+      "claim": "Flipkart and PhonePe announced full ownership separation in December 2022. Existing shareholders acquired direct stakes and Walmart remained the majority shareholder in both groups at that point.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000088/exhibit991-pressrelease122.htm",
+          "publisher": "Flipkart and PhonePe joint announcement filed by Walmart, 23 December 2022",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Historical state as announced in December 2022. No claim about Flipkart owning all alumni ventures or current percentages."
+    },
+    {
+      "id": "f4",
+      "claim": "The business started selling books in 2007. Its first outside customer, V. V. K. Chandra of Mahbubnagar, found it through a blog comment and wanted John Wood’s memoir after looking for it in Hyderabad.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://medium.com/@FlipkartStories/your-first-customer-is-always-unforgettable-dda81b75319c",
+          "publisher": "Flipkart Stories, first customer",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/business/startups/companies/flipkarts-first-customer-almost-didnt-get-his-book/articleshow/59824976.cms",
+          "publisher": "The Times of India, interviews with the first customer and Binny Bansal",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000088/exhibit991-pressrelease122.htm",
+          "publisher": "Flipkart and PhonePe joint announcement filed by Walmart, 23 December 2022",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Family-and-friends transactions preceded this public/customer milestone in the reported account."
+    },
+    {
+      "id": "f5",
+      "claim": "Old distributor information caused the book to appear in stock. Sachin and Binny looked for it. Binny rode to a Bengaluru bookshop for a yellowing copy.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/business/startups/companies/flipkarts-first-customer-almost-didnt-get-his-book/articleshow/59824976.cms",
+          "publisher": "The Times of India, interviews with the first customer and Binny Bansal",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Historical interview with the actual customer and a founder. The book and route graphic may be shown; no fabricated receipt."
+    },
+    {
+      "id": "f7",
+      "claim": "Amod Malviya, Sujeet Kumar and Vaibhav Gupta worked together at Flipkart and founded udaan, a wholesale platform for businesses.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://news.microsoft.com/en-in/features/udaan-digital-transformation-b2b-commerce-microsoft-cloud/",
+          "publisher": "Microsoft Stories India, interview with udaan co-founder Amod Malviya",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://udaan.com/about-us",
+          "publisher": "udaan, company and B2B product",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://techcrunch.com/2018/09/03/udaan-the-e-commerce-startup-led-by-three-former-flipkart-executives-has-raised-225m/",
+          "publisher": "TechCrunch, three former Flipkart executives",
+          "tier": "T2",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Use the founders’ names and an authentic retailer-facing identity. Omit conflicting dates on when they left Flipkart."
+    },
+    {
+      "id": "f8",
+      "claim": "A udaan founder describes manually matching buyers with suppliers and one seller who made them wait over two hours and declined the meeting. The team worked on bulk supply, payments and credit.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://news.microsoft.com/en-in/features/udaan-digital-transformation-b2b-commerce-microsoft-cloud/",
+          "publisher": "Microsoft Stories India, interview with udaan co-founder Amod Malviya",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Attribute the reported wait. Shop and tea-carton examples are illustrations."
+    },
+    {
+      "id": "f9",
+      "claim": "Four Flipkart employees, Keshre, Jain, Singh and Bansal, formed Groww. Its account describes a 2016 café meeting in Indiranagar, Bengaluru. Its first product was mutual-fund investing, with stocks later.",
+      "type": "event",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+          "publisher": "Groww, four founders and previous roles",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://groww.in/investor-relations/our-story",
+          "publisher": "Groww investor relations, founding and product chronology",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Groww dates the originating decision to 2016 and operations to 2017."
+    },
+    {
+      "id": "f10",
+      "claim": "UPI is an instant bank-payment system developed by NPCI. PhonePe is an app through which eligible users can initiate UPI payments.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.npci.org.in/what-we-do/upi/faqs",
+          "publisher": "National Payments Corporation of India, UPI FAQ",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.phonepe.com/about-us/",
+          "publisher": "PhonePe, history and founder identities",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000088/exhibit991-pressrelease122.htm",
+          "publisher": "Flipkart and PhonePe joint announcement filed by Walmart, 23 December 2022",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Illustrate one bank-account UPI payment. The example is not a description of all PhonePe transaction types."
+    },
+    {
+      "id": "f11",
+      "claim": "Neeraj Singh built Flipkart’s returns and refund system before co-founding Groww. His experience is documented. The link between the two user anxieties is an editorial comparison.",
+      "type": "attribution",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+          "publisher": "Groww, four founders and previous roles",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://groww.in/investor-relations/our-story",
+          "publisher": "Groww investor relations, founding and product chronology",
+          "tier": "T1",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "qualification": "Do not say Flipkart code, users or money moved into Groww."
+    }
+  ]
+}
