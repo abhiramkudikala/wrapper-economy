@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1. A different kind of victory",
+    "start_estimate": 0.0,
+    "words": 187
+  },
+  {
+    "chapter": 2,
+    "title": "2. Learning through failure",
+    "start_estimate": 77.4,
+    "words": 200
+  },
+  {
+    "chapter": 3,
+    "title": "3. When searching becomes intelligence",
+    "start_estimate": 160.1,
+    "words": 225
+  },
+  {
+    "chapter": 4,
+    "title": "4. The shape of life",
+    "start_estimate": 253.2,
+    "words": 205
+  },
+  {
+    "chapter": 5,
+    "title": "5. A prediction becomes infrastructure",
+    "start_estimate": 338.1,
+    "words": 237
+  },
+  {
+    "chapter": 6,
+    "title": "6. The boundary between prediction and discovery",
+    "start_estimate": 436.1,
+    "words": 254
+  },
+  {
+    "chapter": 7,
+    "title": "7. What DeepMind really changed",
+    "start_estimate": 541.2,
+    "words": 220
+  }
+]

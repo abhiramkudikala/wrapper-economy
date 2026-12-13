@@ -1,0 +1,11 @@
+Before NVIDIA became synonymous with artificial intelligence, it was trying to make video games look better.
+
+Graphics chips are designed to perform many calculations at the same time. That's useful when rendering a complicated game scene, but it turned out to be useful for something else too.
+
+In 2012, researchers trained an image recognition system called AlexNet using a pair of NVIDIA gaming graphics cards. It dramatically outperformed competing systems in a major image recognition contest.
+
+NVIDIA had already introduced CUDA, a platform that allowed developers to use its graphics chips for computing beyond games.
+
+As deep learning grew, the hardware and software became increasingly valuable.
+
+NVIDIA's rise wasn't just about discovering a new market. It was about building a capability for one industry that became essential to another.

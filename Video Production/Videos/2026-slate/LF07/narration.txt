@@ -1,0 +1,73 @@
+In 2016, an artificial intelligence system defeated one of the world's greatest Go players. Eight years later, two researchers from the company behind that system shared a Nobel Prize for work on predicting the structures of proteins. A board game and the machinery of life might seem to have almost nothing in common. But the journey between them reveals a different way to think about artificial intelligence.
+
+Most of us encounter AI through a conversation. We ask for an explanation, a piece of code, or an image. DeepMind has spent much of its history investigating a different challenge. Can computers learn to solve problems where even experts struggle to find the answer?
+
+The important distinction is that a convincing answer is not necessarily a correct one. In a game, there is a scoreboard. In science, there is the physical world. And moving from one to the other requires much more than making a computer smarter.
+
+To understand how DeepMind made that transition, we need to start with an environment where failure was cheap, progress could be measured, and a computer could practice without exhausting its human teachers.
+
+DeepMind was founded in London in 2010. Its early research explored how machines could learn useful behavior instead of relying entirely on instructions written by programmers. Video games offered an unusually convenient testing ground.
+
+Imagine teaching a computer to play Breakout. You could write rules telling it where to move the paddle. But those rules would reflect your own understanding of the game. Another approach is to let a system observe the screen, choose an action, and receive feedback from the game itself.
+
+That is the basic idea behind reinforcement learning. A system learns which actions tend to produce better outcomes through experience. A neural network can help it recognize patterns in what it sees and estimate which decisions are worth making.
+
+DeepMind's Atari research demonstrated how this combination could learn to play different games using screen images and game scores. The researchers still supplied the learning algorithm, the environment, and the reward. The machine was not discovering its own purpose. It was learning how to pursue a purpose that humans had defined.
+
+Google acquired DeepMind in 2014. The next major challenge would take the laboratory beyond arcade games and into a domain where human expertise had developed over centuries.
+
+Go is played by placing stones on a board. The rules are relatively simple, but the number of possible positions makes examining every continuation impractical. A strong player must recognize promising patterns and decide which possibilities deserve attention.
+
+AlphaGo combined neural networks with a method for exploring possible future moves. Instead of treating every branch of the game as equally valuable, it used learned estimates to guide its search. Its training included human games and experience gained through playing against itself.
+
+In the match against Lee Sedol, a move in the second game surprised expert commentators. The significance was not that the machine had developed human intuition. It was that a system trained to pursue a measurable objective could identify a useful strategy that experienced people did not immediately recognize.
+
+Later, AlphaZero demonstrated a related approach across Go, chess, and shogi, learning through self-play without relying on human game records for its training. Humans still supplied the rules and the learning machinery.
+
+This was a powerful demonstration, but games have an enormous advantage over scientific research. Their rules are known. Their outcomes are measurable. And a computer can simulate another match without building a laboratory.
+
+Nature offers no such convenience. Before an AI can help solve a scientific problem, researchers must decide what information it can learn from and how its predictions will be tested.
+
+Proteins perform many of the tasks that keep living organisms functioning. Some accelerate chemical reactions. Others carry signals, transport molecules, or provide structural support. Their behavior depends partly on the shapes they adopt.
+
+A protein begins as a sequence of chemical building blocks called amino acids. Knowing that sequence does not immediately tell you how the chain will arrange itself in three dimensions. Interactions between different parts of the molecule can produce remarkably complicated structures.
+
+Scientists can investigate those structures using experimental techniques such as X-ray crystallography and cryo-electron microscopy. These methods have produced invaluable knowledge, but obtaining a useful structure can require considerable effort. Predicting structures from sequences became a major challenge in computational biology.
+
+DeepMind entered a scientific assessment known as CASP, where teams predict protein structures that can be compared with experimental results withheld from the participants. This gave researchers something that had made games so useful: a way to measure progress against answers they had not been given.
+
+AlphaFold's breakthrough did not come from playing a molecular version of Go. It came from a different system designed around biological information, learned relationships between amino acids, and the geometry of proteins. The connection was a research philosophy, not a single universal algorithm.
+
+AlphaFold2 demonstrated a major improvement at the CASP assessment in 2020. Its architecture could use information from related protein sequences and reason about relationships between parts of a protein. It produced structural predictions together with estimates of their confidence.
+
+Think of a long chain whose distant sections may eventually sit next to each other. A useful prediction must account for relationships that are not obvious when reading the sequence from beginning to end. The system learns patterns that help it construct a plausible spatial arrangement.
+
+The breakthrough became more consequential when DeepMind and the European Bioinformatics Institute made predictions widely accessible through the AlphaFold Protein Structure Database. Researchers could begin an investigation with a structural hypothesis instead of starting entirely from scratch.
+
+That changes the economics of scientific work. A scientist investigating an unfamiliar protein might use a predicted structure to identify a region worth studying, compare it with related proteins, or plan an experiment. The prediction does not replace the experiment. It can help decide which experiment is worth doing.
+
+In 2024, the Nobel Prize in Chemistry recognized David Baker for computational protein design and Demis Hassabis and John Jumper for protein structure prediction. These were distinct contributions to a field that had been built through decades of work by many scientists.
+
+The prize recognized something more specific than general intelligence. It recognized progress on a scientific problem with a clear connection to the physical world.
+
+DeepMind has also investigated materials science. Its GNoME research used machine learning to identify candidate crystal structures that computational methods suggested could be stable. This offers a way to prioritize possibilities in a search space far too large to investigate exhaustively in a laboratory.
+
+But a predicted material is not necessarily a material that can be manufactured economically. A predicted protein structure is not a complete explanation of its biological function. And a model that performs well on an assessment can still struggle with unfamiliar cases.
+
+Proteins can move between different shapes, interact with other molecules, and behave differently depending on their environment. A static prediction cannot capture every aspect of that behavior. Confidence estimates help researchers judge where caution is needed, but they are not a substitute for independent evidence.
+
+There is also a deeper limitation. A system can identify a promising answer without providing a satisfying explanation of why that answer is correct. Scientists often need both. They want a useful prediction, but they also want a theory that can survive new experiments and explain related phenomena.
+
+This is why the strongest counterargument to the idea of fully automated science is not that AI lacks useful capabilities. It is that scientific progress depends on choosing meaningful questions, collecting reliable observations, testing hypotheses, and interpreting results. Those tasks do not disappear when predictions become cheaper.
+
+AI may shift the bottleneck from generating possibilities to testing them. That would still be an enormous change, but it is different from eliminating the need for scientists.
+
+The progression from Atari to Go to proteins was not a straight line toward a machine that could solve everything. Each breakthrough required a carefully designed problem, a suitable learning method, and a way to judge whether the result was useful.
+
+What makes this approach interesting is the possibility of repeating that pattern in other fields. If researchers can represent a scientific problem in a form that a computer can learn from, they may be able to explore possibilities that would otherwise remain out of reach. Whether those possibilities become discoveries depends on what happens next.
+
+Imagine a laboratory where a model proposes candidates, instruments test them, and the results help improve the next round of predictions. Such a feedback loop could accelerate some kinds of research. It would still require reliable measurements, appropriate safety controls, and people who understand the limits of the system.
+
+DeepMind's history suggests that the value of AI cannot be measured only by how convincingly it talks to us. It can also be measured by the quality of the questions it helps us investigate and the evidence we can obtain in response.
+
+In a game, the machine wins when the scoreboard says it has won. In science, the final judge is not the machine, the researcher, or the company that built it. It is reality.

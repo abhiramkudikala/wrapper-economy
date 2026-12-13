@@ -1,0 +1,355 @@
+{
+  "slug": "01-transformer",
+  "title": "Why the T in ChatGPT Started With Translation",
+  "cover": {
+    "copy": "EIGHT NAMES",
+    "design": "One yellow T sits over an archival-style byline. Aidan Gomez and Llion Jones appear as separate portraits after the opening."
+  },
+  "cover_alternates": [
+    {
+      "copy": "ONE LITTLE LETTER",
+      "design": "Give the final T in GPT the entire right column. A small 2017 byline anchors the left."
+    },
+    {
+      "copy": "FOLLOW THE BYLINE",
+      "design": "Set the two named founders side by side. Run one fine rule back to the paper title."
+    }
+  ],
+  "promise": "Understand self-attention from a word with two meanings, then recognize two company founders in the original byline.",
+  "change": "Kept the 2017 translation problem and the spread beyond Google. Added a spoken example, two sourced founders and a dated departure claim. Dropped the personal-payment angle.",
+  "pronunciation": "Read GPT as three letters. Aidan Gomez: AY-dən GOH-mez. Llion Jones: Welsh name, often approximated HLEE-on Jones; audition before committing. Say Sakana as sah-kah-nah.",
+  "pin": "Which word would you use to show someone how context changes meaning?",
+  "description": "The T in ChatGPT points back to a translation paper. Two meanings of “bank” show what its authors were trying to solve, and two names on its byline lead to AI companies today.",
+  "hashtags": "#ChatGPT #AIHistory #Transformers",
+  "test": "Watch the retention curve at the two bank examples. If viewers leave before the second one, try one split-screen sentence pair with the same spoken example in the next comparable explainer.",
+  "credits": [
+    "aidan",
+    "llion",
+    "paper-byline",
+    "google",
+    "openai",
+    "logo-cohere-color",
+    "logo-sakana"
+  ],
+  "sources": {
+    "T1": {
+      "publisher": "Vaswani et al.",
+      "date": "2017-06-12",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "locator": "Abstract, author list and PDF p.1 affiliation footnotes",
+      "supports": "Eight coauthors; translation experiments; Transformer. Aidan also lists Toronto. Avoid implying all eight had identical job titles."
+    },
+    "T2": {
+      "publisher": "Google Research",
+      "date": "2017-08-31",
+      "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/",
+      "locator": "“Attention is all you need” and discussion of dependencies between words",
+      "supports": "Self-attention relates positions in a sentence. The bank example is our illustration, with no measured weights."
+    },
+    "T3": {
+      "publisher": "OpenAI",
+      "date": "documentation, checked 2026-12-11",
+      "url": "https://developers.openai.com/api/docs/concepts",
+      "locator": "Text generation models, expansion of GPT",
+      "supports": "The final letter in GPT stands for Transformer."
+    },
+    "T4": {
+      "publisher": "Google",
+      "date": "2019-10-25",
+      "url": "https://blog.google/products-and-platforms/products/search/search-language-understanding-bert/",
+      "locator": "BERT / applying models to rankings and featured snippets",
+      "supports": "Google applied transformer-based BERT to Search."
+    },
+    "T5": {
+      "publisher": "WIRED, interviews with all eight authors",
+      "date": "2024-03-20",
+      "url": "https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/",
+      "locator": "Paragraph beginning “All eight authors have since left Google”; Gomez and Jones profiles",
+      "supports": "Each had departed at least once by the time of reporting. This says nothing about subsequent returns."
+    },
+    "T6": {
+      "publisher": "Cohere",
+      "date": "company profile, checked 2026-12-11",
+      "url": "https://cohere.com/about",
+      "locator": "Founders / Aidan Gomez",
+      "supports": "Gomez cofounded Cohere."
+    },
+    "T7": {
+      "publisher": "Sakana AI",
+      "date": "company profile, checked 2026-12-11",
+      "url": "https://sakana.ai/company-info/",
+      "locator": "Co-Founders / Llion Jones",
+      "supports": "Jones cofounded Sakana AI."
+    }
+  },
+  "shots": [
+    {
+      "sequence": "S01.01",
+      "start_frame": 0,
+      "end_frame_exclusive": 112,
+      "cue_frame": 0,
+      "viewer_before": "A letter in a product name",
+      "viewer_after": "A letter points to a translation problem.",
+      "transition": "open",
+      "assets": [
+        "letter.svg",
+        "assets/openai.svg",
+        "assets/key.wav"
+      ],
+      "vo": "The T in ChatGPT started with a translation problem.",
+      "cue": "T",
+      "visual": "letter",
+      "edit": "Begin with ChatGPT, isolate T as it is spoken and keep the word Transformer masked until the payoff.",
+      "sfx": "key",
+      "sources": [
+        "T1",
+        "T3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.02",
+      "start_frame": 112,
+      "end_frame_exclusive": 298,
+      "cue_frame": 149,
+      "viewer_before": "A letter points to a translation problem.",
+      "viewer_after": "Eight researchers tested translation.",
+      "transition": "cut",
+      "assets": [
+        "byline.svg",
+        "assets/paper-byline.png",
+        "assets/google.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "In twenty seventeen, eight researchers at Google were testing how well computers could translate sentences.",
+      "cue": "eight",
+      "visual": "byline",
+      "edit": "A yellow rule travels across the eight names. Use the Google mark only after the name is spoken.",
+      "sfx": "paper",
+      "sources": [
+        "T1",
+        "T5"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.03",
+      "start_frame": 298,
+      "end_frame_exclusive": 459,
+      "cue_frame": 335,
+      "viewer_before": "Eight researchers tested translation.",
+      "viewer_after": "A bank can border water.",
+      "transition": "cut",
+      "assets": [
+        "context.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Take the word bank. You could sit on the bank of a river.",
+      "cue": "bank",
+      "visual": "context",
+      "edit": "Reveal BANK alone. On “river,” slide RIVER in along the upper baseline.",
+      "sfx": "key",
+      "sources": [
+        "T2"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S01.04",
+      "start_frame": 459,
+      "end_frame_exclusive": 571,
+      "cue_frame": 559,
+      "viewer_before": "A bank can border water.",
+      "viewer_after": "The same word can mean a lender.",
+      "transition": "continue",
+      "assets": [
+        "context.svg",
+        "assets/key.wav"
+      ],
+      "vo": "You could also ask a bank for a loan.",
+      "cue": "loan",
+      "visual": "context",
+      "edit": "Keep BANK fixed. Fade the river line and bring LOAN in from the right.",
+      "sfx": "key",
+      "sources": [
+        "T2"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S01.05",
+      "start_frame": 571,
+      "end_frame_exclusive": 720,
+      "cue_frame": 683,
+      "viewer_before": "The same word can mean a lender.",
+      "viewer_after": "Context resolves ambiguity.",
+      "transition": "continue",
+      "assets": [
+        "context.svg"
+      ],
+      "vo": "You know which bank I mean because of the words around it.",
+      "cue": "words around",
+      "visual": "context",
+      "edit": "Match-cut on BANK. Show both paths together. Keep the connectors unnumbered.",
+      "sfx": "rest",
+      "sources": [
+        "T2"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S01.06",
+      "start_frame": 720,
+      "end_frame_exclusive": 881,
+      "cue_frame": 807,
+      "viewer_before": "Context resolves ambiguity.",
+      "viewer_after": "Self-attention weighs connections.",
+      "transition": "continue",
+      "assets": [
+        "context.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "They gave the computer a way to weigh those connections. It’s called self-attention.",
+      "cue": "weigh",
+      "visual": "context",
+      "edit": "Trace one line from BANK to RIVER, then one to LOAN. The line is illustrative.",
+      "sfx": "trace",
+      "sources": [
+        "T2"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.07",
+      "start_frame": 881,
+      "end_frame_exclusive": 993,
+      "cue_frame": 943,
+      "viewer_before": "Self-attention weighs connections.",
+      "viewer_after": "T stands for Transformer.",
+      "transition": "cut",
+      "assets": [
+        "letter.svg",
+        "assets/openai.svg",
+        "assets/land.wav"
+      ],
+      "vo": "They called the architecture a Transformer. There's your T.",
+      "cue": "Transformer",
+      "visual": "letter",
+      "edit": "Unmask TRANSFORMER from left to right. Let the last letter in ChatGPT align to its first letter.",
+      "sfx": "land",
+      "sources": [
+        "T1",
+        "T3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.08",
+      "start_frame": 993,
+      "end_frame_exclusive": 1179,
+      "cue_frame": 1043,
+      "viewer_before": "T stands for Transformer.",
+      "viewer_after": "Google applied Transformers to Search.",
+      "transition": "cut",
+      "assets": [
+        "byline.svg",
+        "assets/paper-byline.png",
+        "assets/google.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "Google used Transformers in Search. The idea also traveled with the people who published it.",
+      "cue": "Search",
+      "visual": "byline",
+      "edit": "Brief Google mark and Search label. Track across the byline to the two surnames.",
+      "sfx": "paper",
+      "sources": [
+        "T4",
+        "T5"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S01.09",
+      "start_frame": 1179,
+      "end_frame_exclusive": 1291,
+      "cue_frame": 1179,
+      "viewer_before": "Google applied Transformers to Search.",
+      "viewer_after": "Two authors cofounded two companies.",
+      "transition": "cut",
+      "assets": [
+        "founders.svg",
+        "assets/aidan.jpg",
+        "assets/llion.jpg",
+        "assets/logo-cohere-color.svg",
+        "assets/logo-sakana.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Aidan Gomez cofounded Cohere. Llion Jones cofounded Sakana AI.",
+      "cue": "Aidan",
+      "visual": "founders",
+      "edit": "Show Gomez and his real company mark on his name. On “Llion” move across to Jones and the Sakana mark. Never stage a shared photograph.",
+      "sfx": "key",
+      "sources": [
+        "T1",
+        "T6",
+        "T7"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.10",
+      "start_frame": 1291,
+      "end_frame_exclusive": 1440,
+      "cue_frame": 1378,
+      "viewer_before": "Two authors cofounded two companies.",
+      "viewer_after": "The departure claim has a cutoff date.",
+      "transition": "cut",
+      "assets": [
+        "byline.svg",
+        "assets/paper-byline.png",
+        "assets/google.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "By March twenty twenty-four, every author had left Google at least once.",
+      "cue": "left",
+      "visual": "byline",
+      "edit": "Return to the full byline. Add “By March 2024” to the strip; keep the employment claim in the past tense.",
+      "sfx": "paper",
+      "sources": [
+        "T5"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S01.11",
+      "start_frame": 1440,
+      "end_frame_exclusive": 1614,
+      "cue_frame": 1601,
+      "viewer_before": "The departure claim has a cutoff date.",
+      "viewer_after": "One byline helps explain several companies.",
+      "transition": "cut",
+      "assets": [
+        "letter.svg",
+        "assets/openai.svg"
+      ],
+      "vo": "So one paper left a trail of companies, and a clue in ChatGPT’s name.",
+      "cue": "name",
+      "visual": "letter",
+      "edit": "Return to the opening crop. Hold the revealed T through the last half-second.",
+      "sfx": "rest",
+      "sources": [
+        "T1",
+        "T3"
+      ],
+      "kind": "interpretation"
+    }
+  ],
+  "alternate_hooks": [
+    "Eight names on a translation paper explain one letter in ChatGPT.",
+    "The word bank helps explain the T in ChatGPT."
+  ],
+  "id": "S01",
+  "timing": "draft 30 fps at 145 written words/minute",
+  "continuity": "T glyph",
+  "viewer_outcome": "That letter leads back to translation research and the people who took it into other companies."
+}

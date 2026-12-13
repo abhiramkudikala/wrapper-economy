@@ -1,0 +1,15 @@
+One of China's best-known AI labs grew out of a company that wasn't originally trying to build chatbots.
+
+It was a hedge fund.
+
+High-Flyer used computer models to make investment decisions. Its founder, Liang Wenfeng, invested heavily in computing infrastructure to support that research.
+
+By 2021, the fund had built a large computing cluster using NVIDIA graphics processors.
+
+That experience gave it a foundation for a very different project: developing advanced AI models through DeepSeek.
+
+When the United States introduced tighter restrictions on advanced chip exports to China, access to computing hardware became a major constraint.
+
+DeepSeek still had to solve difficult research and engineering problems. Its origins didn't guarantee success.
+
+But its story reveals something unexpected. A business built to find patterns in financial markets helped create a lab competing to advance artificial intelligence.

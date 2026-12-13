@@ -1,0 +1,15 @@
+There's a company behind the processor in almost every smartphone, even though most people have never bought a product directly from it.
+
+It's called Arm.
+
+For much of its history, Arm's business has been licensing processor technology rather than manufacturing chips itself.
+
+Companies can license its designs or instruction set, the rules a processor follows, and build chips suited to their own products.
+
+Arm can earn licensing fees and royalties when those chips are sold, depending on the agreement.
+
+That means competing smartphone companies can use technology from the same underlying ecosystem.
+
+And Arm's reach extends beyond phones into devices, cars, and data center processors.
+
+It's a different way to build a semiconductor business. Instead of betting everything on which finished chip wins, you can build a business around technology that many different chips depend on.

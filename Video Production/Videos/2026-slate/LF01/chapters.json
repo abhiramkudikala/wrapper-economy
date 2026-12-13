@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1 | The chip is only the beginning",
+    "start_estimate": 0.0,
+    "words": 141
+  },
+  {
+    "chapter": 2,
+    "title": "2 | A market hiding inside video games",
+    "start_estimate": 58.3,
+    "words": 197
+  },
+  {
+    "chapter": 3,
+    "title": "3 | The investment that changed the product",
+    "start_estimate": 139.9,
+    "words": 205
+  },
+  {
+    "chapter": 4,
+    "title": "4 | How software becomes an economic advantage",
+    "start_estimate": 224.7,
+    "words": 214
+  },
+  {
+    "chapter": 5,
+    "title": "5 | From individual chips to entire factories of computing",
+    "start_estimate": 313.2,
+    "words": 226
+  },
+  {
+    "chapter": 6,
+    "title": "6 | The companies trying to break the cycle",
+    "start_estimate": 406.8,
+    "words": 244
+  },
+  {
+    "chapter": 7,
+    "title": "7 | What the empire actually sells",
+    "start_estimate": 507.7,
+    "words": 192
+  }
+]

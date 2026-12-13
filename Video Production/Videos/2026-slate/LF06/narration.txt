@@ -1,0 +1,69 @@
+In 2017, eight researchers at Google published a paper about teaching computers to work with language. They were not announcing a chatbot that would become a household name. They were investigating a better way to translate sentences. Yet the architecture they introduced would eventually become a foundation for products built by some of Google's biggest competitors.
+
+The paper was called Attention Is All You Need. Its title sounded like a technical argument between researchers. In retrospect, it also marked a turning point in the business of artificial intelligence.
+
+But there is a tempting version of this story that gets almost everything wrong. Google invented the technology, its employees left, and another company took the prize. The actual story is more interesting. To understand it, we need to understand what those researchers changed, why other companies could build on their work, and why Google itself was far from finished.
+
+Imagine translating the sentence, "The trophy would not fit in the suitcase because it was too large." To understand what it refers to, you need more than a dictionary. You need to connect words that are separated by other words, and understand how their meanings interact.
+
+Before the Transformer, many successful language systems used a design called a recurrent neural network. A recurrent network processes a sequence while carrying information from earlier steps into later ones. Think of someone reading a sentence and continually updating a small notebook of what they have understood so far.
+
+This approach could work remarkably well. But carrying information across many steps could be difficult, and the dependence between steps made certain kinds of computation harder to perform in parallel. Researchers had already developed ways to improve these systems, including attention, which allowed a model to draw on relevant parts of its input instead of relying entirely on a compressed summary.
+
+The Google team's proposal was more radical. What if attention was not merely an addition to a recurrent system? What if it became the central way that information moved between positions in the sequence?
+
+That change would affect not just what a language model could learn, but how engineers could train it on powerful computers.
+
+The authors were Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Lukasz Kaiser and Illia Polosukhin. The paper credited equal contribution. That does not mean everyone performed identical work. It means this breakthrough should not be reduced to a single inventor.
+
+Their architecture was called the Transformer. At its center was a technique known as self-attention. Imagine each word in a sentence being represented by a collection of numbers. The model uses learned transformations to calculate how strongly information from different positions should contribute to the representation it is building.
+
+In our trophy example, information about the trophy and suitcase can influence how the model represents other parts of the sentence. This is an illustration of the mechanism, not a guarantee that a particular attention pattern explains the model's answer.
+
+The system can perform several kinds of these comparisons at once. Researchers call this multi-head attention. Different heads can learn different relationships, although their roles are not always easy to interpret.
+
+The architecture also includes other essential components. It transforms representations through additional neural network layers and introduces information about the order of the sequence. Attention alone is not the entire Transformer.
+
+The original design had an encoder that processed the source sentence and a decoder that generated the translation. By removing recurrence from this design, the researchers made it possible to process many training positions in parallel. That was a particularly useful property for hardware designed to perform enormous numbers of mathematical operations simultaneously.
+
+The original paper demonstrated results on translation tasks. It did not demonstrate everything we now associate with generative AI. Getting from that paper to a useful chatbot required a series of additional discoveries and engineering decisions.
+
+OpenAI's GPT research used a Transformer-based design focused on predicting the next piece of text. Instead of requiring a human to label every sentence, the training process could use text itself to supply the prediction target. Google pursued another important direction with BERT, which learned representations by predicting hidden pieces of text using surrounding context.
+
+These were different ways of using related architectural ideas. They helped establish a broader approach: train a model on large amounts of data, then adapt it to particular tasks.
+
+As researchers expanded the models, they found that training data, computing resources and model design all mattered. Later work on instruction following and human feedback helped turn text prediction systems into assistants that could respond more usefully to requests.
+
+There is an important distinction here. During training, many positions in a sequence can be processed together. During ordinary text generation, the model still produces new pieces of text in sequence. And standard attention becomes expensive as sequences grow longer. The Transformer was a powerful design, not a magical removal of every computing constraint.
+
+When ChatGPT arrived in 2022, the public encountered a product built from years of research across multiple organizations. The Transformer was a crucial foundation. It was not the entire building.
+
+The paper was publicly available. Other laboratories could study the architecture, test variations and build systems using related ideas. Publishing research can accelerate an entire field, even when the organization publishing it has commercial ambitions.
+
+Over time, all eight authors left Google. Their subsequent paths illustrate how expertise can spread through an industry in ways that are different from the movement of a research paper.
+
+Aidan Gomez helped establish Cohere, a company developing language models and products for businesses. Niki Parmar and Ashish Vaswani went on to work together on new AI ventures. Llion Jones helped found Sakana AI in Japan, where researchers have explored alternative approaches to building AI systems. Illia Polosukhin helped establish NEAR, a project whose origins and later direction extended beyond conventional language model development.
+
+These were not identical companies pursuing identical goals. Nor does the public record establish a single reason why the researchers left. Their careers are evidence of a wider phenomenon: experienced researchers can carry knowledge about experimentation, engineering and team building into new organizations.
+
+A published architecture tells you how a system is designed. It does not automatically tell you how to organize a research team, diagnose an unstable training run or choose which experiment is worth performing next. That practical knowledge can be enormously valuable, even when the underlying scientific ideas are public.
+
+It is easy to look at the popularity of ChatGPT and conclude that Google failed to benefit from its own invention. But that conclusion overlooks much of what happened next.
+
+Google developed BERT and applied language understanding research to its search products. Its later Gemini models continued the company's investment in advanced AI. It also had substantial computing infrastructure, distribution through existing products and its own accelerator designs.
+
+Those are advantages that cannot be recreated simply by downloading a research paper. Turning an architecture into a reliable service requires infrastructure, evaluation, product design, security and a way to reach customers. An established company may have many of those assets already.
+
+There are also legitimate reasons for a company to move cautiously. An AI answer that makes a mistake can create different risks when it appears in a widely used search product than when it appears in an experimental demonstration. Caution can protect users, although it can also give a competitor room to establish a new product category.
+
+None of this guarantees Google's eventual success. Neither does the popularity of a competitor guarantee Google's decline. The commercial outcome depends on how companies combine research with execution, and how customers respond to the products they build.
+
+The counter-case is that publishing the Transformer helped create a larger ecosystem from which Google could also benefit. Research diffusion is not necessarily a zero-sum transaction.
+
+The eight researchers did not create modern artificial intelligence alone. Their work built on earlier research, and the systems that followed required contributions from many other teams. Even the future of the Transformer is not guaranteed. Researchers continue to investigate alternative architectures and ways to reduce the costs of processing long sequences.
+
+But the paper offers a remarkable lesson about the relationship between science and business. An organization can create a breakthrough without controlling every application of it. A competitor can build a successful product without having invented every technology inside it. And the people who understand a breakthrough can carry their expertise into entirely different institutions.
+
+The next time you see a chatbot generate an answer, remember that the product is the visible end of a much longer chain of discoveries, experiments and decisions.
+
+Google helped create a new foundation for computing. The world then built on it. And that is the difference between inventing a technology and inventing an industry.

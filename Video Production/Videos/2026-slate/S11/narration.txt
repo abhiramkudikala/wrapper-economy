@@ -1,0 +1,15 @@
+Why does a building full of computers need water?
+
+Because the electricity powering those computers produces heat. And that heat has to go somewhere.
+
+Some data centers use cooling systems that evaporate water, carrying heat away from the equipment. Others rely more heavily on air cooling or different liquid cooling designs.
+
+The distinction matters because water that evaporates isn't immediately available for local reuse.
+
+And the impact depends on where the data center is built. Using water in a region with abundant supplies is different from using it during a drought.
+
+Even the electricity supplying a data center can have its own water footprint.
+
+That's why a universal number for water used per AI prompt can be misleading.
+
+AI may feel like a service floating in the cloud. Its environmental costs are tied to very real places.

@@ -1,0 +1,13 @@
+How many R's are in strawberry? Three. It sounds like a ridiculous question to ask a powerful AI.
+
+But the way language models process text is different from the way you read it.
+
+Before your message reaches the model, a program called a tokenizer breaks it into pieces. Those pieces might be entire words, parts of words, or individual characters.
+
+The model receives numerical identifiers for those pieces rather than a simple list of letters.
+
+That can make spelling and character counting surprisingly awkward, although models can still learn to solve those tasks.
+
+Tokenization also affects how much text fits into a conversation and how much an API request costs. Different languages can require different numbers of tokens.
+
+The same sentence can have a different computational footprint depending on how the machine reads it.

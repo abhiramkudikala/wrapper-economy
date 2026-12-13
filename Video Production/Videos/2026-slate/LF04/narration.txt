@@ -1,0 +1,83 @@
+Open an AI chatbot, type a question, and watch an answer appear. You might never enter a credit card. But somewhere, a machine has just performed work on your behalf. It used electricity, occupied computing hardware, and generated a response that did not exist before you asked for it.
+
+Now imagine running that service for millions of people. Every new customer is an opportunity, but every new request also creates another demand on your infrastructure. The product can become more popular while the cost of delivering it rises.
+
+That is the unusual business problem behind free artificial intelligence.
+
+For decades, software companies learned how to build a product once and distribute it widely. Generative AI still benefits from that kind of scale, but it introduces a recurring computing cost that is harder to ignore. And the companies offering it are making an enormous bet on what happens next.
+
+To understand that bet, we need to follow a single message all the way through the business, starting long before anyone opens the chatbot.
+
+Before an AI model can answer a question, it has to learn patterns from data. During training, computers repeatedly adjust the model's internal settings so it becomes better at predicting and generating information.
+
+Imagine a team building a very expensive engine. The design changes constantly, parts fail, and engineers test different versions before they discover which ones work. AI research has a similar experimental cost. The final training run is only one part of the process.
+
+Companies also need researchers, data preparation, evaluation systems, security testing, and the infrastructure that connects large groups of specialized chips. Some experiments never become products. Their costs still exist.
+
+This is why a published estimate for training a model should not automatically be treated as the total cost of building an AI company. It may describe a particular computing run while excluding earlier research, salaries, or infrastructure investment.
+
+Once training is finished, the resulting model can be used repeatedly. The company does not have to train it again for every customer. That is a major economic advantage.
+
+But it has not created a product that runs for free. It has created an engine that needs to be operated. And operating that engine is where the economics become especially interesting.
+
+When you send a message, the service processes your input and generates an answer. This stage is called inference. Think of training as learning a skill and inference as using that skill to perform a task.
+
+The model reads pieces of text called tokens. It processes the information in your request, then generates new tokens that become the response you see. Longer inputs and longer answers can require more work, although the relationship depends on the model and how the service is built.
+
+Some requests also involve searching the web, analyzing files, generating images, or performing additional reasoning. A short greeting and a complicated research task are not necessarily equivalent computing jobs.
+
+The provider can reduce costs by handling several requests together, reusing previously processed information where possible, or sending simple tasks to smaller models. These are engineering decisions with direct financial consequences.
+
+There is also a difference between the cost of one additional request and the cost of keeping the whole service available. Servers need capacity for busy periods. Hardware ages. Buildings need cooling. Networks need maintenance. Even a machine waiting for customers can represent money already committed.
+
+So there is no universal price for an AI message. And a public price charged to developers is not the same thing as the provider's internal cost. One is a selling price. The other depends on infrastructure, utilization, and operating expenses that outsiders rarely see in full.
+
+If the service costs money to operate, why not charge everyone from the beginning?
+
+Because free access can be a powerful way to acquire customers. It removes the first obstacle between a person and a new technology. Someone who experiments with AI today may eventually pay for higher usage limits, better capabilities, or tools that become part of their daily work.
+
+A company can also sell access to businesses. Instead of paying for a single person's chatbot, an organization might purchase tools for its employees or connect an AI model to its own software through an application programming interface, usually called an API.
+
+These customers buy different things. A student might want occasional help understanding a difficult concept. A software company might need reliable access for thousands of automated tasks. A large organization may care about administration, security, and contractual commitments.
+
+The provider can design different prices around those different needs. Free users are not necessarily receiving the same capacity or features as paying customers. Usage limits help control the expense of serving people who do not subscribe.
+
+Advertising is another possible source of revenue, depending on the product and its policies. Other services might be supported by an existing profitable business, such as cloud computing or consumer software.
+
+The important distinction is that free access is a pricing decision, not proof that the underlying service has no cost. A company can choose to recover that cost somewhere else.
+
+The AI company is not the only business involved in this transaction. Behind it are chip designers, cloud providers, data center operators, electricity suppliers, and equipment manufacturers.
+
+A model developer may rent computing capacity rather than own every machine. The cloud provider collects revenue for supplying that capacity, but it also has to finance hardware and facilities. Some companies operate across several layers of this supply chain.
+
+This creates an interesting relationship. A technology company can invest in an AI developer while also selling infrastructure to it. The developer gains resources to expand. The infrastructure provider gains a customer and a potential source of future demand.
+
+Those arrangements can be commercially rational, but they are not proof that the entire system is profitable. An investment commitment is not operating revenue. A cloud purchase agreement is not necessarily money already spent. And revenue alone tells us little about what remains after expenses.
+
+Investors may accept losses today because they expect a larger business tomorrow. Their capital can finance research, infrastructure, and customer acquisition while the company tries to establish a durable source of income.
+
+The risk is that demand grows without generating enough revenue to support the required investment. If financing becomes more expensive, or customers refuse to pay enough, a company may have to raise prices, limit access, or change its strategy.
+
+Free AI is therefore connected to a much bigger question about who finances the infrastructure and who eventually captures the economic value it creates.
+
+There is a serious reason not to assume today's economics will last forever. Computing technology improves. Researchers discover more efficient ways to train models, and smaller systems can become capable enough for tasks that once required much larger ones.
+
+A provider that once needed an expensive model to summarize a document might eventually use a cheaper model with acceptable quality. Better hardware and software can also allow the same infrastructure to serve more requests.
+
+If the cost of providing useful intelligence falls faster than the price customers are willing to pay, the business can become more attractive. Some customer segments may already have favorable economics even if the wider company is spending heavily on expansion. Without detailed financial disclosures, we cannot confidently calculate those margins.
+
+But cheaper computation does not guarantee lower total spending. When a technology becomes affordable, people often discover new uses for it. A company that previously used AI for occasional questions might start using it across entire workflows. More complex tasks may consume the savings from more efficient models.
+
+Both outcomes can happen together. Individual requests can become cheaper while the industry builds more data centers. Free access could become easier to support even as total infrastructure investment grows.
+
+The future depends not just on how cheap AI becomes, but on what people do with it and how much value those activities create.
+
+Return to the original message. The answer appeared on your screen without a payment. Behind it was a chain of decisions about research, hardware, electricity, pricing, and investment.
+
+Some businesses hope to convert free users into subscribers. Others want to sell tools to employers, attract developers, or strengthen an existing platform. Different strategies can succeed under different conditions. There is no single financial model that explains every AI company.
+
+The test is whether the value customers receive can eventually support the resources needed to deliver it. That might happen through better models, lower costs, more paying customers, or entirely new products. It is not guaranteed by popularity alone.
+
+Free access has helped make artificial intelligence available to people who might never have purchased it otherwise. That is a real benefit, regardless of how the industry evolves.
+
+But the price on your screen tells only one part of the story. Free is not a description of what intelligence costs to produce. It is a decision about who pays, when they pay, and what the company hopes to earn in return.

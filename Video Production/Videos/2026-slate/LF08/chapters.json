@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1 | The business you can build without owning the machine",
+    "start_estimate": 0.0,
+    "words": 190
+  },
+  {
+    "chapter": 2,
+    "title": "2 | How intelligence became a component",
+    "start_estimate": 78.6,
+    "words": 211
+  },
+  {
+    "chapter": 3,
+    "title": "3 | When the supplier moves upstairs",
+    "start_estimate": 165.9,
+    "words": 223
+  },
+  {
+    "chapter": 4,
+    "title": "4 | The economics behind the subscription",
+    "start_estimate": 258.2,
+    "words": 256
+  },
+  {
+    "chapter": 5,
+    "title": "5 | What a wrapper can actually own",
+    "start_estimate": 364.1,
+    "words": 238
+  },
+  {
+    "chapter": 6,
+    "title": "6 | The case against the wrapper trap",
+    "start_estimate": 462.6,
+    "words": 221
+  },
+  {
+    "chapter": 7,
+    "title": "7 | Who owns the outcome?",
+    "start_estimate": 554.1,
+    "words": 180
+  }
+]

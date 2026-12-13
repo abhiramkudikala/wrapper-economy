@@ -1,0 +1,19 @@
+Why would Microsoft need another cloud to help power OpenAI?
+
+In twenty twenty-four, Microsoft made a deal with a competitor, Oracle.
+
+Oracle would supply extra computing power for OpenAI through Microsoft’s Azure platform.
+
+Oracle made its name selling databases, the software companies use to keep their records straight.
+
+Training an AI model takes rows of chips that can work on the same job.
+
+Oracle could rent out that capacity. In Abilene, Texas,
+
+OpenAI said it had already started running work on Oracle’s systems.
+
+In September twenty twenty-five, OpenAI valued its five-year partnership with Oracle at more than three hundred billion dollars.
+
+That figure described the partnership. Oracle earns revenue as it delivers services.
+
+You can pick a chatbot by name and never see the company renting it the machines.

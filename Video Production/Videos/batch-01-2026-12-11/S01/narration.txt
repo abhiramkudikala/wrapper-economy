@@ -1,0 +1,21 @@
+The T in ChatGPT started with a translation problem.
+
+In twenty seventeen, eight researchers at Google were testing how well computers could translate sentences.
+
+Take the word bank. You could sit on the bank of a river.
+
+You could also ask a bank for a loan.
+
+You know which bank I mean because of the words around it.
+
+They gave the computer a way to weigh those connections. It’s called self-attention.
+
+They called the architecture a Transformer. There's your T.
+
+Google used Transformers in Search. The idea also traveled with the people who published it.
+
+Aidan Gomez cofounded Cohere. Llion Jones cofounded Sakana AI.
+
+By March twenty twenty-four, every author had left Google at least once.
+
+So one paper left a trail of companies, and a clue in ChatGPT’s name.

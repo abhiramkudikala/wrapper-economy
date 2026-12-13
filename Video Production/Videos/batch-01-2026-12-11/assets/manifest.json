@@ -1,0 +1,712 @@
+{
+  "aidan": {
+    "file": "assets/aidan.jpg",
+    "creator": "Gabriel Hutchinson",
+    "url": "https://commons.wikimedia.org/wiki/File:Aidan_Gomez_at_%22ALL_IN%22_2025_06.jpg",
+    "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "Resized. Preserve share-alike on photo adaptations.",
+    "category": "named portrait",
+    "source_date": "2025",
+    "sha256": "24d5520f01c21e6c363f6397126ccb809533b0d4073f61ee824bf77a2055f7b7",
+    "uses": [
+      [
+        "S01.09",
+        [
+          "T1",
+          "T6",
+          "T7"
+        ]
+      ]
+    ]
+  },
+  "llion": {
+    "file": "assets/llion.jpg",
+    "creator": "Syced",
+    "url": "https://commons.wikimedia.org/wiki/File:Llion_Jones%2C_author_of_Attention_is_All_You_Need%2C_at_CIC_Tokyo_speaking_about_sakana.ai_%28cropped%29.jpg",
+    "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "Existing Commons crop, recompressed.",
+    "category": "named portrait",
+    "source_date": "See file history",
+    "sha256": "a8c41e17b111826617948bc4def926501f2c4fb3cb35676dea7dac2266ee25ae",
+    "uses": [
+      [
+        "S01.09",
+        [
+          "T1",
+          "T6",
+          "T7"
+        ]
+      ]
+    ]
+  },
+  "mira": {
+    "file": "assets/mira.jpg",
+    "creator": "SWinxy, crop by Wracking",
+    "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_274_%28Mira_Murati%29.jpg",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "usage": "Portrait for identification. A later event than the fundraise.",
+    "category": "named portrait",
+    "source_date": "2026-05",
+    "sha256": "6da34edf745b9596d0278e08fb8c298cadfbdbf6a292585bd2962b580b3d6553",
+    "uses": [
+      [
+        "S04.03",
+        [
+          "A1"
+        ]
+      ]
+    ]
+  },
+  "ilya": {
+    "file": "assets/ilya.jpg",
+    "creator": "Steve Jurvetson",
+    "url": "https://commons.wikimedia.org/wiki/File:Democratizing_Deep_Learning_with_Nervana_and_Google_Brain_%2815105407149%29_%28cropped%29.jpg",
+    "license": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+    "usage": "Archival image for identification only.",
+    "category": "named portrait",
+    "source_date": "2014-09-16",
+    "sha256": "44f1adb42b95c78f2e3c2b8c9a325f4d2fc8529177d9b2260a1c8fd2c1fa4104",
+    "uses": [
+      [
+        "S04.07",
+        [
+          "A4",
+          "A5"
+        ]
+      ]
+    ]
+  },
+  "plant": {
+    "file": "assets/plant.jpg",
+    "creator": "Groupmesa",
+    "url": "https://commons.wikimedia.org/wiki/File:Tmi1.jpg",
+    "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "Site overview. Avoid a unit-specific pointer. Resized, retain share-alike for photo adaptations.",
+    "category": "site photograph",
+    "source_date": "2019",
+    "sha256": "31487a75fb255e01e9df2cf1858e48e2e4e34035dd8bdf3de02557c43fd0091c",
+    "uses": [
+      [
+        "S03.01",
+        [
+          "N1"
+        ]
+      ],
+      [
+        "S03.02",
+        [
+          "N1"
+        ]
+      ],
+      [
+        "S03.10",
+        [
+          "N1",
+          "N3",
+          "N4"
+        ]
+      ]
+    ]
+  },
+  "racks": {
+    "file": "assets/racks.jpg",
+    "creator": "Carl Lender",
+    "url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_%2822370909788%29.jpg",
+    "license": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+    "usage": "Resized. Illustrative only. No facility attribution to Oracle or OpenAI.",
+    "category": "illustrative equipment",
+    "source_date": "2015",
+    "sha256": "bec6af1b23def2028b931cd67bd5b6661017d59bcc9ca89e6c97e108392250d5",
+    "uses": [
+      [
+        "S02.cover",
+        []
+      ],
+      [
+        "S05.05",
+        [
+          "O1",
+          "O3"
+        ]
+      ]
+    ]
+  },
+  "oracle-campus": {
+    "file": "assets/oracle-campus.jpg",
+    "creator": "Peter Kaminski",
+    "url": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg",
+    "license": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+    "usage": "Resized. Historical campus exterior.",
+    "category": "site photograph",
+    "source_date": "See file history",
+    "sha256": "88fe87d4658fff11618d1dac744135ffd6a6c49df618f6200046be6aabab7da8",
+    "uses": [
+      [
+        "S05.04",
+        [
+          "O2"
+        ]
+      ]
+    ]
+  },
+  "amodeis": {
+    "file": "assets/amodeis.jpg",
+    "creator": "Anthropic",
+    "url": "https://www.anthropic.com/press-kit",
+    "license": "Anthropic media kit, press use review required",
+    "usage": "Anthropic leadership/Headshots/Anthropic-dario-daniela.jpg, resized. Confirm editorial usage for this channel. Fallback is a typeset byline of the two cofounders with A2.",
+    "category": "official press portrait",
+    "source_date": "press kit retrieved 2026-12-11",
+    "sha256": "6d409c133ea50586bae169a915e180f8bab44f76b855007d51bfe82004999374",
+    "uses": [
+      [
+        "S04.05",
+        [
+          "A2",
+          "A8"
+        ]
+      ],
+      [
+        "S04.06",
+        [
+          "A3"
+        ]
+      ]
+    ]
+  },
+  "paper-byline": {
+    "file": "assets/paper-byline.png",
+    "creator": "Vaswani et al.",
+    "url": "https://arxiv.org/pdf/1706.03762v1",
+    "license": "Source excerpt for editorial review",
+    "usage": "Title and byline excerpt, contact information omitted. Confirm excerpt rights before release or use the eight names as factual text.",
+    "category": "paper excerpt",
+    "source_date": "2017-06-12",
+    "sha256": "c9f688b5a04b825cafdebb97a341c621de07bcdf6dd305e3c3efa95054b62aaa",
+    "uses": [
+      [
+        "S01.02",
+        [
+          "T1",
+          "T5"
+        ]
+      ],
+      [
+        "S01.08",
+        [
+          "T4",
+          "T5"
+        ]
+      ],
+      [
+        "S01.10",
+        [
+          "T5"
+        ]
+      ]
+    ]
+  },
+  "wikimedia-servers": {
+    "file": "assets/wikimedia-servers.mp4",
+    "creator": "Wikimedia Foundation",
+    "url": "https://commons.wikimedia.org/wiki/File:B-roll_of_Wikimedia_Foundation_servers_at_CyrusOne_in_Carrollton,_Texas_-_photographed_in_2015.webm",
+    "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "Carrollton, Texas, 2015. Source 00:01–00:07, reduced resolution and audio removed. Poster extracted from excerpt. Retain license on adaptation. Generic computer room only.",
+    "category": "faceless stock, review final crop over entire interval",
+    "source_date": "2015",
+    "sha256": "48a2f5d0775c995e469dc8d3386dc6ce491dced08a3883fd4722b4502c1b91b2",
+    "uses": [
+      [
+        "S02.03",
+        [
+          "F1"
+        ]
+      ]
+    ]
+  },
+  "wikimedia-servers-poster": {
+    "file": "assets/wikimedia-servers-poster.jpg",
+    "creator": "Wikimedia Foundation",
+    "url": "https://commons.wikimedia.org/wiki/File:B-roll_of_Wikimedia_Foundation_servers_at_CyrusOne_in_Carrollton,_Texas_-_photographed_in_2015.webm",
+    "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "Carrollton, Texas, 2015. Source 00:01–00:07, reduced resolution and audio removed. Poster extracted from excerpt. Retain license on adaptation. Generic computer room only.",
+    "category": "faceless stock, review final crop over entire interval",
+    "source_date": "2015",
+    "sha256": "ecb468ad03e828981aeed08ac8dfae07dd09529a5176b1f77814e34265b4e6bb",
+    "uses": [
+      [
+        "S02.03",
+        [
+          "F1"
+        ]
+      ]
+    ]
+  },
+  "anthropic": {
+    "file": "assets/anthropic.svg",
+    "creator": "Anthropic",
+    "url": "https://www.anthropic.com/press-kit",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "56cc8de50f5c863520c7ae24464a8b2fd5c2f66f9063b9790aff8c37b4a0a554",
+    "uses": [
+      [
+        "S04.05",
+        [
+          "A2",
+          "A8"
+        ]
+      ],
+      [
+        "S04.06",
+        [
+          "A3"
+        ]
+      ]
+    ]
+  },
+  "claude": {
+    "file": "assets/claude.svg",
+    "creator": "Anthropic",
+    "url": "https://www.anthropic.com/press-kit",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "02737f748297f2c6e4863b775809038bda8549c7297e57070ed9e5ceafdf2871",
+    "uses": [
+      [
+        "S04.05",
+        [
+          "A2",
+          "A8"
+        ]
+      ],
+      [
+        "S04.06",
+        [
+          "A3"
+        ]
+      ]
+    ]
+  },
+  "openai": {
+    "file": "assets/openai.svg",
+    "creator": "OpenAI",
+    "url": "https://lobehub.com/icons/openai",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. From labs-election-spending/03-assets/logos/openai-symbol.svg.",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "4f97a1bb924445d74cb53a2e14dbdcd71f9561adc2c0a8a4dfe617cae3aa7ab3",
+    "uses": [
+      [
+        "S01.01",
+        [
+          "T1",
+          "T3"
+        ]
+      ],
+      [
+        "S01.07",
+        [
+          "T1",
+          "T3"
+        ]
+      ],
+      [
+        "S01.11",
+        [
+          "T1",
+          "T3"
+        ]
+      ],
+      [
+        "S02.01",
+        [
+          "F2"
+        ]
+      ],
+      [
+        "S02.04",
+        [
+          "F2"
+        ]
+      ],
+      [
+        "S02.05",
+        [
+          "F2"
+        ]
+      ],
+      [
+        "S02.11",
+        [
+          "F2",
+          "F4"
+        ]
+      ],
+      [
+        "S04.04",
+        [
+          "A1",
+          "A2",
+          "A5"
+        ]
+      ],
+      [
+        "S04.08",
+        [
+          "A4"
+        ]
+      ],
+      [
+        "S05.01",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.02",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.03",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.06",
+        [
+          "O3",
+          "O4"
+        ]
+      ],
+      [
+        "S05.07",
+        [
+          "O3",
+          "O4"
+        ]
+      ],
+      [
+        "S05.08",
+        [
+          "O3"
+        ]
+      ],
+      [
+        "S05.09",
+        [
+          "O3",
+          "O5"
+        ]
+      ],
+      [
+        "S05.10",
+        [
+          "O1",
+          "O3"
+        ]
+      ]
+    ]
+  },
+  "google": {
+    "file": "assets/google.svg",
+    "creator": "Google",
+    "url": "https://commons.wikimedia.org/wiki/File:Google_%22G%22_logo.svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. From ecosystem-bottleneck/03-assets/logos/google-g.svg.",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "dc319100a1ff7d6431929edba785738140fa333437bf6883c39484a611cc0389",
+    "uses": [
+      [
+        "S01.02",
+        [
+          "T1",
+          "T5"
+        ]
+      ],
+      [
+        "S01.08",
+        [
+          "T4",
+          "T5"
+        ]
+      ],
+      [
+        "S01.10",
+        [
+          "T5"
+        ]
+      ],
+      [
+        "S03.07",
+        [
+          "N3"
+        ]
+      ]
+    ]
+  },
+  "microsoft": {
+    "file": "assets/microsoft.svg",
+    "creator": "Microsoft",
+    "url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "34ec1619e4a62515d67c5240fe5762ef5a1838fe67d2fb1fb0b001099cebf1db",
+    "uses": [
+      [
+        "S03.03",
+        [
+          "N1"
+        ]
+      ],
+      [
+        "S03.04",
+        [
+          "N1"
+        ]
+      ],
+      [
+        "S03.08",
+        [
+          "N1",
+          "N4"
+        ]
+      ],
+      [
+        "S03.09",
+        [
+          "N1",
+          "N3",
+          "N4"
+        ]
+      ],
+      [
+        "S05.01",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.02",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.03",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.10",
+        [
+          "O1",
+          "O3"
+        ]
+      ]
+    ]
+  },
+  "oracle": {
+    "file": "assets/oracle.svg",
+    "creator": "Oracle",
+    "url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "305d310fda8165fb38e24273c643f2c61107e2440e12abc3c209bd49c2deff15",
+    "uses": [
+      [
+        "S05.01",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.02",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.03",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.06",
+        [
+          "O3",
+          "O4"
+        ]
+      ],
+      [
+        "S05.07",
+        [
+          "O3",
+          "O4"
+        ]
+      ],
+      [
+        "S05.08",
+        [
+          "O3"
+        ]
+      ],
+      [
+        "S05.09",
+        [
+          "O3",
+          "O5"
+        ]
+      ],
+      [
+        "S05.10",
+        [
+          "O1",
+          "O3"
+        ]
+      ]
+    ]
+  },
+  "logo-sakana": {
+    "file": "assets/logo-sakana.svg",
+    "creator": "Sakana AI",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/sakana.svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "329e703ef2014dce216172ff4aef9c226cb6c79dbd71fc5d76cc923b63b9e732",
+    "uses": [
+      [
+        "S01.09",
+        [
+          "T1",
+          "T6",
+          "T7"
+        ]
+      ]
+    ]
+  },
+  "logo-cohere-color": {
+    "file": "assets/logo-cohere-color.svg",
+    "creator": "Cohere",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/cohere-color.svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "84d0ee3cbe66f030e5a18cb2c86da9166ab2137c7a98781693bb1fbf31e392b9",
+    "uses": [
+      [
+        "S01.09",
+        [
+          "T1",
+          "T6",
+          "T7"
+        ]
+      ]
+    ]
+  },
+  "logo-azure-color": {
+    "file": "assets/logo-azure-color.svg",
+    "creator": "Microsoft",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/azure-color.svg",
+    "license": "Trademark, identification in editorial context",
+    "usage": "Review brand terms before use. Replace with the actual company name in type if needed. ",
+    "category": "company mark",
+    "source_date": "snapshot 2026-12-11",
+    "sha256": "abc639d094593943c1b201270f4903c74d02d2e26acf26abf592a29c222c5181",
+    "uses": [
+      [
+        "S05.01",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.02",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.03",
+        [
+          "O1"
+        ]
+      ],
+      [
+        "S05.10",
+        [
+          "O1",
+          "O3"
+        ]
+      ]
+    ]
+  },
+  "key": {
+    "file": "assets/key.wav",
+    "creator": "Original for this production",
+    "url": "local synthesis",
+    "license": "Original recording for this project",
+    "usage": "Mono PCM, 48 kHz. Use once per motivated change only.",
+    "category": "sound effect",
+    "source_date": "2026-12-13",
+    "sha256": "68c59cdf5b8998a7fa23c62abbbd68d28cfac49d47f30e9b3ddf2ce6c1877a5b"
+  },
+  "paper": {
+    "file": "assets/paper.wav",
+    "creator": "Original for this production",
+    "url": "local synthesis",
+    "license": "Original recording for this project",
+    "usage": "Mono PCM, 48 kHz. Use once per motivated change only.",
+    "category": "sound effect",
+    "source_date": "2026-12-13",
+    "sha256": "163e27e368c14f9252f7a56c2ec706ce010275e1dd201dc4701dd9e0c2c9946a"
+  },
+  "trace": {
+    "file": "assets/trace.wav",
+    "creator": "Original for this production",
+    "url": "local synthesis",
+    "license": "Original recording for this project",
+    "usage": "Mono PCM, 48 kHz. Use once per motivated change only.",
+    "category": "sound effect",
+    "source_date": "2026-12-13",
+    "sha256": "a2fc05eb171db92440220acb5ed4db29706fa2553f750b580dada8fc1e2722d3"
+  },
+  "land": {
+    "file": "assets/land.wav",
+    "creator": "Original for this production",
+    "url": "local synthesis",
+    "license": "Original recording for this project",
+    "usage": "Mono PCM, 48 kHz. Use once per motivated change only.",
+    "category": "sound effect",
+    "source_date": "2026-12-13",
+    "sha256": "f03550bf6749942b381981b1316c6b85f55eea3ae387447a15219afc70a47844"
+  },
+  "Inter-roman": {
+    "file": "assets/Inter-roman.ttf",
+    "creator": "The Inter Project Authors",
+    "url": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "license": "SIL OFL 1.1, see Inter-OFL.txt",
+    "usage": "Latin subset of variable Inter. Use weight 800 for captions.",
+    "category": "typeface",
+    "source_date": "2026-12-13",
+    "sha256": "891aba28477c46d01af4373a7daf2db3e30336d4c8ca472f0dffdcbf11061ad6"
+  }
+}

@@ -1,0 +1,15 @@
+A scientist can test a prediction without fully understanding how it was generated.
+
+Artificial intelligence is making that distinction increasingly important.
+
+AlphaFold predicted structures for more than 200 million proteins, giving researchers a starting point for studying the molecular machinery of life.
+
+Other AI systems have proposed new materials that scientists can investigate in the laboratory.
+
+But a prediction isn't a confirmed discovery. Researchers still need experiments, and understanding why something works can help them determine when it might fail.
+
+Now imagine a future where AI proposes useful solutions faster than scientists can explain the reasoning behind them.
+
+That wouldn't make scientific understanding obsolete. It would make careful verification and explanation even more valuable.
+
+AI could help us find answers sooner. Science still has to establish which answers deserve our trust.

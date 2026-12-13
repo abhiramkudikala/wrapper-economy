@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1. The asset that can walk away",
+    "start_estimate": 0.0,
+    "words": 154
+  },
+  {
+    "chapter": 2,
+    "title": "2. The laboratory becomes a business",
+    "start_estimate": 63.7,
+    "words": 204
+  },
+  {
+    "chapter": 3,
+    "title": "3. Anthropic: turning a research philosophy into a product",
+    "start_estimate": 148.1,
+    "words": 255
+  },
+  {
+    "chapter": 4,
+    "title": "4. Ilya Sutskever: a different organizational experiment",
+    "start_estimate": 253.7,
+    "words": 229
+  },
+  {
+    "chapter": 5,
+    "title": "5. Mira Murati: making research and products meet",
+    "start_estimate": 348.4,
+    "words": 226
+  },
+  {
+    "chapter": 6,
+    "title": "6. Why investors follow the people, and why that is not enough",
+    "start_estimate": 441.9,
+    "words": 265
+  },
+  {
+    "chapter": 7,
+    "title": "7. The real competition",
+    "start_estimate": 551.6,
+    "words": 161
+  }
+]

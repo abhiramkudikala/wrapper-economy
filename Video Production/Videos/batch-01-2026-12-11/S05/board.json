@@ -1,0 +1,330 @@
+{
+  "slug": "05-oracle",
+  "title": "Why Microsoft Turned to Oracle for OpenAI",
+  "cover": {
+    "copy": "THE OTHER CLOUD",
+    "design": "Two genuine company marks identify the layers. Put the machine-room photograph underneath."
+  },
+  "cover_alternates": [
+    {
+      "copy": "$300B OVER FIVE YEARS?",
+      "design": "Show the “more than” qualifier and partnership label on the September 2025 receipt. Use the title to name the companies."
+    },
+    {
+      "copy": "WHO OWNS THE RACKS?",
+      "design": "One equipment aisle, one Oracle tag. Keep the illustrative image label distinct from the Abilene fact."
+    }
+  ],
+  "promise": "Trace a request through OpenAI, Azure and Oracle’s added capacity, and read a partnership value differently from earned revenue.",
+  "change": "Restored the scale using OpenAI’s own five-year partnership language. Distinguished the June 2024 Azure arrangement from the September 2025 Stargate announcement. Removed an unrelated multicloud database tangent.",
+  "pronunciation": "Oracle: OR-uh-kəl. Azure: AZH-er. Abilene: AB-ih-leen. Speak the dollar figure in full and emphasize “five years.”",
+  "pin": "Before this deal, which company would you have guessed supplied the extra computers behind Azure?",
+  "description": "In 2024, Oracle agreed to supply capacity for OpenAI through Microsoft Azure. A later Stargate announcement put a dollar value on a separate five-year partnership. Here is what the figure measures.",
+  "hashtags": "#Oracle #OpenAI #CloudComputing",
+  "test": "Inspect the slide from the Azure arrangement into the dollar figure. If viewers confuse the deals, keep the two dates visible on the transition or drop the extra capacity detail in the next cut.",
+  "credits": [
+    "oracle-campus",
+    "racks",
+    "oracle",
+    "microsoft",
+    "logo-azure-color",
+    "openai"
+  ],
+  "sources": {
+    "O1": {
+      "publisher": "Oracle",
+      "date": "2024-06-11",
+      "url": "https://www.oracle.com/news/announcement/openai-selects-oracle-cloud-infrastructure-to-extend-microsoft-azure-ai-platform-2024-06-11/",
+      "locator": "Headline, opening paragraph, GPU and OCI paragraphs",
+      "supports": "Oracle, Microsoft and OpenAI announced OCI capacity to extend the Azure AI platform for OpenAI; does not identify the path of any specific chat."
+    },
+    "O2": {
+      "publisher": "Oracle Database Concepts",
+      "date": "history section, checked 2026-12-11",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+      "locator": "Brief History of Oracle Database / early versions",
+      "supports": "Oracle’s historical commercial database business stored and organized records."
+    },
+    "O3": {
+      "publisher": "OpenAI",
+      "date": "2025-09-23",
+      "url": "https://openai.com/index/five-new-stargate-sites/",
+      "locator": "Paragraph beginning “In July”; paragraph on the flagship Abilene site",
+      "supports": "OpenAI described a partnership exceeding $300B over five years. Early training and inference workloads were already running in Abilene. This is announced scale, not money booked or profit."
+    },
+    "O4": {
+      "publisher": "OpenAI",
+      "date": "2025-07-22",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle/",
+      "locator": "Abilene and early workloads / expansion agreement",
+      "supports": "OpenAI described workloads at Abilene and plans for additional U.S. capacity. No cumulative realized-revenue number."
+    },
+    "O5": {
+      "publisher": "Oracle investor relations",
+      "date": "FY 2025, accounting policy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+      "locator": "Note 1, Revenue Recognition / cloud services",
+      "supports": "Cloud-service revenue follows delivery or consumption under the applicable arrangement. No projection of the margin or recognized revenue for Stargate."
+    }
+  },
+  "shots": [
+    {
+      "sequence": "S05.01",
+      "start_frame": 0,
+      "end_frame_exclusive": 124,
+      "cue_frame": 50,
+      "viewer_before": "An AI service seems to belong to a single provider",
+      "viewer_after": "A second supplier helped Microsoft.",
+      "transition": "open",
+      "assets": [
+        "stack.svg",
+        "assets/oracle.svg",
+        "assets/logo-azure-color.svg",
+        "assets/openai.svg",
+        "assets/microsoft.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Why would Microsoft need another cloud to help power OpenAI?",
+      "cue": "another cloud",
+      "visual": "stack",
+      "edit": "Start inside the routing diagram with the supplier covered. Reveal the question in the middle of the route.",
+      "sfx": "key",
+      "sources": [
+        "O1"
+      ],
+      "kind": "question"
+    },
+    {
+      "sequence": "S05.02",
+      "start_frame": 124,
+      "end_frame_exclusive": 261,
+      "cue_frame": 248,
+      "viewer_before": "A second supplier helped Microsoft.",
+      "viewer_after": "Oracle was the other company.",
+      "transition": "continue",
+      "assets": [
+        "stack.svg",
+        "assets/oracle.svg",
+        "assets/logo-azure-color.svg",
+        "assets/openai.svg",
+        "assets/microsoft.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "In twenty twenty-four, Microsoft made a deal with a competitor, Oracle.",
+      "cue": "Oracle",
+      "visual": "stack",
+      "edit": "Bring in Microsoft followed by Oracle on the spoken names. Reveal the OpenAI workload in the next beat.",
+      "sfx": "paper",
+      "sources": [
+        "O1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S05.03",
+      "start_frame": 261,
+      "end_frame_exclusive": 410,
+      "cue_frame": 298,
+      "viewer_before": "Oracle was the other company.",
+      "viewer_after": "Oracle extended Azure capacity.",
+      "transition": "continue",
+      "assets": [
+        "stack.svg",
+        "assets/oracle.svg",
+        "assets/logo-azure-color.svg",
+        "assets/openai.svg",
+        "assets/microsoft.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "Oracle would supply extra computing power for OpenAI through Microsoft’s Azure platform.",
+      "cue": "extra computing power",
+      "visual": "stack",
+      "edit": "Build Oracle capacity → Azure AI → OpenAI workload. Make the arrow direction and the extra-capacity label unmistakable.",
+      "sfx": "trace",
+      "sources": [
+        "O1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S05.04",
+      "start_frame": 410,
+      "end_frame_exclusive": 596,
+      "cue_frame": 472,
+      "viewer_before": "Oracle extended Azure capacity.",
+      "viewer_after": "Oracle started with database software.",
+      "transition": "cut",
+      "assets": [
+        "campus.svg",
+        "assets/oracle-campus.jpg",
+        "assets/paper.wav"
+      ],
+      "vo": "Oracle made its name selling databases, the software companies use to keep their records straight.",
+      "cue": "databases",
+      "visual": "campus",
+      "edit": "Cut to the genuine campus photo and use a narrow original table of fictional record IDs as an overlay.",
+      "sfx": "paper",
+      "sources": [
+        "O2"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S05.05",
+      "start_frame": 596,
+      "end_frame_exclusive": 782,
+      "cue_frame": 658,
+      "viewer_before": "Oracle started with database software.",
+      "viewer_after": "Model training can spread work across chips.",
+      "transition": "cut",
+      "assets": [
+        "machines.svg",
+        "assets/racks.jpg",
+        "assets/trace.wav"
+      ],
+      "vo": "Training an AI model takes rows of chips that can work on the same job.",
+      "cue": "rows of chips",
+      "visual": "machines",
+      "edit": "Move across a real rack aisle. Label it as an illustrative data center. Leave server brand and location claims out of the frame.",
+      "sfx": "trace",
+      "sources": [
+        "O1",
+        "O3"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S05.06",
+      "start_frame": 782,
+      "end_frame_exclusive": 894,
+      "cue_frame": 869,
+      "viewer_before": "Model training can spread work across chips.",
+      "viewer_after": "Capacity can be sold as a service.",
+      "transition": "cut",
+      "assets": [
+        "abilene.svg",
+        "assets/oracle.svg",
+        "assets/openai.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Oracle could rent out that capacity. In Abilene, Texas,",
+      "cue": "Abilene",
+      "visual": "abilene",
+      "edit": "Cut away from illustrative footage before the place name. Pin Abilene on an editorial location card.",
+      "sfx": "key",
+      "sources": [
+        "O3",
+        "O4"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S05.07",
+      "start_frame": 894,
+      "end_frame_exclusive": 1030,
+      "cue_frame": 943,
+      "viewer_before": "Capacity can be sold as a service.",
+      "viewer_after": "Abilene already ran early workloads.",
+      "transition": "continue",
+      "assets": [
+        "abilene.svg",
+        "assets/oracle.svg",
+        "assets/openai.svg",
+        "assets/key.wav"
+      ],
+      "vo": "OpenAI said it had already started running work on Oracle’s systems.",
+      "cue": "already started",
+      "visual": "abilene",
+      "edit": "Highlight “early workloads” on the dated source summary. Both words appear together.",
+      "sfx": "key",
+      "sources": [
+        "O3",
+        "O4"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S05.08",
+      "start_frame": 1030,
+      "end_frame_exclusive": 1254,
+      "cue_frame": 1117,
+      "viewer_before": "Abilene already ran early workloads.",
+      "viewer_after": "The later five-year announcement gives scale.",
+      "transition": "cut",
+      "assets": [
+        "deal.svg",
+        "assets/oracle.svg",
+        "assets/openai.svg",
+        "assets/land.wav"
+      ],
+      "vo": "In September twenty twenty-five, OpenAI valued its five-year partnership with Oracle at more than three hundred billion dollars.",
+      "cue": "five-year",
+      "visual": "deal",
+      "edit": "Enter the September announcement as a separate event. Unmask the qualifier, amount and term together.",
+      "sfx": "land",
+      "sources": [
+        "O3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S05.09",
+      "start_frame": 1254,
+      "end_frame_exclusive": 1403,
+      "cue_frame": 1378,
+      "viewer_before": "The later five-year announcement gives scale.",
+      "viewer_after": "Revenue depends on service delivery.",
+      "transition": "continue",
+      "assets": [
+        "deal.svg",
+        "assets/oracle.svg",
+        "assets/openai.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "That figure described the partnership. Oracle earns revenue as it delivers services.",
+      "cue": "delivers",
+      "visual": "deal",
+      "edit": "Fold the partnership amount to one side. Put “service delivered” on the other; leave actual dollars undisclosed.",
+      "sfx": "trace",
+      "sources": [
+        "O3",
+        "O5"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S05.10",
+      "start_frame": 1403,
+      "end_frame_exclusive": 1601,
+      "cue_frame": 1589,
+      "viewer_before": "Revenue depends on service delivery.",
+      "viewer_after": "The supplier can be invisible to a chatbot user.",
+      "transition": "cut",
+      "assets": [
+        "stack.svg",
+        "assets/oracle.svg",
+        "assets/logo-azure-color.svg",
+        "assets/openai.svg",
+        "assets/microsoft.svg"
+      ],
+      "vo": "You can pick a chatbot by name and never see the company renting it the machines.",
+      "cue": "machines",
+      "visual": "stack",
+      "edit": "Travel back up the supply route, then hold the supplier in focus underneath the familiar interface.",
+      "sfx": "rest",
+      "sources": [
+        "O1",
+        "O3"
+      ],
+      "kind": "interpretation"
+    }
+  ],
+  "alternate_hooks": [
+    "A database company helped supply the computing power behind OpenAI.",
+    "There was another cloud underneath part of Microsoft’s AI platform."
+  ],
+  "id": "S05",
+  "timing": "draft 30 fps at 145 written words/minute",
+  "continuity": "Cloud supply route",
+  "viewer_outcome": "Oracle supplied additional capacity and the announced partnership figure spans years."
+}

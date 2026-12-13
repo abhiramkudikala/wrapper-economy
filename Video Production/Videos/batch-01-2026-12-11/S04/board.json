@@ -1,0 +1,359 @@
+{
+  "slug": "04-openai-alumni",
+  "title": "What Was Worth $12 Billion Before Its First Product?",
+  "cover": {
+    "copy": "BEFORE PRODUCT ONE",
+    "design": "Mira Murati on one side, the July funding date opposite the October product date."
+  },
+  "cover_alternates": [
+    {
+      "copy": "THE TEAM CAME FIRST",
+      "design": "Draw one line down the founder timeline and stop at the first product."
+    },
+    {
+      "copy": "THEY LEFT OPENAI",
+      "design": "Use the actual Amodei siblings photo alongside Murati and Sutskever, with distinct photo borders."
+    }
+  ],
+  "promise": "See what investors could evaluate before a product launched, through three distinct companies created by people who had worked at OpenAI.",
+  "change": "Replaced a generic rival list with one dated valuation and its separate funding amount. Confirmed the product timing and gave the three companies distinct goals.",
+  "pronunciation": "Mira Murati: MEE-rah moo-RAH-tee. Dario and Daniela Amodei: DAR-ee-oh, dah-NYEH-lah, ah-moh-DAY-ee. Ilya Sutskever: ILL-yuh SOOTS-keh-ver. Tinker as in “tinker with it.”",
+  "pin": "If you were evaluating a research lab before its first product, what evidence would you ask the team to show?",
+  "description": "Months before Thinking Machines introduced Tinker, investors valued Mira Murati’s company at $12 billion. Follow three groups of OpenAI alumni and what they built next.",
+  "hashtags": "#OpenAI #Anthropic #ThinkingMachines",
+  "test": "Inspect retention through the third founder change. If names blur, shorten the second transition while preserving each name, face and company connection.",
+  "credits": [
+    "mira",
+    "amodeis",
+    "ilya",
+    "openai",
+    "anthropic",
+    "claude"
+  ],
+  "sources": {
+    "A1": {
+      "publisher": "WIRED",
+      "date": "2025-07-15",
+      "url": "https://www.wired.com/story/thinking-machines-lab-mira-murati-funding/",
+      "locator": "Headline and first four paragraphs",
+      "supports": "Former OpenAI CTO Mira Murati and cofounders; $2B seed funding at a $12B valuation. The numbers measure different things."
+    },
+    "A2": {
+      "publisher": "Anthropic",
+      "date": "leadership and founders, checked 2026-12-11",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
+      "locator": "Dario Amodei and Daniela Amodei executive biographies",
+      "supports": "Both cofounded Anthropic. Both had previously worked at OpenAI."
+    },
+    "A3": {
+      "publisher": "Anthropic",
+      "date": "2023-03-14",
+      "url": "https://www.anthropic.com/news/introducing-claude",
+      "locator": "Opening announcement",
+      "supports": "Anthropic introduced Claude."
+    },
+    "A4": {
+      "publisher": "Safe Superintelligence Inc.",
+      "date": "2024-06-19",
+      "url": "https://ssi.inc/",
+      "locator": "Founding statement and signatories",
+      "supports": "Ilya Sutskever cofounded SSI with a safe-superintelligence mission."
+    },
+    "A5": {
+      "publisher": "Associated Press",
+      "date": "2024-05-14",
+      "url": "https://apnews.com/article/419276b50007ad41adfd27764da3188c",
+      "locator": "Account of Ilya Sutskever’s departure",
+      "supports": "OpenAI cofounder and chief scientist departed in 2024."
+    },
+    "A6": {
+      "publisher": "Thinking Machines Lab",
+      "date": "2025-10-01",
+      "url": "https://thinkingmachines.ai/news/announcing-tinker/",
+      "locator": "Launch introduction",
+      "supports": "Tinker launched in October 2025 to let researchers fine-tune models."
+    },
+    "A7": {
+      "publisher": "WIRED",
+      "date": "2025-10-01",
+      "url": "https://www.wired.com/story/thinking-machines-lab-first-product-fine-tune/",
+      "locator": "First-product interview and launch headline",
+      "supports": "Confirms Tinker was its first product; July funding preceded launch."
+    },
+    "A8": {
+      "publisher": "Stanford Graduate School of Business, Daniela Amodei interview",
+      "date": "2026, checked 2026-12-11",
+      "url": "https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated",
+      "locator": "Transcript, December 2020 departure and question about cofounding with her brother",
+      "supports": "The siblings and colleagues left OpenAI together. Dario and Daniela are two of seven cofounders."
+    }
+  },
+  "shots": [
+    {
+      "sequence": "S04.01",
+      "start_frame": 0,
+      "end_frame_exclusive": 137,
+      "cue_frame": 50,
+      "viewer_before": "A company has a valuation before product launch",
+      "viewer_after": "The price preceded a product.",
+      "transition": "open",
+      "assets": [
+        "valuation.svg",
+        "assets/land.wav"
+      ],
+      "vo": "What could be worth twelve billion dollars before its first product?",
+      "cue": "twelve billion",
+      "visual": "valuation",
+      "edit": "Use only the valuation, label and date before the company reveal. Keep the two-billion round masked until the return.",
+      "sfx": "land",
+      "sources": [
+        "A1",
+        "A7"
+      ],
+      "kind": "question"
+    },
+    {
+      "sequence": "S04.02",
+      "start_frame": 137,
+      "end_frame_exclusive": 310,
+      "cue_frame": 223,
+      "viewer_before": "The price preceded a product.",
+      "viewer_after": "The company was Thinking Machines.",
+      "transition": "continue",
+      "assets": [
+        "valuation.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "That was the valuation investors put on Thinking Machines Lab in July twenty twenty-five.",
+      "cue": "Thinking Machines",
+      "visual": "valuation",
+      "edit": "Move from the number to the dated funding receipt and company name.",
+      "sfx": "paper",
+      "sources": [
+        "A1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.03",
+      "start_frame": 310,
+      "end_frame_exclusive": 422,
+      "cue_frame": 323,
+      "viewer_before": "The company was Thinking Machines.",
+      "viewer_after": "Murati had led technology at OpenAI.",
+      "transition": "cut",
+      "assets": [
+        "mira.svg",
+        "assets/mira.jpg",
+        "assets/key.wav"
+      ],
+      "vo": "Cofounder Mira Murati had been OpenAI’s chief technology officer.",
+      "cue": "Mira",
+      "visual": "mira",
+      "edit": "Bring in the real portrait, then her two roles on separate lines. The photo is identification, taken in 2026.",
+      "sfx": "key",
+      "sources": [
+        "A1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.04",
+      "start_frame": 422,
+      "end_frame_exclusive": 546,
+      "cue_frame": 472,
+      "viewer_before": "Murati had led technology at OpenAI.",
+      "viewer_after": "Other teams also left.",
+      "transition": "cut",
+      "assets": [
+        "network.svg",
+        "assets/openai.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "Look where else the people who helped build OpenAI went.",
+      "cue": "people",
+      "visual": "network",
+      "edit": "Grow a second path out of the OpenAI mark without placing Murati on the new path.",
+      "sfx": "trace",
+      "sources": [
+        "A1",
+        "A2",
+        "A5"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S04.05",
+      "start_frame": 546,
+      "end_frame_exclusive": 670,
+      "cue_frame": 596,
+      "viewer_before": "Other teams also left.",
+      "viewer_after": "Two siblings cofounded Anthropic.",
+      "transition": "cut",
+      "assets": [
+        "siblings.svg",
+        "assets/amodeis.jpg",
+        "assets/claude.svg",
+        "assets/anthropic.svg",
+        "assets/key.wav"
+      ],
+      "vo": "After leaving OpenAI, siblings Dario and Daniela Amodei cofounded Anthropic.",
+      "cue": "Dario",
+      "visual": "siblings",
+      "edit": "Hold the genuine joint press photo. Identify both by name without implying the press shot captures their departure.",
+      "sfx": "key",
+      "sources": [
+        "A2",
+        "A8"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.06",
+      "start_frame": 670,
+      "end_frame_exclusive": 807,
+      "cue_frame": 720,
+      "viewer_before": "Two siblings cofounded Anthropic.",
+      "viewer_after": "Claude connects the names to a product.",
+      "transition": "continue",
+      "assets": [
+        "siblings.svg",
+        "assets/amodeis.jpg",
+        "assets/claude.svg",
+        "assets/anthropic.svg"
+      ],
+      "vo": "If you’ve ever used Claude, you’ve used something their company built.",
+      "cue": "Claude",
+      "visual": "siblings",
+      "edit": "Place the genuine Claude mark beside the Anthropic mark. Stay on the same people for recognition.",
+      "sfx": "rest",
+      "sources": [
+        "A3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.07",
+      "start_frame": 807,
+      "end_frame_exclusive": 906,
+      "cue_frame": 832,
+      "viewer_before": "Claude connects the names to a product.",
+      "viewer_after": "Sutskever helped found SSI.",
+      "transition": "cut",
+      "assets": [
+        "ilya.svg",
+        "assets/ilya.jpg",
+        "assets/key.wav"
+      ],
+      "vo": "OpenAI cofounder Ilya Sutskever helped start Safe Superintelligence.",
+      "cue": "Ilya",
+      "visual": "ilya",
+      "edit": "Cut to Sutskever’s real portrait. Typeset the full company name next to it.",
+      "sfx": "key",
+      "sources": [
+        "A4",
+        "A5"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.08",
+      "start_frame": 906,
+      "end_frame_exclusive": 1092,
+      "cue_frame": 968,
+      "viewer_before": "Sutskever helped found SSI.",
+      "viewer_after": "SSI described a research goal.",
+      "transition": "cut",
+      "assets": [
+        "network.svg",
+        "assets/openai.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "His lab began with a single goal. Build AI that could surpass human intelligence safely.",
+      "cue": "single goal",
+      "visual": "network",
+      "edit": "Isolate the SSI branch. Keep “stated goal” visible; treat this as a mission, never a product demonstration.",
+      "sfx": "trace",
+      "sources": [
+        "A4"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.09",
+      "start_frame": 1092,
+      "end_frame_exclusive": 1241,
+      "cue_frame": 1204,
+      "viewer_before": "SSI described a research goal.",
+      "viewer_after": "The actual investment was smaller than the valuation.",
+      "transition": "cut",
+      "assets": [
+        "valuation.svg",
+        "assets/land.wav"
+      ],
+      "vo": "Back at Thinking Machines, the actual funding round was two billion dollars.",
+      "cue": "two billion",
+      "visual": "valuation",
+      "edit": "Bring back the July receipt. Place the smaller funding amount on its own baseline below valuation.",
+      "sfx": "land",
+      "sources": [
+        "A1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.10",
+      "start_frame": 1241,
+      "end_frame_exclusive": 1341,
+      "cue_frame": 1328,
+      "viewer_before": "The actual investment was smaller than the valuation.",
+      "viewer_after": "Tinker arrived after the round.",
+      "transition": "cut",
+      "assets": [
+        "timeline.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Tinker, the lab’s first product, arrived that October.",
+      "cue": "October",
+      "visual": "timeline",
+      "edit": "Slide the playhead from JUL to OCT. Hold first product and Tinker together.",
+      "sfx": "key",
+      "sources": [
+        "A6",
+        "A7"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S04.11",
+      "start_frame": 1341,
+      "end_frame_exclusive": 1502,
+      "cue_frame": 1403,
+      "viewer_before": "Tinker arrived after the round.",
+      "viewer_after": "The team was visible before its product.",
+      "transition": "continue",
+      "assets": [
+        "timeline.svg"
+      ],
+      "vo": "Investors could judge the team months before customers could judge its first product.",
+      "cue": "months before",
+      "visual": "timeline",
+      "edit": "Keep both dates in frame. Pull focus to the space between them, then back to Murati’s name.",
+      "sfx": "rest",
+      "sources": [
+        "A1",
+        "A6",
+        "A7"
+      ],
+      "kind": "interpretation"
+    }
+  ],
+  "alternate_hooks": [
+    "Before Thinking Machines launched a product, investors had already priced the team.",
+    "What leaves OpenAI when the people who built it walk out?"
+  ],
+  "id": "S04",
+  "timing": "draft 30 fps at 145 written words/minute",
+  "continuity": "July and October",
+  "viewer_outcome": "Investors could evaluate the founding team before release. Funding and valuation have separate meanings."
+}

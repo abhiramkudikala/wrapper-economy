@@ -1,0 +1,13 @@
+In October 2022, AI writing startup Jasper was valued at $1.5 billion. Weeks later, OpenAI released ChatGPT for free.
+
+That illustrates a risk facing startups built on someone else's AI model.
+
+Imagine building a business around a rented engine. Every time customers use your product, you may owe the engine's owner money.
+
+And that same supplier could release a competing feature tomorrow.
+
+But using another company's model doesn't make a startup worthless. A business can still build something difficult to replace: integrations, specialized workflows, trusted customer relationships, or proprietary data it has permission to use.
+
+The question is whether customers need your product or just the intelligence underneath it.
+
+You don't necessarily have to own the engine. You do need to own a reason for customers to stay.

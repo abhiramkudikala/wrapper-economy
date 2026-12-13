@@ -1,0 +1,85 @@
+Imagine launching a software company whose most impressive feature is powered by a computer you do not own. You did not train the artificial intelligence. You did not build the data center. And the company supplying your intelligence could release a competing product tomorrow.
+
+Yet customers might happily pay you for that software.
+
+This is the strange opportunity behind a category of startups often called AI wrappers. Instead of developing a foundation model from scratch, they build products around models developed by other companies. They can turn a general purpose chatbot into a tool for writing marketing campaigns, reviewing documents, or helping a customer support team.
+
+The appeal is obvious. A small team can build something that once required an enormous research organization. But the danger is equally obvious. If the intelligence belongs to somebody else, what exactly does the startup own?
+
+To understand the answer, we need to separate the technology from the business built around it. Because the most important question is not whether a product is a wrapper. It is whether customers have a reason to keep paying for it when the underlying intelligence becomes available everywhere.
+
+Software companies have been renting essential technology for years. An online store can rent servers, use a payment processor, and rely on a shipping company without building any of those systems itself. The business succeeds by combining those components into something customers want.
+
+Artificial intelligence has made another component available through what developers call an API. Think of it as a service entrance into another company's software. Your application sends a request, the provider processes it, and your application receives the result.
+
+A developer can use that connection to generate text, analyze an image, or extract information from a document. The customer may never interact directly with the model provider.
+
+This changes the economics of starting a company. Instead of spending years building the underlying intelligence, a team can focus on finding a problem and delivering a product. The expensive research is largely performed elsewhere.
+
+But access to the same technology is also available to competitors. A feature that once looked extraordinary can become surprisingly ordinary when other developers can reproduce it using the same service.
+
+The barrier to entering the market falls. That does not mean the barrier to building a successful business falls by the same amount. In fact, attracting customers and keeping them may become the harder part.
+
+Consider Jasper, a company that became known for AI writing tools before ChatGPT became publicly available. In October 2022, Jasper announced a funding round at a valuation of one and a half billion dollars. The following month, OpenAI introduced ChatGPT.
+
+Suddenly, people could experiment with a general purpose conversational interface that could also produce marketing copy. That did not mean Jasper disappeared. It did mean that access to AI generated writing was no longer a particularly distinctive selling point.
+
+The strategic problem extends far beyond writing. Imagine a startup selling a simple tool that summarizes uploaded documents. If a major model provider adds document uploads and summaries to its own product, some customers may decide they no longer need a separate subscription.
+
+The provider does not have to copy the startup deliberately. It may simply be improving its own general purpose product.
+
+This is platform risk. A business depends on another company's technology, pricing, availability, and product decisions. Changes at the lower layer can reshape the market at the upper layer.
+
+There is a distinction, though, between replacing a feature and replacing a business. A chatbot that can summarize a document is not necessarily a system that can manage thousands of documents, enforce company permissions, route approvals, and preserve an audit trail.
+
+That distinction is where the next part of the story begins.
+
+Imagine an application that charges customers a monthly subscription while paying a model provider whenever those customers generate content. The subscription brings money in. The model requests send money out.
+
+This creates a tension that is easy to miss when looking at revenue alone. A customer who uses the product occasionally might be inexpensive to serve. A customer who generates enormous amounts of content could consume much more computing power while paying the same subscription price.
+
+The company also has other costs. It may need to store files, retrieve information, operate servers, provide customer support, and pay for software that connects the product to other systems.
+
+The money left after the direct cost of delivering the service is called gross profit. It is not the same as the company's final profit. The business still has to pay for engineering, marketing, administration, and other operating expenses.
+
+A growing customer base can therefore be misleading if the company is spending too much to acquire customers or serve them. More subscriptions are useful only if the underlying economics can support the business over time.
+
+There are ways to improve those economics. A product can use a smaller model for simple requests, reserve a more expensive model for difficult tasks, or avoid repeating work by storing reusable results. It can also price according to usage rather than promising unlimited access.
+
+The objective is not to use the cheapest intelligence available. It is to deliver a reliable outcome at a cost that makes sense for both the customer and the company.
+
+Now imagine two companies using the same underlying AI model. One sells a page where customers paste text and receive a rewritten version. The other helps a support department resolve customer problems.
+
+The second product connects to the company's order system, checks relevant policies, identifies requests that need human approval, and records what happened. It might use exactly the same model as the first company, but the customer is buying something different.
+
+They are buying a working process.
+
+That process can become valuable through integration, reliability, specialized knowledge, and distribution. A product that understands the structure of a customer's existing work can save time that a general chatbot cannot save without additional setup.
+
+Feedback can also improve the product. With appropriate permission, a company can learn which answers require correction, which tasks fail, and which steps should be handled by a human. That knowledge can guide better software design without requiring the company to train a foundation model.
+
+But simply collecting customer data is not a competitive advantage. The company must have the right to use it, protect it, and turn it into measurable improvements. Nor should a business confuse making a product difficult to leave with making a product worth keeping.
+
+A durable advantage comes from delivering an outcome that competitors cannot easily reproduce at the same quality, cost, and convenience. The model may be one ingredient. The rest of the recipe belongs to the application business.
+
+There is a strong argument against treating every AI wrapper as a doomed company. Many successful software businesses depend on infrastructure owned by someone else. Customers do not usually care who manufactured the server that processed their payment. They care whether the payment worked.
+
+The same principle can apply to AI. As model providers compete, application developers may gain access to better capabilities at lower prices. Some can switch between providers or deploy downloadable models themselves. That can reduce dependence on any single supplier.
+
+But switching is not always effortless. Different models may produce different results, follow instructions differently, or require different security arrangements. A company has to test whether the replacement actually works for its customers. Running a model independently also creates infrastructure and maintenance costs.
+
+And the model providers have their own reasons to support application developers. A healthy ecosystem can generate demand for their services and help them reach industries they might not serve directly.
+
+So the relationship is not simply a war between platforms and startups. It can be a partnership in one market and competition in another.
+
+The uncertainty is where the boundary will settle. General purpose platforms may absorb some application features. Specialized companies may retain others because they understand particular customers better. Neither outcome is guaranteed merely by the quality of the underlying model.
+
+The easiest way to misunderstand the wrapper economy is to judge a company by how much technology it owns. Owning a foundation model can be valuable, but it is also expensive. Renting intelligence can be risky, but it can give a small team access to capabilities that would otherwise be beyond its reach.
+
+The more useful test is to imagine that every competitor receives access to a better model tomorrow. What remains special about the product? Does it have trusted customer relationships, a better way of completing work, or a distribution channel that competitors cannot easily reproduce?
+
+If the only advantage was access to the model, the business may have very little left. If the model is just one component of a valuable system, better intelligence might actually make the business stronger.
+
+That is why the next generation of software companies may not all need to own the intelligence they sell. Some will build their advantage around the problems they understand and the outcomes they deliver.
+
+The intelligence can be rented. The reason customers come back has to be earned.

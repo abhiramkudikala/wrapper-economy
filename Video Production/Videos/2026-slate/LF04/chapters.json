@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1 | The invisible transaction",
+    "start_estimate": 0.0,
+    "words": 172
+  },
+  {
+    "chapter": 2,
+    "title": "2 | Building the machine before selling the product",
+    "start_estimate": 71.2,
+    "words": 205
+  },
+  {
+    "chapter": 3,
+    "title": "3 | What your message actually consumes",
+    "start_estimate": 156.0,
+    "words": 236
+  },
+  {
+    "chapter": 4,
+    "title": "4 | The customers who make free access possible",
+    "start_estimate": 253.7,
+    "words": 239
+  },
+  {
+    "chapter": 5,
+    "title": "5 | Follow the money beyond the chatbot",
+    "start_estimate": 352.6,
+    "words": 246
+  },
+  {
+    "chapter": 6,
+    "title": "6 | The counter-case: AI could become much cheaper",
+    "start_estimate": 454.3,
+    "words": 227
+  },
+  {
+    "chapter": 7,
+    "title": "7 | What free really means",
+    "start_estimate": 548.3,
+    "words": 179
+  }
+]

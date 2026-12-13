@@ -1,0 +1,318 @@
+{
+  "slug": "02-free-chatgpt",
+  "title": "Who Pays When You Ask ChatGPT for a Rewrite?",
+  "cover": {
+    "copy": "$0 DUE",
+    "design": "The receipt fills the frame. A second answer slips out behind the first; the price stays fixed."
+  },
+  "cover_alternates": [
+    {
+      "copy": "ANOTHER DRAFT?",
+      "design": "One receipt torn into two copies, each with a separate response line."
+    },
+    {
+      "copy": "WHO PICKS IT UP?",
+      "design": "Put a zero-dollar total over a real equipment rack. Keep the source of the photograph identifiable in credits."
+    }
+  ],
+  "promise": "Distinguish the cost of generating another answer from the price charged to one user, and customer revenue from investor funding.",
+  "change": "Replaced an unsupported per-user margin with a concrete rewrite. Dated the weekly-user number, included advertising, and separated income from financing.",
+  "pronunciation": "Say ChatGPT as chat G-P-T. Stress “again” after “run the model.” Leave a short breath after “including people who pay.”",
+  "pin": "What do you ask for most often, a first draft or a rewrite?",
+  "description": "The total on a free ChatGPT account can stay at zero while a second answer still takes computing work. Follow the rewrite, the paying customers and the money used to expand capacity.",
+  "hashtags": "#ChatGPT #AIEconomics #ArtificialIntelligence",
+  "test": "Check stayed-to-watch against comparable explainers. If the opening loses viewers, put the unchanged zero beside “Draft 2” earlier; keep the paid-user qualifier.",
+  "credits": [
+    "openai",
+    "wikimedia-servers"
+  ],
+  "sources": {
+    "F1": {
+      "publisher": "IEA, Energy and AI",
+      "date": "2025-04",
+      "url": "https://www.iea.org/reports/energy-and-ai",
+      "locator": "PDF p. 43, inference-phase computing and electricity; query size and answer length",
+      "supports": "Generating output uses compute and electricity. No universal per-prompt cost or wattage."
+    },
+    "F2": {
+      "publisher": "OpenAI",
+      "date": "2026-08-31",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+      "locator": "Body under the headline and “Where decisions take shape”",
+      "supports": "More than one billion weekly active users across all tiers; consumer subscriptions, enterprise, usage-based APIs and ads."
+    },
+    "F3": {
+      "publisher": "OpenAI",
+      "date": "2026-02-27",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/",
+      "locator": "Investment announcement and compute partnerships",
+      "supports": "New investment announced separately from customer sales; used to support infrastructure expansion."
+    },
+    "F4": {
+      "publisher": "OpenAI Help Center",
+      "date": "checked 2026-12-11",
+      "url": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt",
+      "locator": "Why ads are tested and who may see them",
+      "supports": "Ads may appear on eligible free accounts. Do not imply every response carries an ad."
+    }
+  },
+  "shots": [
+    {
+      "sequence": "S02.01",
+      "start_frame": 0,
+      "end_frame_exclusive": 124,
+      "cue_frame": 112,
+      "viewer_before": "A free reply appears to cost nothing",
+      "viewer_after": "A user wants a shorter reply.",
+      "transition": "open",
+      "assets": [
+        "receipt.svg",
+        "assets/openai.svg",
+        "assets/key.wav"
+      ],
+      "vo": "You’re using ChatGPT for free. You type, “Make it shorter.”",
+      "cue": "shorter",
+      "visual": "receipt",
+      "edit": "Type Make it shorter on the second row. Keep the zero fixed and label the receipt as an illustration.",
+      "sfx": "key",
+      "sources": [
+        "F2"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S02.02",
+      "start_frame": 124,
+      "end_frame_exclusive": 223,
+      "cue_frame": 211,
+      "viewer_before": "A user wants a shorter reply.",
+      "viewer_after": "The displayed price stays at zero.",
+      "transition": "cut",
+      "assets": [
+        "rewrite.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "The answer shrinks. Your bill stays at zero.",
+      "cue": "zero",
+      "visual": "rewrite",
+      "edit": "Drag an original draft across the center seam. A fresh row stays blank until generation starts.",
+      "sfx": "paper",
+      "sources": [
+        "F1"
+      ],
+      "kind": "illustration"
+    },
+    {
+      "sequence": "S02.03",
+      "start_frame": 223,
+      "end_frame_exclusive": 385,
+      "cue_frame": 335,
+      "viewer_before": "The displayed price stays at zero.",
+      "viewer_after": "Generating a fresh answer uses electricity.",
+      "transition": "cut",
+      "assets": [
+        "servers.svg",
+        "assets/wikimedia-servers.mp4",
+        "assets/wikimedia-servers-poster.jpg",
+        "assets/trace.wav"
+      ],
+      "vo": "To write the next one, computers run the model again. That takes electricity.",
+      "cue": "again",
+      "visual": "servers",
+      "edit": "Cut through the empty line into real running equipment. Use 0:00 to 0:05 of the supplied silent excerpt. Label it “Illustrative server footage.”",
+      "sfx": "trace",
+      "sources": [
+        "F1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S02.04",
+      "start_frame": 385,
+      "end_frame_exclusive": 447,
+      "cue_frame": 434,
+      "viewer_before": "Generating a fresh answer uses electricity.",
+      "viewer_after": "Someone must fund the service.",
+      "transition": "cut",
+      "assets": [
+        "scale.svg",
+        "assets/openai.svg"
+      ],
+      "vo": "Who picks up the bill?",
+      "cue": "bill",
+      "visual": "scale",
+      "edit": "A single response tile becomes an audience field. Avoid counting messages or assigning free-user shares.",
+      "sfx": "rest",
+      "sources": [
+        "F2"
+      ],
+      "kind": "bridge"
+    },
+    {
+      "sequence": "S02.05",
+      "start_frame": 447,
+      "end_frame_exclusive": 658,
+      "cue_frame": 521,
+      "viewer_before": "Someone must fund the service.",
+      "viewer_after": "The reported audience includes paying users.",
+      "transition": "continue",
+      "assets": [
+        "scale.svg",
+        "assets/openai.svg",
+        "assets/land.wav"
+      ],
+      "vo": "In August twenty twenty-six, OpenAI reported more than a billion weekly ChatGPT users, including people who pay.",
+      "cue": "more than",
+      "visual": "scale",
+      "edit": "Reveal the greater-than sign, number, unit and date together. Hold through “including people who pay.”",
+      "sfx": "land",
+      "sources": [
+        "F2"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S02.06",
+      "start_frame": 658,
+      "end_frame_exclusive": 844,
+      "cue_frame": 670,
+      "viewer_before": "The reported audience includes paying users.",
+      "viewer_after": "Subscribers and companies buy services.",
+      "transition": "cut",
+      "assets": [
+        "money.svg",
+        "assets/key.wav"
+      ],
+      "vo": "A subscriber buys access. A business can pay each time its app uses the model.",
+      "cue": "subscriber",
+      "visual": "money",
+      "edit": "Open two incoming paths: subscriptions first, then business usage. Make both terminate at customer revenue.",
+      "sfx": "key",
+      "sources": [
+        "F2"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S02.07",
+      "start_frame": 844,
+      "end_frame_exclusive": 956,
+      "cue_frame": 857,
+      "viewer_before": "Subscribers and companies buy services.",
+      "viewer_after": "Eligible placements earn ad revenue.",
+      "transition": "continue",
+      "assets": [
+        "money.svg",
+        "assets/key.wav"
+      ],
+      "vo": "An advertiser can buy space on the free tier.",
+      "cue": "advertiser",
+      "visual": "money",
+      "edit": "Unmask the third path only on the cue. Keep “eligible accounts” on its label.",
+      "sfx": "key",
+      "sources": [
+        "F2",
+        "F4"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S02.08",
+      "start_frame": 956,
+      "end_frame_exclusive": 1117,
+      "cue_frame": 956,
+      "viewer_before": "Eligible placements earn ad revenue.",
+      "viewer_after": "Investment can finance new capacity.",
+      "transition": "continue",
+      "assets": [
+        "money.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "Investors put money in, too. That cash can help pay for more computers.",
+      "cue": "Investors",
+      "visual": "money",
+      "edit": "Slide an investor lane in underneath. Point it toward capacity. Separate it from all three sales paths.",
+      "sfx": "trace",
+      "sources": [
+        "F3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S02.09",
+      "start_frame": 1117,
+      "end_frame_exclusive": 1291,
+      "cue_frame": 1229,
+      "viewer_before": "Investment can finance new capacity.",
+      "viewer_after": "Capital and revenue have different roles.",
+      "transition": "continue",
+      "assets": [
+        "money.svg"
+      ],
+      "vo": "A customer pays for a service. An investor is betting the business will grow.",
+      "cue": "betting",
+      "visual": "money",
+      "edit": "Freeze the sales paths. Move only the financing arrow. Show the independent dated source line.",
+      "sfx": "rest",
+      "sources": [
+        "F2",
+        "F3"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S02.10",
+      "start_frame": 1291,
+      "end_frame_exclusive": 1415,
+      "cue_frame": 1341,
+      "viewer_before": "Capital and revenue have different roles.",
+      "viewer_after": "One reply cannot be traced to a payer here.",
+      "transition": "cut",
+      "assets": [
+        "rewrite.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "You can’t trace a particular answer to a particular subscriber.",
+      "cue": "particular answer",
+      "visual": "rewrite",
+      "edit": "Return from the ledger to DRAFT 2. Keep the internal cost field blank.",
+      "sfx": "paper",
+      "sources": [
+        "F1",
+        "F2"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S02.11",
+      "start_frame": 1415,
+      "end_frame_exclusive": 1626,
+      "cue_frame": 1614,
+      "viewer_before": "One reply cannot be traced to a payer here.",
+      "viewer_after": "Free access has multiple economic supports.",
+      "transition": "cut",
+      "assets": [
+        "receipt.svg",
+        "assets/openai.svg"
+      ],
+      "vo": "But the people paying for access and ads help explain how your bill can stay at zero.",
+      "cue": "zero",
+      "visual": "receipt",
+      "edit": "Close on the same zero. Hold the typing cursor for the loop.",
+      "sfx": "rest",
+      "sources": [
+        "F2",
+        "F4"
+      ],
+      "kind": "interpretation"
+    }
+  ],
+  "alternate_hooks": [
+    "Your second ChatGPT answer costs you zero. Who covers it?",
+    "Hit “rewrite.” The price stays still. The computers run again."
+  ],
+  "id": "S02",
+  "timing": "draft 30 fps at 145 written words/minute",
+  "continuity": "Rewrite receipt",
+  "viewer_outcome": "Several businesses and customer groups support access while new output still consumes compute."
+}

@@ -1,0 +1,17 @@
+Imagine building a business that helps people write advertisements. Customers pay you every month, but another company supplies the technology that does the writing.
+
+Then that company launches a competing product for free.
+
+In October 2022, an AI writing startup called Jasper reached a $1.5 billion valuation. About six weeks later, OpenAI released ChatGPT for free.
+
+This exposed a risk behind the AI wrapper business.
+
+A wrapper builds a useful product around an existing AI model instead of creating its own.
+
+But that doesn't mean every wrapper is doomed.
+
+Some connect directly to the software customers already use. Others build proprietary data, information competitors cannot easily access.
+
+The real advantage isn't necessarily owning the intelligence.
+
+It's giving customers a reason to stay, even when that intelligence becomes available somewhere else.

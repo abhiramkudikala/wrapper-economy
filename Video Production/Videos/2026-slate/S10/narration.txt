@@ -1,0 +1,13 @@
+Imagine asking an AI for a research paper and getting a convincing title, author, and publication date. Then you discover the paper doesn't exist.
+
+That's an AI hallucination. The answer sounds plausible, but the information is wrong or unsupported.
+
+Language models learn to predict pieces of text. That helps them produce fluent answers, but fluency isn't the same thing as checking a fact.
+
+There's another problem. Some evaluations reward correct guesses without giving models enough incentive to admit uncertainty.
+
+OpenAI researchers demonstrated how a model that guesses more often can look better on accuracy while making more mistakes.
+
+Tools that retrieve reliable sources can help, but they don't eliminate errors.
+
+The most dangerous AI answer isn't always the one that sounds confused. It's the wrong answer that sounds completely reasonable.

@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1 | The paper that traveled",
+    "start_estimate": 0.0,
+    "words": 148
+  },
+  {
+    "chapter": 2,
+    "title": "2 | The problem hiding inside a sentence",
+    "start_estimate": 61.2,
+    "words": 211
+  },
+  {
+    "chapter": 3,
+    "title": "3 | Eight names and a new architecture",
+    "start_estimate": 148.6,
+    "words": 249
+  },
+  {
+    "chapter": 4,
+    "title": "4 | From translation to general-purpose models",
+    "start_estimate": 251.6,
+    "words": 243
+  },
+  {
+    "chapter": 5,
+    "title": "5 | When researchers become founders",
+    "start_estimate": 352.1,
+    "words": 222
+  },
+  {
+    "chapter": 6,
+    "title": "6 | Did Google really lose?",
+    "start_estimate": 444.0,
+    "words": 230
+  },
+  {
+    "chapter": 7,
+    "title": "7 | The invention and the industry",
+    "start_estimate": 539.2,
+    "words": 162
+  }
+]

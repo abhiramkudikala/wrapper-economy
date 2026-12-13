@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "1 | An unlikely challenger",
+    "start_estimate": 0.0,
+    "words": 172
+  },
+  {
+    "chapter": 2,
+    "title": "2 | The trading business that needed computers",
+    "start_estimate": 71.2,
+    "words": 233
+  },
+  {
+    "chapter": 3,
+    "title": "3 | When computing became a constraint",
+    "start_estimate": 167.6,
+    "words": 209
+  },
+  {
+    "chapter": 4,
+    "title": "4 | Making the model do less unnecessary work",
+    "start_estimate": 254.1,
+    "words": 275
+  },
+  {
+    "chapter": 5,
+    "title": "5 | The reasoning breakthrough and the famous cost figure",
+    "start_estimate": 367.9,
+    "words": 238
+  },
+  {
+    "chapter": 6,
+    "title": "6 | The counter-case: efficiency is not the whole business",
+    "start_estimate": 466.3,
+    "words": 207
+  },
+  {
+    "chapter": 7,
+    "title": "7 | What the hedge fund really built",
+    "start_estimate": 552.0,
+    "words": 211
+  }
+]

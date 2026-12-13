@@ -1,0 +1,9 @@
+Imagine photocopying a photocopy until the original details disappear. Something similar can happen when AI models repeatedly learn from the output of earlier models.
+
+In a 2024 study published in Nature, researchers started with text about church architecture. After repeated rounds of training on generated text, the model wandered into descriptions of jackrabbits.
+
+The problem is called model collapse. Unusual examples can disappear first, leaving later models with a distorted picture of the original data.
+
+But AI-generated training data isn't automatically harmful. Keeping original data and carefully selecting synthetic examples can help avoid this problem.
+
+That's why the future of AI isn't simply about generating more information. It's also about preserving the information that makes the world complicated in the first place.

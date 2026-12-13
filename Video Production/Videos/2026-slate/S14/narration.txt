@@ -1,0 +1,13 @@
+NVIDIA designs some of the world's most powerful AI chips. But designing a chip and manufacturing it are very different businesses.
+
+Much of the most advanced chip manufacturing is concentrated in Taiwan, where TSMC has built an extraordinary industrial ecosystem.
+
+Why can't other countries simply build the same factories?
+
+A semiconductor plant needs specialized equipment, incredibly precise manufacturing processes, experienced engineers, and suppliers that can keep production running reliably.
+
+Even after a chip is manufactured, advanced packaging connects processors to the high-speed memory AI systems need.
+
+Companies are investing in new capacity outside Taiwan, but building an entire ecosystem takes time.
+
+That's the vulnerability hiding inside the AI boom. The companies competing to build intelligence may be spread across the world. Some of their most critical manufacturing capabilities are not.

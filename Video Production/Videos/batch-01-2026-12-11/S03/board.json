@@ -1,0 +1,302 @@
+{
+  "slug": "03-nuclear",
+  "title": "Why Microsoft Wanted Power From a Closed Reactor",
+  "cover": {
+    "copy": "CLOSED IN 2019",
+    "design": "Keep the real Three Mile Island grounds recognizable. Overlay the year as a small archival annotation."
+  },
+  "cover_alternates": [
+    {
+      "copy": "A BUYER FOR 20 YEARS",
+      "design": "Run a contract rule across the actual plant photograph. Leave the towers unobstructed."
+    },
+    {
+      "copy": "BEFORE THE RESTART",
+      "design": "Split an empty delivery column from a signed-buyer column; use no signature graphic."
+    }
+  ],
+  "promise": "Explain why a long-term electricity buyer can help a closed reactor’s owner justify spending money to restart it.",
+  "change": "Replaced a list of investments with the buyer’s role at one named unit. Updated the worldwide data-center numbers to the IEA’s 2026 outlook. Kept Google as a separate new-reactor example.",
+  "pronunciation": "Three Mile Island, Unit One. Constellation as in the group of stars. If the name appears in VO variants, say Kairos as KYE-ross.",
+  "pin": "If you were financing a restart, what would you want to know after seeing a twenty-year customer agreement?",
+  "description": "A Pennsylvania reactor had already shut down when Microsoft signed a twenty-year power deal. The contract shows what a data-center customer can offer a power plant before it starts up.",
+  "hashtags": "#NuclearEnergy #Microsoft #DataCenters",
+  "test": "Look for a drop when the demand chart appears. If it obscures the human transaction, keep the same chart on screen briefly as evidence and move back to the buyer sooner.",
+  "credits": [
+    "plant",
+    "microsoft",
+    "google"
+  ],
+  "sources": {
+    "N1": {
+      "publisher": "Constellation, SEC exhibit 99.1",
+      "date": "2024-09-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827524000058/ceg-202409208kexh991.htm",
+      "locator": "Opening paragraphs; Microsoft matching data-center power in PJM; 2019 retirement; restart approvals",
+      "supports": "Constellation announced a 20-year Microsoft power-purchase agreement to support restarting the former Three Mile Island Unit 1. Its power feeds the regional grid. Separate Unit 2 was the accident unit."
+    },
+    "N2": {
+      "publisher": "International Energy Agency",
+      "date": "2026-04",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "locator": "Executive summary, central projection: 485 TWh in 2025 to 950 TWh in 2030",
+      "supports": "Roughly doubles globally for all data centers; 2030 is a projection, not an AI-only or nuclear generation figure."
+    },
+    "N3": {
+      "publisher": "Google",
+      "date": "2024-10-14",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/",
+      "locator": "Kairos Power agreement; role of demand signals and purchase commitments",
+      "supports": "Google announced a separate agreement for power from new small modular reactors. A long-term customer can support financing."
+    },
+    "N4": {
+      "publisher": "U.S. Department of Energy",
+      "date": "project page, checked 2026-12-11",
+      "url": "https://www.energy.gov/edf/crane-restart",
+      "locator": "Project summary, closed loan and restart investment",
+      "supports": "Repairs and investment precede restart. Buyer is part of the financing story; the contract alone does not deliver electricity."
+    }
+  },
+  "shots": [
+    {
+      "sequence": "S03.01",
+      "start_frame": 0,
+      "end_frame_exclusive": 124,
+      "cue_frame": 99,
+      "viewer_before": "A power buyer is interested in a closed unit",
+      "viewer_after": "A closed reactor had a future buyer.",
+      "transition": "open",
+      "assets": [
+        "site.svg",
+        "assets/plant.jpg",
+        "assets/land.wav"
+      ],
+      "vo": "Microsoft wanted power from a reactor that had shut down.",
+      "cue": "shut down",
+      "visual": "site",
+      "edit": "Open on the real site through a narrow window. Expose the “2019 closure” annotation as the window widens.",
+      "sfx": "land",
+      "sources": [
+        "N1"
+      ],
+      "kind": "question"
+    },
+    {
+      "sequence": "S03.02",
+      "start_frame": 124,
+      "end_frame_exclusive": 273,
+      "cue_frame": 199,
+      "viewer_before": "A closed reactor had a future buyer.",
+      "viewer_after": "The relevant reactor was Unit 1.",
+      "transition": "continue",
+      "assets": [
+        "site.svg",
+        "assets/plant.jpg",
+        "assets/key.wav"
+      ],
+      "vo": "At Three Mile Island in Pennsylvania, Unit One closed in twenty nineteen.",
+      "cue": "Unit One",
+      "visual": "site",
+      "edit": "Reveal the location; label “Site view” on the photo. Never point to an unlabeled tower to identify the unit.",
+      "sfx": "key",
+      "sources": [
+        "N1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.03",
+      "start_frame": 273,
+      "end_frame_exclusive": 472,
+      "cue_frame": 348,
+      "viewer_before": "The relevant reactor was Unit 1.",
+      "viewer_after": "A proposed restart had a customer.",
+      "transition": "cut",
+      "assets": [
+        "contract.svg",
+        "assets/microsoft.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "Five years later, Constellation announced a plan to restart it. A customer was already lined up.",
+      "cue": "plan",
+      "visual": "contract",
+      "edit": "Carry the closure year onto the left side of the timeline. Move to the dated announcement on the right.",
+      "sfx": "paper",
+      "sources": [
+        "N1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.04",
+      "start_frame": 472,
+      "end_frame_exclusive": 571,
+      "cue_frame": 546,
+      "viewer_before": "A proposed restart had a customer.",
+      "viewer_after": "The agreement spans twenty years.",
+      "transition": "continue",
+      "assets": [
+        "contract.svg",
+        "assets/microsoft.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "Microsoft agreed to buy power for twenty years",
+      "cue": "twenty years",
+      "visual": "contract",
+      "edit": "Reveal the real Microsoft mark and extend a single twenty-year purchase bracket. No payment total.",
+      "sfx": "trace",
+      "sources": [
+        "N1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.05",
+      "start_frame": 571,
+      "end_frame_exclusive": 708,
+      "cue_frame": 683,
+      "viewer_before": "The agreement spans twenty years.",
+      "viewer_after": "Grid matching explains the purchase.",
+      "transition": "cut",
+      "assets": [
+        "grid.svg",
+        "assets/key.wav"
+      ],
+      "vo": "to match electricity its data centers use on the regional grid.",
+      "cue": "regional grid",
+      "visual": "grid",
+      "edit": "Route power from the plant into the grid first. Connect the separate demand node with a dotted matching line.",
+      "sfx": "key",
+      "sources": [
+        "N1"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.06",
+      "start_frame": 708,
+      "end_frame_exclusive": 993,
+      "cue_frame": 757,
+      "viewer_before": "Grid matching explains the purchase.",
+      "viewer_after": "Projected worldwide demand rises.",
+      "transition": "cut",
+      "assets": [
+        "demand.svg",
+        "assets/trace.wav"
+      ],
+      "vo": "The International Energy Agency projects that data centers worldwide will use roughly twice as much electricity in twenty thirty as in twenty twenty-five.",
+      "cue": "projects",
+      "visual": "demand",
+      "edit": "Build from a shared zero baseline. Solid bar 485, hatched bar 950. Keep projection, global and units visible the whole time.",
+      "sfx": "trace",
+      "sources": [
+        "N2"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.07",
+      "start_frame": 993,
+      "end_frame_exclusive": 1117,
+      "cue_frame": 993,
+      "viewer_before": "Projected worldwide demand rises.",
+      "viewer_after": "Google made a separate deal for new reactors.",
+      "transition": "cut",
+      "assets": [
+        "kairos.svg",
+        "assets/google.svg",
+        "assets/key.wav"
+      ],
+      "vo": "Google also struck a deal for power from new reactors.",
+      "cue": "Google",
+      "visual": "kairos",
+      "edit": "Switch to the Google/Kairos tag. Mask the Pennsylvania photo on this beat to avoid suggesting it is a Kairos reactor.",
+      "sfx": "key",
+      "sources": [
+        "N3"
+      ],
+      "kind": "fact"
+    },
+    {
+      "sequence": "S03.08",
+      "start_frame": 1117,
+      "end_frame_exclusive": 1192,
+      "cue_frame": 1167,
+      "viewer_before": "Google made a separate deal for new reactors.",
+      "viewer_after": "Consider the owner’s risk.",
+      "transition": "cut",
+      "assets": [
+        "contract.svg",
+        "assets/microsoft.svg"
+      ],
+      "vo": "Now think like the plant owner.",
+      "cue": "plant owner",
+      "visual": "contract",
+      "edit": "Track across the contract rule from the buyer label to the plant owner. Drop the bed.",
+      "sfx": "rest",
+      "sources": [
+        "N1",
+        "N4"
+      ],
+      "kind": "bridge"
+    },
+    {
+      "sequence": "S03.09",
+      "start_frame": 1192,
+      "end_frame_exclusive": 1390,
+      "cue_frame": 1241,
+      "viewer_before": "Consider the owner’s risk.",
+      "viewer_after": "Repairs precede future sales.",
+      "transition": "continue",
+      "assets": [
+        "contract.svg",
+        "assets/microsoft.svg",
+        "assets/paper.wav"
+      ],
+      "vo": "Before spending money on repairs, a plant owner wants to know who will buy the electricity.",
+      "cue": "repairs",
+      "visual": "contract",
+      "edit": "Highlight repairs first and future sales second. Keep these as two steps, never a guaranteed return.",
+      "sfx": "paper",
+      "sources": [
+        "N1",
+        "N3",
+        "N4"
+      ],
+      "kind": "interpretation"
+    },
+    {
+      "sequence": "S03.10",
+      "start_frame": 1390,
+      "end_frame_exclusive": 1639,
+      "cue_frame": 1403,
+      "viewer_before": "Repairs precede future sales.",
+      "viewer_after": "A long-term buyer can support financing.",
+      "transition": "cut",
+      "assets": [
+        "site.svg",
+        "assets/plant.jpg",
+        "assets/land.wav"
+      ],
+      "vo": "A long contract can make those repairs easier to finance. Microsoft offered twenty years of demand before the first sale.",
+      "cue": "long contract",
+      "visual": "site",
+      "edit": "Return to the site. Bring the single contract bracket over the lower image edge. End on the buyer and duration.",
+      "sfx": "land",
+      "sources": [
+        "N1",
+        "N3",
+        "N4"
+      ],
+      "kind": "interpretation"
+    }
+  ],
+  "alternate_hooks": [
+    "The reactor was closed. Who wanted twenty years of its power?",
+    "A power plant can have a customer before it has electricity to sell."
+  ],
+  "id": "S03",
+  "timing": "draft 30 fps at 145 written words/minute",
+  "continuity": "Customer bracket",
+  "viewer_outcome": "A committed buyer can help a developer finance a restart."
+}
