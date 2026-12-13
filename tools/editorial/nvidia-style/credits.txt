@@ -1,0 +1,17 @@
+One training job, two choices. All training and migration times are an illustrative example, independent of the hardware pictures. Based on NVIDIA's CUDA overview and AMD's HIP porting guide.
+https://developer.nvidia.com/cuda
+https://rocm.docs.amd.com/projects/HIP/en/latest/how-to/hip_porting_guide.html
+
+NVIDIA H100 imagery by 极客湾 Geekerwan, via Wikimedia Commons. CC BY 3.0. Resized, recompressed, cropped and reframed for this edit.
+https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_001.png
+https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_008.png
+https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png
+https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_013.png
+https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_018.png
+
+NVIDIA Headquarters by Coolcaesar, resized, recompressed, cropped and reframed. Photo adaptation CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+NVIDIA and AMD marks identify their respective companies. Narrator is a synthetic voice, Kokoro af_heart. Original score, sound design and informational graphics.

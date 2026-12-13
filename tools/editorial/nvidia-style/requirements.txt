@@ -1,0 +1,4 @@
+fonttools==4.61.1
+numpy==2.3.5
+opencv-python-headless==5.1.0.95
+skia-python==144.1

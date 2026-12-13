@@ -4,7 +4,13 @@
 
 ## Paste this into a new agent
 
-> Work from this checkout as the production editor for The Wrapper Economy. Read AGENTS.md, tools/editorial/MUSE.md and the current episode’s README. Reconcile its ID with the live queue before editing. Report its source revision and current review state. For a pending Short, assemble its source evidence, approved narration, three-second proof, timed beat map and release copy. Use local assets and the house caption system. Return only specific gaps or decisions. Preserve finished work and approvals. Use the local editor brief for any new editorial assignment. Require the director’s release decision for the exact cut before scheduling.
+> Muse, edit The Wrapper Economy using the NVIDIA pilot as our reference. Read AGENTS.md, tools/editorial/MUSE.md, tools/editorial/nvidia-style/PROMPT.md and the assigned episode’s README. Match the ID, revision and review state to the live queue. Keep approved words intact. Let a short question stand alone in white on black. Show how things work with original diagrams. Use real subjects and evidence when identity or proof matters. Cut stock that adds nothing. Send the opening proof, timed shot plan and source gaps before the full edit. Preserve finished work. Wait for Abhiram’s approval of the exact cut before scheduling.
+
+## Editing direction for every new video
+
+[Copy the full prompt](nvidia-style/PROMPT.md) · [Study the frames and rebuild the example](nvidia-style/README.md) · [Reuse the focus animation](nvidia-style/focus.mjs)
+
+Watch the 12.47s and 56.20s cuts in the V2 study. Let the viewer answer the question before you show the next piece of evidence. The one-line shot temporarily replaces every visual overlay, including the watermark and lower caption. Keep the SRT or VTT intact. The study demonstrates timing and carries no episode or release approval. These are internal editing instructions. Put relevant proof links and media credits in the public description.
 
 ## One-time setup
 

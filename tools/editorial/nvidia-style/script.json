@@ -1,0 +1,21 @@
+[
+  "How can a chip that's twice as fast finish nineteen hours behind?",
+  "Imagine you're training an AI model.",
+  "On your NVIDIA chip, it takes ten hours.",
+  "A competitor offers you one that can do it in five.",
+  "Easy choice, right?",
+  "Well, look at this one line of code.",
+  "It tells the chip to set aside some memory.",
+  "Your team wrote it using CUDA, the software platform NVIDIA built for its chips.",
+  "Now, watch what happens when we move that code to AMD.",
+  "Same request. Different command.",
+  "AMD has a tool that can translate it for you.",
+  "But your engineers still have to check that the whole program works.",
+  "Say that takes a day.",
+  "That's twenty-four hours to switch, plus five to train.",
+  "Twenty-nine hours. NVIDIA finished in ten.",
+  "Run the same job again, though, and you've already done the setup.",
+  "By the fifth run, the faster chip finally pulls ahead.",
+  "So, if you need a hundred runs, you might switch.",
+  "But if the deadline is tonight? You stick with NVIDIA."
+]

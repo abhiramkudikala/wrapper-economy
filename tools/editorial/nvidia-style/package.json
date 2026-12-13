@@ -1,0 +1,12 @@
+{
+  "name": "twe-nvidia-style",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Seekable 30 fps focus line and model diagram for The Wrapper Economy",
+  "type": "module",
+  "scripts": { "test": "node motion.mjs --check", "prepare-frames": "node motion.mjs" },
+  "dependencies": {
+    "gsap": "3.13.0",
+    "three": "0.180.0"
+  }
+}

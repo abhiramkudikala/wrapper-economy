@@ -1,0 +1,111 @@
+1
+00:00:00,090 --> 00:00:01,710
+How can a chip that's twice as fast
+
+2
+00:00:01,720 --> 00:00:03,620
+finish 19 hours behind?
+
+3
+00:00:04,130 --> 00:00:06,300
+Imagine you're training an AI model.
+
+4
+00:00:06,480 --> 00:00:08,930
+On your NVIDIA chip, it takes 10 hours.
+
+5
+00:00:09,140 --> 00:00:12,110
+A competitor offers you one that can do it in five.
+
+6
+00:00:12,530 --> 00:00:13,960
+Easy choice, right?
+
+7
+00:00:14,300 --> 00:00:16,170
+Well, look at this one line of code.
+
+8
+00:00:16,260 --> 00:00:18,720
+It tells the chip to set aside some memory.
+
+9
+00:00:18,840 --> 00:00:20,730
+Your team wrote it using CUDA,
+
+10
+00:00:20,750 --> 00:00:23,640
+the software platform NVIDIA built for its chips.
+
+11
+00:00:23,890 --> 00:00:25,160
+Now, watch what happens
+
+12
+00:00:25,170 --> 00:00:27,450
+when we move that code to AMD.
+
+13
+00:00:27,640 --> 00:00:28,650
+Same request.
+
+14
+00:00:28,790 --> 00:00:29,960
+Different command.
+
+15
+00:00:30,120 --> 00:00:33,160
+AMD has a tool that can translate it for you.
+
+16
+00:00:33,310 --> 00:00:35,430
+But your engineers still have to check
+
+17
+00:00:35,440 --> 00:00:37,080
+that the whole program works.
+
+18
+00:00:37,460 --> 00:00:38,890
+Say that takes a day.
+
+19
+00:00:39,040 --> 00:00:40,950
+That's 24 hours to switch,
+
+20
+00:00:41,000 --> 00:00:42,320
+plus five to train.
+
+21
+00:00:42,550 --> 00:00:43,720
+29 hours.
+
+22
+00:00:43,840 --> 00:00:45,510
+NVIDIA finished in 10.
+
+23
+00:00:45,800 --> 00:00:47,640
+Run the same job again, though,
+
+24
+00:00:47,650 --> 00:00:49,180
+and you've already done the setup.
+
+25
+00:00:49,400 --> 00:00:52,580
+By the fifth run, the faster chip finally pulls ahead.
+
+26
+00:00:53,080 --> 00:00:56,040
+So, if you need a hundred runs, you might switch.
+
+27
+00:00:56,320 --> 00:00:57,990
+But if the deadline is tonight?
+
+28
+00:00:58,030 --> 00:00:59,430
+You stick with NVIDIA.

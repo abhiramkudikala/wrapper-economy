@@ -10,8 +10,12 @@
 - **Editorial stance:** credibility is the brand. No paid promos, no shilling, no invented numbers. Unconfirmed claims labelled "reportedly" in the same sentence.
 - **Never-list:** no "The Wrapper Economy" name in any video; no cross-posting verbatim; no engagement bait; no follower-begging; no hype adjectives; no sources or credits on any video frame (credits in the description only).
 
+## Video editing direction · 13 December 2026
+
+Use the [NVIDIA pilot guide](../../../tools/editorial/nvidia-style/README.md) and [Muse handoff](../../../tools/editorial/nvidia-style/PROMPT.md) across new Shorts, Reels and documentaries. Let the narration decide what appears. Hold a clear shot, show a genuine subject or source, animate the mechanism, or isolate one spoken line in white on black. Reserve generic footage for a concrete piece of context. This direction takes priority over older footage-first guidance. During a focus line, hide all other visual layers including the watermark and burned captions. Retain accessible subtitles. Leave completed videos intact.
+
 ## Content rules
-- **Formats:** X thread daily + 5–10 replies; LinkedIn 3x/week (human rewrite mandatory); IG 4x/week; Reddit comments-first warmup. Video: 9:16, 45–60s, one idea.
+- **Formats:** X thread daily + 5–10 replies; LinkedIn 3x/week (human rewrite mandatory); IG 4x/week; Reddit comments-first warmup. Use 9:16 for Shorts and Reels and 16:9 for long-form documentaries.
 - **Hook patterns:** contrast, scale, contradiction, ticking number, stakes question. Never name or show the hero in frame 1.
 - **Five questions every post orbits:** how intelligence gets better; what it takes to run it; who makes money; who controls it; what happens when it is cheap and widespread.
 - **Credibility bar:** benchmarks from Artificial Analysis; best-of posts cover four cuts (best quality, best cheap, best closed, best open). Every number maps to a verified claim.
