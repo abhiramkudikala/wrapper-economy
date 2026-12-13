@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening desk | Batch 01</title>
+<style>
+@font-face{font-family:Inter;src:url("assets/Inter-roman.ttf") format("truetype");font-weight:100 900}
+*{box-sizing:border-box}
+body{background:#101419;color:#f4f1e8;font-family:Inter,system-ui,sans-serif;margin:0}
+main{display:grid;grid-template-columns:minmax(250px,390px) 1fr;gap:clamp(28px,5vw,86px);max-width:1120px;margin:0 auto;padding:5vh 28px;align-items:center;min-height:100svh}
+canvas{width:100%;height:auto;max-height:86vh;aspect-ratio:9/16;object-fit:contain;display:block;background:#0b1014}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #4a5054;padding-bottom:14px;font-size:13px;letter-spacing:.05em}
+h1{font-size:clamp(28px,3.8vw,49px);letter-spacing:-.055em;line-height:1.08;font-weight:800;text-wrap:balance}
+p{font-size:16px;line-height:1.5;color:#c1c9cb}
+a{color:#ffd340}
+select,button,input::file-selector-button{font:inherit;border:1px solid #4a5054;padding:11px 13px;background:#191f26;color:#f4f1e8;cursor:pointer}
+select{font-size:14px}
+button{background:#ffd340;color:#101419;font-weight:800;min-width:138px;border-color:#ffd340}
+input[type=range]{width:100%;accent-color:#ffd340;margin:28px 0}
+input[type=file]{display:block;margin:12px 0;width:100%;font:inherit;font-size:13px}
+label,output,small{color:#c1c9cb;font-size:13px;line-height:1.55}
+section>div{display:flex;align-items:center;gap:20px}
+aside{margin-top:26px;border-top:1px solid #4a5054;padding:16px 0}
+@media(max-width:730px){main{display:flex;flex-direction:column;min-height:auto;padding:16px;gap:20px}canvas{height:49vh;width:auto}section{width:100%;max-width:490px}h1{font-size:24px}header{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<canvas id="frame" width="1080" height="1920" aria-label="Vertical opening animation"></canvas>
+<section>
+<header><strong>OPENING REVIEW</strong><select id="which" aria-label="Choose episode"><option>S01 · Translation</option><option>S02 · Free ChatGPT</option><option>S03 · Nuclear</option><option>S04 · Founders</option><option>S05 · Oracle</option></select></header>
+<h1 id="name"></h1>
+<p id="spoken"></p>
+<div><button type="button" id="play">Play 3 seconds</button><output id="clock"></output><label><input type="checkbox" id="audio"> Sound</label></div>
+<input type="range" min="0" max="89" value="0" step="1" id="seek" aria-label="Review frame">
+<label>Optional approved voice track for this episode<input type="file" id="upload" accept="audio/*"></label>
+<small id="message">Draft timing. Voice track stays on this device.</small>
+<aside><a id="guide" href="S01/README.md">Open edit instructions</a><p>Watch once muted, then with the approved recording. Ask a fresh viewer what happened and what they expect to learn.</p></aside>
+</section>
+</main>
+<script>
+const items=[
+ ["Why the T in ChatGPT Started With Translation","The T in ChatGPT started with a translation problem.","paper",0.36],
+ ["Who Pays When You Ask ChatGPT for a Rewrite?","You’re using ChatGPT for free. You type, “Make it shorter.”","key",0.45],
+ ["Why Microsoft Wanted Power From a Closed Reactor","Microsoft wanted power from a reactor that had shut down.","land",1.00],
+ ["What Was Worth $12 Billion Before Its First Product?","What could be worth twelve billion dollars before its first product?","land",1.55],
+ ["Why Microsoft Turned to Oracle for OpenAI","Why would Microsoft need another cloud to help power OpenAI?","trace",1.50]
+];
+const el=id=>document.getElementById(id);
+const g=el("frame").getContext("2d"), ink="#0B1014", paper="#F3F1E8", gold="#FFD340", muted="#ADBABC";
+const site=new Image();
+site.src="assets/plant.jpg";
+const voice=new Audio();
+const fx=new Audio();
+let handle=0, url, used=false;
+const ease=x=>1-(1-Math.min(1,Math.max(0,x)))**3;
+function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function type(t,x,y,size,color=paper,weight=800,align="left"){
+ g.fillStyle=color;g.textAlign=align;g.font=weight+" "+size+"px Inter, sans-serif";
+ g.fillText(t,x,y,align==="center"?830:910-x);
+}
+function highlight(t,txt,y,size){
+ g.font="800 "+size+"px Inter,sans-serif";
+ const w=Math.min(835,g.measureText(txt).width+38);
+ rect(77,y-size, w*ease(t*2),size+29,gold);
+ type(txt,96,y,size);
+ g.save();g.beginPath();g.rect(77,y-size,w*ease(t*2),size+29);g.clip();type(txt,96,y,size,ink);g.restore();
+}
+function draw(frame){
+ const t=frame/30, k=el("which").selectedIndex;
+ el("seek").value=frame;el("clock").textContent=t.toFixed(2)+"s";
+ rect(0,0,1080,1920,ink);
+ if(k===0){
+   const p=ease((t-.18)/.62);
+   type("T",500+304*p,860,540-385*p,gold,800,"center");
+   if(t>.77){g.save();g.globalAlpha=ease((t-.77)*4);type("ChatGP",90,860,164);g.restore()}
+   rect(86,937,806*ease((t-.7)*1.5),8,paper);
+   if(t>1.36) type("Translation?",89,1104,111,paper);
+ }else if(k===1){
+   type("ChatGPT   /   Free plan",90,400,53);
+   rect(87,499,817,673,paper);
+   type("Draft 01",136,615,51,ink);
+   rect(135,664,690,4,ink);
+   type("Please review the file by Friday.",136,766,42,ink,600);
+   if(t>1.12) type("Make it shorter.".slice(0,Math.round((t-1.12)*15)),136,866,47,ink);
+   type("$0",132,1094,140,ink);
+   type("ILLUSTRATION",92,1256,36,muted,600);
+ }else if(k===2){
+   const h=312+645*ease(t/1.16);
+   g.save();g.beginPath();g.rect(0,729-h/2,1080,h);g.clip();
+   if(site.naturalWidth)g.drawImage(site,0,191,1080,1080);
+   g.restore();
+   rect(78,947,601,94,ink);type("THREE MILE ISLAND",98,1010,46);
+   if(t>=1.55)highlight(t-1.55,"Closed in 2019",1166,91);
+ }else if(k===3){
+   type("Before product one",87,525,75);
+   if(t>1.28){type("JUL 2025  /  VALUATION",88,678,45,muted,600);highlight(t-1.28,"$12B",969,240)}
+   rect(90,1100,810*ease(t/2.76),7,paper);
+   if(t>=2.20)type("WIRED   /   JUL 15, 2025",89,1194,36,muted,600);
+ }else{
+   type("Microsoft",88,510,116);
+   type("Azure AI",93,629,75,muted);
+   rect(115,690,8,238*ease((t-.53)/.85),gold);
+   if(t>1.27){type("Extra capacity",90,1048,92);highlight(t-1.66,"From whom?",1193,100)}
+ }
+}
+function stop(){
+ cancelAnimationFrame(handle);handle=0;voice.pause();fx.pause();el("play").textContent="Play 3 seconds";
+}
+function select(){
+ stop();const n=el("which").selectedIndex;el("name").textContent=items[n][0];
+ el("spoken").textContent=items[n][1];el("guide").href="S0"+(n+1)+"/README.md";
+ fx.src="assets/"+items[n][2]+".wav";fx.volume=.38;
+ if(url)URL.revokeObjectURL(url);
+ url=null;voice.removeAttribute("src");el("upload").value="";
+ el("message").textContent="Draft timing. Voice track stays on this device.";draw(0);
+}
+el("upload").onchange=()=>{
+ stop();if(url)URL.revokeObjectURL(url);url=null;voice.removeAttribute("src");
+ const file=el("upload").files[0];
+ if(file){url=URL.createObjectURL(file);voice.src=url;el("audio").checked=true}
+};
+el("seek").oninput=()=>{stop();draw(Number(el("seek").value))};
+el("which").onchange=select;
+el("audio").onchange=()=>{if(!el("audio").checked){voice.pause();fx.pause()}};
+el("play").onclick=async()=>{
+ if(handle){stop();return}
+ const n=el("which").selectedIndex;
+ if(!document.fonts.check("800 40px Inter")){el("message").textContent="Load the supplied Inter font before review.";return}
+ if(el("audio").checked&&url){
+   voice.currentTime=0;
+   try{await voice.play()}catch{el("message").textContent="Check this audio file and try again.";return}
+ }
+ const begin=performance.now();used=false;fx.currentTime=0;el("play").textContent="Pause";
+ function tick(now){
+   const ms=Math.max(0,now-begin);
+   if(ms>=3000){draw(89);stop();return}
+   if(!used&&ms>=items[n][3]*1000){used=true;if(el("audio").checked)fx.play().catch(()=>{el("message").textContent="Check the local effects folder."})}
+   draw(Math.floor(ms*30));handle=requestAnimationFrame(tick);
+ }
+ handle=requestAnimationFrame(tick);
+};
+select();
+site.onload=()=>draw(Number(el("seek").value));
+document.fonts.load("800 40px Inter").then(()=>draw(Number(el("seek").value)));
+</script>
+</body>
+</html>
